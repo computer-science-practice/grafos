@@ -97,9 +97,25 @@ export function dibujarGrafo(datos, lang) {
 		if (peso !== undefined) pesos.push(`<text class="peso" x="${n(medio[0])}" y="${n(medio[1])}">${coma(peso)}</text>`);
 	});
 
+	// La etiqueta va encima del vértice; si por ahí sale una arista, al hueco más despejado.
+	const direccion = (/** @type {string} */ v) => {
+		const [x, y] = punto(v);
+		const salidas = aristas.filter(({ de, a }) => (de === v) !== (a === v)).map(({ de, a }) => {
+			const [x2, y2] = punto(de === v ? a : de);
+			return Math.atan2(y2 - y, x2 - x);
+		});
+		const hueco = (/** @type {number} */ grados) => Math.min(180, ...salidas.map((s) => {
+			const d = Math.abs(((s * 180) / Math.PI - grados + 540) % 360 - 180);
+			return Math.round(d);
+		}));
+		if (hueco(-90) >= 45) return -90;
+		return [-45, -135, 90, 45, 135].reduce((mejor, otro) => (hueco(otro) > hueco(mejor) ? otro : mejor), -90);
+	};
+
 	const puntos = vertices.map((v) => {
 		const [x, y] = punto(v);
-		const extra = etiquetas[v] === undefined ? '' : `<text class="etiqueta" x="${n(x)}" y="${n(y - RADIO - 9)}">${escapar(String(texto(etiquetas[v])))}</text>`;
+		const giro = (direccion(v) * Math.PI) / 180;
+		const extra = etiquetas[v] === undefined ? '' : `<text class="etiqueta" x="${n(x + (RADIO + 9) * Math.cos(giro))}" y="${n(y + (RADIO + 9) * Math.sin(giro))}">${escapar(String(texto(etiquetas[v])))}</text>`;
 		return `<g class="vertice${marcados.has(v) ? ' marcado' : ''}"><circle cx="${n(x)}" cy="${n(y)}" r="${RADIO}"/><text x="${n(x)}" y="${n(y)}">${escapar(v)}</text>${extra}</g>`;
 	});
 

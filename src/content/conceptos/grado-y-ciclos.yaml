@@ -1,0 +1,13 @@
+nombre: { es: "Grado mínimo y ciclos", en: "Minimum degree and cycles" }
+tipo: teorema
+definicion:
+  es: 'Si todos los vértices de un grafo tienen grado $2$ o más, el grafo contiene al menos un ciclo.'
+  en: 'If every vertex of a graph has degree $2$ or more, the graph contains at least one cycle.'
+ejemplo:
+  es: 'En una red donde cada ordenador está conectado a dos o más, siempre hay un ciclo.'
+  en: 'In a network where every computer is connected to two or more others, there is always a cycle.'
+alias: { es: ["existencia de ciclos", "grafo sin ciclos"], en: ["existence of cycles", "graph with no cycles"] }
+relacionados: [tipos-de-recorrido, grado]
+errores:
+  - es: 'Leerlo al revés: un grafo con ciclos puede tener vértices de grado $1$ o $0$.'
+    en: 'Reading it backwards: a graph with cycles may have vertices of degree $1$ or $0$.'

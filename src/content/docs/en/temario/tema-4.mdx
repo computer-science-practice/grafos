@@ -1,0 +1,187 @@
+---
+title: 'Topic 4. Traversals'
+description: Walks, trails, paths, circuits and cycles; stacks and queues; depth-first search (DFS) and breadth-first search (BFS), with their cost.
+sidebar:
+  label: '4. Traversals'
+  order: 4
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafo from '../../../../components/Grafo.astro';
+
+Moving around a graph means going from one vertex to another along the edges. This topic names the ways of doing it and
+explains two methods for visiting everything that can be reached without getting lost or repeating. Almost all the
+algorithms in the following topics are variants of one of the two.
+
+## Ways of moving around a graph
+
+<Explica concepto="recorrido">
+
+A **walk** is a list of vertices in which each one is a neighbour of the next. Its **length** is the number of edges it
+goes through, counting repeated ones. If it starts and ends at the same vertex, it is **closed**.
+
+<Grafo de="red" />
+
+Here, $A, C, F, C, E$ is a walk of length $4$. In contrast, $A, E, F$ is not one: the edge $AE$ is missing.
+
+</Explica>
+
+<Explica concepto="tipos-de-recorrido">
+
+Depending on what is not repeated, a walk gets a different name:
+
+| Name | Does not repeat… | Closed? | Example in the graph above |
+|---|---|---|---|
+| **Trail** | edges | either way | $A, C, E, F, C$ |
+| **Path** | vertices (nor, therefore, edges) | no | $A, C, F, H$ |
+| **Circuit** | edges | yes | $A, B, E, C, A$ |
+| **Cycle** | vertices, except the first, which is also the last | yes | $A, B, E, C, A$ |
+
+Every cycle is a circuit, but not the other way round. In this other graph, $C, A, B, C, D, E, C$ is a circuit that is not
+a cycle, because it goes through $C$ halfway:
+
+<Grafo de="pajarita" />
+
+In a simple graph, a cycle has at least $3$ edges. A graph with no cycles is called **acyclic**.
+
+**If you can get from $u$ to $v$, you can do it along a path.** If the walk goes through a vertex twice, cut out everything
+between the first time and the second. After doing this repeatedly, nothing is repeated. So, to find out whether a place can
+be reached or which way is shorter, it is enough to look at paths.
+
+Names change from one book to another: what is a path here is a "simple path" in others. Check the definition before using a
+result.
+
+</Explica>
+
+<Explica concepto="grado-y-ciclos">
+
+Sometimes degrees are enough to know that there is a cycle: **if every vertex has degree $2$ or more, the graph has some
+cycle**. The reason is easy to see by walking. Leave a vertex and move on, never going back along the edge you have just
+used. Since every vertex has at least two edges, there is always one to go on along. There are finitely many vertices, so
+sooner or later you reach one already visited: a cycle has been closed.
+
+The converse is false: the first graph of this topic has cycles and a vertex, $H$, of degree $1$.
+
+</Explica>
+
+## Pending work: stacks and queues
+
+<Explica concepto="pila-y-cola">
+
+To explore a graph we must remember which vertices are pending. The order in which they are dealt with depends on the
+structure that stores them:
+
+- From a **stack** we always take out the **last** item that went in, as with a pile of plates.
+- From a **queue** we always take out the **first** item that went in, as with the line at a bakery.
+
+Putting in or taking out an element costs $O(1)$ in both. A stack gives one traversal of the graph; a queue gives a very
+different one.
+
+</Explica>
+
+## Depth-first search
+
+<Explica concepto="busqueda-en-profundidad">
+
+**Depth-first search** (DFS) moves on as long as it can. From each vertex it goes to a neighbour it has not visited; when
+there are none left, it goes back to the previous one and tries another way.
+
+```
+function DFS(G, v)
+    P ← empty stack;  push v onto P;  mark v
+    R ← [v]
+    while P is not empty
+        w ← the last one in P
+        if w has an unmarked neighbour u then
+            push u onto P;  mark u;  add u to R
+        else
+            remove w from P
+    return R
+```
+
+$R$ stores the vertices in the order they are visited. If several neighbours are possible we choose, for example, the first
+in alphabetical order. In the graph at the beginning, starting from $A$:
+
+| Step | What happens | Stack (from bottom to top) |
+|---:|---|---|
+| 0 | start | $A$ |
+| 1 | $B$ goes in | $A, B$ |
+| 2 | $E$ goes in | $A, B, E$ |
+| 3 | $C$ goes in ($B$ is already marked) | $A, B, E, C$ |
+| 4 | $F$ goes in | $A, B, E, C, F$ |
+| 5 | $G$ goes in | $A, B, E, C, F, G$ |
+| 6 | $D$ goes in | $A, B, E, C, F, G, D$ |
+| 7 | $D$ and $G$ come out: no new neighbours | $A, B, E, C, F$ |
+| 8 | $H$ goes in | $A, B, E, C, F, H$ |
+| 9 | all of them come out | empty |
+
+The visiting order is $A, B, E, C, F, G, D, H$.
+
+</Explica>
+
+## Breadth-first search
+
+<Explica concepto="busqueda-en-anchura">
+
+**Breadth-first search** (BFS) moves in layers: first all the neighbours of the start, then their neighbours, and so on. The
+only change is the structure for pending vertices, which is now a queue.
+
+```
+function BFS(G, v)
+    Q ← empty queue;  put v into Q;  mark v
+    R ← [v]
+    while Q is not empty
+        w ← take the first one out of Q
+        for each unmarked neighbour u of w
+            put u into Q;  mark u;  add u to R
+    return R
+```
+
+With the same graph and the same start:
+
+| Comes out | Go in | Queue |
+|---|---|---|
+| — | $A$ | $A$ |
+| $A$ | $B, C, D$ | $B, C, D$ |
+| $B$ | $E$ | $C, D, E$ |
+| $C$ | $F$ ($E$ is already marked) | $D, E, F$ |
+| $D$ | $G$ | $E, F, G$ |
+| $E$ | none | $F, G$ |
+| $F$ | $H$ | $G, H$ |
+| $G$ and $H$ | none | empty |
+
+The visiting order is $A, B, C, D, E, F, G, H$: first the start, then those one edge away, then those two edges away, and
+finally $H$, which is three away.
+
+</Explica>
+
+## Comparing the two
+
+The edges along which each vertex is discovered are highlighted. In the first drawing, the numbers are the visiting
+order; in the second, the layer of each vertex:
+
+<Grafo de="red-dfs red-bfs" />
+
+**Cost.** It is the same for both. Each vertex goes in and comes out only once, and overall each list of neighbours is looked
+at once. The lengths of those lists add up to $2m$, by the [[lema-del-apreton-de-manos|handshaking lemma]], so with adjacency
+lists the cost is $O(n + m)$. With the matrix, finding the neighbours of a vertex costs $n$, and the total is $O(n^2)$.
+
+| | Depth-first | Breadth-first |
+|---|---|---|
+| Pending vertices | stack | queue |
+| How it moves | as far as possible, then back | in layers |
+| Useful for | exploring every option, looking for cycles | finding the paths with fewest edges |
+
+**Both visit the same vertices:** all those that can be reached from the start, and no others. That observation is the
+starting point of the next topic.
+
+In a [[grafo-dirigido|directed graph]] they work in the same way, following arcs only in their direction.
+
+## For practice
+
+1. In the first graph of this topic, find a path of length $5$ from $A$ to $H$ and a cycle of length $5$.
+2. Can a simple graph with $6$ vertices, all of degree $2$, have two cycles? Draw it.
+3. Run both searches on the first graph starting at $H$, with neighbours in alphabetical order.
+4. In what order does depth-first search visit the vertices of $K_5$? And breadth-first search?
+5. A graph has $10\,000$ vertices and $30\,000$ edges. Roughly how much does it cost to traverse it with lists? And with the
+   matrix?

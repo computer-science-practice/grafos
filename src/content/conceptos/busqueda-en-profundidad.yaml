@@ -1,0 +1,13 @@
+nombre: { es: "Búsqueda en profundidad (DFS)", en: "Depth-first search (DFS)" }
+tipo: metodo
+definicion:
+  es: 'Recorre un grafo avanzando siempre a un vecino sin visitar. Cuando no quedan, retrocede al vértice anterior y prueba con otro vecino. Usa una pila. Con listas de adyacencia cuesta $O(n + m)$.'
+  en: 'It explores a graph by always moving on to an unvisited neighbour. When there are none left, it goes back to the previous vertex and tries another neighbour. It uses a stack. With adjacency lists it costs $O(n + m)$.'
+ejemplo:
+  es: 'Es la forma de recorrer un laberinto: seguir hasta un callejón sin salida y volver al último cruce.'
+  en: 'It is the way to explore a maze: go on until a dead end and return to the last junction.'
+alias: { es: ["DFS", "recorrido en profundidad", "exploración en profundidad", "retroceder"], en: ["DFS", "depth-first traversal", "backtracking"] }
+relacionados: [pila-y-cola, busqueda-en-anchura]
+errores:
+  - es: 'Visitar todos los vecinos de un vértice antes de avanzar: eso es la búsqueda en anchura.'
+    en: 'Visiting all the neighbours of a vertex before moving on: that is breadth-first search.'

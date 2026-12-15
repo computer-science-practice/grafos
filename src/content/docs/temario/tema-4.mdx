@@ -1,0 +1,188 @@
+---
+title: 'Tema 4. Recorridos'
+description: Recorridos, itinerarios, caminos, circuitos y ciclos; pilas y colas; búsqueda en profundidad (DFS) y en anchura (BFS), con su coste.
+sidebar:
+  label: '4. Recorridos'
+  order: 4
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafo from '../../../components/Grafo.astro';
+
+Moverse por un grafo es pasar de un vértice a otro por las aristas. Este tema pone nombre a las formas de
+hacerlo y explica dos métodos para visitar todo lo que se pueda alcanzar sin perderse ni repetir. Casi todos los
+algoritmos de los temas siguientes son variantes de uno de los dos.
+
+## Formas de moverse por un grafo
+
+<Explica concepto="recorrido">
+
+Un **recorrido** es una lista de vértices en la que cada uno es vecino del siguiente. Su **longitud** es el número
+de aristas por las que pasa, contando las repetidas. Si empieza y acaba en el mismo vértice, es **cerrado**.
+
+<Grafo de="red" />
+
+Aquí, $A, C, F, C, E$ es un recorrido de longitud $4$. En cambio, $A, E, F$ no lo es: falta la arista $AE$.
+
+</Explica>
+
+<Explica concepto="tipos-de-recorrido">
+
+Según lo que no se repita, un recorrido tiene un nombre u otro:
+
+| Nombre | No repite… | ¿Cerrado? | Ejemplo en el grafo anterior |
+|---|---|---|---|
+| **Itinerario** | aristas | da igual | $A, C, E, F, C$ |
+| **Camino** | vértices (ni, por tanto, aristas) | no | $A, C, F, H$ |
+| **Circuito** | aristas | sí | $A, B, E, C, A$ |
+| **Ciclo** | vértices, salvo el primero, que es también el último | sí | $A, B, E, C, A$ |
+
+Todo ciclo es un circuito, pero no al revés. En este otro grafo, $C, A, B, C, D, E, C$ es un circuito que
+no es un ciclo, porque pasa por $C$ a mitad de camino:
+
+<Grafo de="pajarita" />
+
+En un grafo simple, un ciclo tiene al menos $3$ aristas. Un grafo sin ciclos se llama **acíclico**.
+
+**Si se puede ir de $u$ a $v$, se puede ir por un camino.** Si el recorrido pasa dos veces por un vértice, se
+recorta todo lo que hay entre la primera vez y la segunda. Al repetirlo no queda nada repetido. Por eso, para
+saber si se puede llegar a un sitio o por dónde es más corto, basta con mirar los caminos.
+
+Los nombres cambian de un libro a otro: lo que aquí es un camino, en otros es un "camino simple". Conviene mirar
+la definición antes de usar un resultado.
+
+</Explica>
+
+<Explica concepto="grado-y-ciclos">
+
+A veces los grados bastan para saber que hay un ciclo: **si todos los vértices tienen grado $2$ o más, el grafo
+tiene algún ciclo**. La razón es fácil de ver andando. Se sale de un vértice y se avanza sin volver nunca por la
+arista por la que se acaba de llegar. Como cada vértice tiene al menos dos aristas, siempre hay una por la que
+seguir. Los vértices son finitos, así que tarde o temprano se llega a uno ya visitado: se ha cerrado un ciclo.
+
+Al revés no vale: el primer grafo del tema tiene ciclos y un vértice, $H$, de grado $1$.
+
+</Explica>
+
+## Pendientes: pilas y colas
+
+<Explica concepto="pila-y-cola">
+
+Para explorar un grafo hay que recordar qué vértices quedan pendientes. El orden en que se atienden lo decide la
+estructura en la que se guardan:
+
+- En una **pila** se saca siempre lo **último** que entró, como en un montón de platos.
+- En una **cola** se saca siempre lo **primero** que entró, como en la fila de una panadería.
+
+Meter o sacar un elemento cuesta $O(1)$ en las dos. Con una pila se obtiene un recorrido del grafo; con una cola,
+otro muy distinto.
+
+</Explica>
+
+## Búsqueda en profundidad
+
+<Explica concepto="busqueda-en-profundidad">
+
+La **búsqueda en profundidad** (DFS, *depth-first search*) avanza mientras puede. Desde cada vértice pasa a un
+vecino que no haya visitado; cuando no le queda ninguno, retrocede al anterior y prueba por otro lado.
+
+```
+función DFS(G, v)
+    P ← pila vacía;  meter v en P;  marcar v
+    R ← [v]
+    mientras P no esté vacía
+        w ← el último de P
+        si w tiene algún vecino u sin marcar entonces
+            meter u en P;  marcar u;  añadir u a R
+        si no
+            sacar w de P
+    devolver R
+```
+
+$R$ guarda los vértices en el orden en que se visitan. Si hay varios vecinos posibles se elige, por ejemplo, el
+primero por orden alfabético. En el grafo del principio, desde $A$:
+
+| Paso | Qué pasa | Pila (de abajo arriba) |
+|---:|---|---|
+| 0 | se empieza | $A$ |
+| 1 | entra $B$ | $A, B$ |
+| 2 | entra $E$ | $A, B, E$ |
+| 3 | entra $C$ ($B$ ya está marcado) | $A, B, E, C$ |
+| 4 | entra $F$ | $A, B, E, C, F$ |
+| 5 | entra $G$ | $A, B, E, C, F, G$ |
+| 6 | entra $D$ | $A, B, E, C, F, G, D$ |
+| 7 | salen $D$ y $G$: sin vecinos nuevos | $A, B, E, C, F$ |
+| 8 | entra $H$ | $A, B, E, C, F, H$ |
+| 9 | salen todos | vacía |
+
+El orden de visita es $A, B, E, C, F, G, D, H$.
+
+</Explica>
+
+## Búsqueda en anchura
+
+<Explica concepto="busqueda-en-anchura">
+
+La **búsqueda en anchura** (BFS, *breadth-first search*) avanza por capas: primero todos los vecinos del inicio,
+después los vecinos de estos, y así siempre. Solo cambia la estructura de los pendientes, que ahora es una cola.
+
+```
+función BFS(G, v)
+    Q ← cola vacía;  meter v en Q;  marcar v
+    R ← [v]
+    mientras Q no esté vacía
+        w ← sacar el primero de Q
+        para cada vecino u de w sin marcar
+            meter u en Q;  marcar u;  añadir u a R
+    devolver R
+```
+
+Con el mismo grafo y el mismo inicio:
+
+| Sale | Entran | Cola |
+|---|---|---|
+| — | $A$ | $A$ |
+| $A$ | $B, C, D$ | $B, C, D$ |
+| $B$ | $E$ | $C, D, E$ |
+| $C$ | $F$ ($E$ ya está marcado) | $D, E, F$ |
+| $D$ | $G$ | $E, F, G$ |
+| $E$ | ninguno | $F, G$ |
+| $F$ | $H$ | $G, H$ |
+| $G$ y $H$ | ninguno | vacía |
+
+El orden de visita es $A, B, C, D, E, F, G, H$: primero el inicio, luego los que están a una arista, después los que
+están a dos, y al final $H$, que está a tres.
+
+</Explica>
+
+## Comparar los dos
+
+Las aristas por las que se descubre cada vértice están resaltadas. En el primer dibujo, los números son el orden
+de visita; en el segundo, la capa de cada vértice:
+
+<Grafo de="red-dfs red-bfs" />
+
+**Coste.** Es el mismo en los dos. Cada vértice entra y sale una sola vez, y en total se mira cada lista de vecinos
+una vez. La suma de las longitudes de esas listas es $2m$, por el
+[[lema-del-apreton-de-manos|lema del apretón de manos]], así que con listas de adyacencia el coste es $O(n + m)$.
+Con la matriz, encontrar los vecinos de un vértice cuesta $n$, y en total es $O(n^2)$.
+
+| | En profundidad | En anchura |
+|---|---|---|
+| Pendientes | pila | cola |
+| Forma de avanzar | lo más lejos posible, y retroceder | por capas |
+| Sirve para | explorar todas las opciones, buscar ciclos | hallar los caminos con menos aristas |
+
+**Los dos visitan lo mismo:** todos los vértices a los que se puede llegar desde el inicio, y ninguno más. Esa
+observación es el punto de partida del tema siguiente.
+
+En un [[grafo-dirigido|grafo dirigido]] funcionan igual, siguiendo los arcos solo en su sentido.
+
+## Para practicar
+
+1. En el primer grafo del tema, busca un camino de longitud $5$ de $A$ a $H$ y un ciclo de longitud $5$.
+2. ¿Puede un grafo simple de $6$ vértices, todos de grado $2$, tener dos ciclos? Dibújalo.
+3. Haz las dos búsquedas en el primer grafo empezando en $H$, con los vecinos en orden alfabético.
+4. ¿En qué orden visita la búsqueda en profundidad los vértices de $K_5$? ¿Y la búsqueda en anchura?
+5. Un grafo tiene $10\,000$ vértices y $30\,000$ aristas. ¿Cuánto cuesta, más o menos, recorrerlo con listas? ¿Y con
+   la matriz?

@@ -1,0 +1,10 @@
+nombre: { es: "Pila y cola", en: "Stack and queue" }
+tipo: definicion
+definicion:
+  es: 'Son dos formas de guardar cosas pendientes. De una pila sale primero lo último que entró. De una cola sale primero lo primero que entró.'
+  en: 'They are two ways of storing pending items. From a stack, the last item in is the first out. From a queue, the first item in is the first out.'
+ejemplo:
+  es: 'Pila: los platos de un montón, o el botón de deshacer. Cola: los trabajos de una impresora.'
+  en: 'Stack: plates in a pile, or the undo button. Queue: the jobs of a printer.'
+alias: { es: ["pila", "cola", "LIFO", "FIFO", "estructura de datos"], en: ["stack", "queue", "LIFO", "FIFO", "data structure"] }
+relacionados: [busqueda-en-profundidad, busqueda-en-anchura]

@@ -1,0 +1,13 @@
+nombre: { es: "Búsqueda en anchura (BFS)", en: "Breadth-first search (BFS)" }
+tipo: metodo
+definicion:
+  es: 'Recorre un grafo por capas: primero el vértice inicial, después todos sus vecinos, después los vecinos de estos que falten, y así siempre. Usa una cola. Con listas de adyacencia cuesta $O(n + m)$.'
+  en: 'It explores a graph in layers: first the starting vertex, then all its neighbours, then the neighbours of those that are still missing, and so on. It uses a queue. With adjacency lists it costs $O(n + m)$.'
+ejemplo:
+  es: 'Es la forma de contar a cuántos contactos está una persona de otra en una red social.'
+  en: 'It is the way to count how many contacts away one person is from another in a social network.'
+alias: { es: ["BFS", "recorrido en anchura", "recorrido en amplitud", "exploración por niveles"], en: ["BFS", "breadth-first traversal", "level-order exploration"] }
+relacionados: [pila-y-cola, busqueda-en-profundidad]
+errores:
+  - es: 'Marcar un vértice al sacarlo de la cola en lugar de al meterlo: entraría varias veces.'
+    en: 'Marking a vertex when it leaves the queue instead of when it enters: it would go in several times.'

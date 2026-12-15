@@ -1,0 +1,13 @@
+nombre: { es: "Recorrido", en: "Walk" }
+tipo: definicion
+definicion:
+  es: 'Un recorrido es una lista de vértices en la que cada uno es vecino del siguiente. Su longitud es el número de aristas por las que pasa. Es cerrado si empieza y acaba en el mismo vértice.'
+  en: 'A walk is a list of vertices in which each one is a neighbour of the next. Its length is the number of edges it goes through. It is closed if it starts and ends at the same vertex.'
+ejemplo:
+  es: '$A, B, C, B$ es un recorrido de longitud $3$ si existen las aristas $AB$ y $BC$.'
+  en: '$A, B, C, B$ is a walk of length $3$ if the edges $AB$ and $BC$ exist.'
+alias: { es: ["longitud de un recorrido", "recorrido cerrado"], en: ["length of a walk", "closed walk"] }
+relacionados: [tipos-de-recorrido, grafo]
+errores:
+  - es: 'Contar vértices en lugar de aristas: $A, B, C$ tiene longitud $2$.'
+    en: 'Counting vertices instead of edges: $A, B, C$ has length $2$.'

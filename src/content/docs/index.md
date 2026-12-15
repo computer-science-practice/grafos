@@ -30,7 +30,7 @@ Los temas se publican uno a uno, por bloques.
 ### Teoría de grafos
 
 3. [Grafos](temario/tema-3/) · [resumen](resumen/tema-3/)
-4. Recorridos
+4. [Recorridos](temario/tema-4/) · [resumen](resumen/tema-4/)
 5. Conectividad
 6. Caminos mínimos
 7. Árboles

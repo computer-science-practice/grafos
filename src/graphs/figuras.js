@@ -57,5 +57,37 @@ const tema3 = {
 	'ponderado': { vertices: { A: [0, 0.6], B: [1.2, 0], C: [1.2, 1.2], D: [2.4, 0.6] }, aristas: 'A-B:5 A-C:2 B-C:4 C-D:7 B-D:3', pie: { es: 'Un grafo ponderado', en: 'A weighted graph' } },
 };
 
+// Tema 4. Recorridos
+const red = {
+	vertices: { A: [0, 1], B: [1.1, 0], C: [1.1, 1], D: [1.1, 2], E: [2.3, 0], F: [2.3, 1], G: [2.3, 2], H: [3.4, 1] },
+	aristas: 'A-B A-C A-D B-E C-E C-F D-G E-F F-G F-H',
+};
+const tema4 = {
+	'red': red,
+	'pajarita': { vertices: { A: [0, 0], B: [0, 1.2], C: [1.1, 0.6], D: [2.2, 0], E: [2.2, 1.2] }, aristas: 'A-B A-C B-C C-D C-E D-E' },
+	'red-dfs': {
+		...red, resaltar: 'A-B B-E E-C C-F F-G G-D F-H', etiquetas: { A: '1', B: '2', E: '3', C: '4', F: '5', G: '6', D: '7', H: '8' },
+		pie: { es: 'En profundidad: orden de visita', en: 'Depth-first: visiting order' },
+	},
+	'red-bfs': {
+		...red, resaltar: 'A-B A-C A-D B-E C-F D-G F-H', etiquetas: { A: '0', B: '1', C: '1', D: '1', E: '2', F: '2', G: '2', H: '3' },
+		pie: { es: 'En anchura: distancia a $A$', en: 'Breadth-first: distance from $A$' },
+	},
+};
+
+// Tema 5. Conectividad
+const tema5 = {
+	'tres-componentes': { vertices: { A: [0, 0.6], B: [1, 0], C: [1, 1.2], D: [2.2, 0], E: [3.2, 0], F: [2.2, 1.2], G: [3.2, 1.2], H: [4.2, 0.6] }, aristas: 'A-B B-C A-C D-E E-G F-G D-F' },
+	'con-puente': {
+		vertices: { A: [0, 0], B: [0, 1.2], C: [1, 0.6], D: [2.1, 0.6], E: [3.1, 0], F: [3.1, 1.2] }, aristas: 'A-B A-C B-C C-D D-E D-F E-F', resaltar: 'C-D', marcar: 'C D',
+		pie: { es: 'Un puente y dos vértices de corte', en: 'One bridge and two cut vertices' },
+	},
+	'sin-puente': {
+		...tema4.pajarita, marcar: 'C',
+		pie: { es: 'Un vértice de corte, pero ningún puente', en: 'One cut vertex, but no bridge' },
+	},
+	'dos-colores': { ...tema3.producto, marcar: 'A1 C1 B2', pie: undefined },
+};
+
 /** @type {Record<string, any>} */
-export const figuras = { ...tema3 };
+export const figuras = { ...tema3, ...tema4, ...tema5 };
