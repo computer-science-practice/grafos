@@ -17,7 +17,7 @@ A condensed version of each topic, meant for review.
 
 3. [Graphs](tema-3/)
 4. [Traversals](tema-4/)
-5. Connectivity
+5. [Connectivity](tema-5/)
 6. Shortest paths
 7. Trees
 8. Minimum spanning trees

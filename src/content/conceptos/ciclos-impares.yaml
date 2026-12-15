@@ -1,0 +1,13 @@
+nombre: { es: "Caracterización de los grafos bipartitos", en: "Characterisation of bipartite graphs" }
+tipo: teorema
+definicion:
+  es: 'Un grafo es bipartito si y solo si no tiene ningún ciclo de longitud impar.'
+  en: 'A graph is bipartite if and only if it has no cycle of odd length.'
+ejemplo:
+  es: '$C_6$ es bipartito y $C_7$ no. Cualquier grafo con un triángulo deja de serlo.'
+  en: '$C_6$ is bipartite and $C_7$ is not. Any graph with a triangle fails to be bipartite.'
+alias: { es: ["ciclos impares", "bipartito sin ciclos impares"], en: ["odd cycles", "bipartite without odd cycles"] }
+relacionados: [grafo-bipartito, tipos-de-recorrido, busqueda-en-anchura]
+errores:
+  - es: 'Creer que un grafo bipartito no puede tener ciclos: puede, pero de longitud par.'
+    en: 'Believing that a bipartite graph cannot have cycles: it can, but of even length.'

@@ -1,0 +1,10 @@
+nombre: { es: "Comprobar si un grafo es conexo", en: "Checking whether a graph is connected" }
+tipo: metodo
+definicion:
+  es: 'Se hace una búsqueda, en profundidad o en anchura, desde cualquier vértice. El grafo es conexo si y solo si se visitan todos. Si no, los visitados forman una componente, y se repite desde uno sin visitar.'
+  en: 'Run a search, depth-first or breadth-first, from any vertex. The graph is connected if and only if all of them are visited. If not, the visited ones form a component, and the search is repeated from an unvisited one.'
+ejemplo:
+  es: 'Si en un grafo de orden $20$ la búsqueda visita $13$ vértices, no es conexo, y una componente tiene orden $13$.'
+  en: 'If the search visits $13$ vertices in a graph of order $20$, it is not connected, and one component has order $13$.'
+alias: { es: ["test de conexión", "algoritmo de componentes"], en: ["connectivity test", "component algorithm"] }
+relacionados: [grafo-conexo, componente-conexa, busqueda-en-profundidad, busqueda-en-anchura]

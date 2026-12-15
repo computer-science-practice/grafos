@@ -1,0 +1,153 @@
+---
+title: 'Topic 5. Connectivity'
+description: Connected graphs and connected components, how to check connectivity, number of edges, cut vertices and bridges, strongly connected digraphs and characterisation of bipartite graphs.
+sidebar:
+  label: '5. Connectivity'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafo from '../../../../components/Grafo.astro';
+
+Can any computer in the network reach any other? What if a cable is cut? This topic studies whether a graph is made of a
+single piece, how to check it and which points are so delicate that, without them, it breaks apart.
+
+## Graphs in one piece
+
+<Explica concepto="grafo-conexo">
+
+A graph is **connected** if there is some [[tipos-de-recorrido|path]] between any two vertices. They need not be neighbours:
+being able to get there is enough, even by a detour. $T_n$, $C_n$ and $K_n$ are connected; $N_n$, with $n \ge 2$, is not.
+
+</Explica>
+
+<Explica concepto="componente-conexa">
+
+If a graph is not connected, it is split into pieces, its **connected components**. Each component gathers a vertex and all
+those that can be reached from it. Inside a component you can always get from one place to another; between different
+components, never.
+
+<Grafo de="tres-componentes" />
+
+This graph has three: $\{A, B, C\}$, $\{D, E, F, G\}$ and $\{H\}$. An isolated vertex counts too: it is a component on its
+own. Being connected is the same as having exactly one component.
+
+</Explica>
+
+## How to check it
+
+<Explica concepto="test-de-conexion">
+
+Looking at the drawing is no use with thousands of vertices, and trying every pair would be very slow. But the previous topic
+already gave us the tool: a [[busqueda-en-anchura|search]] from a vertex visits exactly its component. Just count how many
+it visits.
+
+```
+function is_connected(G)
+    v ← any vertex of G
+    R ← BFS(G, v)
+    return (number of elements of R) = n
+```
+
+To find **all** the components, repeat from an unvisited vertex until none are left. The number of searches is the number of
+components. In the graph above, the first one, from $A$, visits $A, B, C$; the second, from $D$, visits $D, E, F, G$; and the
+third, $H$.
+
+Each vertex and each edge is looked at in only one of the searches, so the total cost is still $O(n + m)$ with adjacency
+lists. It makes no difference whether the search is breadth-first or depth-first.
+
+</Explica>
+
+## How many edges are needed
+
+<Explica concepto="aristas-y-componentes">
+
+Start with $n$ loose vertices, which are $n$ components, and add edges one by one. Each edge merges at most two components
+into one; if its ends were already in the same one, the number does not change. So going down from $n$ components to $k$ takes
+**at least $n - k$ edges**. And for the graph to be connected, at least $n - 1$.
+
+And at most? To fit in as many edges as possible without merging components, the best option is a single large complete piece,
+with the other $k - 1$ components being isolated vertices. The large one has $n - k + 1$ vertices:
+
+$$
+n - k \le m \le \frac{(n-k)(n-k+1)}{2}.
+$$
+
+The graph with three components has $n = 8$ and $k = 3$. Its edges had to be between $5$ and $15$, and there are $7$.
+
+This gives a quick way to be sure that a graph is connected. With two components or more, the maximum number of edges is
+$\frac{(n-2)(n-1)}{2}$. **If there are more, it is connected**, wherever they are. With $8$ vertices that maximum is $21$: any
+graph with $22$ edges is connected. With fewer than $7$ it never is, and between $7$ and $21$ it has to be checked.
+
+</Explica>
+
+## Weak points
+
+<Explica concepto="vertice-de-corte-y-puente">
+
+In a network it is useful to know which failure would split it in two. A **cut vertex** is a vertex whose removal (with its
+edges) increases the number of components. A **bridge** is an edge that does the same.
+
+<Grafo de="con-puente sin-puente" />
+
+In the first graph, the edge $CD$ is a bridge, and $C$ and $D$ are cut vertices. In the second, without $C$ the vertices
+$A, B$ are separated from $D, E$, but no edge is essential: if one is missing, you can always go round along the other two of
+its triangle.
+
+That is the rule for bridges: **an edge is a bridge if and only if it lies on no cycle**. If it lies on one, after removing it
+you can go along the rest of the cycle. And if after removing it you can still get from one end to the other, that path and
+the edge form a cycle.
+
+To find them, you can remove each edge and repeat the check. That is $m$ searches: $O(m(n + m))$. There is a cleverer way, with
+a single depth-first search, but this one is already polynomial.
+
+</Explica>
+
+## With directions
+
+<Explica concepto="fuertemente-conexo">
+
+In a [[grafo-dirigido|directed graph]], being able to go does not guarantee being able to come back. A digraph is **strongly
+connected** if you can get from each vertex to any other following the arcs in their direction. If this only holds when
+directions are ignored, it is **weakly connected**.
+
+<Grafo de="digrafo" />
+
+This one is weakly connected, but not strongly: no arc reaches $A$, so nobody can go back to it. The other three can reach one
+another, because $B \to C \to D \to B$ is a cycle. Its **strongly connected components** are $\{A\}$ and $\{B, C, D\}$.
+
+To check whether a digraph is strongly connected, two searches from the same vertex $v$ are enough: one following the arcs, to
+see whether all the vertices are reached, and another with all the arcs **reversed**, to see whether $v$ is reached from all of
+them. If both visit the $n$ vertices, to get from $x$ to $y$ you can go through $v$.
+
+</Explica>
+
+## Bipartite graphs, again
+
+<Explica concepto="ciclos-impares">
+
+Topic 3 introduced [[grafo-bipartito|bipartite]] graphs. Now we can say exactly which graphs they are: **those with no cycle of
+odd length**.
+
+One direction is simple. In a bipartite graph, every step changes group. To return to the starting vertex you must change an
+even number of times, so every cycle is even.
+
+The other direction gives a method. Run a breadth-first search in each component and split the layers: the even ones
+($0, 2, 4, \dots$) in one group and the odd ones in the other. An edge can only join vertices in the same layer or in two
+consecutive layers. If it never joins two in the same layer, the split works. If some edge does, the paths from its ends towards
+the start meet at some point and, with that edge, close an odd cycle.
+
+<Grafo de="dos-colores" />
+
+This grid has cycles, but all of them are even: it is bipartite, and the two groups are the filled and the empty vertices. In
+contrast, the network of topic 4 is not: the edge $EF$ joins two vertices of layer 2, and $C, E, F, C$ is a triangle.
+
+</Explica>
+
+## For practice
+
+1. What is the minimum number of edges of a graph of order $15$ with $4$ components? And the maximum?
+2. A graph has $12$ vertices and $56$ edges. Is it certain to be connected?
+3. Find the cut vertices and the bridges of the first graph in topic 4.
+4. Can a vertex of degree $1$ be a cut vertex? Can its edge be a bridge?
+5. Prove that, if a graph is not connected, its complement is.

@@ -1,0 +1,13 @@
+nombre: { es: "Digrafo fuertemente conexo", en: "Strongly connected digraph" }
+tipo: definicion
+definicion:
+  es: 'Un grafo dirigido es fuertemente conexo si se puede ir de cada vértice a cualquier otro siguiendo el sentido de los arcos. Es débilmente conexo si lo es al olvidar los sentidos.'
+  en: 'A directed graph is strongly connected if it is possible to get from each vertex to any other following the direction of the arcs. It is weakly connected if it is connected once directions are ignored.'
+ejemplo:
+  es: 'Las calles de una ciudad deben formar un digrafo fuertemente conexo: de otro modo habría sitios de los que no se puede volver.'
+  en: 'The streets of a city must form a strongly connected digraph: otherwise there would be places you could not come back from.'
+alias: { es: ["conexión fuerte", "débilmente conexo", "componentes fuertemente conexas"], en: ["strong connectivity", "weakly connected", "strongly connected components"] }
+relacionados: [grafo-dirigido, grafo-conexo, test-de-conexion]
+errores:
+  - es: 'Comprobar solo que desde un vértice se llega a todos: falta ver que desde todos se puede volver a él.'
+    en: 'Checking only that every vertex can be reached from one of them: you must also check that it can be reached from all.'

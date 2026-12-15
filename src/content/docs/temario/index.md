@@ -17,7 +17,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican por b
 
 3. [Grafos](tema-3/)
 4. [Recorridos](tema-4/)
-5. Conectividad
+5. [Conectividad](tema-5/)
 6. Caminos mínimos
 7. Árboles
 8. Árboles generadores mínimos

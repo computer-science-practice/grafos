@@ -1,0 +1,14 @@
+nombre: { es: "Aristas y componentes", en: "Edges and components" }
+tipo: teorema
+definicion:
+  es: 'Un grafo simple de orden $n$ con $k$ componentes conexas tiene al menos $n - k$ aristas y como mucho $\frac{(n-k)(n-k+1)}{2}$. En particular, un grafo conexo tiene al menos $n - 1$.'
+  en: 'A simple graph of order $n$ with $k$ connected components has at least $n - k$ edges and at most $\frac{(n-k)(n-k+1)}{2}$. In particular, a connected graph has at least $n - 1$.'
+formula: '$n - k \le m \le \dfrac{(n-k)(n-k+1)}{2}$'
+ejemplo:
+  es: 'Con orden $10$ y $3$ componentes, hay entre $7$ y $28$ aristas.'
+  en: 'With order $10$ and $3$ components, there are between $7$ and $28$ edges.'
+alias: { es: ["cota de aristas", "número mínimo de aristas"], en: ["bound on edges", "minimum number of edges"] }
+relacionados: [componente-conexa, orden-y-medida, grafo-conexo]
+errores:
+  - es: 'Pensar que con $n - 1$ aristas el grafo es siempre conexo: hacen falta, pero no bastan si alguna forma un ciclo.'
+    en: 'Thinking that a graph with $n - 1$ edges is always connected: they are needed, but not enough if some of them form a cycle.'

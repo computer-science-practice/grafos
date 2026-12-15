@@ -1,0 +1,13 @@
+nombre: { es: "Vértice de corte y puente", en: "Cut vertex and bridge" }
+tipo: definicion
+definicion:
+  es: 'Un vértice de corte es un vértice que, al quitarlo, aumenta el número de componentes. Un puente es una arista que hace lo mismo al quitarla. Una arista es un puente si y solo si no está en ningún ciclo.'
+  en: 'A cut vertex is a vertex whose removal increases the number of components. A bridge is an edge whose removal does the same. An edge is a bridge if and only if it lies on no cycle.'
+ejemplo:
+  es: 'En un trayecto $T_5$, las cuatro aristas son puentes y los tres vértices interiores son de corte.'
+  en: 'In a path $T_5$, the four edges are bridges and the three inner vertices are cut vertices.'
+alias: { es: ["punto de corte", "punto de articulación", "arista puente", "istmo"], en: ["articulation point", "cut edge", "isthmus"] }
+relacionados: [componente-conexa, grafo-conexo]
+errores:
+  - es: 'Dar por hecho que donde hay un vértice de corte hay un puente: dos triángulos con un vértice común tienen lo primero y no lo segundo.'
+    en: 'Assuming that a cut vertex always comes with a bridge: two triangles sharing a vertex have the first but not the second.'

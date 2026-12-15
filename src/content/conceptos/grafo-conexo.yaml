@@ -1,0 +1,13 @@
+nombre: { es: "Grafo conexo", en: "Connected graph" }
+tipo: definicion
+definicion:
+  es: 'Un grafo es conexo si entre cada dos de sus vértices hay algún camino: está hecho de una sola pieza.'
+  en: 'A graph is connected if there is a path between any two of its vertices: it is made of a single piece.'
+ejemplo:
+  es: 'Una red de ordenadores en la que cualquiera puede enviar un mensaje a cualquier otro, aunque sea pasando por varios.'
+  en: 'A computer network in which any computer can send a message to any other, even if it goes through several.'
+alias: { es: ["conexión", "conectividad", "no conexo"], en: ["connectivity", "disconnected"] }
+relacionados: [componente-conexa, test-de-conexion, tipos-de-recorrido]
+errores:
+  - es: 'Confundir conexo con completo: en un grafo conexo se puede llegar de un vértice a otro, pero no hace falta que sean vecinos.'
+    en: 'Confusing connected with complete: in a connected graph you can get from one vertex to another, but they need not be neighbours.'

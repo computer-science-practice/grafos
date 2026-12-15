@@ -1,0 +1,13 @@
+nombre: { es: "Componente conexa", en: "Connected component" }
+tipo: definicion
+definicion:
+  es: 'Las componentes conexas de un grafo son sus piezas: cada una reúne un vértice y todos los vértices a los que se puede llegar desde él.'
+  en: 'The connected components of a graph are its pieces: each one gathers a vertex and all the vertices that can be reached from it.'
+ejemplo:
+  es: '$N_5$ tiene $5$ componentes, una por vértice; un grafo conexo tiene solo una.'
+  en: '$N_5$ has $5$ components, one per vertex; a connected graph has only one.'
+alias: { es: ["componentes conexas", "componente"], en: ["connected components", "component"] }
+relacionados: [grafo-conexo, aristas-y-componentes]
+errores:
+  - es: 'Olvidar los vértices aislados: cada uno es una componente.'
+    en: 'Forgetting isolated vertices: each one is a component.'

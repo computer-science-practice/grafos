@@ -1,0 +1,157 @@
+---
+title: 'Tema 5. Conectividad'
+description: Grafos conexos y componentes conexas, cómo comprobarlo, número de aristas, vértices de corte y puentes, digrafos fuertemente conexos y caracterización de los grafos bipartitos.
+sidebar:
+  label: '5. Conectividad'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafo from '../../../components/Grafo.astro';
+
+¿Puede cualquier ordenador de la red llegar a cualquier otro? ¿Y si se corta un cable? Este tema estudia si un
+grafo está hecho de una sola pieza, cómo comprobarlo y qué puntos son tan delicados que, sin ellos, se rompe.
+
+## Grafos de una pieza
+
+<Explica concepto="grafo-conexo">
+
+Un grafo es **conexo** si entre cada dos vértices hay algún [[tipos-de-recorrido|camino]]. No hace falta que sean
+vecinos: basta con poder llegar, aunque sea dando un rodeo. $T_n$, $C_n$ y $K_n$ son conexos; $N_n$, con $n \ge 2$,
+no.
+
+</Explica>
+
+<Explica concepto="componente-conexa">
+
+Si un grafo no es conexo, está partido en piezas, sus **componentes conexas**. Cada componente reúne un vértice y
+todos aquellos a los que se puede llegar desde él. Dentro de una componente siempre se puede ir de un sitio a otro;
+entre componentes distintas, nunca.
+
+<Grafo de="tres-componentes" />
+
+Este grafo tiene tres: $\{A, B, C\}$, $\{D, E, F, G\}$ y $\{H\}$. Un vértice aislado también cuenta: es una componente
+él solo. Conexo es lo mismo que tener exactamente una componente.
+
+</Explica>
+
+## Cómo comprobarlo
+
+<Explica concepto="test-de-conexion">
+
+Mirar el dibujo no sirve con miles de vértices, y probar todas las parejas sería muy lento. Pero el tema anterior ya
+dio la herramienta: una [[busqueda-en-anchura|búsqueda]] desde un vértice visita justo su componente. Basta con contar
+cuántos visita.
+
+```
+función es_conexo(G)
+    v ← un vértice cualquiera de G
+    R ← BFS(G, v)
+    devolver (número de elementos de R) = n
+```
+
+Para hallar **todas** las componentes, se repite desde un vértice sin visitar hasta que no quede ninguno. El número de
+búsquedas es el número de componentes. En el grafo de arriba, la primera desde $A$ visita $A, B, C$; la
+segunda, desde $D$, visita $D, E, F, G$; y la tercera, $H$.
+
+Cada vértice y cada arista se miran en una sola de las búsquedas, así que el coste total sigue siendo $O(n + m)$ con
+listas de adyacencia. Da igual que sea en anchura o en profundidad.
+
+</Explica>
+
+## Cuántas aristas hacen falta
+
+<Explica concepto="aristas-y-componentes">
+
+Se empieza con $n$ vértices sueltos, que son $n$ componentes, y se añaden aristas de una en una. Cada arista, como
+mucho, une dos componentes en una; si sus extremos ya estaban en la misma, el número no cambia. Para bajar de $n$
+componentes a $k$ hacen falta, por tanto, **al menos $n - k$ aristas**. Y para que el grafo sea conexo, al menos
+$n - 1$.
+
+¿Y como mucho? Para meter el máximo de aristas sin juntar componentes, lo mejor es una sola pieza grande y completa, y
+las otras $k - 1$ componentes, vértices aislados. La grande tiene $n - k + 1$ vértices:
+
+$$
+n - k \le m \le \frac{(n-k)(n-k+1)}{2}.
+$$
+
+El grafo de las tres componentes tiene $n = 8$ y $k = 3$. Sus aristas tenían que estar entre $5$ y $15$, y son $7$.
+
+De ahí sale una forma rápida de asegurar que un grafo es conexo. Con dos componentes o más, el máximo de aristas es
+$\frac{(n-2)(n-1)}{2}$. **Si hay más, es conexo**, estén donde estén. Con $8$ vértices ese máximo es $21$: cualquier
+grafo con $22$ aristas es conexo. Con menos de $7$ no lo es nunca, y entre $7$ y $21$ hay que comprobarlo.
+
+</Explica>
+
+## Puntos débiles
+
+<Explica concepto="vertice-de-corte-y-puente">
+
+En una red conviene saber qué avería la partiría en dos. Un **vértice de corte** es un vértice que, al quitarlo (con
+sus aristas), aumenta el número de componentes. Un **puente** es una arista que hace lo mismo.
+
+<Grafo de="con-puente sin-puente" />
+
+En el primer grafo, la arista $CD$ es un puente, y $C$ y $D$ son vértices de corte. En el segundo, sin $C$ quedan
+separados $A, B$ de $D, E$, pero ninguna arista es imprescindible: si falta una, siempre se puede dar la vuelta por
+las otras dos de su triángulo.
+
+Esa es la regla para los puentes: **una arista es un puente si y solo si no está en ningún ciclo**. Si está en uno, al
+quitarla se puede ir por el resto del ciclo. Y si al quitarla todavía se puede ir de un extremo al otro, ese camino y
+la arista forman un ciclo.
+
+Para encontrarlos se puede quitar cada arista y repetir la comprobación. Son $m$ búsquedas: $O(m(n + m))$. Existe una
+forma más lista, con una sola búsqueda en profundidad, pero esta ya es polinómica.
+
+</Explica>
+
+## Con sentidos
+
+<Explica concepto="fuertemente-conexo">
+
+En un [[grafo-dirigido|grafo dirigido]] poder ir no asegura poder volver. Un digrafo es **fuertemente conexo** si se
+puede ir de cada vértice a cualquier otro siguiendo los arcos en su sentido. Si solo se cumple olvidando los
+sentidos, es **débilmente conexo**.
+
+<Grafo de="digrafo" />
+
+Este es débilmente conexo, pero no fuertemente: a $A$ no llega ningún arco, así que nadie puede volver a él. Los otros
+tres sí se alcanzan entre sí, porque $B \to C \to D \to B$ es un ciclo. Sus **componentes fuertemente conexas** son
+$\{A\}$ y $\{B, C, D\}$.
+
+Para comprobar si un digrafo es fuertemente conexo bastan dos búsquedas desde un mismo vértice $v$: una siguiendo los
+arcos, para ver si se llega a todos, y otra con todos los arcos **al revés**, para ver si desde todos se llega a
+$v$. Si las dos visitan los $n$ vértices, para ir de $x$ a $y$ se puede pasar por $v$.
+
+</Explica>
+
+## Bipartitos, otra vez
+
+<Explica concepto="ciclos-impares">
+
+En el tema 3 se vio qué es un grafo [[grafo-bipartito|bipartito]]. Ahora se puede decir exactamente cuáles lo son:
+**los que no tienen ningún ciclo de longitud impar**.
+
+Un sentido es sencillo. En un bipartito, cada paso cambia de grupo. Para volver al vértice de salida hay que cambiar un
+número par de veces, así que todo ciclo es par.
+
+El otro sentido da un método. Se hace una búsqueda en anchura en cada componente y se reparten las capas: las pares
+($0, 2, 4, \dots$) en un grupo y las impares en el otro. Una arista solo puede unir vértices de la misma capa o de dos
+capas seguidas. Si nunca une dos de la misma capa, el reparto funciona. Si alguna lo hace, los caminos desde sus
+extremos hacia el inicio se encuentran en algún punto y, con esa arista, cierran un ciclo impar.
+
+<Grafo de="dos-colores" />
+
+Esta cuadrícula tiene ciclos, pero todos pares: es bipartita, y los dos grupos son los vértices rellenos y los
+vacíos. En cambio, la red del tema 4 no lo es: la arista $EF$ une dos vértices de la capa 2, y $C, E, F, C$ es un
+triángulo.
+
+</Explica>
+
+## Para practicar
+
+1. ¿Cuántas aristas tiene como mínimo un grafo de orden $15$ con $4$ componentes? ¿Y como máximo?
+2. Un grafo tiene $12$ vértices y $56$ aristas. ¿Es seguro que es conexo?
+3. Encuentra los vértices de corte y los puentes del primer grafo del tema 4.
+4. ¿Puede un vértice de grado $1$ ser de corte? ¿Y su arista, ser un puente?
+5. Demuestra que, si un grafo no es conexo, su complementario sí lo es.
