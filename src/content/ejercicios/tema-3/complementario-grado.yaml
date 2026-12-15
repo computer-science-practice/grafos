@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- grafo-complementario
+enunciado:
+  es: En un grafo de orden $15$, el vértice A tiene grado $6$. ¿Qué grado tiene A en el complementario?
+  en: In a graph of order $15$, vertex A has degree $6$. What degree does A have in the complement?
+respuesta:
+  numero: 8
+pistas:
+- es: ¿A cuántos vértices podría estar unido A como mucho?
+  en: At most how many vertices could A be joined to?
+explicacion:
+  es: 'A puede tener $14$ vecinos. En el complementario se une justo a los que no lo eran: $14 - 6 = 8$.'
+  en: 'A can have $14$ neighbours. In the complement it is joined exactly to those that were not: $14
+    - 6 = 8$.'

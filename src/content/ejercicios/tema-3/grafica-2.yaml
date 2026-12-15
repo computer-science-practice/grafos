@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- secuencia-grafica
+enunciado:
+  es: ¿Es gráfica la secuencia $4, 3, 2, 2, 2$?
+  en: Is the sequence $4, 3, 2, 2, 2$ graphic?
+opciones:
+- texto:
+    es: Sí, es gráfica
+    en: Yes, it is graphic
+  porque:
+    es: 'Aplica el algoritmo: aparece un paso imposible.'
+    en: 'Apply the algorithm: an impossible step appears.'
+- texto:
+    es: No, porque la suma de los grados es impar
+    en: No, because the sum of the degrees is odd
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: No, porque un grado es demasiado grande para ese orden
+    en: No, because one degree is too large for that order
+  porque:
+    es: El mayor grado no pasa de $n - 1$.
+    en: The largest degree does not exceed $n - 1$.
+- texto:
+    es: No, aunque la suma es par y ningún grado pasa de $n - 1$
+    en: No, although the sum is even and no degree exceeds $n - 1$
+  porque:
+    es: 'Compruébalo con cuidado: no es ese el motivo, o sí es gráfica.'
+    en: 'Check carefully: that is not the reason, or it is graphic.'
+pistas:
+- es: Empieza por las comprobaciones rápidas. Si las pasa, hace falta el algoritmo.
+  en: Start with the quick checks. If it passes them, you need the algorithm.
+explicacion:
+  es: La suma es $13$, impar, y tendría que ser $2m$.
+  en: The sum is $13$, odd, and it would have to be $2m$.

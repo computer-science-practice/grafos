@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- grafo-regular
+enunciado:
+  es: ¿Cuántas aristas tiene un grafo $5$-regular de orden $12$?
+  en: How many edges does a $5$-regular graph of order $12$ have?
+respuesta:
+  numero: 30
+pistas:
+- es: Suma los grados de todos los vértices.
+  en: Add up the degrees of all the vertices.
+explicacion:
+  es: 'La suma de los grados es $12 \cdot 5 = 60 = 2m$: $m = 30$.'
+  en: 'The sum of the degrees is $12 \cdot 5 = 60 = 2m$: $m = 30$.'

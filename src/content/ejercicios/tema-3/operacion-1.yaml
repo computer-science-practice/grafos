@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- operaciones-con-grafos
+enunciado:
+  es: ¿Cuántas aristas tiene $C_5 + N_4$?
+  en: How many edges does $C_5 + N_4$ have?
+respuesta:
+  numero: 25
+pistas:
+- es: Anota primero el orden y la medida de cada uno.
+  en: First note the order and size of each one.
+explicacion:
+  es: 'Se conservan las aristas de los dos y se une cada vértice de uno con todos los del otro: $5 + 0
+    + 5 \cdot 4 = 25$.'
+  en: 'The edges of both are kept, and each vertex of one is joined to all those of the other: $5 + 0
+    + 5 \cdot 4 = 25$.'

@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- grafo-bipartito
+enunciado:
+  es: ¿Cuál es el mayor número de aristas que puede tener un grafo bipartito de orden $11$?
+  en: What is the largest number of edges a bipartite graph of order $11$ can have?
+respuesta:
+  numero: 30
+pistas:
+- es: Decide cuántos vértices van en cada grupo.
+  en: Decide how many vertices go in each group.
+- es: Prueba con varios repartos y compara los productos.
+  en: Try several splits and compare the products.
+explicacion:
+  es: 'Con grupos de $r$ y $11 - r$ caben $r(11 - r)$ aristas. El producto es mayor cuanto más igualados
+    están: $5 \cdot 6 = 30$.'
+  en: 'With groups of $r$ and $11 - r$, $r(11 - r)$ edges fit. The product is largest when they are as
+    even as possible: $5 \cdot 6 = 30$.'

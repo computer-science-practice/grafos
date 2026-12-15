@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- lema-del-apreton-de-manos
+- orden-y-medida
+enunciado:
+  es: Un grafo tiene $21$ aristas, dos vértices de grado $6$ y dos vértices de grado $3$, y todos los
+    demás son de grado $4$. ¿Cuál es su orden?
+  en: A graph has $21$ edges, two vertices of degree $6$ and two vertices of degree $3$, and all the others
+    have degree $4$. What is its order?
+respuesta:
+  numero: 10
+pistas:
+- es: Escribe la suma de los grados con una incógnita.
+  en: Write the sum of the degrees with an unknown.
+explicacion:
+  es: Si hay $x$ vértices de grado $4$, $2 \cdot 6 + 2 \cdot 3 + 4x = 2 \cdot 21$, y $x = 6$. En total,
+    $10$ vértices.
+  en: If there are $x$ vertices of degree $4$, $2 \cdot 6 + 2 \cdot 3 + 4x = 2 \cdot 21$, so $x = 6$.
+    In total, $10$ vertices.

@@ -1,0 +1,29 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- matriz-de-adyacencia
+enunciado:
+  es: Con los vértices en orden alfabético (A, B, C, D, E, F), la matriz de adyacencia de un grafo es
+    $\begin{pmatrix} 0 & 0 & 1 & 0 & 0 & 1 \\ 0 & 0 & 1 & 1 & 1 & 0 \\ 1 & 1 & 0 & 0 & 0 & 1 \\ 0 & 1
+    & 0 & 0 & 1 & 1 \\ 0 & 1 & 0 & 1 & 0 & 0 \\ 1 & 0 & 1 & 1 & 0 & 0 \end{pmatrix}$. Escribe sus aristas.
+  en: With the vertices in alphabetical order (A, B, C, D, E, F), the adjacency matrix of a graph is $\begin{pmatrix}
+    0 & 0 & 1 & 0 & 0 & 1 \\ 0 & 0 & 1 & 1 & 1 & 0 \\ 1 & 1 & 0 & 0 & 0 & 1 \\ 0 & 1 & 0 & 0 & 1 & 1 \\
+    0 & 1 & 0 & 1 & 0 & 0 \\ 1 & 0 & 1 & 1 & 0 & 0 \end{pmatrix}$. Write its edges.
+respuesta:
+  aristas:
+  - A-C
+  - A-F
+  - B-C
+  - B-D
+  - B-E
+  - C-F
+  - D-E
+  - D-F
+pistas:
+- es: Cada $1$ une el vértice de su fila con el de su columna.
+  en: Each $1$ joins the vertex of its row with that of its column.
+explicacion:
+  es: 'Basta leer la mitad de encima de la diagonal, porque es simétrica: AC, AF, BC, BD, BE, CF, DE,
+    DF.'
+  en: 'It is enough to read the half above the diagonal, because it is symmetric: AC, AF, BC, BD, BE,
+    CF, DE, DF.'

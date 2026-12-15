@@ -1,0 +1,37 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- multigrafo
+enunciado:
+  es: Escribe los grados de A, B, C y D, en ese orden, en el pseudografo de la figura.
+  en: Write the degrees of A, B, C and D, in that order, in the pseudograph in the figure.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 0
+      - 0
+      B:
+      - 1.6
+      - 0
+      C:
+      - 3.2
+      - 0
+      D:
+      - 1.6
+      - 1.2
+    aristas: A-A A-B A-B B-C C-C B-D
+respuesta:
+  lista:
+  - 4
+  - 4
+  - 3
+  - 1
+pistas:
+- es: Un lazo toca dos veces a su vértice.
+  en: A loop touches its vertex twice.
+explicacion:
+  es: 'A tiene un lazo (suma $2$) y dos aristas con B: $4$. B tiene las dos de A, una con C y otra con
+    D: $4$. C tiene un lazo y la de B: $3$. D, solo una. Suman $12 = 2 \cdot 6$.'
+  en: 'A has a loop (which adds $2$) and two edges to B: $4$. B has the two from A, one to C and one to
+    D: $4$. C has a loop and the one from B: $3$. D has just one. They add up to $12 = 2 \cdot 6$.'

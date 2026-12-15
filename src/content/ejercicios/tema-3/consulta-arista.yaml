@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- matriz-de-adyacencia
+- lista-de-adyacencia
+enunciado:
+  es: Un programa pregunta millones de veces si dos vértices concretos están unidos, en un grafo denso.
+    ¿Qué representación conviene?
+  en: A program asks millions of times whether two given vertices are joined, in a dense graph. Which
+    representation is best?
+opciones:
+- texto:
+    es: Las listas, porque responden en $O(1)$
+    en: The lists, because they answer in $O(1)$
+  porque:
+    es: 'Hay que recorrer los vecinos de un vértice: $O(g(u))$.'
+    en: 'The neighbours of a vertex have to be checked: $O(g(u))$.'
+- texto:
+    es: La matriz, porque ocupa $O(n + m)$
+    en: The matrix, because it takes $O(n + m)$ space
+  porque:
+    es: Ocupa $O(n^2)$; lo que la hace buena es la consulta inmediata.
+    en: It takes $O(n^2)$; what makes it good is the instant query.
+- texto:
+    es: Las listas, porque ocupan $O(n^2)$
+    en: The lists, because they take $O(n^2)$ space
+  porque:
+    es: Las listas ocupan $O(n + m)$, y aquí importa el tiempo de la consulta.
+    en: Lists take $O(n + m)$, and what matters here is the query time.
+- texto:
+    es: La matriz, porque responde en $O(1)$
+    en: The matrix, because it answers in $O(1)$
+  correcta: true
+  porque:
+    es: Basta mirar una casilla.
+    en: Looking at one cell is enough.
+pistas:
+- es: ¿Cuántas casillas o vecinos hay que mirar en cada pregunta?
+  en: How many cells or neighbours must be checked for each question?
+explicacion:
+  es: La matriz responde con una sola consulta. Al ser denso, además, casi no se desperdician casillas.
+  en: The matrix answers with a single lookup. As the graph is dense, few cells are wasted as well.

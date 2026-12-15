@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- grafo-complementario
+enunciado:
+  es: Un grafo tiene orden $7$ y medida $7$. ¿Cuántas aristas tiene su complementario?
+  en: A graph has order $7$ and size $7$. How many edges does its complement have?
+respuesta:
+  numero: 14
+pistas:
+- es: Entre los dos tienen todas las aristas posibles.
+  en: Between the two of them they have every possible edge.
+explicacion:
+  es: 'Las aristas posibles son $\frac{7 \cdot 6}{2} = 21$: quedan $21 - 7 = 14$.'
+  en: 'The possible edges are $\frac{7 \cdot 6}{2} = 21$: $21 - 7 = 14$ remain.'

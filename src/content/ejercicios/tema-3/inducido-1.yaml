@@ -1,0 +1,44 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- subgrafo
+enunciado:
+  es: Observa el grafo de la figura. ¿Qué aristas tiene el subgrafo inducido por $\{C, D, E, G\}$?
+  en: Look at the graph in the figure. Which edges does the subgraph induced by $\{C, D, E, G\}$ have?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 4.7
+      - 1
+      B:
+      - 2.35
+      - 1
+      C:
+      - 1.5
+      - 0
+      D:
+      - 1.5
+      - 2
+      E:
+      - 3.2
+      - 2
+      F:
+      - 0
+      - 1
+      G:
+      - 3.2
+      - 0
+    aristas: A-E A-G B-C B-D B-G C-D C-G D-E D-F E-G
+respuesta:
+  aristas:
+  - C-D
+  - C-G
+  - D-E
+  - E-G
+pistas:
+- es: Tapa los demás vértices, con todas sus aristas, y mira qué queda.
+  en: Cover the other vertices, with all their edges, and see what is left.
+explicacion:
+  es: 'Se conservan todas las aristas con los dos extremos en el conjunto: CD, CG, DE, EG.'
+  en: 'All the edges with both ends in the set are kept: CD, CG, DE, EG.'

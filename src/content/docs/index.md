@@ -25,11 +25,11 @@ La teoría está completa; los ejercicios se publicarán por bloques.
 ### Fundamentos
 
 1. [Funciones y conteo](temario/tema-1/) · [resumen](resumen/tema-1/) · [ejercicios](ejercicios/tema-1/) · [examen](ejercicios/tema-1/examen/)
-2. [Algoritmos y su coste](temario/tema-2/) · [resumen](resumen/tema-2/)
+2. [Algoritmos y su coste](temario/tema-2/) · [resumen](resumen/tema-2/) · [ejercicios](ejercicios/tema-2/) · [examen](ejercicios/tema-2/examen/)
 
 ### Teoría de grafos
 
-3. [Grafos](temario/tema-3/) · [resumen](resumen/tema-3/)
+3. [Grafos](temario/tema-3/) · [resumen](resumen/tema-3/) · [ejercicios](ejercicios/tema-3/) · [examen](ejercicios/tema-3/examen/)
 4. [Recorridos](temario/tema-4/) · [resumen](resumen/tema-4/)
 5. [Conectividad](temario/tema-5/) · [resumen](resumen/tema-5/)
 6. [Caminos mínimos](temario/tema-6/) · [resumen](resumen/tema-6/)

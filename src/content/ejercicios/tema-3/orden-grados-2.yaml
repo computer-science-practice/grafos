@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- lema-del-apreton-de-manos
+- orden-y-medida
+enunciado:
+  es: Un grafo tiene $17$ aristas, cuatro vértices de grado $4$, y todos los demás son de grado $3$. ¿Cuál
+    es su orden?
+  en: A graph has $17$ edges, four vertices of degree $4$, and all the others have degree $3$. What is
+    its order?
+respuesta:
+  numero: 10
+pistas:
+- es: Escribe la suma de los grados con una incógnita.
+  en: Write the sum of the degrees with an unknown.
+explicacion:
+  es: Si hay $x$ vértices de grado $3$, $4 \cdot 4 + 3x = 2 \cdot 17$, y $x = 6$. En total, $10$ vértices.
+  en: If there are $x$ vertices of degree $3$, $4 \cdot 4 + 3x = 2 \cdot 17$, so $x = 6$. In total, $10$
+    vertices.

@@ -1,0 +1,75 @@
+tipo: test
+dificultad: media
+conceptos:
+- isomorfismo
+enunciado:
+  es: ¿Son isomorfos estos dos grafos?
+  en: Are these two graphs isomorphic?
+figura:
+  grafos:
+  - vertices:
+      A:
+      - 0.6
+      - 2.2
+      B:
+      - 3
+      - 0.8
+      C:
+      - 2.4
+      - 2.2
+      D:
+      - 1.5
+      - 0
+      E:
+      - 0
+      - 0.8
+    aristas: A-C A-D A-E B-C C-D D-E
+  - vertices:
+      '1':
+      - 0.56
+      - 2.44
+      '2':
+      - 0.07
+      - 0.93
+      '3':
+      - 2.14
+      - 2.44
+      '4':
+      - 1.35
+      - 0.0
+      '5':
+      - 2.63
+      - 0.93
+    aristas: 1-4 1-5 1-3 2-4 4-5 3-5
+opciones:
+- texto:
+    es: Sí, son isomorfos
+    en: Yes, they are isomorphic
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: No, porque no tienen la misma medida
+    en: No, because they do not have the same size
+  porque:
+    es: Cuenta otra vez las aristas.
+    en: Count the edges again.
+- texto:
+    es: No, porque sus grados no coinciden
+    en: No, because their degrees do not match
+  porque:
+    es: Compara con cuidado las dos secuencias de grados y la medida.
+    en: Compare the two degree sequences and the sizes carefully.
+- texto:
+    es: No, aunque sus grados sí coinciden
+    en: No, although their degrees do match
+  porque:
+    es: Compara otra vez las secuencias de grados, o busca la biyección.
+    en: Compare the degree sequences again, or look for the bijection.
+pistas:
+- es: 'Compara lo que no depende de los nombres: medida, grados, triángulos…'
+  en: 'Compare what does not depend on names: size, degrees, triangles…'
+explicacion:
+  es: 'Una biyección es A → 1, B → 2, C → 4, D → 5, E → 3: lleva aristas en aristas.'
+  en: 'One bijection is A → 1, B → 2, C → 4, D → 5, E → 3: it sends edges to edges.'

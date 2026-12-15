@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- grado
+enunciado:
+  es: En una fiesta de $20$ personas, dos de ellas conocen exactamente al mismo número de invitados (conocerse
+    es mutuo). ¿Cuándo pasa?
+  en: At a party of $20$ people, two of them know exactly the same number of guests (knowing is mutual).
+    When does this happen?
+opciones:
+- texto:
+    es: Solo si hay alguien que no conoce a nadie
+    en: Only if someone knows nobody
+  porque:
+    es: 'No hace falta: pasa en cualquier caso.'
+    en: 'That is not needed: it happens in every case.'
+- texto:
+    es: Solo si todos conocen a alguien
+    en: Only if everyone knows somebody
+  porque:
+    es: Tampoco hace falta.
+    en: That is not needed either.
+- texto:
+    es: Pasa siempre, sean quienes sean
+    en: It always happens, whoever they are
+  correcta: true
+  porque:
+    es: Hay $20$ personas y solo $19$ valores posibles a la vez.
+    en: There are $20$ people and only $19$ values possible at the same time.
+- texto:
+    es: Puede pasar o no, depende de la fiesta
+    en: It may or may not, depending on the party
+  porque:
+    es: El principio del palomar lo asegura.
+    en: The pigeonhole principle guarantees it.
+pistas:
+- es: ¿Pueden estar a la vez quien conoce a todos y quien no conoce a nadie?
+  en: Can someone who knows everybody and someone who knows nobody both be there?
+explicacion:
+  es: 'Los grados van de $0$ a $19$, pero $0$ y $19$ no se dan a la vez. Quedan $19$ valores para $20$
+    vértices: dos coinciden.'
+  en: 'Degrees go from $0$ to $19$, but $0$ and $19$ cannot both occur. That leaves $19$ values for $20$
+    vertices: two coincide.'

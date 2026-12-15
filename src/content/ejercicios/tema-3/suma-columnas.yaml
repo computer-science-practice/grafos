@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- matriz-de-adyacencia
+- grafo-dirigido
+enunciado:
+  es: En la matriz de adyacencia de un grafo dirigido, ¿qué da la suma de la columna de un vértice $v$?
+  en: In the adjacency matrix of a directed graph, what is the sum of the column of a vertex $v$?
+opciones:
+- texto:
+    es: El doble del grado de $v$
+    en: Twice the degree of $v$
+  porque:
+    es: Cada arco que llega aporta un solo uno.
+    en: Each incoming arc contributes a single one.
+- texto:
+    es: El grado de entrada de $v$
+    en: The in-degree of $v$
+  correcta: true
+  porque:
+    es: Los unos de la columna son los arcos que llegan a $v$.
+    en: The ones in the column are the arcs that reach $v$.
+- texto:
+    es: El grado de salida de $v$
+    en: The out-degree of $v$
+  porque:
+    es: Eso lo da la fila.
+    en: That is given by the row.
+- texto:
+    es: El número de aristas del grafo
+    en: The number of edges in the graph
+  porque:
+    es: Eso lo da la suma de toda la matriz.
+    en: That is given by the sum of the whole matrix.
+pistas:
+- es: El $1$ de la fila $u$ y la columna $v$ es el arco que va de $u$ a $v$.
+  en: The $1$ in row $u$ and column $v$ is the arc from $u$ to $v$.
+explicacion:
+  es: Filas, salidas; columnas, entradas. En un grafo no dirigido la matriz es simétrica y las dos dan
+    el grado.
+  en: Rows, outgoing; columns, incoming. In an undirected graph the matrix is symmetric and both give
+    the degree.

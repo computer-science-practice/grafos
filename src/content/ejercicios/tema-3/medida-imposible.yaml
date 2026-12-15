@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- orden-y-medida
+- grafo-bipartito
+enunciado:
+  es: Un grafo de orden $6$ tiene $10$ aristas. ¿Qué se puede asegurar?
+  en: A graph of order $6$ has $10$ edges. What can be said for certain?
+opciones:
+- texto:
+    es: Que no existe
+    en: That it does not exist
+  porque:
+    es: Caben hasta $15$ aristas.
+    en: Up to $15$ edges fit.
+- texto:
+    es: Que no es bipartito
+    en: That it is not bipartite
+  correcta: true
+  porque:
+    es: Un bipartito de orden $6$ tiene como mucho $3 \cdot 3 = 9$ aristas.
+    en: A bipartite graph of order $6$ has at most $3 \cdot 3 = 9$ edges.
+- texto:
+    es: Que es completo
+    en: That it is complete
+  porque:
+    es: $K_6$ tiene $15$.
+    en: $K_6$ has $15$.
+- texto:
+    es: Que es regular
+    en: That it is regular
+  porque:
+    es: 'La media de los grados es $\frac{20}{6}$, que no es entera: no puede serlo.'
+    en: 'The average degree is $\frac{20}{6}$, not a whole number: it cannot be.'
+pistas:
+- es: Calcula el máximo de aristas de cada tipo de grafo con $6$ vértices.
+  en: Work out the maximum number of edges of each type of graph with $6$ vertices.
+explicacion:
+  es: Con grupos de $r$ y $6 - r$ vértices caben $r(6 - r)$ aristas, como mucho $9$. Con $10$ ya no puede
+    ser bipartito.
+  en: With groups of $r$ and $6 - r$ vertices, $r(6 - r)$ edges fit, at most $9$. With $10$ it can no
+    longer be bipartite.

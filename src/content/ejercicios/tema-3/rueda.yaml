@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- grafos-elementales
+- operaciones-con-grafos
+enunciado:
+  es: Una rueda está formada por un ciclo $C_9$ y un vértice en el centro unido a todos. ¿Cuántas aristas
+    tiene?
+  en: A wheel is made of a cycle $C_9$ and a vertex in the centre joined to all the others. How many edges
+    does it have?
+respuesta:
+  numero: 18
+pistas:
+- es: Cuenta aparte las aristas del borde y los radios.
+  en: Count the rim edges and the spokes separately.
+explicacion:
+  es: 'El ciclo tiene $9$ aristas y hay $9$ radios: $18$.'
+  en: 'The cycle has $9$ edges and there are $9$ spokes: $18$.'

@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- grafo-complementario
+enunciado:
+  es: Un grafo tiene orden $12$ y medida $20$. ¿Cuántas aristas tiene su complementario?
+  en: A graph has order $12$ and size $20$. How many edges does its complement have?
+respuesta:
+  numero: 46
+pistas:
+- es: Entre los dos tienen todas las aristas posibles.
+  en: Between the two of them they have every possible edge.
+explicacion:
+  es: 'Las aristas posibles son $\frac{12 \cdot 11}{2} = 66$: quedan $66 - 20 = 46$.'
+  en: 'The possible edges are $\frac{12 \cdot 11}{2} = 66$: $66 - 20 = 46$ remain.'

@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- operaciones-con-grafos
+enunciado:
+  es: ¿Cuántas aristas tiene $K_5 \cup C_7$?
+  en: How many edges does $K_5 \cup C_7$ have?
+respuesta:
+  numero: 17
+pistas:
+- es: Anota primero el orden y la medida de cada uno.
+  en: First note the order and size of each one.
+explicacion:
+  es: 'La unión solo los pone juntos, sin añadir aristas: $10 + 7 = 17$.'
+  en: 'The union just puts them together, adding no edges: $10 + 7 = 17$.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafo-ponderado
+enunciado:
+  es: Se quiere guardar en un grafo cuántos minutos se tarda entre cada dos estaciones vecinas. ¿Qué hace
+    falta?
+  en: You want a graph to store how many minutes it takes between each pair of neighbouring stations.
+    What do you need?
+opciones:
+- texto:
+    es: Un grafo ponderado
+    en: A weighted graph
+  correcta: true
+  porque:
+    es: El peso de cada arista son los minutos.
+    en: The weight of each edge is the number of minutes.
+- texto:
+    es: Un grafo regular
+    en: A regular graph
+  porque:
+    es: Que todos los grados sean iguales no ayuda a guardar tiempos.
+    en: Having equal degrees does not help to store times.
+- texto:
+    es: Un grafo bipartito
+    en: A bipartite graph
+  porque:
+    es: No hay dos clases de estaciones.
+    en: There are not two kinds of stations.
+- texto:
+    es: Un grafo completo
+    en: A complete graph
+  porque:
+    es: Solo se unen estaciones vecinas, no todas con todas.
+    en: Only neighbouring stations are joined, not every pair.
+pistas:
+- es: El dato va en la conexión, no en la estación.
+  en: The figure belongs to the connection, not to the station.
+explicacion:
+  es: En un grafo ponderado cada arista lleva un número, su peso.
+  en: In a weighted graph each edge carries a number, its weight.

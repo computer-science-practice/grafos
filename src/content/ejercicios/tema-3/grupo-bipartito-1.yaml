@@ -1,0 +1,45 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- grafo-bipartito
+enunciado:
+  es: Observa el grafo de la figura. Es bipartito. ¿Qué vértices están en el mismo grupo que A? Escríbelos
+    todos, incluido A.
+  en: Look at the graph in the figure. It is bipartite. Which vertices are in the same group as A? Write
+    them all, including A.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 0
+      - 1
+      B:
+      - 3.2
+      - 2
+      C:
+      - 3.2
+      - 0
+      D:
+      - 1.5
+      - 2
+      E:
+      - 1.5
+      - 0
+      F:
+      - 4.7
+      - 1
+      G:
+      - 2.35
+      - 1
+    aristas: A-D A-E B-C B-G C-E C-F D-G E-G
+respuesta:
+  conjunto:
+  - A
+  - C
+  - G
+pistas:
+- es: Los vecinos de A van al otro grupo. ¿Y los vecinos de esos?
+  en: The neighbours of A go in the other group. And the neighbours of those?
+explicacion:
+  es: Alternando a partir de A salen los grupos {A, C, G} y {B, D, E, F}.
+  en: Alternating from A gives the groups {A, C, G} and {B, D, E, F}.

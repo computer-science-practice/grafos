@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- grafo-bipartito
+enunciado:
+  es: ¿Cuántas aristas tiene el bipartito completo $K_{4,6}$?
+  en: How many edges does the complete bipartite graph $K_{4,6}$ have?
+respuesta:
+  numero: 24
+pistas:
+- es: Cada vértice de un grupo se une a todos los del otro.
+  en: Each vertex in one group is joined to all those in the other.
+explicacion:
+  es: $4 \cdot 6 = 24$.
+  en: $4 \cdot 6 = 24$.

@@ -1,0 +1,46 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- operaciones-con-grafos
+enunciado:
+  es: Observa el grafo de la figura. Se contrae la arista AC. ¿Cuántas aristas tiene el grafo simple que
+    queda?
+  en: Look at the graph in the figure. Edge AC is contracted. How many edges does the resulting simple
+    graph have?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 3.2
+      - 2
+      B:
+      - 1.5
+      - 0
+      C:
+      - 1.5
+      - 2
+      D:
+      - 3.2
+      - 0
+      E:
+      - 4.7
+      - 1
+      F:
+      - 2.35
+      - 1
+      G:
+      - 0
+      - 1
+    aristas: A-C A-D A-F B-C B-D B-F B-G C-F D-E D-F
+respuesta:
+  numero: 8
+pistas:
+- es: Además de la arista que se contrae, puede desaparecer alguna más.
+  en: Besides the contracted edge, some other may disappear.
+- es: Busca vecinos comunes de A y C.
+  en: Look for common neighbours of A and C.
+explicacion:
+  es: 'Desaparece AC. Además, F es vecino de los dos: sus dos aristas pasan a unir los mismos vértices
+    y queda una. De $10$ aristas quedan $8$.'
+  en: 'AC disappears. Also, F is a neighbour of both: its two edges now join the same vertices, and only
+    one remains. Of $10$ edges, $8$ are left.'

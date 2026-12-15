@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- havel-hakimi
+enunciado:
+  es: Se aplica un paso de Havel-Hakimi a $3, 3, 3, 3, 2, 2$. ¿Qué secuencia queda, ordenada de mayor
+    a menor?
+  en: One step of Havel-Hakimi is applied to $3, 3, 3, 3, 2, 2$. Which sequence is left, sorted from largest
+    to smallest?
+respuesta:
+  lista:
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+pistas:
+- es: Se quita el primer número. ¿Cuántos de los siguientes cambian?
+  en: The first number is removed. How many of the next ones change?
+explicacion:
+  es: 'Se quita el $3$ y se resta $1$ a los $3$ siguientes. Ordenado: $2, 2, 2, 2, 2$.'
+  en: 'Remove the $3$ and subtract $1$ from the next $3$. Sorted: $2, 2, 2, 2, 2$.'

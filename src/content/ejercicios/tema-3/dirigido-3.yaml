@@ -1,0 +1,41 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- grafo-dirigido
+enunciado:
+  es: En el grafo dirigido de la figura, ¿cuál es el grado de entrada de D?
+  en: In the directed graph in the figure, what is the in-degree of D?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 4.7
+      - 1
+      B:
+      - 3.2
+      - 0
+      C:
+      - 0
+      - 1
+      D:
+      - 1.5
+      - 2
+      E:
+      - 2.35
+      - 1
+      F:
+      - 3.2
+      - 2
+      G:
+      - 1.5
+      - 0
+    aristas: A-B B-G C-G D-C D-F E-D E-F E-G F-A G-D
+    dirigido: true
+respuesta:
+  numero: 2
+pistas:
+- es: Fíjate en las puntas de las flechas.
+  en: Look at the arrowheads.
+explicacion:
+  es: 'A D llegan arcos desde E y G: $g^-(D) = 2$.'
+  en: 'Arcs reach D from E and G: $g^-(D) = 2$.'

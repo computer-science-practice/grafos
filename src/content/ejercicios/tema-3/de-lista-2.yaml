@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- lista-de-adyacencia
+- orden-y-medida
+enunciado:
+  es: 'La lista de adyacencia de un grafo es: A: C, F, G; B: D, E, F; C: A, D, G; D: B, C, F; E: B; F:
+    A, B, D; G: A, C. ¿Cuántas aristas tiene?'
+  en: 'The adjacency list of a graph is: A: C, F, G; B: D, E, F; C: A, D, G; D: B, C, F; E: B; F: A, B,
+    D; G: A, C. How many edges does it have?'
+respuesta:
+  numero: 9
+pistas:
+- es: Cada arista aparece en más de un sitio de la lista.
+  en: Each edge appears in more than one place in the list.
+explicacion:
+  es: 'En la lista hay $18$ vecinos anotados y cada arista aparece dos veces, una por extremo: $m = 9$.'
+  en: 'The list has $18$ neighbours written down, and each edge appears twice, once per end: $m = 9$.'

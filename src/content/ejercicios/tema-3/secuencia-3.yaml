@@ -1,0 +1,54 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- secuencia-grafica
+- grado
+enunciado:
+  es: Observa el grafo de la figura. Escribe su secuencia de grados, de mayor a menor.
+  en: Look at the graph in the figure. Write its degree sequence, from largest to smallest.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.5
+      - 1.5
+      B:
+      - 1.5
+      - 0
+      C:
+      - 0
+      - 1.5
+      D:
+      - 4.5
+      - 1.5
+      E:
+      - 0
+      - 0
+      F:
+      - 4.5
+      - 0
+      G:
+      - 3
+      - 1.5
+      H:
+      - 3
+      - 0
+    aristas: A-B A-C A-E A-G B-H C-E D-F D-G D-H G-H
+respuesta:
+  lista:
+  - 4
+  - 3
+  - 3
+  - 3
+  - 2
+  - 2
+  - 2
+  - 1
+pistas:
+- es: Apunta el grado de cada vértice y después ordénalos.
+  en: Note the degree of each vertex and then sort them.
+explicacion:
+  es: 'Los grados son $g(A) = 4$, $g(B) = 2$, $g(C) = 2$, $g(D) = 3$, $g(E) = 2$, $g(F) = 1$, $g(G) =
+    3$, $g(H) = 3$. Ordenados: $4, 3, 3, 3, 2, 2, 2, 1$.'
+  en: 'The degrees are $g(A) = 4$, $g(B) = 2$, $g(C) = 2$, $g(D) = 3$, $g(E) = 2$, $g(F) = 1$, $g(G) =
+    3$, $g(H) = 3$. Sorted: $4, 3, 3, 3, 2, 2, 2, 1$.'

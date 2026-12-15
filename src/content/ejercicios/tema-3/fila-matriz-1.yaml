@@ -1,0 +1,45 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- matriz-de-adyacencia
+enunciado:
+  es: Observa el grafo de la figura. Con los vértices en orden alfabético, escribe la fila de C en la
+    matriz de adyacencia.
+  en: Look at the graph in the figure. With the vertices in alphabetical order, write the row of C in
+    the adjacency matrix.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.3
+      - 0
+      B:
+      - 3
+      - 2
+      C:
+      - 1.3
+      - 2
+      D:
+      - 0
+      - 1
+      E:
+      - 3
+      - 0
+      F:
+      - 4.3
+      - 1
+    aristas: A-B A-C A-D B-C B-E B-F C-D E-F
+respuesta:
+  lista:
+  - 1
+  - 1
+  - 0
+  - 1
+  - 0
+  - 0
+pistas:
+- es: La fila tiene un número por vértice, también por C.
+  en: The row has one number per vertex, including C.
+explicacion:
+  es: 'C está unido a A, B y D: ahí va un $1$ y en lo demás, un $0$.'
+  en: 'C is joined to A, B and D: those get a $1$ and the rest a $0$.'

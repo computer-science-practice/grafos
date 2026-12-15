@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- operaciones-con-grafos
+enunciado:
+  es: ¿Cuántas aristas tiene $T_4 + K_3$?
+  en: How many edges does $T_4 + K_3$ have?
+respuesta:
+  numero: 18
+pistas:
+- es: Anota primero el orden y la medida de cada uno.
+  en: First note the order and size of each one.
+explicacion:
+  es: 'Se conservan las aristas de los dos y se une cada vértice de uno con todos los del otro: $3 + 3
+    + 4 \cdot 3 = 18$.'
+  en: 'The edges of both are kept, and each vertex of one is joined to all those of the other: $3 + 3
+    + 4 \cdot 3 = 18$.'

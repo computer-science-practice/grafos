@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- grafo-regular
+enunciado:
+  es: ¿Cuántas aristas tiene un grafo $3$-regular de orden $10$?
+  en: How many edges does a $3$-regular graph of order $10$ have?
+respuesta:
+  numero: 15
+pistas:
+- es: Suma los grados de todos los vértices.
+  en: Add up the degrees of all the vertices.
+explicacion:
+  es: 'La suma de los grados es $10 \cdot 3 = 30 = 2m$: $m = 15$.'
+  en: 'The sum of the degrees is $10 \cdot 3 = 30 = 2m$: $m = 15$.'

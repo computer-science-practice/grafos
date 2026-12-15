@@ -1,0 +1,39 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- grafo-complementario
+enunciado:
+  es: Observa el grafo de la figura. Escribe las aristas de su complementario.
+  en: Look at the graph in the figure. Write the edges of its complement.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 0.6
+      - 2.2
+      B:
+      - 0
+      - 0.8
+      C:
+      - 1.5
+      - 0
+      D:
+      - 2.4
+      - 2.2
+      E:
+      - 3
+      - 0.8
+    aristas: A-C A-D B-C C-E D-E
+respuesta:
+  aristas:
+  - A-B
+  - A-E
+  - B-D
+  - B-E
+  - C-D
+pistas:
+- es: Haz la lista de todas las parejas de vértices y tacha las que ya están unidas.
+  en: List all the pairs of vertices and cross out those already joined.
+explicacion:
+  es: De las $10$ parejas posibles, no están unidas AB, AE, BD, BE, CD.
+  en: Of the $10$ possible pairs, the ones not joined are AB, AE, BD, BE, CD.

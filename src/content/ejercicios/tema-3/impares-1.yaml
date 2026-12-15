@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lema-del-apreton-de-manos
+enunciado:
+  es: ¿Puede un grafo tener exactamente tres vértices de grado impar?
+  en: Can a graph have exactly three vertices of odd degree?
+opciones:
+- texto:
+    es: No, porque la suma de los grados sería impar
+    en: No, because the sum of the degrees would be odd
+  correcta: true
+  porque:
+    es: Tres impares y el resto pares suman un número impar, que no puede ser $2m$.
+    en: Three odd numbers and the rest even add up to an odd number, which cannot be $2m$.
+- texto:
+    es: Sí, si tiene suficientes vértices
+    en: Yes, if it has enough vertices
+  porque:
+    es: 'Da igual el orden: la suma seguiría siendo impar.'
+    en: 'The order does not matter: the sum would still be odd.'
+- texto:
+    es: Sí, pero solo si es bipartito
+    en: Yes, but only if it is bipartite
+  porque:
+    es: El lema vale para todos los grafos.
+    en: The lemma holds for every graph.
+- texto:
+    es: No, porque ningún grafo tiene grados impares
+    en: No, because no graph has odd degrees
+  porque:
+    es: 'Sí los hay: en $K_4$ todos tienen grado $3$.'
+    en: 'Some do: in $K_4$ every vertex has degree $3$.'
+pistas:
+- es: Suma tres números impares y unos cuantos pares.
+  en: Add three odd numbers and a few even ones.
+explicacion:
+  es: La suma de los grados es $2m$, siempre par, así que el número de vértices de grado impar es par.
+  en: The sum of the degrees is $2m$, always even, so the number of odd-degree vertices is even.

@@ -1,0 +1,50 @@
+tipo: test
+dificultad: media
+conceptos:
+- grafo-bipartito
+- grafos-elementales
+enunciado:
+  es: Marca los grafos que son bipartitos.
+  en: Select the graphs that are bipartite.
+opciones:
+- texto:
+    es: El nulo $N_4$
+    en: The null graph $N_4$
+  correcta: true
+  porque:
+    es: No hay aristas que puedan quedar dentro de un grupo.
+    en: There are no edges that could stay inside a group.
+- texto:
+    es: El completo $K_4$
+    en: The complete graph $K_4$
+  porque:
+    es: Contiene triángulos.
+    en: It contains triangles.
+- texto:
+    es: El ciclo $C_7$
+    en: The cycle $C_7$
+  porque:
+    es: Al cerrar, el último choca con el primero.
+    en: When it closes, the last vertex clashes with the first.
+- texto:
+    es: El trayecto $T_5$
+    en: The path $T_5$
+  correcta: true
+  porque:
+    es: Basta con alternar.
+    en: Simply alternate.
+- texto:
+    es: El ciclo $C_8$
+    en: The cycle $C_8$
+  correcta: true
+  porque:
+    es: Se alternan los dos grupos y al cerrar encaja.
+    en: The two groups alternate, and it fits when the cycle closes.
+pistas:
+- es: Intenta repartir los vértices en dos grupos alternando.
+  en: Try to split the vertices into two groups by alternating.
+explicacion:
+  es: Un ciclo es bipartito solo si tiene longitud par. Los trayectos y los nulos lo son siempre, y $K_n$
+    no lo es desde $n = 3$.
+  en: A cycle is bipartite only if its length is even. Paths and null graphs always are, and $K_n$ is
+    not from $n = 3$ on.

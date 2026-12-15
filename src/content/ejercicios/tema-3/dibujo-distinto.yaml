@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafo
+enunciado:
+  es: ¿Verdadero o falso? Si se mueven los vértices de un dibujo sin cambiar qué vértices están unidos,
+    el grafo es otro.
+  en: True or false? If the vertices of a drawing are moved without changing which ones are joined, the
+    graph is a different one.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: ¿Qué dos conjuntos forman un grafo?
+  en: Which two sets make up a graph?
+explicacion:
+  es: 'Un grafo son sus vértices y sus aristas. El dibujo es solo una forma de verlo: si une los mismos
+    vértices, es el mismo.'
+  en: 'A graph is its vertices and its edges. The drawing is just one way of seeing it: if it joins the
+    same vertices, it is the same graph.'

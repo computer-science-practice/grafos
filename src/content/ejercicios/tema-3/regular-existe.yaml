@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- grafo-regular
+- lema-del-apreton-de-manos
+enunciado:
+  es: ¿Cuál de estos grafos NO puede existir?
+  en: Which of these graphs can NOT exist?
+opciones:
+- texto:
+    es: Uno $3$-regular de orden $7$
+    en: A $3$-regular one of order $7$
+  correcta: true
+  porque:
+    es: Los grados sumarían $21$, que es impar.
+    en: The degrees would add up to $21$, which is odd.
+- texto:
+    es: Uno $2$-regular de orden $7$
+    en: A $2$-regular one of order $7$
+  porque:
+    es: 'Existe: el ciclo $C_7$.'
+    en: 'It exists: the cycle $C_7$.'
+- texto:
+    es: Uno $3$-regular de orden $8$
+    en: A $3$-regular one of order $8$
+  porque:
+    es: 'Existe: los vértices y las aristas de un cubo.'
+    en: 'It exists: the vertices and edges of a cube.'
+- texto:
+    es: Uno $6$-regular de orden $7$
+    en: A $6$-regular one of order $7$
+  porque:
+    es: 'Existe: $K_7$.'
+    en: 'It exists: $K_7$.'
+pistas:
+- es: Suma los grados en cada caso.
+  en: Add up the degrees in each case.
+explicacion:
+  es: Tiene que cumplirse $n \cdot r = 2m$, así que $n$ y $r$ no pueden ser los dos impares.
+  en: $n \cdot r = 2m$ must hold, so $n$ and $r$ cannot both be odd.

@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- orden-y-medida
+enunciado:
+  es: ¿Cuántos grafos distintos hay con los vértices A, B, C, D y E y exactamente $4$ aristas? (Dos grafos
+    isomorfos con aristas distintas cuentan como dos.)
+  en: How many different graphs are there with vertices A, B, C, D and E and exactly $4$ edges? (Two isomorphic
+    graphs with different edges count as two.)
+respuesta:
+  numero: 210
+pistas:
+- es: Primero cuenta las aristas posibles. Después elige cuáles están.
+  en: First count the possible edges. Then choose which ones are there.
+explicacion:
+  es: 'Hay $\binom{5}{2} = 10$ aristas posibles y se eligen $4$: $\binom{10}{4} = 210$.'
+  en: 'There are $\binom{5}{2} = 10$ possible edges, and $4$ are chosen: $\binom{10}{4} = 210$.'

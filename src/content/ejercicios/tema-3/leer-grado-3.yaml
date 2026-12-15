@@ -1,0 +1,43 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- grado
+enunciado:
+  es: Observa el grafo de la figura. ¿Cuál es el grado del vértice E?
+  en: Look at the graph in the figure. What is the degree of vertex E?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 3
+      - 1.5
+      B:
+      - 3
+      - 0
+      C:
+      - 0
+      - 0
+      D:
+      - 4.5
+      - 1.5
+      E:
+      - 1.5
+      - 1.5
+      F:
+      - 1.5
+      - 0
+      G:
+      - 0
+      - 1.5
+      H:
+      - 4.5
+      - 0
+    aristas: A-D A-E B-D B-F C-E C-F C-G D-H E-F E-G
+respuesta:
+  numero: 4
+pistas:
+- es: Cuenta las aristas que tocan ese vértice.
+  en: Count the edges that touch that vertex.
+explicacion:
+  es: 'Los vecinos de E son A, C, F y G: $g(E) = 4$.'
+  en: 'The neighbours of E are A, C, F and G: $g(E) = 4$.'

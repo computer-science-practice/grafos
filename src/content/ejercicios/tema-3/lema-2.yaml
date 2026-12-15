@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- lema-del-apreton-de-manos
+enunciado:
+  es: Los grados de un grafo son $5, 5, 4, 4, 3, 3, 2$. ¿Cuántas aristas tiene?
+  en: The degrees of a graph are $5, 5, 4, 4, 3, 3, 2$. How many edges does it have?
+respuesta:
+  numero: 13
+pistas:
+- es: Cada arista llega a dos vértices.
+  en: Each edge reaches two vertices.
+explicacion:
+  es: La suma de los grados es $26 = 2m$, así que $m = 13$.
+  en: The sum of the degrees is $26 = 2m$, so $m = 13$.

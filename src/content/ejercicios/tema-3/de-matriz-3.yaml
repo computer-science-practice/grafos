@@ -1,0 +1,28 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- matriz-de-adyacencia
+enunciado:
+  es: Con los vértices en orden alfabético (A, B, C, D, E), la matriz de adyacencia de un grafo dirigido
+    es $\begin{pmatrix} 0 & 0 & 0 & 1 & 1 \\ 0 & 0 & 1 & 1 & 0 \\ 0 & 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 0 &
+    0 \\ 0 & 0 & 0 & 1 & 0 \end{pmatrix}$. Escribe sus arcos.
+  en: With the vertices in alphabetical order (A, B, C, D, E), the adjacency matrix of a directed graph
+    is $\begin{pmatrix} 0 & 0 & 0 & 1 & 1 \\ 0 & 0 & 1 & 1 & 0 \\ 0 & 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 0 &
+    0 \\ 0 & 0 & 0 & 1 & 0 \end{pmatrix}$. Write its arcs.
+respuesta:
+  aristas:
+  - A-D
+  - A-E
+  - B-C
+  - B-D
+  - C-D
+  - E-D
+  dirigido: true
+pistas:
+- es: Cada $1$ une el vértice de su fila con el de su columna.
+  en: Each $1$ joins the vertex of its row with that of its column.
+explicacion:
+  es: 'Cada $1$ en la fila $u$ y la columna $v$ es un arco de $u$ a $v$: A → D, A → E, B → C, B → D, C
+    → D, E → D.'
+  en: 'Each $1$ in row $u$ and column $v$ is an arc from $u$ to $v$: A → D, A → E, B → C, B → D, C → D,
+    E → D.'

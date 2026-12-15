@@ -1,0 +1,40 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- orden-y-medida
+enunciado:
+  es: Observa el grafo de la figura. ¿Cuál es su medida?
+  en: Look at the graph in the figure. What is its size?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 3.2
+      - 2
+      B:
+      - 4.7
+      - 1
+      C:
+      - 1.5
+      - 2
+      D:
+      - 1.5
+      - 0
+      E:
+      - 0
+      - 1
+      F:
+      - 3.2
+      - 0
+      G:
+      - 2.35
+      - 1
+    aristas: A-B A-C B-F C-D C-G D-E D-F D-G F-G
+respuesta:
+  numero: 9
+pistas:
+- es: 'Recuerda qué se cuenta: ¿los puntos o las líneas?'
+  en: 'Remember what is counted: the dots or the lines?'
+explicacion:
+  es: 'La medida es el número de aristas: AB, AC, BF, CD, CG, DE, DF, DG, FG. Son $9$.'
+  en: 'The size is the number of edges: AB, AC, BF, CD, CG, DE, DF, DG, FG. There are $9$.'

@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- grafos-elementales
+enunciado:
+  es: ¿Cuántas aristas tiene $K_{12}$?
+  en: How many edges does $K_{12}$ have?
+respuesta:
+  numero: 66
+pistas:
+- es: Hay una arista por cada pareja de vértices.
+  en: There is one edge for each pair of vertices.
+explicacion:
+  es: $\frac{12 \cdot 11}{2} = 66$.
+  en: $\frac{12 \cdot 11}{2} = 66$.

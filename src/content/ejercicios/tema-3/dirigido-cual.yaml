@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafo-dirigido
+enunciado:
+  es: ¿Para cuál de estas situaciones hace falta un grafo dirigido?
+  en: Which of these situations needs a directed graph?
+opciones:
+- texto:
+    es: Qué países comparten frontera
+    en: Which countries share a border
+  porque:
+    es: Si A limita con B, B limita con A.
+    en: If A borders B, then B borders A.
+- texto:
+    es: Qué vértices de un cubo están unidos
+    en: Which vertices of a cube are joined
+  porque:
+    es: Las aristas de un cubo no tienen sentido.
+    en: The edges of a cube have no direction.
+- texto:
+    es: Quién sigue a quién en una red social
+    en: Who follows whom on a social network
+  correcta: true
+  porque:
+    es: Que A siga a B no significa que B siga a A.
+    en: A following B does not mean that B follows A.
+- texto:
+    es: Qué personas han trabajado juntas
+    en: Which people have worked together
+  porque:
+    es: Es una relación en los dos sentidos.
+    en: The relation goes both ways.
+pistas:
+- es: Busca una relación que pueda darse en un sentido y no en el otro.
+  en: Look for a relation that may hold one way and not the other.
+explicacion:
+  es: El sentido importa cuando la relación no es simétrica.
+  en: Direction matters when the relation is not symmetric.

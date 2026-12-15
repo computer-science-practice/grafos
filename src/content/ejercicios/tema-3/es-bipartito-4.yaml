@@ -1,0 +1,57 @@
+tipo: test
+dificultad: media
+conceptos:
+- grafo-bipartito
+enunciado:
+  es: Observa el grafo de la figura. ¿Es bipartito?
+  en: Look at the graph in the figure. Is it bipartite?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 4.5
+      - 0
+      B:
+      - 3
+      - 1.5
+      C:
+      - 3
+      - 0
+      D:
+      - 4.5
+      - 1.5
+      E:
+      - 0
+      - 1.5
+      F:
+      - 0
+      - 0
+      G:
+      - 1.5
+      - 1.5
+      H:
+      - 1.5
+      - 0
+    aristas: A-C A-D B-D B-G C-G C-H E-F E-G F-H
+opciones:
+- texto:
+    es: Sí, es bipartito
+    en: Yes, it is bipartite
+  porque:
+    es: 'Repasa la comprobación: no sale así.'
+    en: 'Go over the check: it does not come out that way.'
+- texto:
+    es: No, no es bipartito
+    en: No, it is not bipartite
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Pon un vértice en el grupo 1, sus vecinos en el 2 y sigue alternando.
+  en: Put one vertex in group 1, its neighbours in group 2 and keep alternating.
+explicacion:
+  es: 'Al recorrer el ciclo A–C–G–B–D–A, de longitud $5$, los grupos se van alternando y el último vértice
+    choca con el primero: no se puede repartir.'
+  en: 'Going round the cycle A–C–G–B–D–A, of length $5$, the groups alternate and the last vertex clashes
+    with the first: it cannot be split.'

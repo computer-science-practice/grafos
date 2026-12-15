@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- grafo-bipartito
+enunciado:
+  es: ¿Cuántas aristas tiene el bipartito completo $K_{3,9}$?
+  en: How many edges does the complete bipartite graph $K_{3,9}$ have?
+respuesta:
+  numero: 27
+pistas:
+- es: Cada vértice de un grupo se une a todos los del otro.
+  en: Each vertex in one group is joined to all those in the other.
+explicacion:
+  es: $3 \cdot 9 = 27$.
+  en: $3 \cdot 9 = 27$.

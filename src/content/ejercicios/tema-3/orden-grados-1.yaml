@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- lema-del-apreton-de-manos
+- orden-y-medida
+enunciado:
+  es: Un grafo tiene $14$ aristas, dos vértices de grado $5$, y todos los demás son de grado $3$. ¿Cuál
+    es su orden?
+  en: A graph has $14$ edges, two vertices of degree $5$, and all the others have degree $3$. What is
+    its order?
+respuesta:
+  numero: 8
+pistas:
+- es: Escribe la suma de los grados con una incógnita.
+  en: Write the sum of the degrees with an unknown.
+explicacion:
+  es: Si hay $x$ vértices de grado $3$, $2 \cdot 5 + 3x = 2 \cdot 14$, y $x = 6$. En total, $8$ vértices.
+  en: If there are $x$ vertices of degree $3$, $2 \cdot 5 + 3x = 2 \cdot 14$, so $x = 6$. In total, $8$
+    vertices.

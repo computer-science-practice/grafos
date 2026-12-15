@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafo
+enunciado:
+  es: ¿Qué puede pasar en un grafo simple?
+  en: What can happen in a simple graph?
+opciones:
+- texto:
+    es: Que un vértice no tenga ninguna arista
+    en: That a vertex has no edges at all
+  correcta: true
+  porque:
+    es: Es un vértice aislado, y está permitido.
+    en: It is an isolated vertex, which is allowed.
+- texto:
+    es: Que una arista solo se pueda recorrer en un sentido
+    en: That an edge can only be travelled one way
+  porque:
+    es: Eso es un grafo dirigido.
+    en: That is a directed graph.
+- texto:
+    es: Que haya dos aristas entre los mismos vértices
+    en: That two edges join the same vertices
+  porque:
+    es: Eso es un multigrafo.
+    en: That is a multigraph.
+- texto:
+    es: Que una arista una un vértice consigo mismo
+    en: That an edge joins a vertex to itself
+  porque:
+    es: 'Es un lazo: solo se admite en los pseudografos.'
+    en: 'That is a loop: only pseudographs allow it.'
+pistas:
+- es: Repasa qué prohíbe la definición de grafo simple.
+  en: Go over what the definition of simple graph forbids.
+explicacion:
+  es: En un grafo simple cada arista une dos vértices distintos, no tiene sentido y no se repite. Que
+    haya vértices sueltos sí se admite.
+  en: In a simple graph each edge joins two different vertices, has no direction and is not repeated.
+    Loose vertices are allowed.

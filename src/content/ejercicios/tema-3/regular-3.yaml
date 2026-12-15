@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- grafo-regular
+enunciado:
+  es: ¿Cuántas aristas tiene un grafo $4$-regular de orden $9$?
+  en: How many edges does a $4$-regular graph of order $9$ have?
+respuesta:
+  numero: 18
+pistas:
+- es: Suma los grados de todos los vértices.
+  en: Add up the degrees of all the vertices.
+explicacion:
+  es: 'La suma de los grados es $9 \cdot 4 = 36 = 2m$: $m = 18$.'
+  en: 'The sum of the degrees is $9 \cdot 4 = 36 = 2m$: $m = 18$.'

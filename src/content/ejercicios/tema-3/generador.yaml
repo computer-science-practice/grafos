@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- subgrafo
+enunciado:
+  es: ¿Qué tiene que conservar un subgrafo generador de $G$?
+  en: What must a spanning subgraph of $G$ keep?
+opciones:
+- texto:
+    es: Los grados de todos los vértices
+    en: The degrees of all the vertices
+  porque:
+    es: Al quitar aristas, los grados bajan.
+    en: Removing edges lowers the degrees.
+- texto:
+    es: Todos los vértices de $G$
+    en: All the vertices of $G$
+  correcta: true
+  porque:
+    es: Se pueden quitar aristas, pero no vértices.
+    en: Edges may be removed, but not vertices.
+- texto:
+    es: Todas las aristas de $G$
+    en: All the edges of $G$
+  porque:
+    es: Entonces sería $G$ entero.
+    en: Then it would be the whole of $G$.
+- texto:
+    es: Al menos la mitad de las aristas
+    en: At least half of the edges
+  porque:
+    es: 'No hay mínimo: hasta $N_n$ es un subgrafo generador.'
+    en: 'There is no minimum: even $N_n$ is a spanning subgraph.'
+pistas:
+- es: Compara con el subgrafo inducido, que conserva otra cosa.
+  en: Compare with the induced subgraph, which keeps something else.
+explicacion:
+  es: El generador conserva todos los vértices. El inducido por unos vértices conserva todas las aristas
+    que hay entre ellos.
+  en: The spanning subgraph keeps all the vertices. The one induced by some vertices keeps all the edges
+    between them.

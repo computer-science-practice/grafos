@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lista-de-adyacencia
+- matriz-de-adyacencia
+enunciado:
+  es: Una red tiene $100\,000$ ordenadores y cada uno está conectado a unos $10$. ¿Cómo conviene guardarla?
+  en: A network has $100\,000$ computers, each connected to about $10$. How is it best stored?
+opciones:
+- texto:
+    es: Con listas de adyacencia
+    en: With adjacency lists
+  correcta: true
+  porque:
+    es: 'Guardan solo las conexiones que hay: alrededor de un millón de datos.'
+    en: 'They store only the existing connections: about a million items.'
+- texto:
+    es: Da igual, las dos ocupan lo mismo
+    en: It makes no difference, both take the same space
+  porque:
+    es: La matriz ocupa $O(n^2)$ y la lista, $O(n + m)$.
+    en: The matrix takes $O(n^2)$ and the list, $O(n + m)$.
+- texto:
+    es: Con una matriz de adyacencia
+    en: With an adjacency matrix
+  porque:
+    es: Tendría $10^{10}$ casillas, casi todas a cero.
+    en: It would have $10^{10}$ cells, nearly all zero.
+pistas:
+- es: Calcula cuántas casillas tendría la matriz.
+  en: Work out how many cells the matrix would have.
+explicacion:
+  es: 'El grafo es disperso: tiene muy pocas aristas para su orden. Las listas ocupan $O(n + m)$ y la
+    matriz, $O(n^2)$.'
+  en: 'The graph is sparse: it has very few edges for its order. Lists take $O(n + m)$ and the matrix,
+    $O(n^2)$.'

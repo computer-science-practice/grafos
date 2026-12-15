@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- grafo-complementario
+- isomorfismo
+enunciado:
+  es: ¿De qué orden puede haber un grafo isomorfo a su complementario?
+  en: For which order can there be a graph isomorphic to its complement?
+opciones:
+- texto:
+    es: De orden $5$
+    en: Order $5$
+  correcta: true
+  porque:
+    es: $K_5$ tiene $10$ aristas, que se reparten en $5$ y $5$. Lo cumple $C_5$.
+    en: $K_5$ has $10$ edges, split into $5$ and $5$. $C_5$ satisfies it.
+- texto:
+    es: De orden $6$
+    en: Order $6$
+  porque:
+    es: $K_6$ tiene $15$ aristas, un número impar.
+    en: $K_6$ has $15$ edges, an odd number.
+- texto:
+    es: De orden $7$
+    en: Order $7$
+  porque:
+    es: $K_7$ tiene $21$ aristas, un número impar.
+    en: $K_7$ has $21$ edges, an odd number.
+- texto:
+    es: De orden $3$
+    en: Order $3$
+  porque:
+    es: $K_3$ tiene $3$ aristas, que no se pueden partir por la mitad.
+    en: $K_3$ has $3$ edges, which cannot be halved.
+pistas:
+- es: Los dos tienen que tener la misma medida. ¿Cuánto suman?
+  en: Both must have the same size. What do they add up to?
+explicacion:
+  es: El número de aristas de $K_n$ tiene que ser par. Con $5$ son $10$, y el complementario de $C_5$
+    es otro ciclo de longitud $5$.
+  en: The number of edges of $K_n$ must be even. With $5$ there are $10$, and the complement of $C_5$
+    is another cycle of length $5$.

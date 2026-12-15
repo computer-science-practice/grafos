@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- grafo-complementario
+enunciado:
+  es: Un grafo de orden $9$ es isomorfo a su complementario. ¿Cuántas aristas tiene?
+  en: A graph of order $9$ is isomorphic to its complement. How many edges does it have?
+respuesta:
+  numero: 18
+pistas:
+- es: Dos grafos isomorfos tienen la misma medida.
+  en: Two isomorphic graphs have the same size.
+explicacion:
+  es: 'Las dos medidas son iguales y suman $\frac{9 \cdot 8}{2} = 36$: cada uno tiene $18$.'
+  en: 'Both sizes are equal and add up to $\frac{9 \cdot 8}{2} = 36$: each has $18$.'

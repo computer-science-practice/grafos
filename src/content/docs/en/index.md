@@ -25,11 +25,11 @@ The theory is complete; the exercises will be published block by block.
 ### Foundations
 
 1. [Functions and counting](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/) · [exam](ejercicios/tema-1/examen/)
-2. [Algorithms and their cost](temario/tema-2/) · [summary](resumen/tema-2/)
+2. [Algorithms and their cost](temario/tema-2/) · [summary](resumen/tema-2/) · [exercises](ejercicios/tema-2/) · [exam](ejercicios/tema-2/examen/)
 
 ### Graph theory
 
-3. [Graphs](temario/tema-3/) · [summary](resumen/tema-3/)
+3. [Graphs](temario/tema-3/) · [summary](resumen/tema-3/) · [exercises](ejercicios/tema-3/) · [exam](ejercicios/tema-3/examen/)
 4. [Traversals](temario/tema-4/) · [summary](resumen/tema-4/)
 5. [Connectivity](temario/tema-5/) · [summary](resumen/tema-5/)
 6. [Shortest paths](temario/tema-6/) · [summary](resumen/tema-6/)

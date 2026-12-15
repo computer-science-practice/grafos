@@ -13,3 +13,8 @@ momento.
 ## Fundamentos
 
 1. [Funciones y conteo](tema-1/) · [examen](tema-1/examen/)
+2. [Algoritmos y su coste](tema-2/) · [examen](tema-2/examen/)
+
+## Teoría de grafos
+
+3. [Grafos](tema-3/) · [examen](tema-3/examen/)

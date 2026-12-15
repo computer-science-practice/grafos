@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- grafo-complementario
+enunciado:
+  es: Un grafo tiene orden $9$ y medida $14$. ¿Cuántas aristas tiene su complementario?
+  en: A graph has order $9$ and size $14$. How many edges does its complement have?
+respuesta:
+  numero: 22
+pistas:
+- es: Entre los dos tienen todas las aristas posibles.
+  en: Between the two of them they have every possible edge.
+explicacion:
+  es: 'Las aristas posibles son $\frac{9 \cdot 8}{2} = 36$: quedan $36 - 14 = 22$.'
+  en: 'The possible edges are $\frac{9 \cdot 8}{2} = 36$: $36 - 14 = 22$ remain.'

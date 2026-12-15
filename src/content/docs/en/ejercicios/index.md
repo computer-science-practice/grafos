@@ -12,3 +12,8 @@ you write the result: a number, an order of vertices, a set or some edges. They 
 ## Foundations
 
 1. [Functions and counting](tema-1/) · [exam](tema-1/examen/)
+2. [Algorithms and their cost](tema-2/) · [exam](tema-2/examen/)
+
+## Graph theory
+
+3. [Graphs](tema-3/) · [exam](tema-3/examen/)

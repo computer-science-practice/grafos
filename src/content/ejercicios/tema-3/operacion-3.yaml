@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- operaciones-con-grafos
+enunciado:
+  es: ¿Cuántas aristas tiene $C_6 \times T_3$?
+  en: How many edges does $C_6 \times T_3$ have?
+respuesta:
+  numero: 30
+pistas:
+- es: Anota primero el orden y la medida de cada uno.
+  en: First note the order and size of each one.
+explicacion:
+  es: 'Hay una copia del primero por cada vértice del segundo, y una copia del segundo por cada vértice
+    del primero: $6 \cdot 2 + 3 \cdot 6 = 30$.'
+  en: 'There is a copy of the first for each vertex of the second, and a copy of the second for each vertex
+    of the first: $6 \cdot 2 + 3 \cdot 6 = 30$.'

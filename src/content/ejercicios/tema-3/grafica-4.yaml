@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- secuencia-grafica
+- havel-hakimi
+enunciado:
+  es: ¿Es gráfica la secuencia $4, 4, 3, 3, 2, 2$?
+  en: Is the sequence $4, 4, 3, 3, 2, 2$ graphic?
+opciones:
+- texto:
+    es: Sí, es gráfica
+    en: Yes, it is graphic
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: No, porque la suma de los grados es impar
+    en: No, because the sum of the degrees is odd
+  porque:
+    es: 'Vuelve a sumar: la suma es par.'
+    en: 'Add again: the sum is even.'
+- texto:
+    es: No, porque un grado es demasiado grande para ese orden
+    en: No, because one degree is too large for that order
+  porque:
+    es: El mayor grado no pasa de $n - 1$.
+    en: The largest degree does not exceed $n - 1$.
+- texto:
+    es: No, aunque la suma es par y ningún grado pasa de $n - 1$
+    en: No, although the sum is even and no degree exceeds $n - 1$
+  porque:
+    es: 'Compruébalo con cuidado: no es ese el motivo, o sí es gráfica.'
+    en: 'Check carefully: that is not the reason, or it is graphic.'
+pistas:
+- es: Empieza por las comprobaciones rápidas. Si las pasa, hace falta el algoritmo.
+  en: Start with the quick checks. If it passes them, you need the algorithm.
+explicacion:
+  es: 'Con Havel-Hakimi se llega a ceros: $(4, 4, 3, 3, 2, 2) \to (3, 2, 2, 2, 1) \to (1, 1, 1, 1) \to
+    (1, 1, 0) \to (0, 0)$.'
+  en: 'Havel-Hakimi reaches all zeros: $(4, 4, 3, 3, 2, 2) \to (3, 2, 2, 2, 1) \to (1, 1, 1, 1) \to (1,
+    1, 0) \to (0, 0)$.'

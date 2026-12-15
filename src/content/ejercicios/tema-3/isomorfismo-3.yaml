@@ -1,0 +1,69 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- isomorfismo
+enunciado:
+  es: Estos dos grafos son isomorfos, y solo hay una biyección que lo demuestra. ¿A qué números van A,
+    B, C, D, E y F, en ese orden?
+  en: These two graphs are isomorphic, and only one bijection shows it. Which numbers do A, B, C, D, E
+    and F go to, in that order?
+figura:
+  grafos:
+  - vertices:
+      A:
+      - 3
+      - 0
+      B:
+      - 1.3
+      - 0
+      C:
+      - 0
+      - 1
+      D:
+      - 4.3
+      - 1
+      E:
+      - 3
+      - 2
+      F:
+      - 1.3
+      - 2
+    aristas: A-B A-D A-E B-C B-E B-F D-E E-F
+  - vertices:
+      '1':
+      - 1.35
+      - 2.7
+      '2':
+      - 2.52
+      - 0.67
+      '3':
+      - 2.52
+      - 2.02
+      '4':
+      - 0.18
+      - 0.67
+      '5':
+      - 1.35
+      - 0.0
+      '6':
+      - 0.18
+      - 2.03
+    aristas: 2-6 2-3 1-2 5-6 1-6 4-6 1-3 1-4
+respuesta:
+  lista:
+  - 2
+  - 6
+  - 5
+  - 3
+  - 1
+  - 4
+pistas:
+- es: Cada vértice tiene que ir a otro con su mismo grado. Empieza por los grados que menos se repiten.
+  en: Each vertex has to go to one with the same degree. Start with the least frequent degrees.
+- es: Entre vértices del mismo grado, mira los grados de sus vecinos.
+  en: Among vertices of equal degree, look at the degrees of their neighbours.
+explicacion:
+  es: La biyección es A → 2, B → 6, C → 5, D → 3, E → 1, F → 4. Los grados coinciden y cada arista del
+    primero va a una del segundo.
+  en: The bijection is A → 2, B → 6, C → 5, D → 3, E → 1, F → 4. The degrees match and each edge of the
+    first goes to one of the second.

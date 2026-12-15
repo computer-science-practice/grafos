@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- grafos-elementales
+enunciado:
+  es: Un grafo completo tiene $45$ aristas. ¿Cuántos vértices tiene?
+  en: A complete graph has $45$ edges. How many vertices does it have?
+respuesta:
+  numero: 10
+pistas:
+- es: Plantea una ecuación con el número de parejas.
+  en: Set up an equation with the number of pairs.
+explicacion:
+  es: '$\frac{n(n-1)}{2} = 45$, es decir, $n(n-1) = 90 = 10 \cdot 9$: $n = 10$.'
+  en: '$\frac{n(n-1)}{2} = 45$, that is, $n(n-1) = 90 = 10 \cdot 9$: $n = 10$.'

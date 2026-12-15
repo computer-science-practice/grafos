@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- grafo-complementario
+- grafos-elementales
+enunciado:
+  es: ¿Cuál es el complementario de $K_{3,4}$?
+  en: What is the complement of $K_{3,4}$?
+opciones:
+- texto:
+    es: El bipartito completo $K_{4,3}$
+    en: The complete bipartite graph $K_{4,3}$
+  porque:
+    es: Es el mismo grafo con los grupos cambiados.
+    en: That is the same graph with the groups swapped.
+- texto:
+    es: El completo $K_7$
+    en: The complete graph $K_7$
+  porque:
+    es: $K_7$ es lo que suman los dos.
+    en: $K_7$ is what the two add up to.
+- texto:
+    es: El nulo $N_7$
+    en: The null graph $N_7$
+  porque:
+    es: Ese es el complementario de $K_7$.
+    en: That is the complement of $K_7$.
+- texto:
+    es: La unión de $K_3$ y $K_4$
+    en: The union of $K_3$ and $K_4$
+  correcta: true
+  porque:
+    es: Faltaban justo las aristas dentro de cada grupo.
+    en: Exactly the edges inside each group were missing.
+pistas:
+- es: ¿Qué parejas de vértices no están unidas en $K_{3,4}$?
+  en: Which pairs of vertices are not joined in $K_{3,4}$?
+explicacion:
+  es: 'En $K_{3,4}$ no hay aristas dentro de los grupos. El complementario tiene exactamente esas: un
+    $K_3$ y un $K_4$ sueltos, con $3 + 6 = 9$ aristas. Y $9 + 12 = 21$, las de $K_7$.'
+  en: '$K_{3,4}$ has no edges inside the groups. The complement has exactly those: a separate $K_3$ and
+    $K_4$, with $3 + 6 = 9$ edges. And $9 + 12 = 21$, those of $K_7$.'

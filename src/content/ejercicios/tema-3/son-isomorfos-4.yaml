@@ -1,0 +1,82 @@
+tipo: test
+dificultad: alta
+conceptos:
+- isomorfismo
+enunciado:
+  es: ¿Son isomorfos estos dos grafos?
+  en: Are these two graphs isomorphic?
+figura:
+  grafos:
+  - vertices:
+      A:
+      - 4.3
+      - 1
+      B:
+      - 1.3
+      - 2
+      C:
+      - 0
+      - 1
+      D:
+      - 3
+      - 2
+      E:
+      - 1.3
+      - 0
+      F:
+      - 3
+      - 0
+    aristas: A-D A-F B-C B-D C-E D-E E-F
+  - vertices:
+      '1':
+      - 3
+      - 2
+      '2':
+      - 1.3
+      - 2
+      '3':
+      - 3
+      - 0
+      '4':
+      - 1.3
+      - 0
+      '5':
+      - 4.3
+      - 1
+      '6':
+      - 0
+      - 1
+    aristas: 1-3 1-4 1-5 2-4 2-6 3-5 4-6
+opciones:
+- texto:
+    es: Sí, son isomorfos
+    en: Yes, they are isomorphic
+  porque:
+    es: 'Hay algo que los distingue: compara grados y triángulos.'
+    en: 'Something tells them apart: compare degrees and triangles.'
+- texto:
+    es: No, porque no tienen la misma medida
+    en: No, because they do not have the same size
+  porque:
+    es: Cuenta otra vez las aristas.
+    en: Count the edges again.
+- texto:
+    es: No, porque sus grados no coinciden
+    en: No, because their degrees do not match
+  porque:
+    es: Compara con cuidado las dos secuencias de grados y la medida.
+    en: Compare the two degree sequences and the sizes carefully.
+- texto:
+    es: No, aunque sus grados sí coinciden
+    en: No, although their degrees do match
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: 'Compara lo que no depende de los nombres: medida, grados, triángulos…'
+  en: 'Compare what does not depend on names: size, degrees, triangles…'
+explicacion:
+  es: Los grados son los mismos, $3, 3, 2, 2, 2, 2$, pero el primero tiene $0$ triángulos y el segundo,
+    $2$.
+  en: The degrees are the same, $3, 3, 2, 2, 2, 2$, but the first has $0$ triangles and the second, $2$.

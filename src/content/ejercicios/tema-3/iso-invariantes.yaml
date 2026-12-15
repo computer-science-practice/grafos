@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- isomorfismo
+enunciado:
+  es: ¿Verdadero o falso? Dos grafos tienen el mismo orden, la misma medida y la misma secuencia de grados.
+    Entonces son isomorfos.
+  en: True or false? Two graphs have the same order, the same size and the same degree sequence. Then
+    they are isomorphic.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Compara $C_6$ con dos triángulos separados.
+  en: Compare $C_6$ with two separate triangles.
+explicacion:
+  es: No basta. $C_6$ y dos triángulos sueltos tienen orden $6$, medida $6$ y todos los grados iguales
+    a $2$, pero solo uno tiene triángulos.
+  en: It is not enough. $C_6$ and two separate triangles have order $6$, size $6$ and all degrees equal
+    to $2$, but only one has triangles.
