@@ -1,0 +1,67 @@
+tipo: test
+dificultad: media
+conceptos:
+- arbol-con-raiz
+enunciado:
+  es: En el árbol de la figura se elige C como raíz. ¿Quién es el padre de B?
+  en: In the tree in the figure, C is chosen as the root. Who is the parent of B?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 3
+      - 0
+      B:
+      - 0
+      - 0
+      C:
+      - 4.5
+      - 1.5
+      D:
+      - 1.5
+      - 1.5
+      E:
+      - 3
+      - 1.5
+      F:
+      - 4.5
+      - 0
+      G:
+      - 0
+      - 1.5
+      H:
+      - 1.5
+      - 0
+    aristas: A-C A-D A-E A-F B-D B-H D-G
+opciones:
+- texto:
+    es: El vértice E
+    en: Vertex E
+  porque:
+    es: No es el vecino que le acerca a la raíz.
+    en: It is not the neighbour that leads to the root.
+- texto:
+    es: El vértice A
+    en: Vertex A
+  porque:
+    es: No es el vecino que le acerca a la raíz.
+    en: It is not the neighbour that leads to the root.
+- texto:
+    es: El vértice D
+    en: Vertex D
+  correcta: true
+  porque:
+    es: Es su vecino en el camino hacia la raíz.
+    en: It is its neighbour on the way to the root.
+- texto:
+    es: El vértice C
+    en: Vertex C
+  porque:
+    es: No es el vecino que le acerca a la raíz.
+    en: It is not the neighbour that leads to the root.
+pistas:
+- es: Camina desde ese vértice hasta C y mira por quién pasas primero.
+  en: Walk from that vertex to C and see who you meet first.
+explicacion:
+  es: 'El camino de B a C es C, A, D, B: el primero es D.'
+  en: 'The path from B to C is C, A, D, B: the first one is D.'

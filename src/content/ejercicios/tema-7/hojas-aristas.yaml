@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- hoja
+- caracterizacion-de-arboles
+enunciado:
+  es: Un árbol tiene un vértice de grado $7$. ¿Cuántas hojas tiene como mínimo?
+  en: A tree has a vertex of degree $7$. What is the minimum number of leaves it has?
+opciones:
+- texto:
+    es: Tiene dos como mínimo
+    en: It has at least two
+  porque:
+    es: Eso vale para cualquier árbol, pero aquí se puede decir más.
+    en: That holds for any tree, but here more can be said.
+- texto:
+    es: Tiene ocho como mínimo
+    en: It has at least eight
+  porque:
+    es: La estrella de ocho vértices tiene solo siete.
+    en: The star with eight vertices has only seven.
+- texto:
+    es: No se puede saber sin ver el árbol
+    en: It cannot be known without seeing the tree
+  porque:
+    es: El grado obliga a un mínimo.
+    en: The degree forces a minimum.
+- texto:
+    es: Tiene siete como mínimo
+    en: It has at least seven
+  correcta: true
+  porque:
+    es: Al alejarse por cada una de las siete aristas se acaba en una hoja distinta.
+    en: Walking away along each of the seven edges ends at a different leaf.
+pistas:
+- es: Sal de ese vértice por cada una de sus aristas y anda hasta no poder seguir.
+  en: Leave that vertex along each of its edges and walk until you cannot go on.
+explicacion:
+  es: Al quitar el vértice quedan $7$ trozos, y en cada uno hay al menos una hoja del árbol.
+  en: Removing the vertex leaves $7$ parts, and each contains at least one leaf of the tree.

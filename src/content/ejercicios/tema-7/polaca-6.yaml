@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- arbol-de-expresion
+enunciado:
+  es: Calcula $2\;9\;3\;{\times}\;{+}\;2\;5\;{\times}\;5\;{\div}\;{-}$, que está en notación polaca inversa.
+  en: Work out $2\;9\;3\;{\times}\;{+}\;2\;5\;{\times}\;5\;{\div}\;{-}$, which is in reverse Polish notation.
+respuesta:
+  numero: 27
+pistas:
+- es: Los números esperan en una pila. Cada operador usa los dos últimos.
+  en: Numbers wait in a stack. Each operator uses the last two.
+explicacion:
+  es: 'Los operadores se aplican en este orden: $9 \times 3 = 27$; $2 + 27 = 29$; $2 \times 5 = 10$; $10
+    \div 5 = 2$; $29 - 2 = 27$. Equivale a $(2 + (9 \times 3)) - ((2 \times 5) \div 5) = 27$.'
+  en: 'The operators are applied in this order: $9 \times 3 = 27$; $2 + 27 = 29$; $2 \times 5 = 10$; $10
+    \div 5 = 2$; $29 - 2 = 27$. It is equivalent to $(2 + (9 \times 3)) - ((2 \times 5) \div 5) = 27$.'

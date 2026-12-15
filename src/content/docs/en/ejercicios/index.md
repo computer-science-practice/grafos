@@ -19,3 +19,5 @@ you write the result: a number, an order of vertices, a set or some edges. They 
 3. [Graphs](tema-3/) · [exam](tema-3/examen/)
 4. [Traversals](tema-4/) · [exam](tema-4/examen/)
 5. [Connectivity](tema-5/) · [exam](tema-5/examen/)
+6. [Shortest paths](tema-6/) · [exam](tema-6/examen/)
+7. [Trees](tema-7/) · [exam](tema-7/examen/)

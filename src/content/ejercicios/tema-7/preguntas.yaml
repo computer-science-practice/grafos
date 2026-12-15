@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- altura-y-hojas
+enunciado:
+  es: Alguien piensa un número del $1$ al $500$. Con preguntas de sí o no, ¿cuántas hacen falta como mínimo
+    para asegurar que se acierta siempre?
+  en: Someone thinks of a number from $1$ to $500$. With yes-or-no questions, what is the minimum number
+    needed to be sure of always finding it?
+respuesta:
+  numero: 9
+pistas:
+- es: Las preguntas forman un árbol. ¿Cuántas hojas necesita?
+  en: The questions form a tree. How many leaves does it need?
+explicacion:
+  es: 'Es un árbol binario con $500$ hojas como mínimo: $2^8 = 256 < 500 \le 2^9 = 512$. Hacen falta $9$,
+    y bastan partiendo siempre por la mitad.'
+  en: 'It is a binary tree with at least $500$ leaves: $2^8 = 256 < 500 \le 2^9 = 512$. You need $9$,
+    and they are enough if you always split in half.'

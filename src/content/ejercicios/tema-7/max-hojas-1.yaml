@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- altura-y-hojas
+enunciado:
+  es: ¿Cuántas hojas puede tener como máximo un árbol $2$-ario de altura $6$?
+  en: What is the maximum number of leaves of a $2$-ary tree of height $6$?
+respuesta:
+  numero: 64
+pistas:
+- es: Mira cuántos vértices caben en cada nivel.
+  en: See how many vertices fit in each level.
+explicacion:
+  es: 'Cada nivel tiene como mucho $2$ veces los del anterior: $2^6 = 64$.'
+  en: 'Each level has at most $2$ times as many as the previous one: $2^6 = 64$.'

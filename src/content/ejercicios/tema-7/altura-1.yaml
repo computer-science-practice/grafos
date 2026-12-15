@@ -1,0 +1,46 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- arbol-con-raiz
+enunciado:
+  es: ¿Cuál es la altura del árbol de la figura, con raíz B?
+  en: What is the height of the tree in the figure, with root B?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.24
+      - 1.9
+      B:
+      - 3.1
+      - 0.0
+      C:
+      - 2.48
+      - 0.95
+      D:
+      - 4.96
+      - 1.9
+      E:
+      - 0.62
+      - 2.85
+      F:
+      - 1.86
+      - 2.85
+      G:
+      - 3.72
+      - 1.9
+      H:
+      - 4.34
+      - 0.95
+      I:
+      - 0.0
+      - 3.8
+    aristas: B-C B-H C-A A-E A-F H-G H-D E-I
+respuesta:
+  numero: 4
+pistas:
+- es: La raíz está en el nivel $0$.
+  en: The root is at level $0$.
+explicacion:
+  es: Los niveles van del $0$ al $4$, y la altura es el mayor.
+  en: The levels go from $0$ to $4$, and the height is the largest.

@@ -20,3 +20,5 @@ momento.
 3. [Grafos](tema-3/) · [examen](tema-3/examen/)
 4. [Recorridos](tema-4/) · [examen](tema-4/examen/)
 5. [Conectividad](tema-5/) · [examen](tema-5/examen/)
+6. [Caminos mínimos](tema-6/) · [examen](tema-6/examen/)
+7. [Árboles](tema-7/) · [examen](tema-7/examen/)

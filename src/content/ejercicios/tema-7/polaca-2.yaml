@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- arbol-de-expresion
+enunciado:
+  es: Calcula $9\;9\;{+}\;6\;3\;{-}\;{\div}$, que está en notación polaca inversa.
+  en: Work out $9\;9\;{+}\;6\;3\;{-}\;{\div}$, which is in reverse Polish notation.
+respuesta:
+  numero: 6
+pistas:
+- es: Los números esperan en una pila. Cada operador usa los dos últimos.
+  en: Numbers wait in a stack. Each operator uses the last two.
+explicacion:
+  es: 'Los operadores se aplican en este orden: $9 + 9 = 18$; $6 - 3 = 3$; $18 \div 3 = 6$. Equivale a
+    $(9 + 9) \div (6 - 3) = 6$.'
+  en: 'The operators are applied in this order: $9 + 9 = 18$; $6 - 3 = 3$; $18 \div 3 = 6$. It is equivalent
+    to $(9 + 9) \div (6 - 3) = 6$.'

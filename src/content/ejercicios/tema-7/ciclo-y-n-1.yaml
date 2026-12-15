@@ -1,0 +1,33 @@
+tipo: test
+dificultad: media
+conceptos:
+- caracterizacion-de-arboles
+enunciado:
+  es: Un grafo tiene $20$ vértices, $19$ aristas y algún ciclo. ¿Es conexo?
+  en: A graph has $20$ vertices, $19$ edges and some cycle. Is it connected?
+opciones:
+- texto:
+    es: Sí, seguro que sí
+    en: Yes, certainly
+  porque:
+    es: Con $n - 1$ aristas hay que colocarlas sin cerrar ningún ciclo.
+    en: With $n - 1$ edges they must be placed without closing any cycle.
+- texto:
+    es: No, seguro que no
+    en: No, certainly not
+  correcta: true
+  porque:
+    es: Si lo fuera sería un árbol, y un árbol no tiene ciclos.
+    en: If it were, it would be a tree, and a tree has no cycles.
+- texto:
+    es: Puede serlo o no
+    en: It may or may not be
+  porque:
+    es: Conexo y con $n - 1$ aristas es un árbol, y no lo es.
+    en: Connected with $n - 1$ edges means a tree, and it is not one.
+pistas:
+- es: ¿Qué sería un grafo conexo con $19$ aristas?
+  en: What would a connected graph with $19$ edges be?
+explicacion:
+  es: Conexo con $n - 1$ aristas implica árbol, sin ciclos. Como tiene uno, no es conexo.
+  en: Connected with $n - 1$ edges means it is a tree, with no cycles. As it has one, it is not connected.

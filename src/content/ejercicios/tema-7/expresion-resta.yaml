@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- arbol-de-expresion
+enunciado:
+  es: ¿Por qué la notación polaca inversa no necesita paréntesis?
+  en: Why does reverse Polish notation need no brackets?
+opciones:
+- texto:
+    es: Porque siempre se multiplica antes de sumar
+    en: Because multiplication always comes before addition
+  porque:
+    es: Las operaciones se hacen en el orden en que aparecen.
+    en: Operations are done in the order they appear.
+- texto:
+    es: Porque solo admite sumas y productos
+    en: Because it only allows sums and products
+  porque:
+    es: También valen restas y divisiones.
+    en: Subtractions and divisions are fine too.
+- texto:
+    es: Porque cada operador actúa sobre los dos últimos resultados
+    en: Because each operator acts on the last two results
+  correcta: true
+  porque:
+    es: La posición ya dice qué se opera con qué.
+    en: Its position already tells what is combined with what.
+- texto:
+    es: Porque los números se ordenan de menor a mayor
+    en: Because the numbers are sorted from smallest to largest
+  porque:
+    es: Los números van en el mismo orden que en la expresión.
+    en: The numbers are in the same order as in the expression.
+pistas:
+- es: Compara $2\;3\;4\;{+}\;{\times}$ con $2\;3\;{+}\;4\;{\times}$.
+  en: Compare $2\;3\;4\;{+}\;{\times}$ with $2\;3\;{+}\;4\;{\times}$.
+explicacion:
+  es: '$2 \times (3 + 4)$ es $2\;3\;4\;{+}\;{\times}$ y $(2 + 3) \times 4$ es $2\;3\;{+}\;4\;{\times}$:
+    el sitio del operador hace el trabajo de los paréntesis.'
+  en: '$2 \times (3 + 4)$ is $2\;3\;4\;{+}\;{\times}$ and $(2 + 3) \times 4$ is $2\;3\;{+}\;4\;{\times}$:
+    the position of the operator does the job of the brackets.'

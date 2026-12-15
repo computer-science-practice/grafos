@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- arbol
+enunciado:
+  es: ¿Cuál de estos grafos es un árbol?
+  en: Which of these graphs is a tree?
+opciones:
+- texto:
+    es: El completo $K_4$
+    en: The complete graph $K_4$
+  porque:
+    es: Tiene triángulos.
+    en: It has triangles.
+- texto:
+    es: El nulo $N_6$
+    en: The null graph $N_6$
+  porque:
+    es: 'No tiene ciclos, pero no es conexo: es un bosque.'
+    en: 'It has no cycles, but it is not connected: it is a forest.'
+- texto:
+    es: El trayecto $T_6$
+    en: The path graph $T_6$
+  correcta: true
+  porque:
+    es: Es conexo y no tiene ciclos.
+    en: It is connected and has no cycles.
+- texto:
+    es: El ciclo $C_6$
+    en: The cycle $C_6$
+  porque:
+    es: Es conexo, pero es un ciclo.
+    en: It is connected, but it is a cycle.
+pistas:
+- es: 'Comprueba dos cosas: de una pieza y sin ciclos.'
+  en: 'Check two things: in one piece and with no cycles.'
+explicacion:
+  es: Un árbol es un grafo conexo y sin ciclos.
+  en: A tree is a connected graph with no cycles.

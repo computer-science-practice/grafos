@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- altura-y-hojas
+enunciado:
+  es: Entre $20$ monedas iguales hay una más pesada. Una balanza de dos platos dice cuál pesa más o si
+    hay empate. ¿Cuántas pesadas hacen falta como mínimo para asegurar que se encuentra?
+  en: Among $20$ identical-looking coins one is heavier. A two-pan balance tells which side is heavier,
+    or whether they tie. What is the minimum number of weighings needed to be sure of finding it?
+respuesta:
+  numero: 3
+pistas:
+- es: Cada pesada tiene tres resultados posibles.
+  en: Each weighing has three possible outcomes.
+explicacion:
+  es: 'Es un árbol ternario con $20$ hojas: $3^2 = 9 < 20 \le 3^3 = 27$. Hacen falta $3$, y bastan: se
+    hacen grupos de $7$, $7$ y $6$, y cada pesada deja como mucho un tercio, redondeando hacia arriba
+    ($7$, $3$ y $1$).'
+  en: 'It is a ternary tree with $20$ leaves: $3^2 = 9 < 20 \le 3^3 = 27$. You need $3$, and they are
+    enough: make groups of $7$, $7$ and $6$, and each weighing leaves at most a third, rounded up ($7$,
+    $3$ and $1$).'

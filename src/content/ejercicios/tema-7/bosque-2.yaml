@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- caracterizacion-de-arboles
+- arbol
+enunciado:
+  es: Un bosque tiene $18$ vértices y $13$ aristas. ¿Cuántos árboles lo forman?
+  en: A forest has $18$ vertices and $13$ edges. How many trees does it have?
+respuesta:
+  numero: 5
+pistas:
+- es: ¿Cuántas aristas le faltan a cada árbol para igualar a sus vértices?
+  en: How many edges is each tree short of its number of vertices?
+explicacion:
+  es: 'Cada árbol tiene una arista menos que vértices, así que $m = n - k$: $k = 18 - 13 = 5$.'
+  en: 'Each tree has one fewer edge than vertices, so $m = n - k$: $k = 18 - 13 = 5$.'

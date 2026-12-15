@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- caracterizacion-de-arboles
+enunciado:
+  es: Un grafo de $12$ vértices tiene $11$ aristas. ¿Qué dato basta para saber que es un árbol? Marca
+    todos los que sirven.
+  en: A graph with $12$ vertices has $11$ edges. Which fact is enough to know it is a tree? Select all
+    that work.
+opciones:
+- texto:
+    es: Que es bipartito
+    en: That it is bipartite
+  porque:
+    es: Un $C_4$ y otras piezas pueden cumplirlo.
+    en: A $C_4$ and some other pieces may satisfy it.
+- texto:
+    es: Que tiene dos vértices de grado uno
+    en: That it has two vertices of degree one
+  porque:
+    es: Puede tenerlos y contener un ciclo en otra parte.
+    en: It may have them and contain a cycle elsewhere.
+- texto:
+    es: Que no tiene ciclos
+    en: That it has no cycles
+  correcta: true
+  porque:
+    es: 'Sin ciclos y con $n - 1$ aristas: es un árbol.'
+    en: 'No cycles and $n - 1$ edges: it is a tree.'
+- texto:
+    es: Que es conexo
+    en: That it is connected
+  correcta: true
+  porque:
+    es: 'Conexo y con $n - 1$ aristas: es un árbol.'
+    en: 'Connected and with $n - 1$ edges: it is a tree.'
+pistas:
+- es: De "conexo", "sin ciclos" y "$n - 1$ aristas" ya tienes uno.
+  en: Of "connected", "no cycles" and "$n - 1$ edges" you already have one.
+explicacion:
+  es: 'De las tres propiedades, con dos basta. El número de aristas ya se cumple: falta una de las otras.'
+  en: 'Any two of the three properties are enough. The number of edges already holds: one of the others
+    is needed.'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- arbol-m-ario
+enunciado:
+  es: En un árbol binario, cada vértice tiene dos hijos o ninguno. ¿Qué se puede asegurar?
+  en: In a binary tree, every vertex has two children or none. What can be said for certain?
+opciones:
+- texto:
+    es: Que todas las hojas están en el mismo nivel
+    en: That all the leaves are at the same level
+  porque:
+    es: La definición no habla de niveles.
+    en: The definition says nothing about levels.
+- texto:
+    es: Que tiene un número par de vértices
+    en: That it has an even number of vertices
+  porque:
+    es: 'Al revés: $n = 2i + 1$ es impar.'
+    en: 'The opposite: $n = 2i + 1$ is odd.'
+- texto:
+    es: Que es completo
+    en: That it is complete
+  correcta: true
+  porque:
+    es: Es justo la definición, con $m = 2$.
+    en: That is exactly the definition, with $m = 2$.
+- texto:
+    es: Que es equilibrado
+    en: That it is balanced
+  porque:
+    es: Puede tener una rama muy larga y otra muy corta.
+    en: It may have one very long branch and one very short one.
+pistas:
+- es: Una de las palabras habla de hijos y la otra, de niveles.
+  en: One of the words is about children and the other about levels.
+explicacion:
+  es: 'Completo: $m$ hijos o ninguno. Equilibrado: las hojas, en los dos últimos niveles. Son cosas distintas.'
+  en: 'Complete: $m$ children or none. Balanced: the leaves are in the last two levels. They are different
+    things.'

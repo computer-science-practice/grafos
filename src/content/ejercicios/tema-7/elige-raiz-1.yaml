@@ -1,0 +1,43 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- arbol-con-raiz
+enunciado:
+  es: En el árbol de la figura se elige C como raíz. ¿Cuál es entonces su altura?
+  en: In the tree in the figure, C is chosen as the root. What is its height then?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 3
+      - 0
+      B:
+      - 0
+      - 0
+      C:
+      - 4.5
+      - 1.5
+      D:
+      - 1.5
+      - 1.5
+      E:
+      - 3
+      - 1.5
+      F:
+      - 4.5
+      - 0
+      G:
+      - 0
+      - 1.5
+      H:
+      - 1.5
+      - 0
+    aristas: A-C A-D A-E A-F B-D B-H D-G
+respuesta:
+  numero: 4
+pistas:
+- es: 'Cuélgalo todo de C: el nivel de cada vértice es su distancia a la raíz.'
+  en: 'Hang everything from C: the level of each vertex is its distance to the root.'
+explicacion:
+  es: 'El vértice más lejano a C es H, por H, B, D, A, C: está en el nivel $4$.'
+  en: 'The vertex farthest from C is H, via H, B, D, A, C: it is at level $4$.'

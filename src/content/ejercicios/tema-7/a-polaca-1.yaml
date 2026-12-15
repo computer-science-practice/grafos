@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- arbol-de-expresion
+enunciado:
+  es: ¿Cómo se escribe $(8 - 7) + 5$ en notación polaca inversa?
+  en: How is $(8 - 7) + 5$ written in reverse Polish notation?
+opciones:
+- texto:
+    es: Se escribe $8\;7\;{-}\;5\;{+}$
+    en: It is written $8\;7\;{-}\;5\;{+}$
+  correcta: true
+  porque:
+    es: Es el postorden del árbol de la expresión.
+    en: It is the postorder of the expression tree.
+- texto:
+    es: Se escribe $5\;7\;8\;{-}\;{+}$
+    en: It is written $5\;7\;8\;{-}\;{+}$
+  porque:
+    es: Los dos lados de cada operador están cambiados.
+    en: The two sides of each operator are swapped.
+- texto:
+    es: Se escribe ${+}\;{-}\;8\;7\;5$
+    en: It is written ${+}\;{-}\;8\;7\;5$
+  porque:
+    es: 'Esto es el preorden: el operador va delante.'
+    en: 'This is the preorder: the operator goes first.'
+- texto:
+    es: Se escribe $8\;7\;5\;{-}\;{+}$
+    en: It is written $8\;7\;5\;{-}\;{+}$
+  porque:
+    es: Los operadores van donde termina su segundo operando, no todos al final por este orden.
+    en: Operators go where their second operand ends, not all at the end in this order.
+pistas:
+- es: 'Dibuja el árbol: ¿qué operación se hace la última?'
+  en: 'Draw the tree: which operation is done last?'
+explicacion:
+  es: 'Se escribe el postorden: cada operador, después de sus dos operandos. Sale $8\;7\;{-}\;5\;{+}$.'
+  en: 'Write the postorder: each operator after its two operands. This gives $8\;7\;{-}\;5\;{+}$.'

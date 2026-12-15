@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- altura-y-hojas
+- arbol-m-ario
+enunciado:
+  es: Un árbol $2$-ario completo tiene $15$ vértices internos. ¿Cuántas hojas tiene?
+  en: A complete $2$-ary tree has $15$ internal vertices. How many leaves does it have?
+respuesta:
+  numero: 16
+pistas:
+- es: Cada vértice interno tiene el mismo número de hijos. ¿Quién no es hijo de nadie?
+  en: Every internal vertex has the same number of children. Who is nobody's child?
+explicacion:
+  es: 'Los internos aportan $2 \cdot 15 = 30$ hijos, y falta la raíz: $n = 31$. Hojas: $31 - 15 = 16$.'
+  en: 'The internal ones contribute $2 \cdot 15 = 30$ children, plus the root: $n = 31$. Leaves: $31 -
+    15 = 16$.'

@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- arbol-de-expresion
+enunciado:
+  es: Calcula $3\;3\;1\;{+}\;{\times}\;8\;{+}\;4\;{-}$, que está en notación polaca inversa.
+  en: Work out $3\;3\;1\;{+}\;{\times}\;8\;{+}\;4\;{-}$, which is in reverse Polish notation.
+respuesta:
+  numero: 16
+pistas:
+- es: Los números esperan en una pila. Cada operador usa los dos últimos.
+  en: Numbers wait in a stack. Each operator uses the last two.
+explicacion:
+  es: 'Los operadores se aplican en este orden: $3 + 1 = 4$; $3 \times 4 = 12$; $12 + 8 = 20$; $20 - 4
+    = 16$. Equivale a $((3 \times (3 + 1)) + 8) - 4 = 16$.'
+  en: 'The operators are applied in this order: $3 + 1 = 4$; $3 \times 4 = 12$; $12 + 8 = 20$; $20 - 4
+    = 16$. It is equivalent to $((3 \times (3 + 1)) + 8) - 4 = 16$.'

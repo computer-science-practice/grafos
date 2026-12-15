@@ -1,0 +1,57 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- arbol-con-raiz
+enunciado:
+  es: El árbol de la figura tiene raíz G. ¿Qué vértices forman el subárbol de F?
+  en: The tree in the figure has root G. Which vertices form the subtree of F?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 5.58
+      - 3.8
+      B:
+      - 0.0
+      - 0.95
+      C:
+      - 2.48
+      - 2.85
+      D:
+      - 1.86
+      - 3.8
+      E:
+      - 4.96
+      - 2.85
+      F:
+      - 3.1
+      - 0.95
+      G:
+      - 0.62
+      - 0.0
+      H:
+      - 4.34
+      - 1.9
+      I:
+      - 3.72
+      - 2.85
+      J:
+      - 1.24
+      - 1.9
+    aristas: G-B G-F F-J F-H H-I H-E E-A J-C C-D
+respuesta:
+  conjunto:
+  - A
+  - C
+  - D
+  - E
+  - F
+  - H
+  - I
+  - J
+pistas:
+- es: Cuenta el propio vértice y todo lo que cuelga de él, también lo que cuelga de sus hijos.
+  en: Count the vertex itself and everything that hangs from it, including what hangs from its children.
+explicacion:
+  es: De F cuelgan A, C, D, E, H, I y J, y F también cuenta.
+  en: A, C, D, E, H, I and J hang from F, and F counts too.

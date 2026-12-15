@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- caracterizacion-de-arboles
+enunciado:
+  es: ¿Cuántas aristas tiene un árbol de $140$ vértices?
+  en: How many edges does a tree with $140$ vertices have?
+respuesta:
+  numero: 139
+pistas:
+- es: Empieza por un vértice y ve añadiendo los demás de uno en uno.
+  en: Start with one vertex and add the others one by one.
+explicacion:
+  es: 'Siempre una menos que vértices: $139$.'
+  en: 'Always one fewer than vertices: $139$.'

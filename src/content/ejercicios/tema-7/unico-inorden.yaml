@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- recorridos-de-un-arbol
+enunciado:
+  es: Solo con el preorden, ¿se puede saber cómo es un árbol binario?
+  en: From the preorder alone, can you tell what a binary tree looks like?
+opciones:
+- texto:
+    es: Sí, si se sabe cuántos vértices tiene
+    en: Yes, if you know how many vertices it has
+  porque:
+    es: Eso ya se ve en la lista, y no basta.
+    en: That is already visible in the list, and is not enough.
+- texto:
+    es: 'Sí: el primero es la raíz y los demás van en orden'
+    en: 'Yes: the first is the root and the rest follow in order'
+  porque:
+    es: Se sabe quién es la raíz, pero no dónde acaba el subárbol izquierdo.
+    en: You know which is the root, but not where the left subtree ends.
+- texto:
+    es: 'No: tampoco se puede con el preorden y el inorden'
+    en: 'No: not even with the preorder and the inorder'
+  porque:
+    es: Con los dos sí se puede.
+    en: With both, you can.
+- texto:
+    es: 'No: varios árboles pueden tener el mismo preorden'
+    en: 'No: several trees can have the same preorder'
+  correcta: true
+  porque:
+    es: A con hijo izquierdo B y A con hijo derecho B dan los dos A, B.
+    en: A with left child B and A with right child B both give A, B.
+pistas:
+- es: Dibuja todos los árboles binarios con dos vértices.
+  en: Draw all the binary trees with two vertices.
+explicacion:
+  es: Hace falta otro orden, el inorden, que dice qué queda a cada lado de la raíz.
+  en: Another order is needed, the inorder, which tells what lies on each side of the root.

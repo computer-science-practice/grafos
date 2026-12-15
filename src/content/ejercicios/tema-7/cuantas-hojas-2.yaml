@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- caracterizacion-de-arboles
+- hoja
+enunciado:
+  es: Un árbol tiene dos vértices de grado $4$, tres vértices de grado $3$, y todos los demás son hojas.
+    ¿Cuántas hojas tiene?
+  en: A tree has two vertices of degree $4$, three vertices of degree $3$, and all the others are leaves.
+    How many leaves does it have?
+respuesta:
+  numero: 9
+pistas:
+- es: Escribe de dos formas la suma de los grados.
+  en: Write the sum of the degrees in two ways.
+explicacion:
+  es: 'Con $t$ hojas hay $5 + t$ vértices y $5 + t - 1$ aristas: $2 \cdot 4 + 3 \cdot 3 + t = 2(5 + t
+    - 1)$, y sale $t = 9$.'
+  en: 'With $t$ leaves there are $5 + t$ vertices and $5 + t - 1$ edges: $2 \cdot 4 + 3 \cdot 3 + t =
+    2(5 + t - 1)$, which gives $t = 9$.'

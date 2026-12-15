@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- altura-y-hojas
+enunciado:
+  es: ¿Cuál es la altura mínima de un árbol $2$-ario con $50$ hojas?
+  en: What is the minimum height of a $2$-ary tree with $50$ leaves?
+respuesta:
+  numero: 6
+pistas:
+- es: Prueba con alturas crecientes hasta que quepan.
+  en: Try increasing heights until they fit.
+explicacion:
+  es: '$2^5 = 32 < 50 \le 2^6 = 64$: hace falta altura $6$.'
+  en: '$2^5 = 32 < 50 \le 2^6 = 64$: height $6$ is needed.'

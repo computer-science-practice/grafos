@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- altura-y-hojas
+enunciado:
+  es: ¿Cuántas hojas puede tener como máximo un árbol $5$-ario de altura $3$?
+  en: What is the maximum number of leaves of a $5$-ary tree of height $3$?
+respuesta:
+  numero: 125
+pistas:
+- es: Mira cuántos vértices caben en cada nivel.
+  en: See how many vertices fit in each level.
+explicacion:
+  es: 'Cada nivel tiene como mucho $5$ veces los del anterior: $5^3 = 125$.'
+  en: 'Each level has at most $5$ times as many as the previous one: $5^3 = 125$.'

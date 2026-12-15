@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- altura-y-hojas
+enunciado:
+  es: ¿Cuántas hojas puede tener como máximo un árbol $3$-ario de altura $4$?
+  en: What is the maximum number of leaves of a $3$-ary tree of height $4$?
+respuesta:
+  numero: 81
+pistas:
+- es: Mira cuántos vértices caben en cada nivel.
+  en: See how many vertices fit in each level.
+explicacion:
+  es: 'Cada nivel tiene como mucho $3$ veces los del anterior: $3^4 = 81$.'
+  en: 'Each level has at most $3$ times as many as the previous one: $3^4 = 81$.'

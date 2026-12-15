@@ -1,0 +1,58 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- recorridos-de-un-arbol
+enunciado:
+  es: Escribe el inorden del árbol binario de la figura.
+  en: Write the inorder traversal of the binary tree in the figure.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 4.96
+      - 2.85
+      B:
+      - 1.86
+      - 1.9
+      C:
+      - 0.62
+      - 1.9
+      D:
+      - 4.34
+      - 1.9
+      E:
+      - 0.0
+      - 2.85
+      F:
+      - 1.24
+      - 0.95
+      G:
+      - 2.48
+      - 0.0
+      H:
+      - 3.1
+      - 1.9
+      I:
+      - 3.72
+      - 0.95
+    aristas: G-F G-I F-C F-B I-H I-D D-A C-E
+respuesta:
+  lista:
+  - E
+  - C
+  - F
+  - B
+  - G
+  - H
+  - I
+  - D
+  - A
+pistas:
+- es: Recorre entero el subárbol izquierdo de la raíz, en el mismo orden, antes de pasar al derecho.
+  en: Go through the whole left subtree of the root, in the same order, before moving on to the right
+    one.
+explicacion:
+  es: 'Primero el subárbol izquierdo, después la raíz y al final el subárbol derecho. La raíz es G; el
+    subárbol izquierdo da E, C, F, B y el derecho, H, I, D, A. En total: E, C, F, B, G, H, I, D, A.'
+  en: 'First the left subtree, then the root and finally the right subtree. The root is G; the left subtree
+    gives E, C, F, B and the right one, H, I, D, A. In total: E, C, F, B, G, H, I, D, A.'

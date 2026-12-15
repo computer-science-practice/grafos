@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- caracterizacion-de-arboles
+enunciado:
+  es: Se añade una arista a un árbol, entre dos vértices que no estaban unidos. ¿Qué pasa?
+  en: An edge is added to a tree, between two vertices that were not joined. What happens?
+opciones:
+- texto:
+    es: Se forman siempre varios ciclos
+    en: Several cycles are always formed
+  porque:
+    es: Solo había un camino entre los dos extremos.
+    en: There was only one path between the two ends.
+- texto:
+    es: Deja de ser conexo
+    en: It is no longer connected
+  porque:
+    es: Añadir aristas nunca separa.
+    en: Adding edges never disconnects.
+- texto:
+    es: Sigue siendo un árbol
+    en: It is still a tree
+  porque:
+    es: Ya tiene $n$ aristas, una de más.
+    en: It now has $n$ edges, one too many.
+- texto:
+    es: Se forma exactamente un ciclo
+    en: Exactly one cycle is formed
+  correcta: true
+  porque:
+    es: El que hacen la arista nueva y el único camino que ya había entre sus extremos.
+    en: The one made of the new edge and the only path there already was between its ends.
+pistas:
+- es: ¿Cuántos caminos había ya entre esos dos vértices?
+  en: How many paths were there already between those two vertices?
+explicacion:
+  es: En un árbol hay exactamente un camino entre cada dos vértices. Con la arista nueva se cierra un
+    ciclo, y solo uno.
+  en: In a tree there is exactly one path between any two vertices. The new edge closes one cycle, and
+    only one.

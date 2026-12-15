@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- altura-y-hojas
+enunciado:
+  es: ¿Cuál es la altura mínima de un árbol $4$-ario con $70$ hojas?
+  en: What is the minimum height of a $4$-ary tree with $70$ leaves?
+respuesta:
+  numero: 4
+pistas:
+- es: Prueba con alturas crecientes hasta que quepan.
+  en: Try increasing heights until they fit.
+explicacion:
+  es: '$4^3 = 64 < 70 \le 4^4 = 256$: hace falta altura $4$.'
+  en: '$4^3 = 64 < 70 \le 4^4 = 256$: height $4$ is needed.'

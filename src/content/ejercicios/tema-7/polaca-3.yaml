@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- arbol-de-expresion
+enunciado:
+  es: Calcula $2\;4\;4\;{-}\;{+}\;9\;{\times}$, que está en notación polaca inversa.
+  en: Work out $2\;4\;4\;{-}\;{+}\;9\;{\times}$, which is in reverse Polish notation.
+respuesta:
+  numero: 18
+pistas:
+- es: Los números esperan en una pila. Cada operador usa los dos últimos.
+  en: Numbers wait in a stack. Each operator uses the last two.
+explicacion:
+  es: 'Los operadores se aplican en este orden: $4 - 4 = 0$; $2 + 0 = 2$; $2 \times 9 = 18$. Equivale
+    a $(2 + (4 - 4)) \times 9 = 18$.'
+  en: 'The operators are applied in this order: $4 - 4 = 0$; $2 + 0 = 2$; $2 \times 9 = 18$. It is equivalent
+    to $(2 + (4 - 4)) \times 9 = 18$.'

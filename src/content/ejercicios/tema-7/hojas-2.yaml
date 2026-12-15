@@ -1,0 +1,54 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- hoja
+- arbol-con-raiz
+enunciado:
+  es: El árbol de la figura tiene raíz G. ¿Cuáles son sus hojas?
+  en: The tree in the figure has root G. Which are its leaves?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 5.58
+      - 3.8
+      B:
+      - 0.0
+      - 0.95
+      C:
+      - 2.48
+      - 2.85
+      D:
+      - 1.86
+      - 3.8
+      E:
+      - 4.96
+      - 2.85
+      F:
+      - 3.1
+      - 0.95
+      G:
+      - 0.62
+      - 0.0
+      H:
+      - 4.34
+      - 1.9
+      I:
+      - 3.72
+      - 2.85
+      J:
+      - 1.24
+      - 1.9
+    aristas: G-B G-F F-J F-H H-I H-E E-A J-C C-D
+respuesta:
+  conjunto:
+  - A
+  - B
+  - D
+  - I
+pistas:
+- es: Busca los vértices de los que no cuelga nada.
+  en: Look for the vertices with nothing hanging from them.
+explicacion:
+  es: No tienen hijos A, B, D y I.
+  en: A, B, D and I have no children.

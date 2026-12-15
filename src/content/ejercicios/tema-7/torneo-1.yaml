@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- altura-y-hojas
+enunciado:
+  es: En un torneo por eliminación directa participan $37$ equipos. En cada partido queda eliminado uno.
+    ¿Cuántos partidos se juegan hasta tener campeón?
+  en: $37$ teams take part in a knockout tournament. Each match eliminates one. How many matches are played
+    until there is a champion?
+respuesta:
+  numero: 36
+pistas:
+- es: Dibuja un caso pequeño como un árbol. ¿Qué son las hojas? ¿Y los vértices internos?
+  en: Draw a small case as a tree. What are the leaves? And the internal vertices?
+explicacion:
+  es: 'Las hojas son los equipos y los internos, los partidos, en un árbol binario completo: $37 = i +
+    1$, $i = 36$.'
+  en: 'The leaves are the teams and the internal vertices, the matches, in a complete binary tree: $37
+    = i + 1$, $i = 36$.'

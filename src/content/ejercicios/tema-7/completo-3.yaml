@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- altura-y-hojas
+- arbol-m-ario
+enunciado:
+  es: Un árbol $4$-ario completo tiene $6$ vértices internos. ¿Cuántas hojas tiene?
+  en: A complete $4$-ary tree has $6$ internal vertices. How many leaves does it have?
+respuesta:
+  numero: 19
+pistas:
+- es: Cada vértice interno tiene el mismo número de hijos. ¿Quién no es hijo de nadie?
+  en: Every internal vertex has the same number of children. Who is nobody's child?
+explicacion:
+  es: 'Los internos aportan $4 \cdot 6 = 24$ hijos, y falta la raíz: $n = 25$. Hojas: $25 - 6 = 19$.'
+  en: 'The internal ones contribute $4 \cdot 6 = 24$ children, plus the root: $n = 25$. Leaves: $25 -
+    6 = 19$.'

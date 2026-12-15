@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- recorridos-de-un-arbol
+enunciado:
+  es: El preorden y el inorden de un árbol binario de varios vértices son iguales. ¿Cómo es el árbol?
+  en: The preorder and the inorder of a binary tree with several vertices are the same. What is the tree
+    like?
+opciones:
+- texto:
+    es: No puede pasar
+    en: It cannot happen
+  porque:
+    es: Pasa, por ejemplo, con A y su hijo derecho B.
+    en: It happens, for example, with A and its right child B.
+- texto:
+    es: Ningún vértice tiene hijo izquierdo
+    en: No vertex has a left child
+  correcta: true
+  porque:
+    es: Los dos órdenes solo se diferencian en si la raíz va antes o después del subárbol izquierdo.
+    en: The two orders differ only in whether the root comes before or after the left subtree.
+- texto:
+    es: Es completo y equilibrado
+    en: It is complete and balanced
+  porque:
+    es: Con tres vértices, A con hijos B y C, son A, B, C y B, A, C.
+    en: With three vertices, A with children B and C, they are A, B, C and B, A, C.
+- texto:
+    es: Ningún vértice tiene hijo derecho
+    en: No vertex has a right child
+  porque:
+    es: Entonces el inorden sería el preorden al revés.
+    en: Then the inorder would be the preorder reversed.
+pistas:
+- es: ¿Qué se escribe antes de la raíz en cada uno?
+  en: What is written before the root in each one?
+explicacion:
+  es: Si algún vértice tuviera hijo izquierdo, en el inorden ese hijo iría antes que él y en el preorden,
+    después.
+  en: If some vertex had a left child, in the inorder that child would come before it and in the preorder,
+    after.

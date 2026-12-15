@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- altura-y-hojas
+enunciado:
+  es: ¿Cuál es la altura mínima de un árbol $3$-ario con $100$ hojas?
+  en: What is the minimum height of a $3$-ary tree with $100$ leaves?
+respuesta:
+  numero: 5
+pistas:
+- es: Prueba con alturas crecientes hasta que quepan.
+  en: Try increasing heights until they fit.
+explicacion:
+  es: '$3^4 = 81 < 100 \le 3^5 = 243$: hace falta altura $5$.'
+  en: '$3^4 = 81 < 100 \le 3^5 = 243$: height $5$ is needed.'

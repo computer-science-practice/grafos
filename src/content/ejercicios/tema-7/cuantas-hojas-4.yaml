@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- caracterizacion-de-arboles
+- hoja
+enunciado:
+  es: Un árbol tiene diez vértices de grado $3$, y todos los demás son hojas. ¿Cuántas hojas tiene?
+  en: A tree has ten vertices of degree $3$, and all the others are leaves. How many leaves does it have?
+respuesta:
+  numero: 12
+pistas:
+- es: Escribe de dos formas la suma de los grados.
+  en: Write the sum of the degrees in two ways.
+explicacion:
+  es: 'Con $t$ hojas hay $10 + t$ vértices y $10 + t - 1$ aristas: $10 \cdot 3 + t = 2(10 + t - 1)$, y
+    sale $t = 12$.'
+  en: 'With $t$ leaves there are $10 + t$ vertices and $10 + t - 1$ edges: $10 \cdot 3 + t = 2(10 + t
+    - 1)$, which gives $t = 12$.'

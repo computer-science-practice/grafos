@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- arbol-de-expresion
+enunciado:
+  es: ¿Cómo se escribe $9 \times ((3 \div 1) + 1)$ en notación polaca inversa?
+  en: How is $9 \times ((3 \div 1) + 1)$ written in reverse Polish notation?
+opciones:
+- texto:
+    es: Se escribe $9\;3\;1\;{\div}\;1\;{+}\;{\times}$
+    en: It is written $9\;3\;1\;{\div}\;1\;{+}\;{\times}$
+  correcta: true
+  porque:
+    es: Es el postorden del árbol de la expresión.
+    en: It is the postorder of the expression tree.
+- texto:
+    es: Se escribe $9\;3\;1\;1\;{\div}\;{+}\;{\times}$
+    en: It is written $9\;3\;1\;1\;{\div}\;{+}\;{\times}$
+  porque:
+    es: Los operadores van donde termina su segundo operando, no todos al final por este orden.
+    en: Operators go where their second operand ends, not all at the end in this order.
+- texto:
+    es: Se escribe ${\times}\;9\;{+}\;{\div}\;3\;1\;1$
+    en: It is written ${\times}\;9\;{+}\;{\div}\;3\;1\;1$
+  porque:
+    es: 'Esto es el preorden: el operador va delante.'
+    en: 'This is the preorder: the operator goes first.'
+- texto:
+    es: Se escribe $1\;1\;3\;{\div}\;{+}\;9\;{\times}$
+    en: It is written $1\;1\;3\;{\div}\;{+}\;9\;{\times}$
+  porque:
+    es: Los dos lados de cada operador están cambiados.
+    en: The two sides of each operator are swapped.
+pistas:
+- es: 'Dibuja el árbol: ¿qué operación se hace la última?'
+  en: 'Draw the tree: which operation is done last?'
+explicacion:
+  es: 'Se escribe el postorden: cada operador, después de sus dos operandos. Sale $9\;3\;1\;{\div}\;1\;{+}\;{\times}$.'
+  en: 'Write the postorder: each operator after its two operands. This gives $9\;3\;1\;{\div}\;1\;{+}\;{\times}$.'

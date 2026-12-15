@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- caracterizacion-de-arboles
+enunciado:
+  es: ¿Cuántas aristas tiene un árbol de $25$ vértices?
+  en: How many edges does a tree with $25$ vertices have?
+respuesta:
+  numero: 24
+pistas:
+- es: Empieza por un vértice y ve añadiendo los demás de uno en uno.
+  en: Start with one vertex and add the others one by one.
+explicacion:
+  es: 'Siempre una menos que vértices: $24$.'
+  en: 'Always one fewer than vertices: $24$.'

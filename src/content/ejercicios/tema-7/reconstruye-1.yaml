@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- recorridos-de-un-arbol
+enunciado:
+  es: El preorden de un árbol binario es E, B, A, C, F, D y su inorden, B, E, A, D, F, C. ¿Cuál es su
+    postorden?
+  en: The preorder traversal of a binary tree is E, B, A, C, F, D and its inorder, B, E, A, D, F, C. What
+    is its postorder traversal?
+respuesta:
+  lista:
+  - B
+  - D
+  - F
+  - C
+  - A
+  - E
+pistas:
+- es: Dibuja primero el árbol. ¿Dónde aparece la raíz en la primera lista?
+  en: Draw the tree first. Where does the root appear in the first list?
+- es: La raíz es E. Mira en el inorden qué queda a cada lado.
+  en: The root is E. See in the inorder what lies on each side.
+explicacion:
+  es: La raíz es E, el primero del preorden. En el inorden, a su izquierda quedan B y a su derecha, A,
+    D, F, C. Se repite con cada parte y sale el árbol, cuyo postorden es B, D, F, C, A, E.
+  en: The root is E, the first in the preorder. In the inorder, B lie to its left and A, D, F, C to its
+    right. Repeating with each part gives the tree, whose postorder traversal is B, D, F, C, A, E.

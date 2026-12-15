@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- altura-y-hojas
+- arbol-m-ario
+enunciado:
+  es: Un árbol $3$-ario completo tiene $12$ vértices internos. ¿Cuántas hojas tiene?
+  en: A complete $3$-ary tree has $12$ internal vertices. How many leaves does it have?
+respuesta:
+  numero: 25
+pistas:
+- es: Cada vértice interno tiene el mismo número de hijos. ¿Quién no es hijo de nadie?
+  en: Every internal vertex has the same number of children. Who is nobody's child?
+explicacion:
+  es: 'Los internos aportan $3 \cdot 12 = 36$ hijos, y falta la raíz: $n = 37$. Hojas: $37 - 12 = 25$.'
+  en: 'The internal ones contribute $3 \cdot 12 = 36$ children, plus the root: $n = 37$. Leaves: $37 -
+    12 = 25$.'

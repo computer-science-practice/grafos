@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- arbol-de-expresion
+enunciado:
+  es: Calcula $9\;2\;2\;{-}\;8\;1\;{\times}\;{\div}\;{+}$, que está en notación polaca inversa.
+  en: Work out $9\;2\;2\;{-}\;8\;1\;{\times}\;{\div}\;{+}$, which is in reverse Polish notation.
+respuesta:
+  numero: 9
+pistas:
+- es: Los números esperan en una pila. Cada operador usa los dos últimos.
+  en: Numbers wait in a stack. Each operator uses the last two.
+explicacion:
+  es: 'Los operadores se aplican en este orden: $2 - 2 = 0$; $8 \times 1 = 8$; $0 \div 8 = 0$; $9 + 0
+    = 9$. Equivale a $9 + ((2 - 2) \div (8 \times 1)) = 9$.'
+  en: 'The operators are applied in this order: $2 - 2 = 0$; $8 \times 1 = 8$; $0 \div 8 = 0$; $9 + 0
+    = 9$. It is equivalent to $9 + ((2 - 2) \div (8 \times 1)) = 9$.'

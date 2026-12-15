@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- altura-y-hojas
+enunciado:
+  es: Hay que enchufar $25$ aparatos a una sola toma de corriente con regletas de $4$ enchufes, que se
+    pueden encadenar. ¿Cuántas regletas hacen falta como mínimo?
+  en: $25$ devices must be plugged into a single socket using power strips with $4$ outlets, which can
+    be chained. What is the minimum number of strips needed?
+respuesta:
+  numero: 8
+pistas:
+- es: Dibuja un caso pequeño como un árbol. ¿Qué son las hojas? ¿Y los vértices internos?
+  en: Draw a small case as a tree. What are the leaves? And the internal vertices?
+explicacion:
+  es: 'Cada regleta es un vértice interno con $4$ hijos, y los aparatos, hojas: con $i$ regletas hay $3i
+    + 1$ enchufes libres. $3i + 1 \ge 25$ da $i = 8$.'
+  en: 'Each strip is an internal vertex with $4$ children, and the devices are leaves: $i$ strips give
+    $3i + 1$ free outlets. $3i + 1 \ge 25$ gives $i = 8$.'

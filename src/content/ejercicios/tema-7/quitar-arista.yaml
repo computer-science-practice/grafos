@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- caracterizacion-de-arboles
+enunciado:
+  es: ¿Verdadero o falso? Al quitar cualquier arista de un árbol, deja de ser conexo.
+  en: True or false? If any edge of a tree is removed, it is no longer connected.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: ¿Hay alguna arista de un árbol en un ciclo?
+  en: Does any edge of a tree lie on a cycle?
+explicacion:
+  es: Ninguna arista está en un ciclo, así que todas son [[vertice-de-corte-y-puente|puentes]].
+  en: No edge lies on a cycle, so all of them are [[vertice-de-corte-y-puente|bridges]].

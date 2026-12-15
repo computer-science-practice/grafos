@@ -1,0 +1,30 @@
+tipo: test
+dificultad: media
+conceptos:
+- caracterizacion-de-arboles
+- arbol-con-raiz
+enunciado:
+  es: ¿Verdadero o falso? Todo árbol es un grafo bipartito.
+  en: True or false? Every tree is a bipartite graph.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: ¿Qué ciclos impares puede tener?
+  en: What odd cycles can it have?
+explicacion:
+  es: No tiene ningún ciclo, así que tampoco impares ([[ciclos-impares|caracterización]]). Se ve poniendo
+    los niveles pares en un grupo y los impares en otro.
+  en: It has no cycles, so no odd ones either ([[ciclos-impares|characterisation]]). You can see it by
+    putting even levels in one group and odd levels in the other.
