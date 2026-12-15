@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- kruskal
+- prim
+enunciado:
+  es: ¿En qué se diferencian Kruskal y Prim mientras trabajan?
+  en: How do Kruskal and Prim differ while they work?
+opciones:
+- texto:
+    es: Kruskal da el mínimo y Prim, solo una aproximación
+    en: Kruskal gives the minimum and Prim only an approximation
+  porque:
+    es: Los dos dan siempre el mínimo.
+    en: Both always give the minimum.
+- texto:
+    es: Kruskal necesita un vértice inicial y Prim no
+    en: Kruskal needs a starting vertex and Prim does not
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: Kruskal une varios trozos y Prim hace crecer uno solo
+    en: Kruskal joins several pieces and Prim grows a single one
+  correcta: true
+  porque:
+    es: Los dos terminan con un árbol de peso mínimo.
+    en: Both end with a tree of minimum weight.
+- texto:
+    es: Kruskal no usa los pesos y Prim sí
+    en: Kruskal ignores the weights and Prim uses them
+  porque:
+    es: Kruskal empieza ordenando las aristas por peso.
+    en: Kruskal starts by sorting the edges by weight.
+pistas:
+- es: Imagina las aristas elegidas a mitad del trabajo.
+  en: Imagine the chosen edges halfway through.
+explicacion:
+  es: A mitad, Kruskal tiene un bosque; Prim, un solo árbol alrededor del vértice inicial.
+  en: Halfway, Kruskal has a forest; Prim, a single tree around the starting vertex.

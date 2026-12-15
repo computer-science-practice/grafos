@@ -1,0 +1,43 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- arbol-generador-minimo
+- kruskal
+enunciado:
+  es: ¿Cuánto pesa el árbol generador mínimo del grafo de la figura?
+  en: What is the weight of the minimum spanning tree of the graph in the figure?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 3.2
+      - 2
+      B:
+      - 1.5
+      - 2
+      C:
+      - 0
+      - 1
+      D:
+      - 1.5
+      - 0
+      E:
+      - 2.35
+      - 1
+      F:
+      - 3.2
+      - 0
+      G:
+      - 4.7
+      - 1
+    aristas: A-B:8 A-E:9 A-F:10 B-C:19 B-D:18 B-E:3 C-D:16 D-F:2 E-F:17 F-G:15
+respuesta:
+  numero: 54
+pistas:
+- es: Mira las aristas de la más barata a la más cara.
+  en: Look at the edges from the cheapest to the most expensive.
+explicacion:
+  es: Con Kruskal entran DF ($2$), BE ($3$), AB ($8$), AF ($10$), FG ($15$), CD ($16$) y se descartan
+    AE ($9$), porque cierran un ciclo. La suma es $54$.
+  en: With Kruskal, DF ($2$), BE ($3$), AB ($8$), AF ($10$), FG ($15$), CD ($16$) go in and AE ($9$) are
+    discarded, because they close a cycle. The sum is $54$.

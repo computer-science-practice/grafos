@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- arbol-generador-minimo
+- kruskal
+enunciado:
+  es: Se suma $10$ al peso de todas las aristas. ¿Qué pasa con el árbol generador mínimo?
+  en: $10$ is added to the weight of every edge. What happens to the minimum spanning tree?
+opciones:
+- texto:
+    es: Es el mismo, y pesa $10$ más
+    en: It is the same, and weighs $10$ more
+  porque:
+    es: Cada una de sus $n - 1$ aristas pesa $10$ más.
+    en: Each of its $n - 1$ edges weighs $10$ more.
+- texto:
+    es: Es el mismo, y pesa $10(n - 1)$ más
+    en: It is the same, and weighs $10(n - 1)$ more
+  correcta: true
+  porque:
+    es: El orden de las aristas no cambia y todos los árboles tienen $n - 1$.
+    en: The order of the edges does not change and every tree has $n - 1$ of them.
+- texto:
+    es: Puede ser otro distinto
+    en: It may be a different one
+  porque:
+    es: Eso puede pasar con los caminos mínimos, que no tienen todos las mismas aristas.
+    en: That may happen with shortest paths, which do not all have the same number of edges.
+- texto:
+    es: Es el mismo, y pesa $10m$ más
+    en: It is the same, and weighs $10m$ more
+  porque:
+    es: Solo cuentan las aristas del árbol, no las $m$ del grafo.
+    en: Only the edges of the tree count, not all $m$.
+pistas:
+- es: ¿Cambia el orden en que Kruskal mira las aristas?
+  en: Does the order in which Kruskal looks at the edges change?
+explicacion:
+  es: 'Todos los árboles generadores tienen $n - 1$ aristas, así que todos suben lo mismo: gana el que
+    ya ganaba.'
+  en: 'All spanning trees have $n - 1$ edges, so they all go up by the same amount: the winner stays the
+    winner.'

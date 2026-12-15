@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- arbol-generador-minimo
+- arbol-generador
+enunciado:
+  es: Todas las aristas de un grafo conexo pesan $1$. ¿Cuál es la forma más barata de hallar un árbol
+    generador mínimo?
+  en: All the edges of a connected graph weigh $1$. What is the cheapest way to find a minimum spanning
+    tree?
+opciones:
+- texto:
+    es: Aplicar Kruskal, ordenando las aristas
+    en: Applying Kruskal, sorting the edges
+  porque:
+    es: Funciona, pero ordenar no hace falta.
+    en: It works, but there is no need to sort.
+- texto:
+    es: Aplicar Floyd
+    en: Applying Floyd
+  porque:
+    es: Da distancias, no árboles, y cuesta $O(n^3)$.
+    en: It gives distances, not trees, and costs $O(n^3)$.
+- texto:
+    es: Probar todos los árboles generadores
+    en: Trying every spanning tree
+  porque:
+    es: Puede haber muchísimos, y todos pesan lo mismo.
+    en: There may be a huge number, and they all weigh the same.
+- texto:
+    es: Hacer una búsqueda en anchura o en profundidad
+    en: Running a breadth-first or depth-first search
+  correcta: true
+  porque:
+    es: Cualquier árbol generador pesa $n - 1$, y la búsqueda cuesta $O(n + m)$.
+    en: Any spanning tree weighs $n - 1$, and the search costs $O(n + m)$.
+pistas:
+- es: ¿Cuánto pesa cada uno de los árboles generadores?
+  en: How much does each spanning tree weigh?
+explicacion:
+  es: Si todas las aristas pesan lo mismo, todos los árboles generadores son mínimos. Basta con encontrar
+    uno.
+  en: If all edges weigh the same, every spanning tree is minimum. Finding one is enough.

@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- arbol-generador
+enunciado:
+  es: ¿Cuántas aristas hay que quitar a un grafo conexo de $8$ vértices y $28$ aristas para que quede
+    un árbol generador?
+  en: How many edges must be removed from a connected graph with $8$ vertices and $28$ edges to leave
+    a spanning tree?
+respuesta:
+  numero: 21
+pistas:
+- es: ¿Cuántas aristas tiene el árbol que queda?
+  en: How many edges does the remaining tree have?
+explicacion:
+  es: 'El árbol tiene $7$ aristas: hay que quitar $28 - 7 = 21$.'
+  en: 'The tree has $7$ edges: $28 - 7 = 21$ must be removed.'

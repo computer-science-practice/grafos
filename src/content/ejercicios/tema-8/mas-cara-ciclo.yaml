@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- propiedad-del-corte
+- arbol-generador-minimo
+enunciado:
+  es: En un grafo conexo con pesos distintos, una arista es la más cara de un ciclo. ¿Qué se puede asegurar?
+  en: In a connected graph with different weights, an edge is the most expensive on some cycle. What can
+    be said for certain?
+opciones:
+- texto:
+    es: Que es la más cara de todo el grafo
+    en: That it is the most expensive in the whole graph
+  porque:
+    es: Puede haber otras más caras fuera de ese ciclo.
+    en: There may be more expensive ones outside that cycle.
+- texto:
+    es: Que no está en el árbol generador mínimo
+    en: That it is not in the minimum spanning tree
+  correcta: true
+  porque:
+    es: Se podría cambiar por otra del ciclo, más barata.
+    en: It could be swapped for another edge of the cycle, which is cheaper.
+- texto:
+    es: Que es un puente
+    en: That it is a bridge
+  porque:
+    es: Un puente no está en ningún ciclo.
+    en: A bridge lies on no cycle.
+- texto:
+    es: Que está en el árbol generador mínimo
+    en: That it is in the minimum spanning tree
+  porque:
+    es: Es justo al revés.
+    en: It is exactly the opposite.
+pistas:
+- es: Supón que estuviera en el árbol y quítala. ¿Cómo lo arreglarías?
+  en: Suppose it were in the tree and remove it. How would you repair it?
+explicacion:
+  es: 'Si estuviera, al quitarla el árbol se parte en dos. El resto del ciclo vuelve a unirlos por otra
+    arista más barata: el árbol no era mínimo.'
+  en: 'If it were, removing it splits the tree in two. The rest of the cycle joins them again by some
+    cheaper edge: the tree was not minimum.'

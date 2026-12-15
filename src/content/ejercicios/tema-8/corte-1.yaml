@@ -1,0 +1,43 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- propiedad-del-corte
+enunciado:
+  es: 'Los vértices se separan en dos grupos: A, E, F (rellenos) y los demás. ¿Qué arista entre los dos
+    grupos está con seguridad en el árbol generador mínimo?'
+  en: 'The vertices are split into two groups: A, E, F (filled) and the rest. Which edge between the two
+    groups is certainly in the minimum spanning tree?'
+figura:
+  grafo:
+    vertices:
+      A:
+      - 0
+      - 1
+      B:
+      - 3
+      - 2
+      C:
+      - 1.3
+      - 0
+      D:
+      - 4.3
+      - 1
+      E:
+      - 3
+      - 0
+      F:
+      - 1.3
+      - 2
+    aristas: A-C:15 A-F:8 B-C:14 B-D:13 B-E:12 B-F:11 C-E:7 C-F:9 D-E:19
+    marcar: A E F
+respuesta:
+  aristas:
+  - C-E
+pistas:
+- es: Haz la lista de las aristas que cruzan de un grupo al otro.
+  en: List the edges that cross from one group to the other.
+explicacion:
+  es: Cruzan CE ($7$), CF ($9$), BF ($11$), BE ($12$), AC ($15$), DE ($19$). La más barata, CE, está en
+    el árbol mínimo.
+  en: The crossing edges are CE ($7$), CF ($9$), BF ($11$), BE ($12$), AC ($15$), DE ($19$). The cheapest,
+    CE, is in the minimum tree.

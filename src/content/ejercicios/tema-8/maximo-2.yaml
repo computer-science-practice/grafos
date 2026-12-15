@@ -1,0 +1,43 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- kruskal
+- arbol-generador-minimo
+enunciado:
+  es: ¿Cuánto pesa el árbol generador de peso **máximo** del grafo de la figura?
+  en: What is the weight of the **maximum** spanning tree of the graph in the figure?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 3.2
+      - 0
+      B:
+      - 2.35
+      - 1
+      C:
+      - 1.5
+      - 0
+      D:
+      - 4.7
+      - 1
+      E:
+      - 3.2
+      - 2
+      F:
+      - 1.5
+      - 2
+      G:
+      - 0
+      - 1
+    aristas: A-C:5 A-D:2 A-E:12 B-C:14 B-F:13 C-F:15 C-G:16 D-E:6 E-F:1 F-G:9
+respuesta:
+  numero: 68
+pistas:
+- es: Es el mismo método con un solo cambio.
+  en: It is the same method with a single change.
+explicacion:
+  es: 'Se eligen las aristas de mayor a menor: CG ($16$), CF ($15$), BC ($14$), AE ($12$), DE ($6$), AC
+    ($5$). Suman $68$.'
+  en: 'Choose the edges from largest to smallest: CG ($16$), CF ($15$), BC ($14$), AE ($12$), DE ($6$),
+    AC ($5$). They add up to $68$.'

@@ -1,0 +1,49 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- prim
+enunciado:
+  es: Aplica Prim al grafo de la figura empezando en C. ¿En qué orden entran los vértices en el árbol?
+  en: Apply Prim to the graph in the figure starting at C. In what order do the vertices enter the tree?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.5
+      - 0
+      B:
+      - 3.2
+      - 2
+      C:
+      - 3.2
+      - 0
+      D:
+      - 2.35
+      - 1
+      E:
+      - 1.5
+      - 2
+      F:
+      - 0
+      - 1
+      G:
+      - 4.7
+      - 1
+    aristas: A-C:5 A-D:2 A-E:17 A-F:16 B-D:19 B-E:6 B-G:7 C-D:3 C-G:1 D-E:15 E-F:10
+respuesta:
+  lista:
+  - C
+  - G
+  - D
+  - A
+  - B
+  - E
+  - F
+pistas:
+- es: En cada paso, mira todas las aristas que salen del árbol, no solo las del último vértice.
+  en: At each step, look at all the edges leaving the tree, not only those of the last vertex.
+explicacion:
+  es: 'Las aristas entran así: CG ($1$), CD ($3$), AD ($2$), BG ($7$), BE ($6$), EF ($10$). El orden de
+    los vértices es C, G, D, A, B, E, F.'
+  en: 'The edges go in like this: CG ($1$), CD ($3$), AD ($2$), BG ($7$), BE ($6$), EF ($10$). The order
+    of the vertices is C, G, D, A, B, E, F.'

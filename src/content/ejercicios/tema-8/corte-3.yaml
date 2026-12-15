@@ -1,0 +1,49 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- propiedad-del-corte
+enunciado:
+  es: 'Los vértices se separan en dos grupos: C, D, E, G (rellenos) y los demás. ¿Qué arista entre los
+    dos grupos está con seguridad en el árbol generador mínimo?'
+  en: 'The vertices are split into two groups: C, D, E, G (filled) and the rest. Which edge between the
+    two groups is certainly in the minimum spanning tree?'
+figura:
+  grafo:
+    vertices:
+      A:
+      - 0
+      - 0
+      B:
+      - 4.5
+      - 1.5
+      C:
+      - 4.5
+      - 0
+      D:
+      - 3
+      - 1.5
+      E:
+      - 0
+      - 1.5
+      F:
+      - 1.5
+      - 0
+      G:
+      - 3
+      - 0
+      H:
+      - 1.5
+      - 1.5
+    aristas: A-E:3 A-F:15 A-H:5 B-C:4 B-D:18 B-G:6 C-G:9 D-G:8 D-H:13 F-G:19 F-H:1 G-H:16
+    marcar: C D E G
+respuesta:
+  aristas:
+  - A-E
+pistas:
+- es: Haz la lista de las aristas que cruzan de un grupo al otro.
+  en: List the edges that cross from one group to the other.
+explicacion:
+  es: Cruzan AE ($3$), BC ($4$), BG ($6$), DH ($13$), GH ($16$), BD ($18$), FG ($19$). La más barata,
+    AE, está en el árbol mínimo.
+  en: The crossing edges are AE ($3$), BC ($4$), BG ($6$), DH ($13$), GH ($16$), BD ($18$), FG ($19$).
+    The cheapest, AE, is in the minimum tree.

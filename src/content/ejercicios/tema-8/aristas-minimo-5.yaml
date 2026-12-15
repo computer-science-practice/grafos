@@ -1,0 +1,52 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- kruskal
+enunciado:
+  es: Aplica Kruskal al grafo de la figura. ¿Qué aristas forman el árbol?
+  en: Apply Kruskal to the graph in the figure. Which edges make up the tree?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.5
+      - 0
+      B:
+      - 3
+      - 0
+      C:
+      - 4.5
+      - 0
+      D:
+      - 1.5
+      - 1.5
+      E:
+      - 0
+      - 1.5
+      F:
+      - 4.5
+      - 1.5
+      G:
+      - 3
+      - 1.5
+      H:
+      - 0
+      - 0
+    aristas: A-B:19 A-D:10 A-H:1 B-C:4 B-D:3 B-F:12 B-G:18 C-F:16 D-E:9 D-G:17 E-H:6 F-G:15
+respuesta:
+  aristas:
+  - A-H
+  - B-D
+  - B-C
+  - E-H
+  - D-E
+  - B-F
+  - F-G
+pistas:
+- es: Para cuando tengas $7$ aristas. Salta las que unan dos vértices que ya estén unidos.
+  en: Stop when you have $7$ edges. Skip those joining two vertices that are already connected.
+explicacion:
+  es: 'Entran, en este orden, AH ($1$), BD ($3$), BC ($4$), EH ($6$), DE ($9$), BF ($12$), FG ($15$).
+    Se descartan AD ($10$). Total: $50$.'
+  en: 'These go in, in this order: AH ($1$), BD ($3$), BC ($4$), EH ($6$), DE ($9$), BF ($12$), FG ($15$).
+    Discarded: AD ($10$). Total: $50$.'

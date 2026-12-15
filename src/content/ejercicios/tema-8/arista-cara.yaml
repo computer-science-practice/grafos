@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- arbol-generador-minimo
+enunciado:
+  es: ¿Verdadero o falso? La arista más cara de un grafo conexo nunca está en el árbol generador mínimo.
+  en: True or false? The most expensive edge of a connected graph is never in the minimum spanning tree.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: ¿Y si es la única forma de llegar a un vértice?
+  en: What if it is the only way to reach some vertex?
+explicacion:
+  es: Si esa arista es un [[vertice-de-corte-y-puente|puente]], está en todos los árboles generadores.
+    Solo se queda fuera seguro si está en algún ciclo.
+  en: If that edge is a [[vertice-de-corte-y-puente|bridge]], it is in every spanning tree. It is certainly
+    left out only if it lies on some cycle.

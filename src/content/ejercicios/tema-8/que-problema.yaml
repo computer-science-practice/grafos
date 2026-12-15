@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- arbol-generador-minimo
+enunciado:
+  es: ¿Cuál de estos problemas se resuelve con un árbol generador mínimo?
+  en: Which of these problems is solved with a minimum spanning tree?
+opciones:
+- texto:
+    es: Ir de casa al trabajo en el menor tiempo
+    en: Going from home to work in the least time
+  porque:
+    es: Eso es un camino mínimo.
+    en: That is a shortest path.
+- texto:
+    es: Visitar diez ciudades y volver al inicio por el menor precio
+    en: Visiting ten cities and returning to the start at the lowest price
+  porque:
+    es: Hace falta un recorrido cerrado, no un árbol.
+    en: That needs a closed route, not a tree.
+- texto:
+    es: Conectar todas las casas a la red eléctrica con el menor cable
+    en: Connecting every house to the power grid with the least cable
+  correcta: true
+  porque:
+    es: Basta con que todas queden unidas, al menor coste total.
+    en: It is enough for all to be joined at the lowest total cost.
+- texto:
+    es: Saber si se puede llegar de un pueblo a otro
+    en: Knowing whether one town can be reached from another
+  porque:
+    es: Para eso basta una búsqueda.
+    en: A search is enough for that.
+pistas:
+- es: Busca el problema en el que se paga una vez por cada conexión, no por cada viaje.
+  en: Look for the problem where you pay once per connection, not per trip.
+explicacion:
+  es: El árbol generador mínimo une todos los puntos con la menor suma total.
+  en: The minimum spanning tree joins all the points with the smallest total.

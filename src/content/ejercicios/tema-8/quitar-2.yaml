@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- arbol-generador
+enunciado:
+  es: ¿Cuántas aristas hay que quitar a un grafo conexo de $30$ vértices y $45$ aristas para que quede
+    un árbol generador?
+  en: How many edges must be removed from a connected graph with $30$ vertices and $45$ edges to leave
+    a spanning tree?
+respuesta:
+  numero: 16
+pistas:
+- es: ¿Cuántas aristas tiene el árbol que queda?
+  en: How many edges does the remaining tree have?
+explicacion:
+  es: 'El árbol tiene $29$ aristas: hay que quitar $45 - 29 = 16$.'
+  en: 'The tree has $29$ edges: $45 - 29 = 16$ must be removed.'

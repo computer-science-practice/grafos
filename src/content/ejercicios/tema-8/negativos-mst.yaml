@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- kruskal
+- prim
+enunciado:
+  es: Un grafo conexo tiene algunas aristas con peso negativo. ¿Funcionan Kruskal y Prim?
+  en: A connected graph has some edges with negative weight. Do Kruskal and Prim work?
+opciones:
+- texto:
+    es: Sí, los dos dan un árbol mínimo
+    en: Yes, both give a minimum tree
+  correcta: true
+  porque:
+    es: Solo comparan pesos entre sí, y sumar una constante a todos no cambia el árbol.
+    en: They only compare weights, and adding a constant to all of them does not change the tree.
+- texto:
+    es: Solo funciona Kruskal
+    en: Only Kruskal works
+  porque:
+    es: La propiedad del corte vale igual para Prim.
+    en: The cut property holds for Prim as well.
+- texto:
+    es: No, les pasa lo mismo que a Dijkstra
+    en: No, the same happens as with Dijkstra
+  porque:
+    es: Dijkstra suma pesos a lo largo de caminos; aquí no.
+    en: Dijkstra adds weights along paths; not here.
+- texto:
+    es: Solo si no hay ciclos negativos
+    en: Only if there are no negative cycles
+  porque:
+    es: 'Un árbol no tiene ciclos: no importan.'
+    en: 'A tree has no cycles: they do not matter.'
+pistas:
+- es: ¿Qué pasaría si sumas a todos los pesos un número grande?
+  en: What would happen if you added a large number to every weight?
+explicacion:
+  es: Al sumar una constante, todos los pesos pasan a ser positivos y el árbol mínimo es el mismo. Los
+    algoritmos eligen igual en los dos casos.
+  en: Adding a constant makes every weight positive and the minimum tree is the same. The algorithms make
+    the same choices in both cases.

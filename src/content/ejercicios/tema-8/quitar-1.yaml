@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- arbol-generador
+enunciado:
+  es: ¿Cuántas aristas hay que quitar a un grafo conexo de $12$ vértices y $20$ aristas para que quede
+    un árbol generador?
+  en: How many edges must be removed from a connected graph with $12$ vertices and $20$ edges to leave
+    a spanning tree?
+respuesta:
+  numero: 9
+pistas:
+- es: ¿Cuántas aristas tiene el árbol que queda?
+  en: How many edges does the remaining tree have?
+explicacion:
+  es: 'El árbol tiene $11$ aristas: hay que quitar $20 - 11 = 9$.'
+  en: 'The tree has $11$ edges: $20 - 11 = 9$ must be removed.'

@@ -1,0 +1,45 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- arbol-generador-minimo
+- kruskal
+enunciado:
+  es: La arista BC tiene que estar en el árbol sí o sí. ¿Cuál es el menor peso posible de un árbol generador?
+  en: Edge BC must be in the tree no matter what. What is the smallest possible weight of a spanning tree?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.5
+      - 0
+      B:
+      - 1.5
+      - 2
+      C:
+      - 2.35
+      - 1
+      D:
+      - 3.2
+      - 0
+      E:
+      - 4.7
+      - 1
+      F:
+      - 0
+      - 1
+      G:
+      - 3.2
+      - 2
+    aristas: A-C:19 A-D:16 A-F:12 B-C:14 B-G:1 C-D:5 C-G:7 D-E:9 D-G:3 E-G:18
+respuesta:
+  numero: 55
+pistas:
+- es: Mete esa arista la primera y sigue con Kruskal.
+  en: Put that edge in first and continue with Kruskal.
+- es: También puedes añadirla al árbol mínimo y ver qué arista sobra.
+  en: You can also add it to the minimum tree and see which edge is then unnecessary.
+explicacion:
+  es: 'El árbol mínimo pesa $46$. Al añadir BC ($14$) se cierra un ciclo con B, G, D, C. Se quita la más
+    cara de las otras, CD ($5$): $46 + 14 - 5 = 55$.'
+  en: 'The minimum tree weighs $46$. Adding BC ($14$) closes a cycle with B, G, D, C. Remove the most
+    expensive of the others, CD ($5$): $46 + 14 - 5 = 55$.'

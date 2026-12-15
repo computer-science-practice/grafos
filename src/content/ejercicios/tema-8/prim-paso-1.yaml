@@ -1,0 +1,38 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- prim
+enunciado:
+  es: Prim ha empezado en A y ya tiene dentro A, D y E. ¿Qué arista añade ahora?
+  en: Prim started at A and already has A, D and E inside. Which edge does it add now?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.3
+      - 0
+      B:
+      - 4.3
+      - 1
+      C:
+      - 3
+      - 0
+      D:
+      - 0
+      - 1
+      E:
+      - 1.3
+      - 2
+      F:
+      - 3
+      - 2
+    aristas: A-C:14 A-D:6 A-E:11 A-F:13 B-C:1 B-F:12 C-F:8 D-E:9 E-F:18
+respuesta:
+  aristas:
+  - A-F
+pistas:
+- es: Escribe todas las aristas con un extremo dentro y otro fuera.
+  en: Write down all the edges with one end inside and one outside.
+explicacion:
+  es: Salen AF ($13$), AC ($14$), EF ($18$). La más barata es AF.
+  en: The edges leaving are AF ($13$), AC ($14$), EF ($18$). The cheapest is AF.

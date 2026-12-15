@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- arbol-generador
+enunciado:
+  es: ¿Cuántos árboles generadores distintos tiene el ciclo $C_7$, con sus vértices con nombre?
+  en: How many different spanning trees does the cycle $C_7$ have, with named vertices?
+respuesta:
+  numero: 7
+pistas:
+- es: ¿Cuántas aristas sobran? ¿Cuál se puede quitar?
+  en: How many edges are superfluous? Which one can be removed?
+explicacion:
+  es: 'Basta con quitar una arista cualquiera: hay $7$ formas.'
+  en: 'Removing any one edge is enough: there are $7$ ways.'

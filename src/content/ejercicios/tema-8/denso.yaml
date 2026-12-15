@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- prim
+- kruskal
+enunciado:
+  es: 'Un grafo tiene casi todas las aristas posibles: $m \approx \frac{n^2}{2}$. ¿Qué algoritmo conviene,
+    según su coste?'
+  en: 'A graph has nearly every possible edge: $m \approx \frac{n^2}{2}$. Which algorithm is better, judging
+    by its cost?'
+opciones:
+- texto:
+    es: Da igual, cuestan lo mismo
+    en: It makes no difference, they cost the same
+  porque:
+    es: $O(n^2 \log n)$ es más que $O(n^2)$.
+    en: $O(n^2 \log n)$ is more than $O(n^2)$.
+- texto:
+    es: Kruskal, que cuesta $O(n)$
+    en: Kruskal, which costs $O(n)$
+  porque:
+    es: Cuesta $O(m \log m)$, y aquí $m$ es del orden de $n^2$.
+    en: It costs $O(m \log m)$, and here $m$ is of order $n^2$.
+- texto:
+    es: Kruskal, que cuesta $O(n \log n)$
+    en: Kruskal, which costs $O(n \log n)$
+  porque:
+    es: Eso sería con $m$ del orden de $n$.
+    en: That would be with $m$ of order $n$.
+- texto:
+    es: Prim, que cuesta $O(n^2)$
+    en: Prim, which costs $O(n^2)$
+  correcta: true
+  porque:
+    es: No tiene que ordenar todas las aristas.
+    en: It does not have to sort all the edges.
+pistas:
+- es: Sustituye $m$ en el coste de Kruskal.
+  en: Replace $m$ in the cost of Kruskal.
+explicacion:
+  es: Con $m$ del orden de $n^2$, Kruskal cuesta $O(n^2 \log n)$, y Prim se queda en $O(n^2)$.
+  en: With $m$ of order $n^2$, Kruskal costs $O(n^2 \log n)$, while Prim stays at $O(n^2)$.

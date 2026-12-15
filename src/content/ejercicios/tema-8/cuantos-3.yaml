@@ -1,0 +1,44 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- arbol-generador
+enunciado:
+  es: ¿Cuántos árboles generadores distintos tiene el grafo de la figura?
+  en: How many different spanning trees does the graph in the figure have?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.94
+      - 2.57
+      B:
+      - 1.35
+      - 0.0
+      C:
+      - 2.41
+      - 0.51
+      D:
+      - 2.67
+      - 1.65
+      E:
+      - 0.29
+      - 0.51
+      F:
+      - 0.03
+      - 1.65
+      G:
+      - 0.76
+      - 2.57
+    aristas: A-B A-D A-G B-C B-E C-D E-F F-G
+respuesta:
+  numero: 19
+pistas:
+- es: ¿Cuántas aristas hay que quitar?
+  en: How many edges must be removed?
+- es: 'Separa en dos casos: que se quite la arista AB, común a los dos ciclos, o que se quede.'
+  en: 'Split into two cases: edge AB, shared by both cycles, is removed or it stays.'
+explicacion:
+  es: 'Hay que quitar dos aristas. Si AB se queda, se quita una de las otras de cada ciclo: $3 \cdot 4
+    = 12$. Si AB se quita, queda un ciclo de $7$ y se quita una cualquiera: $7$. En total, $19$.'
+  en: 'Two edges must be removed. If AB stays, remove one of the others from each cycle: $3 \cdot 4 =
+    12$. If AB is removed, a cycle of $7$ remains and any edge can go: $7$. In total, $19$.'

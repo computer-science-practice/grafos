@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- propiedad-del-corte
+- kruskal
+enunciado:
+  es: En un grafo conexo con pesos distintos, ¿qué aristas están con seguridad en el árbol generador mínimo?
+    Marca todas.
+  en: In a connected graph with different weights, which edges are certainly in the minimum spanning tree?
+    Select all.
+opciones:
+- texto:
+    es: La tercera más barata de todo el grafo
+    en: The third cheapest in the whole graph
+  porque:
+    es: Puede formar un triángulo con las dos primeras.
+    en: It may form a triangle with the first two.
+- texto:
+    es: La más barata de las que salen de un vértice
+    en: The cheapest one at a given vertex
+  correcta: true
+  porque:
+    es: Es la más barata que cruza entre ese vértice y los demás.
+    en: It is the cheapest crossing between that vertex and the rest.
+- texto:
+    es: La más barata de todo el grafo
+    en: The cheapest in the whole graph
+  correcta: true
+  porque:
+    es: Es la primera que añade Kruskal.
+    en: It is the first one Kruskal adds.
+- texto:
+    es: La segunda más barata de todo el grafo
+    en: The second cheapest in the whole graph
+  correcta: true
+  porque:
+    es: Dos aristas no pueden cerrar un ciclo en un grafo simple.
+    en: Two edges cannot close a cycle in a simple graph.
+pistas:
+- es: Prueba en un triángulo y usa la propiedad del corte.
+  en: Try it on a triangle and use the cut property.
+explicacion:
+  es: Con uno o dos tramos no se puede cerrar ningún ciclo; con tres, sí. Y separar un vértice de los
+    demás es un corte como cualquier otro.
+  en: With one or two edges no cycle can close; with three it can. And separating one vertex from the
+    others is a cut like any other.

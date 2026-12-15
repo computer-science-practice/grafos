@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- arbol-generador-minimo
+enunciado:
+  es: ¿Verdadero o falso? Si todos los pesos de un grafo conexo son distintos, el árbol generador mínimo
+    es único.
+  en: True or false? If all the weights of a connected graph are different, the minimum spanning tree
+    is unique.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Piensa si Kruskal tiene que elegir alguna vez entre dos aristas iguales.
+  en: Think whether Kruskal ever has to choose between two equal edges.
+explicacion:
+  es: Sin empates, el orden de las aristas es único y no hay nada que elegir. Con pesos repetidos puede
+    haber varios árboles mínimos.
+  en: With no ties, the order of the edges is unique and there is nothing to choose. With repeated weights
+    there may be several minimum trees.

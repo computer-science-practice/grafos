@@ -1,0 +1,44 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- kruskal
+enunciado:
+  es: Aplica Kruskal al grafo de la figura. ¿Qué aristas forman el árbol?
+  en: Apply Kruskal to the graph in the figure. Which edges make up the tree?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 0
+      - 1
+      B:
+      - 3
+      - 0
+      C:
+      - 1.3
+      - 0
+      D:
+      - 1.3
+      - 2
+      E:
+      - 3
+      - 2
+      F:
+      - 4.3
+      - 1
+    aristas: A-C:6 A-D:5 B-C:7 B-E:15 B-F:19 C-D:4 C-E:14 D-E:18 E-F:12
+respuesta:
+  aristas:
+  - C-D
+  - A-D
+  - B-C
+  - E-F
+  - C-E
+pistas:
+- es: Para cuando tengas $5$ aristas. Salta las que unan dos vértices que ya estén unidos.
+  en: Stop when you have $5$ edges. Skip those joining two vertices that are already connected.
+explicacion:
+  es: 'Entran, en este orden, CD ($4$), AD ($5$), BC ($7$), EF ($12$), CE ($14$). Se descartan AC ($6$).
+    Total: $42$.'
+  en: 'These go in, in this order: CD ($4$), AD ($5$), BC ($7$), EF ($12$), CE ($14$). Discarded: AC ($6$).
+    Total: $42$.'

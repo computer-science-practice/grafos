@@ -1,0 +1,44 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- arbol-generador-minimo
+enunciado:
+  es: Solo se construyen las aristas del árbol generador mínimo del grafo de la figura. ¿Cuánto pesa entonces
+    el camino de A a C?
+  en: Only the edges of the minimum spanning tree of the graph in the figure are built. What is then the
+    weight of the path from A to C?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.5
+      - 2
+      B:
+      - 3.2
+      - 2
+      C:
+      - 0
+      - 1
+      D:
+      - 1.5
+      - 0
+      E:
+      - 4.7
+      - 1
+      F:
+      - 3.2
+      - 0
+      G:
+      - 2.35
+      - 1
+    aristas: A-B:1 A-C:10 A-G:16 B-E:18 B-F:3 B-G:19 C-D:7 D-F:8 D-G:2 E-F:14 F-G:4
+respuesta:
+  numero: 17
+pistas:
+- es: Halla primero el árbol. Dentro de él solo hay un camino.
+  en: Find the tree first. Inside it there is only one path.
+explicacion:
+  es: 'En el árbol, el camino es A, B, F, G, D, C y pesa $17$. En el grafo completo había uno mejor, A,
+    C, de $10$: el árbol mínimo no da caminos mínimos.'
+  en: 'In the tree the path is A, B, F, G, D, C and it weighs $17$. In the whole graph there was a better
+    one, A, C, of $10$: the minimum tree does not give shortest paths.'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- arbol-generador
+enunciado:
+  es: ¿Qué grafos tienen un árbol generador?
+  en: Which graphs have a spanning tree?
+opciones:
+- texto:
+    es: Los conexos, y solo ellos
+    en: Connected ones, and only those
+  correcta: true
+  porque:
+    es: Se quitan aristas de los ciclos hasta que no quede ninguno.
+    en: Edges are removed from the cycles until none is left.
+- texto:
+    es: Todos los grafos
+    en: All graphs
+  porque:
+    es: Si hay dos piezas, ningún árbol llega a las dos.
+    en: If there are two pieces, no tree reaches both.
+- texto:
+    es: Los que no tienen ciclos
+    en: Those with no cycles
+  porque:
+    es: 'Pueden no ser conexos: entonces solo tienen un bosque generador.'
+    en: 'They may not be connected: then they only have a spanning forest.'
+- texto:
+    es: Los que tienen al menos $n - 1$ aristas
+    en: Those with at least $n - 1$ edges
+  porque:
+    es: Pueden tenerlas y no ser conexos.
+    en: They may have them and not be connected.
+pistas:
+- es: Un árbol llega a todos los vértices.
+  en: A tree reaches every vertex.
+explicacion:
+  es: Un árbol generador une todos los vértices, así que el grafo tiene que ser conexo, y con eso basta.
+  en: A spanning tree joins all the vertices, so the graph must be connected, and that is enough.

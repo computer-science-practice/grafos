@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- arbol-generador
+enunciado:
+  es: ¿Cuántos árboles generadores tiene $K_4$, con sus vértices con nombre?
+  en: How many spanning trees does $K_4$ have, with named vertices?
+respuesta:
+  numero: 16
+pistas:
+- es: 'Hay una fórmula con $n$ en el temario. También se pueden contar por formas: estrellas y trayectos.'
+  en: 'There is a formula in the notes using $n$. You can also count them by shape: stars and paths.'
+explicacion:
+  es: '$n^{n-2} = 4^2 = 16$: son $4$ estrellas y $12$ trayectos.'
+  en: '$n^{n-2} = 4^2 = 16$: $4$ stars and $12$ paths.'

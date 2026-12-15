@@ -1,0 +1,50 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- arbol-generador
+enunciado:
+  es: Se hace una búsqueda en profundidad desde A, con los vecinos en orden alfabético. ¿Qué aristas forman
+    el árbol generador que se obtiene?
+  en: A depth-first search is run from A, with neighbours in alphabetical order. Which edges make up the
+    spanning tree it gives?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.5
+      - 2
+      B:
+      - 2.35
+      - 1
+      C:
+      - 0
+      - 1
+      D:
+      - 4.7
+      - 1
+      E:
+      - 1.5
+      - 0
+      F:
+      - 3.2
+      - 0
+      G:
+      - 3.2
+      - 2
+    aristas: A-B A-C A-E A-G B-E B-G D-F D-G E-F F-G
+respuesta:
+  aristas:
+  - A-B
+  - B-E
+  - E-F
+  - D-F
+  - D-G
+  - A-C
+pistas:
+- es: Apunta por qué arista se descubre cada vértice.
+  en: Note the edge by which each vertex is discovered.
+explicacion:
+  es: 'Cada vértice se descubre por una arista: B desde A, E desde B, F desde E, D desde F, G desde D,
+    C desde A.'
+  en: 'Each vertex is discovered by one edge: B from A, E from B, F from E, D from F, G from D, C from
+    A.'

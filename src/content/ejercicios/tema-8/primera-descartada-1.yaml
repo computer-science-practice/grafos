@@ -1,0 +1,38 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- kruskal
+enunciado:
+  es: Al aplicar Kruskal al grafo de la figura, ¿cuál es la primera arista que se descarta?
+  en: When Kruskal is applied to the graph in the figure, which is the first edge to be discarded?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 3
+      - 2
+      B:
+      - 0
+      - 1
+      C:
+      - 1.3
+      - 0
+      D:
+      - 1.3
+      - 2
+      E:
+      - 3
+      - 0
+      F:
+      - 4.3
+      - 1
+    aristas: A-C:12 A-D:19 A-E:3 A-F:5 B-C:4 B-D:11 C-D:13 C-E:16 E-F:8
+respuesta:
+  aristas:
+  - E-F
+pistas:
+- es: Ve uniendo trozos y fíjate en cuándo una arista une dos vértices del mismo.
+  en: Keep joining pieces, and notice when an edge joins two vertices of the same one.
+explicacion:
+  es: Antes entran AE, BC, AF. Entonces EF ($8$) cerraría el ciclo E, A, F, E.
+  en: Before it, AE, BC, AF go in. Then EF ($8$) would close the cycle E, A, F, E.
