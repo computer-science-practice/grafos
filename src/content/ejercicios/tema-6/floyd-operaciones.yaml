@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- floyd
+enunciado:
+  es: ¿Cuántas veces se ejecuta la comparación de dentro de los tres bucles de Floyd con un grafo de $20$
+    vértices?
+  en: How many times is the comparison inside the three loops of Floyd run for a graph with $20$ vertices?
+respuesta:
+  numero: 8000
+pistas:
+- es: Cuenta las vueltas de cada bucle.
+  en: Count the passes of each loop.
+explicacion:
+  es: 'Son tres bucles de $20$ vueltas, uno dentro de otro: $20^3 = 8000$.'
+  en: 'There are three nested loops of $20$ passes: $20^3 = 8000$.'

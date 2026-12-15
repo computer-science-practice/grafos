@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- camino-minimo
+- dijkstra
+enunciado:
+  es: Se quiere el camino **más largo** entre dos vértices y alguien propone Dijkstra eligiendo siempre
+    el mayor. ¿Por qué no sirve?
+  en: You want the **longest** path between two vertices and someone suggests Dijkstra always choosing
+    the largest. Why does it not work?
+opciones:
+- texto:
+    es: Porque los pesos tendrían que ser negativos
+    en: Because the weights would have to be negative
+  porque:
+    es: No hace falta para que haya un camino más largo.
+    en: That is not needed for a longest path to exist.
+- texto:
+    es: Porque un grafo no tiene camino más largo
+    en: Because a graph has no longest path
+  porque:
+    es: 'Sí lo tiene: los caminos no repiten vértices y son un número finito.'
+    en: 'It does: paths repeat no vertices and there are finitely many.'
+- texto:
+    es: Porque seguir por otro vértice siempre puede alargar lo ya fijado
+    en: Because going through another vertex can always lengthen what is fixed
+  correcta: true
+  porque:
+    es: Falla la razón por la que se podía fijar un vértice.
+    en: The reason that allowed a vertex to be fixed no longer holds.
+- texto:
+    es: Porque con máximos el algoritmo tarda demasiado
+    en: Because with maximums the algorithm takes too long
+  porque:
+    es: Tardaría lo mismo; el problema es que no acierta.
+    en: It would take the same time; the trouble is that it gives wrong answers.
+pistas:
+- es: Recuerda por qué era definitiva la distancia del vértice elegido.
+  en: Recall why the distance of the chosen vertex was final.
+explicacion:
+  es: Dijkstra funciona porque alargar un camino nunca lo mejora. Si lo que se busca es que sea largo,
+    alargarlo siempre puede mejorarlo, y nada queda fijado.
+  en: Dijkstra works because lengthening a path never improves it. If you want it long, lengthening can
+    always improve it, and nothing is final.

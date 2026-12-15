@@ -1,0 +1,57 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- camino-minimo-sin-pesos
+enunciado:
+  es: Escribe las distancias desde A a A, B, C, D, E, F, G, H y I, en ese orden.
+  en: Write the distances from A to A, B, C, D, E, F, G, H and I, in that order.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.4
+      - 0
+      B:
+      - 0
+      - 2.6
+      C:
+      - 2.8
+      - 2.6
+      D:
+      - 0
+      - 0
+      E:
+      - 0
+      - 1.3
+      F:
+      - 2.8
+      - 1.3
+      G:
+      - 2.8
+      - 0
+      H:
+      - 1.4
+      - 2.6
+      I:
+      - 1.4
+      - 1.3
+    aristas: A-D A-G A-I B-E B-H B-I C-H D-I E-I F-G F-I H-I
+respuesta:
+  lista:
+  - 0
+  - 2
+  - 3
+  - 1
+  - 2
+  - 2
+  - 1
+  - 2
+  - 1
+pistas:
+- es: Haz una búsqueda en anchura y apunta la capa de cada vértice.
+  en: Run a breadth-first search and note the layer of each vertex.
+explicacion:
+  es: 'La distancia es la capa en la búsqueda en anchura: $d(A) = 0$, $d(B) = 2$, $d(C) = 3$, $d(D) =
+    1$, $d(E) = 2$, $d(F) = 2$, $d(G) = 1$, $d(H) = 2$, $d(I) = 1$.'
+  en: 'The distance is the layer in the breadth-first search: $d(A) = 0$, $d(B) = 2$, $d(C) = 3$, $d(D)
+    = 1$, $d(E) = 2$, $d(F) = 2$, $d(G) = 1$, $d(H) = 2$, $d(I) = 1$.'

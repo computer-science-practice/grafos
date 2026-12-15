@@ -1,0 +1,47 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- excentricidad
+enunciado:
+  es: ¿Qué vértices forman el centro del grafo de la figura?
+  en: Which vertices make up the centre of the graph in the figure?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.5
+      - 1.5
+      B:
+      - 3
+      - 0
+      C:
+      - 3
+      - 1.5
+      D:
+      - 1.5
+      - 0
+      E:
+      - 4.5
+      - 0
+      F:
+      - 0
+      - 0
+      G:
+      - 4.5
+      - 1.5
+      H:
+      - 0
+      - 1.5
+    aristas: A-C A-D A-F A-H B-C B-D B-E B-G C-G E-G F-H
+respuesta:
+  conjunto:
+  - C
+  - D
+pistas:
+- es: Calcula lo lejos que le queda a cada vértice el más distante.
+  en: Work out how far the most distant vertex is from each one.
+explicacion:
+  es: 'Las excentricidades son A: $3$, B: $3$, C: $2$, D: $2$, E: $4$, F: $4$, G: $3$, H: $4$. La menor,
+    $2$, es el radio, y la tienen C y D.'
+  en: 'The eccentricities are A: $3$, B: $3$, C: $2$, D: $2$, E: $4$, F: $4$, G: $3$, H: $4$. The smallest,
+    $2$, is the radius, attained by C and D.'

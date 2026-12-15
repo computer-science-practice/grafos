@@ -1,0 +1,23 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- floyd
+enunciado:
+  es: La matriz inicial de Floyd de un grafo dirigido, con los vértices en orden A, B, C, D, es $\begin{pmatrix}
+    0 & 8 & 10 & \infty \\ 9 & 0 & 8 & \infty \\ \infty & 8 & 0 & -1 \\ 7 & \infty & \infty & 0 \end{pmatrix}$.
+    Tras la vuelta en la que se permite pasar por A, ¿cómo queda la fila de D?
+  en: The initial Floyd matrix of a directed graph, with vertices in order A, B, C, D, is $\begin{pmatrix}
+    0 & 8 & 10 & \infty \\ 9 & 0 & 8 & \infty \\ \infty & 8 & 0 & -1 \\ 7 & \infty & \infty & 0 \end{pmatrix}$.
+    After the round that allows going through A, what does the row of D look like?
+respuesta:
+  lista:
+  - 7
+  - 15
+  - 17
+  - 0
+pistas:
+- es: Compara cada casilla con ir de D a A y de A al destino.
+  en: Compare each cell with going from D to A and from A to the destination.
+explicacion:
+  es: De D a A cuesta $7$. Sumando la fila de A, mejora $d(D, B) = 15$, $d(D, C) = 17$.
+  en: From D to A costs $7$. Adding the row of A improves $d(D, B) = 15$, $d(D, C) = 17$.

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- floyd
+enunciado:
+  es: Un grafo **no dirigido** tiene una arista de peso $-2$ y las demás, positivas. ¿Funciona Floyd?
+  en: An **undirected** graph has one edge of weight $-2$ and all the others positive. Does Floyd work?
+opciones:
+- texto:
+    es: Sí, si el grafo no tiene ciclos
+    en: Yes, if the graph has no cycles
+  porque:
+    es: La propia arista, recorrida en los dos sentidos, ya baja sin fin.
+    en: The edge itself, used both ways, already goes down without end.
+- texto:
+    es: No, porque ir y volver por esa arista es un ciclo negativo
+    en: No, because going back and forth along that edge is a negative cycle
+  correcta: true
+  porque:
+    es: Cada ida y vuelta resta $4$.
+    en: Each round trip subtracts $4$.
+- texto:
+    es: Sí, porque Floyd admite pesos negativos
+    en: Yes, because Floyd allows negative weights
+  porque:
+    es: Los admite si no hay ciclos negativos, y aquí hay uno.
+    en: It allows them if there are no negative cycles, and here there is one.
+- texto:
+    es: No, porque Floyd solo vale para grafos dirigidos
+    en: No, because Floyd only works for directed graphs
+  porque:
+    es: Vale para los dos, con pesos no negativos.
+    en: It works for both, with non-negative weights.
+pistas:
+- es: Una arista sin sentido equivale a dos arcos.
+  en: An undirected edge is equivalent to two arcs.
+explicacion:
+  es: 'Para Floyd, la arista son dos arcos de peso $-2$: $u \to v \to u$ pesa $-4$. No hay distancia mínima.'
+  en: 'For Floyd, the edge is two arcs of weight $-2$: $u \to v \to u$ weighs $-4$. There is no minimum
+    distance.'

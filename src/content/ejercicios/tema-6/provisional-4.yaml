@@ -1,0 +1,51 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- dijkstra
+enunciado:
+  es: Se aplica Dijkstra desde A. Ya se han fijado A, D, F y G, en ese orden, y se han revisado sus vecinos.
+    Escribe la distancia, provisional o definitiva, de A, B, C, D, E, F y G, en ese orden.
+  en: Dijkstra is applied from A. A, D, F and G have been fixed, in that order, and their neighbours checked.
+    Write the distance, provisional or final, of A, B, C, D, E, F and G, in that order.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 0
+      - 1
+      B:
+      - 1.5
+      - 2
+      C:
+      - 3.2
+      - 2
+      D:
+      - 1.5
+      - 0
+      E:
+      - 4.7
+      - 1
+      F:
+      - 3.2
+      - 0
+      G:
+      - 2.35
+      - 1
+    aristas: A-B:12 A-D:3 B-C:5 B-D:9 B-G:2 C-E:1 C-G:8 D-F:4 D-G:6 E-F:10 F-G:11
+respuesta:
+  lista:
+  - 0
+  - 11
+  - 17
+  - 3
+  - 17
+  - 7
+  - 9
+pistas:
+- es: Solo se conocen los caminos que pasan por los vértices ya fijados.
+  en: Only the paths going through fixed vertices are known.
+explicacion:
+  es: 'Con esos vértices fijados: $d(A) = 0$, $d(B) = 11$, $d(C) = 17$, $d(D) = 3$, $d(E) = 17$, $d(F)
+    = 7$, $d(G) = 9$.'
+  en: 'With those vertices fixed: $d(A) = 0$, $d(B) = 11$, $d(C) = 17$, $d(D) = 3$, $d(E) = 17$, $d(F)
+    = 7$, $d(G) = 9$.'

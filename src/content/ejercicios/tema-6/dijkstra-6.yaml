@@ -1,0 +1,52 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- dijkstra
+enunciado:
+  es: Aplica Dijkstra desde B al grafo dirigido de la figura. Escribe las distancias a A, B, C, D, E,
+    F y G, en ese orden.
+  en: Apply Dijkstra from B to the directed graph in the figure. Write the distances to A, B, C, D, E,
+    F and G, in that order.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 4.7
+      - 1
+      B:
+      - 1.5
+      - 0
+      C:
+      - 2.35
+      - 1
+      D:
+      - 0
+      - 1
+      E:
+      - 3.2
+      - 0
+      F:
+      - 1.5
+      - 2
+      G:
+      - 3.2
+      - 2
+    aristas: A-E:8 B-C:6 B-F:11 C-F:4 C-G:10 E-B:2 E-C:12 F-D:5 G-A:9 G-E:7 G-F:1
+    dirigido: true
+respuesta:
+  lista:
+  - 25
+  - 0
+  - 6
+  - 15
+  - 23
+  - 10
+  - 16
+pistas:
+- es: Fija siempre el pendiente con menor distancia provisional y después revisa sus vecinos.
+  en: Always fix the pending vertex with the smallest provisional distance, and then check its neighbours.
+explicacion:
+  es: 'Por orden: se fija B con $0$; se fija C con $6$; se fija F con $10$; se fija D con $15$; se fija
+    G con $16$; se fija E con $23$; se fija A con $25$.'
+  en: 'In order: B is fixed with $0$; C is fixed with $6$; F is fixed with $10$; D is fixed with $15$;
+    G is fixed with $16$; E is fixed with $23$; A is fixed with $25$.'

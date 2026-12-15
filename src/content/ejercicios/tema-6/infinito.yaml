@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- distancia
+enunciado:
+  es: En un grafo, $d(A, B) = \infty$. ¿Qué significa?
+  en: In a graph, $d(A, B) = \infty$. What does it mean?
+opciones:
+- texto:
+    es: Que el camino de A a B es muy largo
+    en: That the path from A to B is very long
+  porque:
+    es: Si hay camino, la distancia es un número.
+    en: If there is a path, the distance is a number.
+- texto:
+    es: Que el grafo tiene un ciclo negativo
+    en: That the graph has a negative cycle
+  porque:
+    es: Eso haría bajar la distancia sin límite.
+    en: That would push the distance down without limit.
+- texto:
+    es: Que no hay ningún camino de A a B
+    en: That there is no path from A to B
+  correcta: true
+  porque:
+    es: Están en componentes distintas.
+    en: They are in different components.
+- texto:
+    es: Que hay infinitos caminos de A a B
+    en: That there are infinitely many paths from A to B
+  porque:
+    es: 'Los caminos no repiten vértices: siempre son finitos.'
+    en: 'Paths do not repeat vertices: there are always finitely many.'
+pistas:
+- es: ¿Con qué valor empiezan los vértices a los que aún no se ha llegado?
+  en: What value do vertices not yet reached start with?
+explicacion:
+  es: Se escribe $\infty$ cuando no se puede llegar.
+  en: $\infty$ is written when the vertex cannot be reached.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- floyd
+- dijkstra
+enunciado:
+  es: Se quiere publicar una tabla con la distancia en kilómetros entre cada dos ciudades de un país.
+    ¿Qué algoritmo la da directamente?
+  en: You want to publish a table with the distance in kilometres between every two cities in a country.
+    Which algorithm gives it directly?
+opciones:
+- texto:
+    es: La búsqueda en anchura, una vez
+    en: Breadth-first search, once
+  porque:
+    es: No tiene en cuenta los kilómetros, y sale de una sola ciudad.
+    en: It ignores kilometres, and starts from a single city.
+- texto:
+    es: El algoritmo de Dijkstra, una vez
+    en: Dijkstra's algorithm, once
+  porque:
+    es: Solo da las distancias desde una ciudad.
+    en: It only gives the distances from one city.
+- texto:
+    es: El algoritmo de Floyd
+    en: Floyd's algorithm
+  correcta: true
+  porque:
+    es: Calcula la matriz completa de distancias.
+    en: It computes the full distance matrix.
+- texto:
+    es: El algoritmo de Havel-Hakimi
+    en: The Havel-Hakimi algorithm
+  porque:
+    es: Ese decide si una secuencia de grados es gráfica.
+    en: That one decides whether a degree sequence is graphic.
+pistas:
+- es: La tabla tiene una fila y una columna por ciudad.
+  en: The table has one row and one column per city.
+explicacion:
+  es: Floyd da las distancias entre todas las parejas, en $O(n^3)$.
+  en: Floyd gives the distances between all pairs, in $O(n^3)$.

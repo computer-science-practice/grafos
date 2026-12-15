@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- excentricidad
+enunciado:
+  es: ¿Cuál es el diámetro de $K_{3,5}$?
+  en: What is the diameter of $K_{3,5}$?
+respuesta:
+  numero: 2
+pistas:
+- es: ¿Qué dos vértices están más lejos uno de otro?
+  en: Which two vertices are farthest apart?
+explicacion:
+  es: Entre grupos distintos la distancia es $1$; dentro de un grupo, $2$, pasando por el otro. El diámetro
+    es $2$.
+  en: Between different groups the distance is $1$; within a group, $2$, going through the other. The
+    diameter is $2$.

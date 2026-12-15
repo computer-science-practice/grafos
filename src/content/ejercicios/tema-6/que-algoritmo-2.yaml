@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- camino-minimo-sin-pesos
+- dijkstra
+- floyd
+enunciado:
+  es: En una red social quieres saber a cuántos contactos de distancia está cada persona de ti. ¿Qué algoritmo
+    conviene?
+  en: On a social network you want to know how many contacts away each person is from you. Which algorithm
+    is best?
+opciones:
+- texto:
+    es: El algoritmo de Floyd
+    en: Floyd's algorithm
+  porque:
+    es: Calcula las distancias entre todos, que no hacen falta.
+    en: It computes all the distances, which are not needed.
+- texto:
+    es: La búsqueda en anchura
+    en: Breadth-first search
+  correcta: true
+  porque:
+    es: Sin pesos, la capa es la distancia, y cuesta $O(n + m)$.
+    en: Without weights, the layer is the distance, and it costs $O(n + m)$.
+- texto:
+    es: La búsqueda en profundidad
+    en: Depth-first search
+  porque:
+    es: Puede llegar a alguien dando un rodeo.
+    en: It may reach someone by a detour.
+- texto:
+    es: El algoritmo de Dijkstra
+    en: Dijkstra's algorithm
+  porque:
+    es: Serviría con pesos iguales a $1$, pero hace más trabajo.
+    en: It would work with weights of $1$, but it does more work.
+pistas:
+- es: ¿Llevan número las aristas?
+  en: Do the edges carry a number?
+explicacion:
+  es: Sin pesos, la búsqueda en anchura da las distancias desde un vértice con el menor coste.
+  en: Without weights, breadth-first search gives the distances from one vertex at the lowest cost.

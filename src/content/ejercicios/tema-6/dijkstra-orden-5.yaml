@@ -1,0 +1,46 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- dijkstra
+enunciado:
+  es: Se aplica Dijkstra desde A al grafo dirigido de la figura. ¿En qué orden se fijan los vértices?
+  en: Dijkstra is applied from A to the directed graph in the figure. In what order are the vertices fixed?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 3
+      - 0
+      B:
+      - 4.3
+      - 1
+      C:
+      - 0
+      - 1
+      D:
+      - 3
+      - 2
+      E:
+      - 1.3
+      - 0
+      F:
+      - 1.3
+      - 2
+    aristas: A-B:3 A-D:11 B-D:1 C-F:8 D-E:10 D-F:5 E-A:6 E-C:12 F-E:4
+    dirigido: true
+respuesta:
+  lista:
+  - A
+  - B
+  - D
+  - F
+  - E
+  - C
+pistas:
+- es: No es el orden en que se descubren, sino el de sus distancias.
+  en: It is not the order in which they are discovered, but that of their distances.
+explicacion:
+  es: Se fija A con $0$; se fija B con $3$; se fija D con $4$; se fija F con $9$; se fija E con $13$;
+    se fija C con $25$.
+  en: A is fixed with $0$; B is fixed with $3$; D is fixed with $4$; F is fixed with $9$; E is fixed with
+    $13$; C is fixed with $25$.

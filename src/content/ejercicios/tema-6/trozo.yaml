@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- camino-minimo
+enunciado:
+  es: Un camino mínimo de A a F es A, C, D, F. ¿Qué se puede asegurar?
+  en: A shortest path from A to F is A, C, D, F. What can be said for certain?
+opciones:
+- texto:
+    es: Que A, C, D, F es el único camino mínimo
+    en: That A, C, D, F is the only shortest path
+  porque:
+    es: Puede haber otro con el mismo peso.
+    en: There may be another with the same weight.
+- texto:
+    es: Que A, C, D es un camino mínimo de A a D
+    en: That A, C, D is a shortest path from A to D
+  correcta: true
+  porque:
+    es: Si hubiera otro mejor, también mejoraría el camino hasta F.
+    en: If there were a better one, it would also improve the path to F.
+- texto:
+    es: Que no hay arista entre A y F
+    en: That there is no edge between A and F
+  porque:
+    es: Puede haberla, con un peso mayor o igual.
+    en: There may be one, with a greater or equal weight.
+- texto:
+    es: Que la arista AC es la de menor peso de A
+    en: That AC is the lightest edge at A
+  porque:
+    es: Puede haber otra más ligera que lleve a otro sitio.
+    en: There may be a lighter one leading elsewhere.
+pistas:
+- es: Supón que un trozo del camino se pudiera acortar.
+  en: Suppose a part of the path could be shortened.
+explicacion:
+  es: Cada trozo de un camino mínimo es también un camino mínimo.
+  en: Every part of a shortest path is also a shortest path.

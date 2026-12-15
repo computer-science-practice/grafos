@@ -1,0 +1,38 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- floyd
+enunciado:
+  es: Escribe la fila de B en la matriz inicial de Floyd del grafo dirigido de la figura, con los vértices
+    en orden alfabético.
+  en: Write the row of B in the initial Floyd matrix of the directed graph in the figure, with the vertices
+    in alphabetical order.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 0
+      - 0
+      B:
+      - 1.8
+      - 0
+      C:
+      - 1.8
+      - 1.8
+      D:
+      - 0
+      - 1.8
+    aristas: A-D:12 B-A:6 B-C:11 C-B:8 C-D:8 D-C:9
+    dirigido: true
+respuesta:
+  lista:
+  - 6
+  - 0
+  - 11
+  - inf
+pistas:
+- es: ¿Qué se pone donde no hay arco? ¿Y en la diagonal?
+  en: What goes where there is no arc? And on the diagonal?
+explicacion:
+  es: '$0$ en la diagonal, el peso donde sale un arco de B y $\infty$ donde no: $6, 0, 11, \infty$.'
+  en: '$0$ on the diagonal, the weight where an arc leaves B, and $\infty$ elsewhere: $6, 0, 11, \infty$.'

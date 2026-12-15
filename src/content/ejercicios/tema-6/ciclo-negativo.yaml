@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- floyd
+enunciado:
+  es: Al terminar Floyd, en la diagonal aparece un $-3$. ¿Qué indica?
+  en: When Floyd finishes, a $-3$ appears on the diagonal. What does it mean?
+opciones:
+- texto:
+    es: Que la matriz inicial tenía un error
+    en: That the initial matrix had a mistake
+  porque:
+    es: La diagonal empieza en $0$ y baja por el propio algoritmo.
+    en: The diagonal starts at $0$ and the algorithm itself lowers it.
+- texto:
+    es: Que hay una arista de peso negativo, sin más
+    en: Just that there is an edge of negative weight
+  porque:
+    es: Puede haberlas sin que la diagonal cambie.
+    en: There may be some without the diagonal changing.
+- texto:
+    es: Que el grafo no es conexo
+    en: That the graph is not connected
+  porque:
+    es: Eso se vería con algún $\infty$.
+    en: That would show up as some $\infty$.
+- texto:
+    es: Que hay un ciclo de peso negativo
+    en: That there is a cycle of negative weight
+  correcta: true
+  porque:
+    es: Se sale de un vértice y se vuelve a él con un coste menor que $0$.
+    en: You leave a vertex and come back to it at a cost below $0$.
+pistas:
+- es: La diagonal es la distancia de un vértice a sí mismo.
+  en: The diagonal is the distance from a vertex to itself.
+explicacion:
+  es: 'Un valor negativo en la diagonal es un recorrido cerrado que resta. Dando más vueltas la distancia
+    bajaría sin fin: no hay mínimo.'
+  en: 'A negative value on the diagonal is a closed walk that subtracts. Going round again lowers the
+    distance without end: there is no minimum.'

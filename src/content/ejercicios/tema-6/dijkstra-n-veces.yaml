@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dijkstra
+- floyd
+enunciado:
+  es: Un grafo tiene $n$ vértices y muy pocas aristas, $m \approx 2n$, con pesos positivos. Se quieren
+    todas las distancias entre parejas. ¿Cuál es el mejor coste?
+  en: A graph has $n$ vertices and very few edges, $m \approx 2n$, with positive weights. All the distances
+    between pairs are wanted. Which is the best cost?
+opciones:
+- texto:
+    es: 'Dijkstra con cola de prioridad desde cada vértice: $O(n^2 \log n)$'
+    en: 'Dijkstra with a priority queue from each vertex: $O(n^2 \log n)$'
+  correcta: true
+  porque:
+    es: Cada uno cuesta $O((n + m) \log n) = O(n \log n)$, y se hace $n$ veces.
+    en: Each run costs $O((n + m) \log n) = O(n \log n)$, and it is done $n$ times.
+- texto:
+    es: 'Floyd, una sola vez: $O(n^3)$'
+    en: 'Floyd, just once: $O(n^3)$'
+  porque:
+    es: No aprovecha que haya pocas aristas.
+    en: It does not take advantage of the few edges.
+- texto:
+    es: 'Una búsqueda en anchura por vértice: $O(n^2)$'
+    en: 'One breadth-first search per vertex: $O(n^2)$'
+  porque:
+    es: Es más rápido, pero no tiene en cuenta los pesos.
+    en: It is faster, but it ignores the weights.
+- texto:
+    es: 'Dijkstra buscando el mínimo a mano desde cada vértice: $O(n^3)$'
+    en: 'Dijkstra finding the minimum by scanning, from each vertex: $O(n^3)$'
+  porque:
+    es: Cuesta $O(n^2)$ cada vez.
+    en: It costs $O(n^2)$ each time.
+pistas:
+- es: Sustituye $m$ por $2n$ en cada coste.
+  en: Replace $m$ with $2n$ in each cost.
+explicacion:
+  es: Con pocas aristas, la cola de prioridad baja cada Dijkstra a $O(n \log n)$. En total, $O(n^2 \log
+    n)$, menos que $O(n^3)$.
+  en: With few edges, the priority queue lowers each Dijkstra to $O(n \log n)$. In total, $O(n^2 \log
+    n)$, less than $O(n^3)$.

@@ -1,0 +1,49 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- camino-minimo-sin-pesos
+enunciado:
+  es: Escribe las distancias desde A a A, B, C, D, E, F y G, en ese orden.
+  en: Write the distances from A to A, B, C, D, E, F and G, in that order.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 4.7
+      - 1
+      B:
+      - 2.35
+      - 1
+      C:
+      - 0
+      - 1
+      D:
+      - 1.5
+      - 2
+      E:
+      - 3.2
+      - 2
+      F:
+      - 1.5
+      - 0
+      G:
+      - 3.2
+      - 0
+    aristas: A-G B-D B-E B-F B-G C-F D-E F-G
+respuesta:
+  lista:
+  - 0
+  - 2
+  - 3
+  - 3
+  - 3
+  - 2
+  - 1
+pistas:
+- es: Haz una búsqueda en anchura y apunta la capa de cada vértice.
+  en: Run a breadth-first search and note the layer of each vertex.
+explicacion:
+  es: 'La distancia es la capa en la búsqueda en anchura: $d(A) = 0$, $d(B) = 2$, $d(C) = 3$, $d(D) =
+    3$, $d(E) = 3$, $d(F) = 2$, $d(G) = 1$.'
+  en: 'The distance is the layer in the breadth-first search: $d(A) = 0$, $d(B) = 2$, $d(C) = 3$, $d(D)
+    = 3$, $d(E) = 3$, $d(F) = 2$, $d(G) = 1$.'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- excentricidad
+enunciado:
+  es: Un grafo conexo tiene radio $4$. ¿Qué valor NO puede tener su diámetro?
+  en: A connected graph has radius $4$. Which value can its diameter NOT have?
+opciones:
+- texto:
+    es: El valor nueve
+    en: The value nine
+  correcta: true
+  porque:
+    es: Pasando por el centro, nadie está a más de $4 + 4 = 8$ de nadie.
+    en: Going through the centre, nobody is farther than $4 + 4 = 8$ from anybody.
+- texto:
+    es: El valor cuatro
+    en: The value four
+  porque:
+    es: 'Se da en $C_8$: todos tienen excentricidad $4$.'
+    en: 'It happens in $C_8$: every vertex has eccentricity $4$.'
+- texto:
+    es: El valor seis
+    en: The value six
+  porque:
+    es: Está entre el radio y su doble.
+    en: It lies between the radius and twice the radius.
+- texto:
+    es: El valor ocho
+    en: The value eight
+  porque:
+    es: Se da en $T_9$.
+    en: It happens in $T_9$.
+pistas:
+- es: Para ir de un vértice a otro siempre puedes pasar por uno del centro.
+  en: To go from one vertex to another you can always pass through one in the centre.
+explicacion:
+  es: El diámetro está siempre entre el radio y el doble del radio.
+  en: The diameter always lies between the radius and twice the radius.

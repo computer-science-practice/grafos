@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- dijkstra
+enunciado:
+  es: ¿Por qué puede fallar Dijkstra si hay pesos negativos?
+  en: Why can Dijkstra fail when there are negative weights?
+opciones:
+- texto:
+    es: Porque el algoritmo no terminaría nunca
+    en: Because the algorithm would never finish
+  porque:
+    es: 'Termina igual: fija un vértice en cada paso.'
+    en: 'It finishes all the same: it fixes one vertex per step.'
+- texto:
+    es: Porque un vértice ya fijado podría mejorar después
+    en: Because a vertex already fixed could improve later
+  correcta: true
+  porque:
+    es: Un camino más largo al principio puede bajar con un peso negativo.
+    en: A path that starts out longer may come down thanks to a negative weight.
+- texto:
+    es: Porque no se pueden sumar pesos negativos
+    en: Because negative weights cannot be added
+  porque:
+    es: Se suman sin problema.
+    en: They add up without trouble.
+- texto:
+    es: Porque la distancia no puede ser negativa
+    en: Because a distance cannot be negative
+  porque:
+    es: Con pesos negativos sí puede serlo.
+    en: With negative weights it can.
+pistas:
+- es: Dijkstra nunca vuelve a mirar un vértice fijado. ¿Cuándo está justificado?
+  en: Dijkstra never looks at a fixed vertex again. When is that justified?
+explicacion:
+  es: Al fijar $u$ se supone que seguir por otro pendiente, que está más lejos, no puede acortar nada.
+    Con un peso negativo, sí puede.
+  en: When $u$ is fixed, it is assumed that going on through another pending vertex, which is farther,
+    cannot shorten anything. With a negative weight, it can.

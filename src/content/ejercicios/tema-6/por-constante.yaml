@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- camino-minimo
+enunciado:
+  es: Se multiplican por $3$ los pesos de todas las aristas de un grafo. ¿Qué pasa con los caminos mínimos?
+  en: The weights of all the edges of a graph are multiplied by $3$. What happens to the shortest paths?
+opciones:
+- texto:
+    es: Pueden cambiar de cualquier manera
+    en: They may change in any way
+  porque:
+    es: Todos los caminos cambian en la misma proporción.
+    en: All paths change in the same proportion.
+- texto:
+    es: Pasan a ser los que tienen menos aristas
+    en: They become those with fewest edges
+  porque:
+    es: Eso puede pasar al sumar una constante, no al multiplicar.
+    en: That may happen when adding a constant, not when multiplying.
+- texto:
+    es: Son los mismos, con el mismo peso
+    en: They are the same, with the same weight
+  porque:
+    es: El peso es una suma de pesos, que ahora son el triple.
+    en: The weight is a sum of weights, which are now three times larger.
+- texto:
+    es: Son los mismos, con el triple de peso
+    en: They are the same, with three times the weight
+  correcta: true
+  porque:
+    es: El peso de cada camino se multiplica por $3$, y el orden entre ellos no cambia.
+    en: The weight of every path is multiplied by $3$, and their order does not change.
+pistas:
+- es: Saca factor común en el peso de un camino.
+  en: Take out the common factor in the weight of a path.
+explicacion:
+  es: '$3a + 3b + 3c = 3(a + b + c)$: si un camino pesaba menos que otro, sigue pesando menos.'
+  en: '$3a + 3b + 3c = 3(a + b + c)$: if one path weighed less than another, it still does.'

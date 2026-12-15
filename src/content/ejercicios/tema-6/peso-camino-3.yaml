@@ -1,0 +1,40 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- camino-minimo
+enunciado:
+  es: ¿Cuánto pesa el camino A, F, G en el grafo de la figura?
+  en: What is the weight of the path A, F, G in the graph in the figure?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 4.7
+      - 1
+      B:
+      - 0
+      - 1
+      C:
+      - 2.35
+      - 1
+      D:
+      - 3.2
+      - 0
+      E:
+      - 1.5
+      - 0
+      F:
+      - 3.2
+      - 2
+      G:
+      - 1.5
+      - 2
+    aristas: A-D:4 A-F:2 B-E:9 B-G:8 C-D:7 C-F:10 C-G:1 D-E:6 D-F:5 E-G:11 F-G:12
+respuesta:
+  numero: 14
+pistas:
+- es: Suma lo que cuesta cada paso.
+  en: Add up the cost of each step.
+explicacion:
+  es: $2 + 12 = 14$.
+  en: $2 + 12 = 14$.

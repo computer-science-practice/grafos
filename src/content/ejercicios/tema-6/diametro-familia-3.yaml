@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- excentricidad
+enunciado:
+  es: ¿Cuál es el diámetro de $T_9$?
+  en: What is the diameter of $T_9$?
+respuesta:
+  numero: 8
+pistas:
+- es: ¿Qué dos vértices están más lejos uno de otro?
+  en: Which two vertices are farthest apart?
+explicacion:
+  es: De un extremo a otro hay $8$ aristas.
+  en: From one end to the other there are $8$ edges.

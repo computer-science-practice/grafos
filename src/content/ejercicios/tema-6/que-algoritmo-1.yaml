@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dijkstra
+- camino-minimo-sin-pesos
+- floyd
+enunciado:
+  es: Quieres la ruta más rápida desde tu casa a todos los demás puntos de un mapa con los minutos de
+    cada calle. ¿Qué algoritmo conviene?
+  en: You want the fastest route from your home to every other point on a map that gives the minutes for
+    each street. Which algorithm is best?
+opciones:
+- texto:
+    es: La búsqueda en profundidad
+    en: Depth-first search
+  porque:
+    es: No encuentra caminos mínimos.
+    en: It does not find shortest paths.
+- texto:
+    es: El algoritmo de Dijkstra
+    en: Dijkstra's algorithm
+  correcta: true
+  porque:
+    es: Hay un solo origen y los minutos no son negativos.
+    en: There is a single origin, and minutes are not negative.
+- texto:
+    es: El algoritmo de Floyd
+    en: Floyd's algorithm
+  porque:
+    es: 'Da la respuesta, pero calcula todas las parejas: hace mucho más trabajo.'
+    en: 'It gives the answer, but it computes every pair: far more work.'
+- texto:
+    es: La búsqueda en anchura
+    en: Breadth-first search
+  porque:
+    es: Cuenta calles, no minutos.
+    en: It counts streets, not minutes.
+pistas:
+- es: 'Mira dos cosas: cuántos orígenes hay y si las aristas llevan número.'
+  en: 'Check two things: how many origins there are and whether the edges carry a number.'
+explicacion:
+  es: 'Desde un vértice y con pesos no negativos: Dijkstra, $O(n^2)$.'
+  en: 'From one vertex and with non-negative weights: Dijkstra, $O(n^2)$.'

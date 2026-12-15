@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- excentricidad
+enunciado:
+  es: ¿Cuál es el diámetro de $C_{11}$?
+  en: What is the diameter of $C_{11}$?
+respuesta:
+  numero: 5
+pistas:
+- es: ¿Qué dos vértices están más lejos uno de otro?
+  en: Which two vertices are farthest apart?
+explicacion:
+  es: 'En un ciclo se puede ir por los dos lados: el más lejano está a $\lfloor 11/2 \rfloor = 5$.'
+  en: 'In a cycle you can go either way: the farthest is at $\lfloor 11/2 \rfloor = 5$.'

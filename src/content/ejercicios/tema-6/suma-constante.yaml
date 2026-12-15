@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- camino-minimo
+enunciado:
+  es: ¿Verdadero o falso? Se suma $5$ al peso de todas las aristas de un grafo. Los caminos mínimos siguen
+    siendo los mismos.
+  en: True or false? $5$ is added to the weight of every edge of a graph. The shortest paths remain the
+    same.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Compara un camino de tres aristas de peso $1$ con una sola arista de peso $4$.
+  en: Compare a path of three edges of weight $1$ with a single edge of weight $4$.
+explicacion:
+  es: 'Los caminos con más aristas se encarecen más. Con tres aristas de peso $1$ y una directa de $4$,
+    el mínimo es $3$. Al sumar $5$ pasan a costar $18$ y $9$: gana la directa.'
+  en: 'Paths with more edges become more expensive. With three edges of weight $1$ and a direct one of
+    $4$, the minimum is $3$. After adding $5$ they cost $18$ and $9$: the direct one wins.'

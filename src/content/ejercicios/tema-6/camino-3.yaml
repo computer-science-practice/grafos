@@ -1,0 +1,45 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- camino-minimo
+- dijkstra
+enunciado:
+  es: ¿Cuál es el camino de menor peso de A a G en el grafo de la figura?
+  en: What is the path of least weight from A to G in the graph in the figure?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 4.7
+      - 1
+      B:
+      - 0
+      - 1
+      C:
+      - 2.35
+      - 1
+      D:
+      - 3.2
+      - 0
+      E:
+      - 1.5
+      - 0
+      F:
+      - 3.2
+      - 2
+      G:
+      - 1.5
+      - 2
+    aristas: A-D:4 A-F:2 B-E:9 B-G:8 C-D:7 C-F:10 C-G:1 D-E:6 D-F:5 E-G:11 F-G:12
+respuesta:
+  lista:
+  - A
+  - D
+  - C
+  - G
+pistas:
+- es: El que tiene menos aristas no tiene por qué ser el mejor.
+  en: The one with fewest edges need not be the best.
+explicacion:
+  es: El camino A, D, C, G pesa $4 + 7 + 1 = 12$. Con menos aristas, A, F, G pesa $14$.
+  en: The path A, D, C, G weighs $4 + 7 + 1 = 12$. With fewer edges, A, F, G weighs $14$.

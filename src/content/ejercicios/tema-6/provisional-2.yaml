@@ -1,0 +1,47 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- dijkstra
+enunciado:
+  es: Se aplica Dijkstra desde A. Ya se han fijado A, E y D, en ese orden, y se han revisado sus vecinos.
+    Escribe la distancia, provisional o definitiva, de A, B, C, D, E y F, en ese orden.
+  en: Dijkstra is applied from A. A, E and D have been fixed, in that order, and their neighbours checked.
+    Write the distance, provisional or final, of A, B, C, D, E and F, in that order.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 4.3
+      - 1
+      B:
+      - 1.3
+      - 2
+      C:
+      - 0
+      - 1
+      D:
+      - 3
+      - 0
+      E:
+      - 3
+      - 2
+      F:
+      - 1.3
+      - 0
+    aristas: A-D:10 A-E:2 B-C:9 B-E:8 C-F:5 D-E:1 D-F:3 E-F:7
+respuesta:
+  lista:
+  - 0
+  - 10
+  - inf
+  - 3
+  - 2
+  - 6
+pistas:
+- es: Solo se conocen los caminos que pasan por los vértices ya fijados.
+  en: Only the paths going through fixed vertices are known.
+explicacion:
+  es: 'Con esos vértices fijados: $d(A) = 0$, $d(B) = 10$, $d(C) = \infty$, $d(D) = 3$, $d(E) = 2$, $d(F)
+    = 6$.'
+  en: 'With those vertices fixed: $d(A) = 0$, $d(B) = 10$, $d(C) = \infty$, $d(D) = 3$, $d(E) = 2$, $d(F)
+    = 6$.'

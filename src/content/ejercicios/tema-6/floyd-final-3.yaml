@@ -1,0 +1,23 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- floyd
+enunciado:
+  es: La matriz inicial de Floyd de un grafo dirigido, con los vértices en orden A, B, C, D, es $\begin{pmatrix}
+    0 & 3 & \infty & 1 \\ \infty & 0 & 11 & \infty \\ 1 & \infty & 0 & 10 \\ \infty & \infty & 5 & 0 \end{pmatrix}$.
+    ¿Qué valor queda al final en la fila de B y la columna de D?
+  en: The initial Floyd matrix of a directed graph, with vertices in order A, B, C, D, is $\begin{pmatrix}
+    0 & 3 & \infty & 1 \\ \infty & 0 & 11 & \infty \\ 1 & \infty & 0 & 10 \\ \infty & \infty & 5 & 0 \end{pmatrix}$.
+    What value ends up in the row of B and the column of D?
+respuesta:
+  numero: 13
+pistas:
+- es: Al final, cada casilla es la distancia entre esos dos vértices.
+  en: In the end, each cell is the distance between those two vertices.
+- es: Puedes dibujar el grafo y buscar el mejor camino, o hacer las cuatro vueltas.
+  en: You can draw the graph and look for the best path, or run the four rounds.
+explicacion:
+  es: 'Es la distancia de B a D: $13$, por B, C, A, D. La matriz final es $\begin{pmatrix} 0 & 3 & 6 &
+    1 \\ 12 & 0 & 11 & 13 \\ 1 & 4 & 0 & 2 \\ 6 & 9 & 5 & 0 \end{pmatrix}$.'
+  en: 'It is the distance from B to D: $13$, via B, C, A, D. The final matrix is $\begin{pmatrix} 0 &
+    3 & 6 & 1 \\ 12 & 0 & 11 & 13 \\ 1 & 4 & 0 & 2 \\ 6 & 9 & 5 & 0 \end{pmatrix}$.'

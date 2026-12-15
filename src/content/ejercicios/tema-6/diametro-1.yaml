@@ -1,0 +1,42 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- excentricidad
+enunciado:
+  es: ¿Cuál es el diámetro del grafo de la figura?
+  en: What is the diameter of the graph in the figure?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 3.2
+      - 0
+      B:
+      - 0
+      - 1
+      C:
+      - 2.35
+      - 1
+      D:
+      - 1.5
+      - 0
+      E:
+      - 4.7
+      - 1
+      F:
+      - 3.2
+      - 2
+      G:
+      - 1.5
+      - 2
+    aristas: A-C A-D A-E B-G C-D C-F C-G D-G F-G
+respuesta:
+  numero: 4
+pistas:
+- es: Busca los dos vértices más alejados entre sí.
+  en: Look for the two vertices farthest apart.
+explicacion:
+  es: 'Las excentricidades son A: $3$, B: $4$, C: $2$, D: $2$, E: $4$, F: $3$, G: $3$. La mayor es el
+    diámetro: $4$.'
+  en: 'The eccentricities are A: $3$, B: $4$, C: $2$, D: $2$, E: $4$, F: $3$, G: $3$. The largest is the
+    diameter: $4$.'

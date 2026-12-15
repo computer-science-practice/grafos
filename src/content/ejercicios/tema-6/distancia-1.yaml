@@ -1,0 +1,40 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- distancia
+enunciado:
+  es: ¿Cuál es la distancia de A a D en el grafo de la figura?
+  en: What is the distance from A to D in the graph in the figure?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 2.35
+      - 1
+      B:
+      - 3.2
+      - 2
+      C:
+      - 1.5
+      - 2
+      D:
+      - 4.7
+      - 1
+      E:
+      - 0
+      - 1
+      F:
+      - 3.2
+      - 0
+      G:
+      - 1.5
+      - 0
+    aristas: A-C A-F A-G B-D B-F C-G E-G F-G
+respuesta:
+  numero: 3
+pistas:
+- es: Cuenta las aristas del camino más corto que encuentres, y mira si hay otro mejor.
+  en: Count the edges of the shortest path you can find, and see whether there is a better one.
+explicacion:
+  es: 'Un camino más corto es A, F, B, D: $3$ aristas.'
+  en: 'A shortest path is A, F, B, D: $3$ edges.'
