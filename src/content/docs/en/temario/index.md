@@ -6,7 +6,7 @@ sidebar:
 tableOfContents: false
 ---
 
-A full explanation of each topic of the course. Topics are published block by block.
+A full explanation of each topic of the course.
 
 ## Foundations
 

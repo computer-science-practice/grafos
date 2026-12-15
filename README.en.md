@@ -15,8 +15,8 @@ Website: https://computer-science-practice.github.io/grafos/en/
 | Summary | A condensed version of each topic, for revision. |
 | References | Where the material comes from, with the course bibliography. |
 
-Everything is in Spanish and English. Spanish is the reference version. Topics are published
-block by block.
+Everything is in Spanish and English. Spanish is the reference version. The theory is
+complete; the exercises will be published block by block.
 
 ## Syllabus
 

@@ -6,7 +6,7 @@ sidebar:
 tableOfContents: false
 ---
 
-Explicación completa de cada tema de la asignatura. Los temas se publican por bloques.
+Explicación completa de cada tema de la asignatura.
 
 ## Fundamentos
 

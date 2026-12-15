@@ -16,8 +16,8 @@ Web: https://computer-science-practice.github.io/grafos/
 | Resumen | Versión condensada de cada tema, para repasar. |
 | Referencias | De dónde sale el material, con la bibliografía de la asignatura. |
 
-Todo está en español y en inglés. El español es la versión de referencia. Los temas se publican
-por bloques.
+Todo está en español y en inglés. El español es la versión de referencia. La teoría está
+completa; los ejercicios se publicarán por bloques.
 
 ## Temario
 

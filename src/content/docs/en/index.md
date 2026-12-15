@@ -18,7 +18,7 @@ solve in a reasonable time and which, as far as anyone knows, it cannot.
 - **Summary**: each topic on one page, for revision.
 - **[References](referencias/)**: where the material comes from, with the subject's bibliography.
 
-Topics are published one at a time, block by block.
+The theory is complete; the exercises will be published block by block.
 
 ## The topics
 

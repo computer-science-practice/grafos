@@ -18,7 +18,7 @@ ordenador en un tiempo razonable y cuáles, hasta donde se sabe, no.
 - **Resumen**: cada tema en una página, para repasar.
 - **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
 
-Los temas se publican uno a uno, por bloques.
+La teoría está completa; los ejercicios se publicarán por bloques.
 
 ## Los temas
 
