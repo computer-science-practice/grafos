@@ -33,7 +33,7 @@ Topics are published one at a time, block by block.
 4. [Traversals](temario/tema-4/) · [summary](resumen/tema-4/)
 5. [Connectivity](temario/tema-5/) · [summary](resumen/tema-5/)
 6. [Shortest paths](temario/tema-6/) · [summary](resumen/tema-6/)
-7. Trees
+7. [Trees](temario/tema-7/) · [summary](resumen/tema-7/)
 8. Minimum spanning trees
 9. Eulerian and Hamiltonian graphs
 

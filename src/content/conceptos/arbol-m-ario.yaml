@@ -1,0 +1,13 @@
+nombre: { es: "Árbol m-ario", en: "m-ary tree" }
+tipo: definicion
+definicion:
+  es: 'Un árbol con raíz es $m$-ario si cada vértice tiene como mucho $m$ hijos; con $m = 2$ es binario. Es completo si cada vértice tiene $m$ hijos o ninguno, y equilibrado si todas las hojas están en los dos últimos niveles.'
+  en: 'A rooted tree is $m$-ary if each vertex has at most $m$ children; with $m = 2$ it is binary. It is complete if each vertex has $m$ children or none, and balanced if all the leaves are in the last two levels.'
+ejemplo:
+  es: 'Un torneo por eliminación es un árbol binario completo: cada partido sale de otros dos o de dos participantes.'
+  en: 'A knockout tournament is a complete binary tree: each match comes from two others or from two participants.'
+alias: { es: ["árbol binario", "árbol ternario", "árbol completo", "árbol equilibrado"], en: ["binary tree", "ternary tree", "full tree", "balanced tree"] }
+relacionados: [arbol-con-raiz, altura-y-hojas]
+errores:
+  - es: 'Confundir completo con equilibrado: lo primero habla del número de hijos; lo segundo, de en qué niveles hay hojas.'
+    en: 'Confusing complete with balanced: the first is about the number of children; the second, about the levels where leaves are.'

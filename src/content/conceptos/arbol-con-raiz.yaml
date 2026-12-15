@@ -1,0 +1,13 @@
+nombre: { es: "Árbol con raíz", en: "Rooted tree" }
+tipo: definicion
+definicion:
+  es: 'Es un árbol en el que se elige un vértice como raíz. Los vecinos de un vértice que quedan más lejos de la raíz son sus hijos, y el que queda más cerca, su padre. El nivel de un vértice es su distancia a la raíz, y la altura del árbol, el mayor nivel.'
+  en: 'It is a tree in which one vertex is chosen as the root. The neighbours of a vertex that are farther from the root are its children, and the one that is closer is its parent. The level of a vertex is its distance to the root, and the height of the tree is the largest level.'
+ejemplo:
+  es: 'En un árbol genealógico con raíz en una persona, sus nietos están en el nivel $2$.'
+  en: 'In a family tree rooted at a person, their grandchildren are at level $2$.'
+alias: { es: ["raíz", "nivel", "altura", "padre", "hijo", "subárbol", "profundidad"], en: ["root", "level", "height", "parent", "child", "subtree", "depth"] }
+relacionados: [arbol, arbol-m-ario, recorridos-de-un-arbol]
+errores:
+  - es: 'Dar a la raíz el nivel $1$: está a distancia $0$ de sí misma, así que su nivel es $0$.'
+    en: 'Giving the root level $1$: it is at distance $0$ from itself, so its level is $0$.'

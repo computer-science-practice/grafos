@@ -1,0 +1,10 @@
+nombre: { es: "Árbol de una expresión", en: "Expression tree" }
+tipo: definicion
+definicion:
+  es: 'Representa una operación: las hojas son los números y cada vértice interno es un operador que se aplica a lo que valen sus dos subárboles. En postorden da la notación polaca inversa, que no necesita paréntesis.'
+  en: 'It represents a calculation: the leaves are the numbers and each internal vertex is an operator applied to the values of its two subtrees. In postorder it gives reverse Polish notation, which needs no brackets.'
+ejemplo:
+  es: '$(7 + 2) \times 5$ en postorden es $7\ 2\ +\ 5\ \times$.'
+  en: '$(7 + 2) \times 5$ in postorder is $7\ 2\ +\ 5\ \times$.'
+alias: { es: ["notación polaca inversa", "notación postfija", "notación prefija"], en: ["reverse Polish notation", "postfix notation", "prefix notation"] }
+relacionados: [recorridos-de-un-arbol, pila-y-cola]

@@ -1,0 +1,13 @@
+nombre: { es: "Árbol y bosque", en: "Tree and forest" }
+tipo: definicion
+definicion:
+  es: 'Un árbol es un grafo conexo y sin ciclos. Un bosque es un grafo sin ciclos: cada una de sus componentes es un árbol.'
+  en: 'A tree is a connected graph with no cycles. A forest is a graph with no cycles: each of its components is a tree.'
+ejemplo:
+  es: 'Los trayectos y las estrellas son árboles. La estructura de carpetas de un ordenador, también.'
+  en: 'Paths and stars are trees. So is the folder structure of a computer.'
+alias: { es: ["bosque", "grafo acíclico conexo"], en: ["forest", "connected acyclic graph"] }
+relacionados: [grafo-conexo, tipos-de-recorrido, caracterizacion-de-arboles, hoja]
+errores:
+  - es: 'Pensar que un árbol tiene que dibujarse con una raíz arriba: un árbol es solo un grafo, y la raíz se elige después.'
+    en: 'Thinking a tree must be drawn with a root at the top: a tree is just a graph, and the root is chosen afterwards.'

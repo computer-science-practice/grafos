@@ -1,0 +1,190 @@
+---
+title: 'Topic 7. Trees'
+description: Trees and forests, leaves, characterisation; rooted trees, levels and height; m-ary, complete and balanced trees; preorder, inorder and postorder, and expression trees.
+sidebar:
+  label: '7. Trees'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafo from '../../../../components/Grafo.astro';
+
+The folders of a computer, an organisation chart, a knockout tournament, the possible moves of a game. All of them are trees:
+connected graphs with no edge to spare. That is why they are the simplest to study and the most used in programming.
+
+## What a tree is
+
+<Explica concepto="arbol">
+
+A **tree** is a [[grafo-conexo|connected]] graph with no [[tipos-de-recorrido|cycles]]. If it has no cycles but is not
+connected, it is a **forest**: each of its components is a tree.
+
+<Grafo de="arbol" />
+
+</Explica>
+
+<Explica concepto="hoja">
+
+A vertex of degree $1$ is a **leaf**. They are filled in the drawing: $A$, $C$, $F$ and $G$. **Every tree with two or more
+vertices has at least two leaves.** Just take the longest path there is: both its ends are leaves. If one of them had another
+neighbour, either the path could be made longer or a cycle would be closed.
+
+Vertices that are not leaves are called **internal**.
+
+</Explica>
+
+<Explica concepto="caracterizacion-de-arboles">
+
+A tree of order $n$ always has $n - 1$ edges. To see it, remove a leaf with its edge: what remains is still a tree. Repeat until
+only one vertex is left, and you have removed $n - 1$ vertices and $n - 1$ edges.
+
+There are several ways of saying the same thing. For a graph of order $n$, all of these are equivalent:
+
+- it is connected and has no cycles;
+- it is connected and has $n - 1$ edges;
+- it has no cycles and has $n - 1$ edges;
+- there is **exactly one path** between any two vertices;
+- it is connected, but stops being so when any edge is removed.
+
+Out of "connected", "no cycles" and "$n - 1$ edges", two are enough, but **one alone is not**: a triangle and an isolated vertex
+have $4$ vertices and $3$ edges, and do not form a tree.
+
+In a **forest** with $k$ trees, add up those of each one: $m = n - k$. With $30$ vertices and $26$ edges without cycles, there are
+$4$ trees.
+
+Combined with the [[lema-del-apreton-de-manos|handshaking lemma]], it lets us find degrees. If a tree has $3$ vertices of degree
+$4$ and the rest are leaves, with $t$ leaves we have $3 \cdot 4 + t = 2(3 + t - 1)$, which gives $t = 8$.
+
+</Explica>
+
+## Rooted trees
+
+<Explica concepto="arbol-con-raiz">
+
+In a tree we can choose any vertex as the **root** and hang everything else from it. Then each vertex, except the root, has a
+**parent**, the neighbour that brings it closer to the root, and may have **children**, the neighbours that take it farther away.
+Since there is only one path between two vertices, there is no doubt about which is which.
+
+<Grafo de="binario" />
+
+- The **level** of a vertex is its distance to the root: $A$ is at level $0$, and $B$ and $C$ at level $1$.
+- The **height** of the tree is the largest level: here, $3$.
+- A vertex and everything hanging from it form a **subtree**. That of $B$ has five vertices: $B, D, E, G, H$.
+
+In a rooted tree, the leaves are the vertices with no children: $D, F, G, H$.
+
+</Explica>
+
+<Explica concepto="arbol-m-ario">
+
+If each vertex has at most $m$ children, the tree is **$m$-ary**. The most used are **binary** trees, with $m = 2$, in which we
+also tell the **left** child from the **right** child. The one above is binary: $F$ is the right child of $C$, which has no left
+child.
+
+An $m$-ary tree is:
+
+- **complete** if each vertex has $m$ children or none;
+- **balanced** if all the leaves are in the last two levels, $h - 1$ or $h$.
+
+<Grafo de="ternario" />
+
+This ternary tree is complete and balanced. The binary one above is not complete, because $C$ has only one child, but it is
+balanced: its height is $3$ and its leaves are at levels $2$ and $3$.
+
+Books do not agree on the word "complete": many call this a "full" tree and keep "complete" for trees whose levels are all filled.
+
+</Explica>
+
+<Explica concepto="altura-y-hojas">
+
+Each level has at most $m$ times as many vertices as the previous one. So an $m$-ary tree of height $h$ has **at most $m^h$
+leaves**. Conversely, having $t$ leaves requires a height
+
+$$
+h \ge \lceil \log_m t \rceil.
+$$
+
+This tells us the minimum number of questions a problem demands. Yes-or-no questions form a binary tree in which each leaf is a
+final answer. Telling apart $100$ objects needs $100$ leaves, and a height of at least $\lceil \log_2 100 \rceil = 7$. Nobody can
+guarantee it with $6$ questions, however clever they are.
+
+If the tree is complete and has $i$ internal vertices, each one contributes $m$ children, and the root is nobody's child:
+
+$$
+n = m \cdot i + 1, \qquad t = n - i = (m - 1) \cdot i + 1.
+$$
+
+In the ternary tree above, $i = 3$: $n = 10$ and $t = 7$. In a knockout tournament with $64$ participants, the leaves are the
+participants and the internal vertices are the matches: $64 = i + 1$, so $63$ are played.
+
+</Explica>
+
+## Traversing a binary tree
+
+<Explica concepto="recorridos-de-un-arbol">
+
+There are three usual orders for listing the vertices of a binary tree. They only differ in when the root is written:
+
+| Order | First | Then | Last |
+|---|---|---|---|
+| **Preorder** | root | left subtree | right subtree |
+| **Inorder** | left subtree | root | right subtree |
+| **Postorder** | left subtree | right subtree | root |
+
+Each subtree is traversed, in turn, in the same order. In pseudocode it is written as a function that calls itself:
+
+```
+function preorder(v)
+    if v exists then
+        write v
+        preorder(left child of v)
+        preorder(right child of v)
+```
+
+For the other two, just move the line "write v". In the binary tree above:
+
+- Preorder: $A, B, D, E, G, H, C, F$.
+- Inorder: $D, B, G, E, H, A, C, F$.
+- Postorder: $D, G, H, E, B, F, C, A$.
+
+Preorder is the same as [[busqueda-en-profundidad|depth-first search]] from the root, if the left child is visited first.
+Breadth-first search gives the traversal **by levels**: $A, B, C, D, E, F, G, H$. Each vertex is visited once, so all of them cost
+$O(n)$.
+
+**Rebuilding the tree.** It can be recovered from the preorder and the inorder. The first one in the preorder is the root, $A$. In
+the inorder, what is to its left, $D, B, G, E, H$, is the left subtree, and what is to its right, $C, F$, is the right one. Repeat
+with each part. It can also be done with the postorder and the inorder: the root is the last one in the postorder.
+
+</Explica>
+
+<Explica concepto="arbol-de-expresion">
+
+A calculation can be stored as a tree: the numbers are the leaves and each operator is an internal vertex. This is the one for
+$(7 + 2) \times (9 - 8 \div 4)$:
+
+<Grafo de="expresion" />
+
+Its postorder is $7\ 2\ +\ 9\ 8\ 4\ \div\ -\ \times$, the **reverse Polish notation**. It needs no brackets and is computed with a
+[[pila-y-cola|stack]]: each number goes in; each operator takes out the last two, operates and puts the result in.
+
+| Read | Stack afterwards |
+|---|---|
+| $7$, $2$ | $7, 2$ |
+| $+$ | $9$ |
+| $9$, $8$, $4$ | $9, 9, 8, 4$ |
+| $\div$ | $9, 9, 2$ |
+| $-$ | $9, 7$ |
+| $\times$ | $63$ |
+
+The order of the two numbers matters: in $-$ and in $\div$, the one that went in first comes first. The inorder gives the usual
+expression, but the brackets have to be added.
+
+</Explica>
+
+## For practice
+
+1. A tree has one vertex of degree $5$, two of degree $3$ and the rest are leaves. How many leaves does it have?
+2. A graph has $20$ vertices, $19$ edges and a cycle. Can it be connected?
+3. What is the minimum height of a binary tree with $50$ leaves?
+4. The preorder of a binary tree is $M, K, B, L, R, P$ and its inorder is $B, K, L, M, P, R$. Draw it and give its postorder.
+5. Work out $6\ 3\ -\ 4\ 2\ +\ \times$, which is in reverse Polish notation.

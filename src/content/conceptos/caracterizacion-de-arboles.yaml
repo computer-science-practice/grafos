@@ -1,0 +1,14 @@
+nombre: { es: "Caracterización de los árboles", en: "Characterisation of trees" }
+tipo: teorema
+definicion:
+  es: 'Un grafo de orden $n$ es un árbol si cumple dos de estas tres condiciones, y entonces cumple la tercera: es conexo, no tiene ciclos, tiene $n - 1$ aristas. También equivale a que entre cada dos vértices haya exactamente un camino.'
+  en: 'A graph of order $n$ is a tree if it satisfies two of these three conditions, and then it satisfies the third: it is connected, it has no cycles, it has $n - 1$ edges. It is also equivalent to having exactly one path between any two vertices.'
+formula: '$m = n - 1$'
+ejemplo:
+  es: 'Un bosque con $30$ vértices y $4$ árboles tiene $30 - 4 = 26$ aristas.'
+  en: 'A forest with $30$ vertices and $4$ trees has $30 - 4 = 26$ edges.'
+alias: { es: ["teorema de caracterización de árboles", "aristas de un árbol", "aristas de un bosque"], en: ["tree characterisation theorem", "edges of a tree", "edges of a forest"] }
+relacionados: [arbol, aristas-y-componentes, vertice-de-corte-y-puente]
+errores:
+  - es: 'Concluir que un grafo es un árbol solo porque $m = n - 1$: un triángulo y un vértice aislado cumplen $3 = 4 - 1$.'
+    en: 'Concluding that a graph is a tree just because $m = n - 1$: a triangle plus an isolated vertex satisfies $3 = 4 - 1$.'

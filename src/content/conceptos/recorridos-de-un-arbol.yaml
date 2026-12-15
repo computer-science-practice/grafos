@@ -1,0 +1,13 @@
+nombre: { es: "Preorden, inorden y postorden", en: "Preorder, inorder and postorder" }
+tipo: metodo
+definicion:
+  es: 'Son tres formas de listar los vértices de un árbol binario. En preorden, la raíz va antes que sus subárboles; en inorden, entre el izquierdo y el derecho; en postorden, después de los dos. Cada subárbol se recorre igual.'
+  en: 'They are three ways to list the vertices of a binary tree. In preorder, the root goes before its subtrees; in inorder, between the left and the right one; in postorder, after both. Each subtree is traversed in the same way.'
+ejemplo:
+  es: 'Con raíz $A$, hijo izquierdo $B$ y derecho $C$: $ABC$ en preorden, $BAC$ en inorden y $BCA$ en postorden.'
+  en: 'With root $A$, left child $B$ and right child $C$: $ABC$ in preorder, $BAC$ in inorder and $BCA$ in postorder.'
+alias: { es: ["preorden", "inorden", "postorden", "recorrido por niveles"], en: ["preorder", "inorder", "postorder", "level-order traversal"] }
+relacionados: [arbol-con-raiz, busqueda-en-profundidad, arbol-de-expresion]
+errores:
+  - es: 'Aplicar el orden solo a la raíz principal y no a la de cada subárbol.'
+    en: 'Applying the order only to the main root and not to that of each subtree.'

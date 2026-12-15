@@ -1,0 +1,11 @@
+nombre: { es: "Hojas y altura de un árbol m-ario", en: "Leaves and height of an m-ary tree" }
+tipo: teorema
+definicion:
+  es: 'Un árbol $m$-ario de altura $h$ tiene como mucho $m^h$ hojas. Por eso, con $t$ hojas la altura es al menos $\lceil \log_m t \rceil$. Si es completo con $i$ vértices internos, tiene $mi + 1$ vértices y $(m-1)i + 1$ hojas.'
+  en: 'An $m$-ary tree of height $h$ has at most $m^h$ leaves. So with $t$ leaves the height is at least $\lceil \log_m t \rceil$. If it is complete with $i$ internal vertices, it has $mi + 1$ vertices and $(m-1)i + 1$ leaves.'
+formula: '$t \le m^h, \qquad h \ge \lceil \log_m t \rceil$'
+ejemplo:
+  es: 'Para distinguir entre $100$ objetos con preguntas de sí o no hacen falta al menos $\lceil \log_2 100 \rceil = 7$ preguntas en el peor caso.'
+  en: 'Telling apart $100$ objects with yes-or-no questions takes at least $\lceil \log_2 100 \rceil = 7$ questions in the worst case.'
+alias: { es: ["altura mínima", "árbol de decisión", "número de hojas"], en: ["minimum height", "decision tree", "number of leaves"] }
+relacionados: [arbol-m-ario, ordenes-de-crecimiento]

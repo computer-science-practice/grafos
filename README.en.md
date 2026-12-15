@@ -33,7 +33,7 @@ Eleven topics in three blocks:
 4. [Traversals](https://computer-science-practice.github.io/grafos/en/temario/tema-4/)
 5. [Connectivity](https://computer-science-practice.github.io/grafos/en/temario/tema-5/)
 6. [Shortest paths](https://computer-science-practice.github.io/grafos/en/temario/tema-6/)
-7. Trees
+7. [Trees](https://computer-science-practice.github.io/grafos/en/temario/tema-7/)
 8. Minimum spanning trees
 9. Eulerian and Hamiltonian graphs
 

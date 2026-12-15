@@ -1,0 +1,10 @@
+nombre: { es: "Hoja", en: "Leaf" }
+tipo: definicion
+definicion:
+  es: 'Una hoja es un vértice de grado $1$. Todo árbol con dos o más vértices tiene al menos dos hojas.'
+  en: 'A leaf is a vertex of degree $1$. Every tree with two or more vertices has at least two leaves.'
+ejemplo:
+  es: 'El trayecto $T_n$ tiene dos hojas; la estrella con $n$ vértices, $n - 1$ (si $n \ge 3$).'
+  en: 'The path $T_n$ has two leaves; the star with $n$ vertices has $n - 1$ (if $n \ge 3$).'
+alias: { es: ["vértice terminal", "vértice interno"], en: ["terminal vertex", "internal vertex"] }
+relacionados: [arbol, grado]

@@ -108,5 +108,20 @@ const tema6 = {
 	'floyd': { vertices: { 1: [0, 0], 2: [1.8, 0], 3: [1.8, 1.6], 4: [0, 1.6] }, aristas: '1-2:4 1-3:9 2-3:3 3-4:2 4-1:5 4-2:7', dirigido: true, pesosEn: { '1-3': 0.3, '4-2': 0.3 } },
 };
 
+// Tema 7. Árboles
+const binario = {
+	vertices: { A: [2.2, 0], B: [1.1, 0.9], C: [3.3, 0.9], D: [0.4, 1.8], E: [1.8, 1.8], F: [4, 1.8], G: [1.2, 2.7], H: [2.4, 2.7] },
+	aristas: 'A-B A-C B-D B-E C-F E-G E-H',
+};
+const tema7 = {
+	'arbol': { vertices: { A: [0, 0], B: [1, 0.7], C: [0, 1.4], D: [2.1, 0.7], E: [3.1, 0], F: [3.1, 1.4], G: [4.1, 0] }, aristas: 'A-B B-C B-D D-E D-F E-G', marcar: 'A C F G' },
+	'binario': binario,
+	'ternario': {
+		vertices: { A: [2.4, 0], B: [0.9, 0.9], C: [2.4, 0.9], D: [3.9, 0.9], E: [0, 1.8], F: [0.9, 1.8], G: [1.8, 1.8], H: [3, 1.8], I: [3.9, 1.8], J: [4.8, 1.8] },
+		aristas: 'A-B A-C A-D B-E B-F B-G D-H D-I D-J',
+	},
+	'expresion': { vertices: { '×': [1.8, 0], '+': [0.7, 0.9], '−': [2.9, 0.9], 7: [0, 1.8], 2: [1.4, 1.8], 9: [2.2, 1.8], '÷': [3.6, 1.8], 8: [3, 2.7], 4: [4.2, 2.7] }, aristas: '×-+ ×-− +-7 +-2 −-9 −-÷ ÷-8 ÷-4' },
+};
+
 /** @type {Record<string, any>} */
-export const figuras = { ...tema3, ...tema4, ...tema5, ...tema6 };
+export const figuras = { ...tema3, ...tema4, ...tema5, ...tema6, ...tema7 };

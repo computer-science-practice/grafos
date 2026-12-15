@@ -19,7 +19,7 @@ A condensed version of each topic, meant for review.
 4. [Traversals](tema-4/)
 5. [Connectivity](tema-5/)
 6. [Shortest paths](tema-6/)
-7. Trees
+7. [Trees](tema-7/)
 8. Minimum spanning trees
 9. Eulerian and Hamiltonian graphs
 

@@ -1,0 +1,192 @@
+---
+title: 'Tema 7. Árboles'
+description: Árboles y bosques, hojas, caracterización; árboles con raíz, niveles y altura; árboles m-arios, completos y equilibrados; preorden, inorden y postorden, y árboles de expresiones.
+sidebar:
+  label: '7. Árboles'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafo from '../../../components/Grafo.astro';
+
+Las carpetas de un ordenador, un organigrama, un torneo por eliminación, las jugadas posibles de una partida. Todos son
+árboles: grafos conexos en los que no sobra ninguna arista. Por eso son los más sencillos de estudiar y los que más se
+usan en programación.
+
+## Qué es un árbol
+
+<Explica concepto="arbol">
+
+Un **árbol** es un grafo [[grafo-conexo|conexo]] y sin [[tipos-de-recorrido|ciclos]]. Si no tiene ciclos pero no es
+conexo, es un **bosque**: cada una de sus componentes es un árbol.
+
+<Grafo de="arbol" />
+
+</Explica>
+
+<Explica concepto="hoja">
+
+Un vértice de grado $1$ es una **hoja**. En el dibujo están rellenas: $A$, $C$, $F$ y $G$. **Todo árbol con dos o más
+vértices tiene al menos dos hojas.** Basta con tomar el camino más largo que haya: sus dos extremos son hojas. Si uno tuviera
+otro vecino, o el camino se podría alargar o se cerraría un ciclo.
+
+Los vértices que no son hojas se llaman **internos**.
+
+</Explica>
+
+<Explica concepto="caracterizacion-de-arboles">
+
+En un árbol de orden $n$ siempre hay $n - 1$ aristas. Se ve quitando una hoja con su arista: lo que queda sigue siendo un
+árbol. Se repite hasta que solo queda un vértice, y se han quitado $n - 1$ vértices y $n - 1$ aristas.
+
+Hay varias formas de decir lo mismo. Para un grafo de orden $n$, todas estas son equivalentes:
+
+- es conexo y no tiene ciclos;
+- es conexo y tiene $n - 1$ aristas;
+- no tiene ciclos y tiene $n - 1$ aristas;
+- entre cada dos vértices hay **exactamente un camino**;
+- es conexo, pero deja de serlo al quitar cualquier arista.
+
+De "conexo", "sin ciclos" y "$n - 1$ aristas", con dos basta, pero **una sola no**: un triángulo y un vértice aislado
+tienen $4$ vértices y $3$ aristas, y no forman un árbol.
+
+En un **bosque** con $k$ árboles se suma lo de cada uno: $m = n - k$. Con $30$ vértices y $26$ aristas sin ciclos, hay $4$
+árboles.
+
+Combinado con el [[lema-del-apreton-de-manos|lema del apretón de manos]], permite hallar grados. Si un árbol tiene $3$
+vértices de grado $4$ y los demás son hojas, con $t$ hojas se cumple $3 \cdot 4 + t = 2(3 + t - 1)$, y sale $t = 8$.
+
+</Explica>
+
+## Árboles con raíz
+
+<Explica concepto="arbol-con-raiz">
+
+En un árbol se puede elegir cualquier vértice como **raíz** y colgar de él todo lo demás. Entonces cada vértice, salvo la
+raíz, tiene un **padre**, el vecino que le acerca a la raíz, y puede tener **hijos**, los vecinos que le alejan. Como solo
+hay un camino entre dos vértices, no hay dudas sobre quién es quién.
+
+<Grafo de="binario" />
+
+- El **nivel** de un vértice es su distancia a la raíz: $A$ está en el $0$, $B$ y $C$ en el $1$.
+- La **altura** del árbol es el mayor nivel: aquí, $3$.
+- Un vértice y todo lo que cuelga de él forman un **subárbol**. El de $B$ tiene cinco vértices: $B, D, E, G, H$.
+
+En un árbol con raíz, las hojas son los vértices sin hijos: $D, F, G, H$.
+
+</Explica>
+
+<Explica concepto="arbol-m-ario">
+
+Si cada vértice tiene como mucho $m$ hijos, el árbol es **$m$-ario**. Los más usados son los **binarios**, con $m = 2$,
+en los que además se distingue entre hijo **izquierdo** e hijo **derecho**. El de arriba es binario: $F$ es el hijo derecho
+de $C$, que no tiene izquierdo.
+
+Un árbol $m$-ario es:
+
+- **completo** si cada vértice tiene $m$ hijos o ninguno;
+- **equilibrado** si todas las hojas están en los dos últimos niveles, $h - 1$ o $h$.
+
+<Grafo de="ternario" />
+
+Este árbol ternario es completo y equilibrado. El binario de antes no es completo, porque $C$ tiene un solo hijo, pero sí es
+equilibrado: la altura es $3$ y sus hojas están en los niveles $2$ y $3$.
+
+Los libros no se ponen de acuerdo con la palabra "completo": algunos la usan para árboles con todos los niveles llenos.
+
+</Explica>
+
+<Explica concepto="altura-y-hojas">
+
+Cada nivel tiene como mucho $m$ veces los vértices del anterior. Por eso un árbol $m$-ario de altura $h$ tiene **como mucho
+$m^h$ hojas**. Al revés, para tener $t$ hojas hace falta una altura
+
+$$
+h \ge \lceil \log_m t \rceil.
+$$
+
+Sirve para saber el mínimo de preguntas que exige un problema. Las preguntas de sí o no forman un árbol binario en el que
+cada hoja es una respuesta final. Para distinguir entre $100$ objetos hacen falta $100$ hojas, y una altura de al menos
+$\lceil \log_2 100 \rceil = 7$. Nadie puede asegurarlo con $6$ preguntas, por listas que sean.
+
+Si el árbol es completo y tiene $i$ vértices internos, cada uno aporta $m$ hijos, y la raíz no es hija de nadie:
+
+$$
+n = m \cdot i + 1, \qquad t = n - i = (m - 1) \cdot i + 1.
+$$
+
+En el ternario de arriba, $i = 3$: $n = 10$ y $t = 7$. En un torneo por eliminación con $64$ participantes, las hojas son los
+participantes y los internos, los partidos: $64 = i + 1$, así que se juegan $63$.
+
+</Explica>
+
+## Recorrer un árbol binario
+
+<Explica concepto="recorridos-de-un-arbol">
+
+Para escribir en una lista los vértices de un árbol binario hay tres órdenes habituales. Solo cambian en cuándo se
+escribe la raíz:
+
+| Orden | Primero | Después | Al final |
+|---|---|---|---|
+| **Preorden** | raíz | subárbol izquierdo | subárbol derecho |
+| **Inorden** | subárbol izquierdo | raíz | subárbol derecho |
+| **Postorden** | subárbol izquierdo | subárbol derecho | raíz |
+
+Cada subárbol se recorre, a su vez, en el mismo orden. Con pseudocódigo se escribe como una función que se llama a sí misma:
+
+```
+función preorden(v)
+    si v existe entonces
+        escribir v
+        preorden(hijo izquierdo de v)
+        preorden(hijo derecho de v)
+```
+
+Para los otros dos, basta con mover la línea "escribir v". En el árbol binario de antes:
+
+- Preorden: $A, B, D, E, G, H, C, F$.
+- Inorden: $D, B, G, E, H, A, C, F$.
+- Postorden: $D, G, H, E, B, F, C, A$.
+
+El preorden coincide con la [[busqueda-en-profundidad|búsqueda en profundidad]] desde la raíz, si se visita antes el hijo
+izquierdo. La búsqueda en anchura da el recorrido **por niveles**: $A, B, C, D, E, F, G, H$. Cada vértice se visita una vez,
+así que todos cuestan $O(n)$.
+
+**Reconstruir el árbol.** Con el preorden y el inorden se puede recuperar. El primero del preorden es la raíz, $A$. En el
+inorden, lo que está a su izquierda, $D, B, G, E, H$, es el subárbol izquierdo, y lo de su derecha, $C, F$, el derecho. Se
+repite con cada parte. Con el postorden y el inorden también se puede: la raíz es la última del postorden.
+
+</Explica>
+
+<Explica concepto="arbol-de-expresion">
+
+Una operación se puede guardar como un árbol: los números son las hojas y cada operador es un vértice interno. Este es el de
+$(7 + 2) \times (9 - 8 \div 4)$:
+
+<Grafo de="expresion" />
+
+Su postorden es $7\ 2\ +\ 9\ 8\ 4\ \div\ -\ \times$, la **notación polaca inversa**. No necesita paréntesis y se calcula con una
+[[pila-y-cola|pila]]: cada número entra; cada operador saca los dos últimos, opera y mete el resultado.
+
+| Se lee | Pila después |
+|---|---|
+| $7$, $2$ | $7, 2$ |
+| $+$ | $9$ |
+| $9$, $8$, $4$ | $9, 9, 8, 4$ |
+| $\div$ | $9, 9, 2$ |
+| $-$ | $9, 7$ |
+| $\times$ | $63$ |
+
+El orden de los dos números importa: en $-$ y en $\div$, el primero que entró va delante. El inorden da la expresión de
+siempre, pero hay que añadir los paréntesis.
+
+</Explica>
+
+## Para practicar
+
+1. Un árbol tiene un vértice de grado $5$, dos de grado $3$ y el resto son hojas. ¿Cuántas hojas tiene?
+2. Un grafo tiene $20$ vértices, $19$ aristas y un ciclo. ¿Puede ser conexo?
+3. ¿Qué altura mínima tiene un árbol binario con $50$ hojas?
+4. El preorden de un árbol binario es $M, K, B, L, R, P$ y su inorden, $B, K, L, M, P, R$. Dibújalo y da su postorden.
+5. Calcula $6\ 3\ -\ 4\ 2\ +\ \times$, que está en notación polaca inversa.
