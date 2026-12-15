@@ -20,7 +20,7 @@ A condensed version of each topic, meant for review.
 5. [Connectivity](tema-5/)
 6. [Shortest paths](tema-6/)
 7. [Trees](tema-7/)
-8. Minimum spanning trees
+8. [Minimum spanning trees](tema-8/)
 9. Eulerian and Hamiltonian graphs
 
 ## Computational complexity

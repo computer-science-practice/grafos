@@ -20,7 +20,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican por b
 5. [Conectividad](tema-5/)
 6. [Caminos mínimos](tema-6/)
 7. [Árboles](tema-7/)
-8. Árboles generadores mínimos
+8. [Árboles generadores mínimos](tema-8/)
 9. Grafos eulerianos y hamiltonianos
 
 ## Complejidad computacional

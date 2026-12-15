@@ -1,0 +1,160 @@
+---
+title: 'Topic 8. Minimum spanning trees'
+description: Spanning trees and how to obtain them, minimum spanning tree, cut property, Kruskal's and Prim's algorithms, their cost and how they differ from shortest paths.
+sidebar:
+  label: '8. Minimum spanning trees'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafo from '../../../../components/Grafo.astro';
+
+Seven villages need fibre. We know how much each possible stretch would cost, and it is enough for all of them to be connected, even
+if it is through others. Which stretches should be built? The answer is always a tree, and there are two simple algorithms that find
+the cheapest one.
+
+## Spanning trees
+
+<Explica concepto="arbol-generador">
+
+A **spanning tree** of a graph is a [[subgrafo|spanning subgraph]] that is a [[arbol|tree]]: it reaches all the vertices with only
+$n - 1$ edges. It exists if and only if the graph is connected. If the graph has cycles, you can remove an edge from one of them without
+disconnecting it, and repeat until there are none left.
+
+One search, depth-first or breadth-first, is enough to obtain one: the edges along which each vertex is discovered form it. In the
+network of topic 4, starting at $A$:
+
+<Grafo de="generador-dfs generador-bfs" />
+
+The cost is $O(n + m)$. Both are spanning trees of the same graph: there are nearly always several, and sometimes a huge number. $K_n$
+has $n^{n-2}$, which for $n = 10$ is already a hundred million.
+
+If the graph is not connected, one tree per component gives a **spanning forest**.
+
+</Explica>
+
+## The cheapest one
+
+<Explica concepto="arbol-generador-minimo">
+
+If the edges have weights, we are interested in the **minimum spanning tree**: the one with the smallest sum. This is the map of the seven
+villages, with the cost of each stretch in thousands of euros:
+
+<Grafo de="fibra" />
+
+It has $76$ spanning trees. Here we could try them all, but with a few more villages it would be impossible. We need a better method than
+brute force.
+
+There may be several minimum trees, all with the same sum. If all the weights are different, it is **unique**.
+
+</Explica>
+
+<Explica concepto="propiedad-del-corte">
+
+The idea that makes both algorithms work is this. Separate the vertices into any two groups. Some stretch will have to join them, and **the
+cheapest of those that cross can always be chosen**: it belongs to some minimum spanning tree.
+
+<Grafo de="fibra-corte" />
+
+In the drawing, one group is the filled vertices. The edges that cross are $BD$ ($7$), $DE$ ($8$), $CD$ ($9$) and $EG$ ($10$). Why can $BD$ be
+chosen? If a tree does not use it, adding it forms a cycle, and that cycle has to cross back along another edge. Remove that other one, which
+is not cheaper, and the resulting tree is just as good or better.
+
+That is why a **greedy** strategy works here: at each step choose what looks best at that moment, without ever going back. This is not the
+usual case. In other problems, such as the one in topic 9, being greedy can be expensive.
+
+</Explica>
+
+## Kruskal's algorithm
+
+<Explica concepto="kruskal">
+
+Kruskal looks at the edges **from the cheapest to the most expensive**. It adds each one unless it closes a cycle with those chosen.
+
+```
+function Kruskal(G)
+    sort the edges from smallest to largest weight
+    T ← empty set
+    for each edge uv, in that order
+        if u and v are in different components of T then
+            add uv to T
+        if T has n − 1 edges then
+            return T
+```
+
+On the map of the villages:
+
+| Edge | Weight | Added? | Pieces that remain |
+|---|---:|---|---|
+| $FG$ | $1$ | yes | $\{F, G\}$ and the rest on their own |
+| $DF$ | $2$ | yes | $\{D, F, G\}$ and the rest on their own |
+| $CE$ | $3$ | yes | $\{D, F, G\}$, $\{C, E\}$, $\{A\}$, $\{B\}$ |
+| $AC$ | $4$ | yes | $\{D, F, G\}$, $\{A, C, E\}$, $\{B\}$ |
+| $BC$ | $5$ | yes | $\{D, F, G\}$, $\{A, B, C, E\}$ |
+| $AB$ | $6$ | **no**: $A$ and $B$ are already joined | the same |
+| $BD$ | $7$ | yes | all together |
+
+With $6$ edges it is done: the total is $1 + 2 + 3 + 4 + 5 + 7 = 22$.
+
+<Grafo de="fibra-minimo" />
+
+To know whether an edge closes a cycle there is no need to look for it: note which piece each vertex belongs to and check whether both ends are
+in the same one. With a good structure for those pieces, the most expensive part is sorting the edges: $O(m \log m)$.
+
+</Explica>
+
+## Prim's algorithm
+
+<Explica concepto="prim">
+
+Prim grows **a single tree** from a vertex. At each step it adds the cheapest of the edges leading out of the tree.
+
+```
+function Prim(G, s)
+    U ← {s};  T ← empty set
+    while U does not have all the vertices
+        uv ← the cheapest edge with u in U and v outside U
+        add uv to T;  add v to U
+    return T
+```
+
+On the same map, from $A$:
+
+| Inside | Edges leading out | Chosen |
+|---|---|---|
+| $A$ | $AC\,(4)$, $AB\,(6)$ | $AC$ |
+| $A, C$ | $CE\,(3)$, $BC\,(5)$, $AB\,(6)$, $CD\,(9)$ | $CE$ |
+| $A, C, E$ | $BC\,(5)$, $AB\,(6)$, $DE\,(8)$, $CD\,(9)$, $EG\,(10)$ | $BC$ |
+| $A, B, C, E$ | $BD\,(7)$, $DE\,(8)$, $CD\,(9)$, $EG\,(10)$ | $BD$ |
+| $A, B, C, D, E$ | $DF\,(2)$, $EG\,(10)$ | $DF$ |
+| all except $G$ | $FG\,(1)$, $EG\,(10)$ | $FG$ |
+
+The edges are the same, in a different order, and so is the sum, $22$. Starting at another vertex also leads to a minimum tree.
+
+The algorithm is very similar to [[dijkstra|Dijkstra's]]: for each vertex outside, we keep the cheapest edge joining it to the tree, and at each
+step we choose the smallest. The difference is that here the distance to the start is not added. The cost is also $O(n^2)$, or
+$O((n + m) \log n)$ with a priority queue.
+
+</Explica>
+
+## Which one to use, and when not to
+
+| | Kruskal | Prim |
+|---|---|---|
+| What it maintains | several pieces that gradually join | a single tree that grows |
+| Cost | $O(m \log m)$ | $O(n^2)$ |
+| Better when there are | few edges | many edges |
+
+**If we want the maximum**, for instance to keep the most reliable connections, do the same but always choose the edge of largest weight.
+
+**A minimum spanning tree does not give shortest paths.** On the map, you can go from $A$ to $B$ directly for $6$. Inside the tree the only path is
+$A, C, B$, which adds up to $9$. The tree saves on the total of the network, not on each trip. If what matters is getting quickly from one place to
+the others, the algorithm to use is Dijkstra's.
+
+## For practice
+
+1. How many edges must be removed from a connected graph with $12$ vertices and $20$ edges to leave a spanning tree?
+2. Apply Kruskal to the delivery network of topic 6. Is it the same as the tree Dijkstra gave from $A$?
+3. Apply Prim to the map of the villages starting at $G$. In what order do the edges go in?
+4. Because of an agreement, stretch $DE$ has to be built no matter what. What is the minimum cost now?
+5. All the edges of a graph weigh the same. What is the fastest way to find a minimum spanning tree?

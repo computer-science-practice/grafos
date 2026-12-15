@@ -1,0 +1,164 @@
+---
+title: 'Tema 8. Árboles generadores mínimos'
+description: Árboles generadores y cómo obtenerlos, árbol generador mínimo, propiedad del corte, algoritmos de Kruskal y de Prim, su coste y en qué se diferencian de los caminos mínimos.
+sidebar:
+  label: '8. Árboles generadores mínimos'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafo from '../../../components/Grafo.astro';
+
+Hay que llevar fibra a siete pueblos. Se sabe cuánto costaría cada tramo posible, y basta con que todos queden
+conectados, aunque sea a través de otros. ¿Qué tramos conviene construir? La respuesta es siempre un árbol, y hay dos
+algoritmos sencillos que encuentran el más barato.
+
+## Árboles generadores
+
+<Explica concepto="arbol-generador">
+
+Un **árbol generador** de un grafo es un [[subgrafo|subgrafo generador]] que es un [[arbol|árbol]]: llega a todos los vértices
+con solo $n - 1$ aristas. Existe si y solo si el grafo es conexo. Si tiene ciclos, se puede quitar una arista de alguno sin
+que deje de ser conexo, y repetir hasta que no quede ninguno.
+
+Para obtener uno basta con una búsqueda, en profundidad o en anchura: las aristas por las que se descubre cada vértice lo
+forman. En la red del tema 4, empezando en $A$:
+
+<Grafo de="generador-dfs generador-bfs" />
+
+El coste es $O(n + m)$. Los dos son árboles generadores del mismo grafo: casi siempre hay varios, y a veces muchísimos. $K_n$
+tiene $n^{n-2}$, que para $n = 10$ ya son cien millones.
+
+Si el grafo no es conexo, con un árbol por componente se obtiene un **bosque generador**.
+
+</Explica>
+
+## El más barato
+
+<Explica concepto="arbol-generador-minimo">
+
+Si las aristas tienen peso, interesa el **árbol generador mínimo**: el que suma menos. Este es el mapa de los siete pueblos,
+con el coste de cada tramo en miles de euros:
+
+<Grafo de="fibra" />
+
+Tiene $76$ árboles generadores. Aquí se podrían probar todos, pero con unos pocos pueblos más sería imposible. Hace falta
+un método mejor que la fuerza bruta.
+
+Puede haber varios árboles mínimos, todos con la misma suma. Si los pesos son todos distintos, es **único**.
+
+</Explica>
+
+<Explica concepto="propiedad-del-corte">
+
+La idea que hace funcionar a los dos algoritmos es esta. Se separan los vértices en dos grupos cualesquiera. Algún tramo
+tendrá que unirlos, y **el más barato de los que cruzan siempre se puede elegir**: está en algún árbol generador mínimo.
+
+<Grafo de="fibra-corte" />
+
+En el dibujo, un grupo son los vértices rellenos. Cruzan $BD$ ($7$), $DE$ ($8$), $CD$ ($9$) y $EG$ ($10$). ¿Por qué se puede
+elegir $BD$? Si un árbol no la usa, al añadirla se forma un ciclo, y ese ciclo tiene que volver a cruzar por otra arista. Se
+quita esa otra, que no es más barata, y queda un árbol igual de bueno o mejor.
+
+Por eso aquí funciona una estrategia **voraz**: elegir en cada paso lo mejor del momento, sin volver atrás. No es lo habitual.
+En otros problemas, como el del tema 9, ser voraz puede salir caro.
+
+</Explica>
+
+## Algoritmo de Kruskal
+
+<Explica concepto="kruskal">
+
+Kruskal mira las aristas **de la más barata a la más cara**. Añade cada una salvo que cierre un ciclo con las elegidas.
+
+```
+función Kruskal(G)
+    ordenar las aristas de menor a mayor peso
+    T ← conjunto vacío
+    para cada arista uv, en ese orden
+        si u y v están en componentes distintas de T entonces
+            añadir uv a T
+        si T tiene n − 1 aristas entonces
+            devolver T
+```
+
+En el mapa de los pueblos:
+
+| Arista | Peso | ¿Se añade? | Trozos que quedan |
+|---|---:|---|---|
+| $FG$ | $1$ | sí | $\{F, G\}$ y los demás sueltos |
+| $DF$ | $2$ | sí | $\{D, F, G\}$ y los demás sueltos |
+| $CE$ | $3$ | sí | $\{D, F, G\}$, $\{C, E\}$, $\{A\}$, $\{B\}$ |
+| $AC$ | $4$ | sí | $\{D, F, G\}$, $\{A, C, E\}$, $\{B\}$ |
+| $BC$ | $5$ | sí | $\{D, F, G\}$, $\{A, B, C, E\}$ |
+| $AB$ | $6$ | **no**: $A$ y $B$ ya están unidos | igual |
+| $BD$ | $7$ | sí | todos |
+
+Con $6$ aristas ya está: el total es $1 + 2 + 3 + 4 + 5 + 7 = 22$.
+
+<Grafo de="fibra-minimo" />
+
+Para saber si una arista cierra un ciclo no hace falta buscarlo: se anota a qué trozo pertenece cada vértice y se comprueba
+si los dos extremos están en el mismo. Con una buena estructura para esos trozos, lo que más cuesta es ordenar las aristas:
+$O(m \log m)$.
+
+</Explica>
+
+## Algoritmo de Prim
+
+<Explica concepto="prim">
+
+Prim hace crecer **un solo árbol** desde un vértice. En cada paso añade la arista más barata de las que salen del árbol hacia
+fuera.
+
+```
+función Prim(G, s)
+    U ← {s};  T ← conjunto vacío
+    mientras U no tenga todos los vértices
+        uv ← la arista más barata con u en U y v fuera de U
+        añadir uv a T;  añadir v a U
+    devolver T
+```
+
+En el mismo mapa, desde $A$:
+
+| Dentro | Aristas que salen | Se elige |
+|---|---|---|
+| $A$ | $AC\,(4)$, $AB\,(6)$ | $AC$ |
+| $A, C$ | $CE\,(3)$, $BC\,(5)$, $AB\,(6)$, $CD\,(9)$ | $CE$ |
+| $A, C, E$ | $BC\,(5)$, $AB\,(6)$, $DE\,(8)$, $CD\,(9)$, $EG\,(10)$ | $BC$ |
+| $A, B, C, E$ | $BD\,(7)$, $DE\,(8)$, $CD\,(9)$, $EG\,(10)$ | $BD$ |
+| $A, B, C, D, E$ | $DF\,(2)$, $EG\,(10)$ | $DF$ |
+| todos menos $G$ | $FG\,(1)$, $EG\,(10)$ | $FG$ |
+
+Las aristas son las mismas, en otro orden, y la suma, también $22$. Empezando en otro vértice se llega igualmente a un árbol
+mínimo.
+
+El algoritmo se parece mucho al de [[dijkstra|Dijkstra]]: para cada vértice de fuera se guarda la arista más barata que lo une
+al árbol, y en cada paso se elige la menor. La diferencia es que aquí no se suma la distancia al inicio. El coste es también
+$O(n^2)$, o $O((n + m) \log n)$ con una cola de prioridad.
+
+</Explica>
+
+## Cuál usar y cuándo no
+
+| | Kruskal | Prim |
+|---|---|---|
+| Qué mantiene | varios trozos que se van uniendo | un solo árbol que crece |
+| Coste | $O(m \log m)$ | $O(n^2)$ |
+| Conviene si hay | pocas aristas | muchas aristas |
+
+**Si se busca el máximo**, por ejemplo para conservar las conexiones más fiables, se hace lo mismo eligiendo siempre la arista
+de mayor peso.
+
+**Un árbol generador mínimo no da caminos mínimos.** En el mapa, de $A$ a $B$ se puede ir directamente por $6$. Dentro del
+árbol el único camino es $A, C, B$, que suma $9$. El árbol ahorra en el total de la red, no en cada viaje. Si lo que
+importa es llegar pronto desde un sitio a los demás, el algoritmo es el de Dijkstra.
+
+## Para practicar
+
+1. ¿Cuántas aristas hay que quitar a un grafo conexo con $12$ vértices y $20$ aristas para dejar un árbol generador?
+2. Aplica Kruskal a la red de reparto del tema 6. ¿Coincide con el árbol que daba Dijkstra desde $A$?
+3. Aplica Prim al mapa de los pueblos empezando en $G$. ¿En qué orden entran las aristas?
+4. Por un acuerdo, el tramo $DE$ se tiene que construir sí o sí. ¿Cuál es ahora el coste mínimo?
+5. Todas las aristas de un grafo pesan lo mismo. ¿Cuál es la forma más rápida de hallar un árbol generador mínimo?

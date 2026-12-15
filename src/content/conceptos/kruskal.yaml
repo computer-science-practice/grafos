@@ -1,0 +1,13 @@
+nombre: { es: "Algoritmo de Kruskal", en: "Kruskal's algorithm" }
+tipo: metodo
+definicion:
+  es: 'Ordena las aristas de menor a mayor peso y las recorre en ese orden: añade cada una si no forma ciclo con las ya elegidas y la descarta si lo forma. Termina al tener $n - 1$.'
+  en: 'It sorts the edges from smallest to largest weight and goes through them in that order: it adds each one if it forms no cycle with those already chosen and discards it if it does. It stops when there are $n - 1$.'
+ejemplo:
+  es: 'Con pesos $AB = 1$, $BC = 2$, $AC = 3$ y $CD = 4$ se eligen $AB$, $BC$ y $CD$; $AC$ se descarta porque cierra un triángulo.'
+  en: 'With weights $AB = 1$, $BC = 2$, $AC = 3$ and $CD = 4$ it chooses $AB$, $BC$ and $CD$; $AC$ is discarded because it closes a triangle.'
+alias: { es: ["Kruskal", "método de las aristas ordenadas"], en: ["Kruskal", "sorted edges method"] }
+relacionados: [arbol-generador-minimo, prim, componente-conexa]
+errores:
+  - es: 'Exigir que las aristas elegidas estén siempre conectadas entre sí: en Kruskal puede haber varios trozos hasta el final.'
+    en: 'Requiring the chosen edges to be connected to each other all along: in Kruskal there may be several pieces until the end.'

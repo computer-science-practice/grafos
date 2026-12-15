@@ -1,0 +1,13 @@
+nombre: { es: "Algoritmo de Prim", en: "Prim's algorithm" }
+tipo: metodo
+definicion:
+  es: 'Empieza en un vértice cualquiera y hace crecer un único árbol: en cada paso añade la arista más barata que une un vértice del árbol con uno de fuera.'
+  en: 'It starts at any vertex and grows a single tree: at each step it adds the cheapest edge joining a vertex in the tree to one outside.'
+ejemplo:
+  es: 'Con pesos $AB = 1$, $BC = 2$, $AC = 3$ y $CD = 4$, desde $D$ se eligen $CD$, $BC$ y $AB$, en ese orden.'
+  en: 'With weights $AB = 1$, $BC = 2$, $AC = 3$ and $CD = 4$, starting from $D$ it chooses $CD$, $BC$ and $AB$, in that order.'
+alias: { es: ["Prim"], en: ["Prim"] }
+relacionados: [arbol-generador-minimo, kruskal, dijkstra]
+errores:
+  - es: 'Comparar como en Dijkstra la distancia hasta el inicio: en Prim solo cuenta el peso de la arista que se añade.'
+    en: 'Comparing the distance to the start, as in Dijkstra: in Prim only the weight of the edge being added counts.'

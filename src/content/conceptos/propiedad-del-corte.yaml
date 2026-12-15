@@ -1,0 +1,10 @@
+nombre: { es: "Propiedad del corte", en: "Cut property" }
+tipo: teorema
+definicion:
+  es: 'Si se separan los vértices en dos grupos no vacíos, la arista más barata de las que unen un grupo con el otro está en algún árbol generador mínimo.'
+  en: 'If the vertices are separated into two non-empty groups, the cheapest edge joining one group to the other belongs to some minimum spanning tree.'
+ejemplo:
+  es: 'La arista más barata de las que salen de un vértice siempre se puede elegir: el corte separa ese vértice del resto.'
+  en: 'The cheapest edge leaving a vertex can always be chosen: the cut separates that vertex from the rest.'
+alias: { es: ["corte de un grafo", "algoritmo voraz"], en: ["cut of a graph", "greedy algorithm"] }
+relacionados: [arbol-generador-minimo, kruskal, prim]

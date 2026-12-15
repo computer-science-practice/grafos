@@ -1,0 +1,13 @@
+nombre: { es: "Árbol generador", en: "Spanning tree" }
+tipo: definicion
+definicion:
+  es: 'Un árbol generador de un grafo $G$ es un subgrafo que es un árbol y contiene todos los vértices de $G$. Un grafo tiene alguno si y solo si es conexo.'
+  en: 'A spanning tree of a graph $G$ is a subgraph that is a tree and contains all the vertices of $G$. A graph has one if and only if it is connected.'
+ejemplo:
+  es: '$C_n$ tiene $n$ árboles generadores: uno por cada arista que se puede quitar.'
+  en: '$C_n$ has $n$ spanning trees: one for each edge that can be removed.'
+alias: { es: ["árbol de expansión", "árbol recubridor", "bosque generador"], en: ["spanning forest"] }
+relacionados: [arbol, subgrafo, busqueda-en-anchura, busqueda-en-profundidad]
+errores:
+  - es: 'Dejarse algún vértice: un árbol que no llega a todos no es generador.'
+    en: 'Leaving out a vertex: a tree that does not reach all of them is not spanning.'

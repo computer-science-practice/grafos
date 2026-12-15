@@ -123,5 +123,21 @@ const tema7 = {
 	'expresion': { vertices: { '×': [1.8, 0], '+': [0.7, 0.9], '−': [2.9, 0.9], 7: [0, 1.8], 2: [1.4, 1.8], 9: [2.2, 1.8], '÷': [3.6, 1.8], 8: [3, 2.7], 4: [4.2, 2.7] }, aristas: '×-+ ×-− +-7 +-2 −-9 −-÷ ÷-8 ÷-4' },
 };
 
+// Tema 8. Árboles generadores mínimos
+const fibra = {
+	vertices: { A: [0, 1], B: [1.2, 0], C: [1.2, 2], D: [2.7, 0], E: [2.7, 2], F: [4, 0], G: [4, 2] },
+	aristas: 'A-B:6 A-C:4 B-C:5 B-D:7 C-D:9 C-E:3 D-E:8 D-F:2 E-G:10 F-G:1',
+};
+const tema8 = {
+	'generador-dfs': { ...red, resaltar: 'A-B B-E E-C C-F F-G G-D F-H', pie: { es: 'Con la búsqueda en profundidad', en: 'With depth-first search' } },
+	'generador-bfs': { ...red, resaltar: 'A-B A-C A-D B-E C-F D-G F-H', pie: { es: 'Con la búsqueda en anchura', en: 'With breadth-first search' } },
+	'fibra': fibra,
+	'fibra-minimo': { ...fibra, resaltar: 'F-G D-F C-E A-C B-C B-D', pie: { es: 'El árbol generador mínimo: $22$', en: 'The minimum spanning tree: $22$' } },
+	'fibra-corte': {
+		...fibra, marcar: 'A B C E', resaltar: 'B-D',
+		pie: { es: 'De las aristas que cruzan, la más barata es $BD$', en: 'Of the edges that cross, the cheapest is $BD$' },
+	},
+};
+
 /** @type {Record<string, any>} */
-export const figuras = { ...tema3, ...tema4, ...tema5, ...tema6, ...tema7 };
+export const figuras = { ...tema3, ...tema4, ...tema5, ...tema6, ...tema7, ...tema8 };

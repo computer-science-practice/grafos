@@ -34,7 +34,7 @@ Los temas se publican uno a uno, por bloques.
 5. [Conectividad](temario/tema-5/) · [resumen](resumen/tema-5/)
 6. [Caminos mínimos](temario/tema-6/) · [resumen](resumen/tema-6/)
 7. [Árboles](temario/tema-7/) · [resumen](resumen/tema-7/)
-8. Árboles generadores mínimos
+8. [Árboles generadores mínimos](temario/tema-8/) · [resumen](resumen/tema-8/)
 9. Grafos eulerianos y hamiltonianos
 
 ### Complejidad computacional

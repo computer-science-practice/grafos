@@ -34,7 +34,7 @@ Eleven topics in three blocks:
 5. [Connectivity](https://computer-science-practice.github.io/grafos/en/temario/tema-5/)
 6. [Shortest paths](https://computer-science-practice.github.io/grafos/en/temario/tema-6/)
 7. [Trees](https://computer-science-practice.github.io/grafos/en/temario/tema-7/)
-8. Minimum spanning trees
+8. [Minimum spanning trees](https://computer-science-practice.github.io/grafos/en/temario/tema-8/)
 9. Eulerian and Hamiltonian graphs
 
 **Computational complexity**

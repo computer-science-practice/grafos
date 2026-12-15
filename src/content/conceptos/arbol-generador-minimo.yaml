@@ -1,0 +1,13 @@
+nombre: { es: "Árbol generador mínimo", en: "Minimum spanning tree" }
+tipo: definicion
+definicion:
+  es: 'En un grafo ponderado y conexo, es un árbol generador cuya suma de pesos es la menor posible. Si todos los pesos son distintos, es único.'
+  en: 'In a connected weighted graph, it is a spanning tree whose total weight is as small as possible. If all the weights are different, it is unique.'
+ejemplo:
+  es: 'La forma más barata de conectar varios pueblos con fibra, si se conoce el coste de cada tramo posible.'
+  en: 'The cheapest way to connect several villages with fibre, if the cost of each possible stretch is known.'
+alias: { es: ["árbol generador minimal", "árbol de expansión mínima", "árbol generador máximo"], en: ["minimal spanning tree", "maximum spanning tree", "MST"] }
+relacionados: [arbol-generador, grafo-ponderado, kruskal, prim]
+errores:
+  - es: 'Confundirlo con los caminos mínimos: el árbol minimiza el total, no la distancia entre dos vértices.'
+    en: 'Confusing it with shortest paths: the tree minimises the total, not the distance between two vertices.'
