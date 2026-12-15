@@ -15,7 +15,7 @@ sidebar:
 
 ## Big O notation
 
-- [[notacion-o|$f(n)$ is $O(g(n))$]] if $f(n) \le c \cdot g(n)$ from some $n_0$ on. It is a ceiling.
+- [[notacion-o|Big O]]: $f(n)$ is $O(g(n))$ if $f(n) \le c \cdot g(n)$ from some $n_0$ on. It is a ceiling.
 - [[ordenes-de-crecimiento|To find the order]]: keep the fastest-growing term and drop the constants.
 
 $$

@@ -40,7 +40,7 @@ sidebar:
 
 ## Contar funciones
 
-- [[numero-de-funciones|De $n$ elementos en $m$]]: $m^n$ en total; $\frac{m!}{(m-n)!}$ inyectivas si $n \le m$; $n!$
+- [[numero-de-funciones|Funciones]] de $n$ elementos en $m$: $m^n$ en total; $\frac{m!}{(m-n)!}$ inyectivas si $n \le m$; $n!$
   biyectivas si $n = m$.
 
 ## Errores típicos

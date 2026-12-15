@@ -40,7 +40,7 @@ sidebar:
 
 ## Counting functions
 
-- [[numero-de-funciones|From $n$ elements to $m$]]: $m^n$ in total; $\frac{m!}{(m-n)!}$ injective if $n \le m$; $n!$
+- [[numero-de-funciones|Functions]] from $n$ elements to $m$: $m^n$ in total; $\frac{m!}{(m-n)!}$ injective if $n \le m$; $n!$
   bijective if $n = m$.
 
 ## Common mistakes

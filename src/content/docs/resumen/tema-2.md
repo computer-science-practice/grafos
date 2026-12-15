@@ -15,7 +15,7 @@ sidebar:
 
 ## Notación O
 
-- [[notacion-o|$f(n)$ es $O(g(n))$]] si $f(n) \le c \cdot g(n)$ a partir de algún $n_0$. Es un tope.
+- [[notacion-o|Notación O]]: $f(n)$ es $O(g(n))$ si $f(n) \le c \cdot g(n)$ a partir de algún $n_0$. Es un tope.
 - [[ordenes-de-crecimiento|Para hallar el orden]]: quedarse con el término que más crece y quitar las constantes.
 
 $$
