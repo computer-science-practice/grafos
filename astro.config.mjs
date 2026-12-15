@@ -9,6 +9,8 @@ export default defineSubject({
 		{ label: { es: 'Complejidad computacional', en: 'Computational complexity' }, topics: [10, 11] },
 	],
 	name: { es: 'Grafos y Complejidad', en: 'Graphs and Complexity' },
+	exerciseTypes: { calculo: './src/components/exercises/Calculo.astro' },
+	figures: './src/graphs/ejercicios.js',
 	starlight: { customCss: ['./src/styles/grafos.css', './src/styles/grafo.css'] },
 	description: {
 		es: 'Redes de puntos unidos por líneas: cómo recorrerlas, encontrar el camino más corto y saber qué problemas puede resolver un ordenador en un tiempo razonable.',

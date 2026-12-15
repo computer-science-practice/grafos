@@ -1,0 +1,147 @@
+---
+// Respuesta de un ejercicio de cálculo: un campo de texto que admite un número, una lista, un
+// conjunto o unas aristas, con un ejemplo de cómo escribirlo. Corrige `src/exercises/respuesta.js`.
+import { solucion, usaLetras, varianteDe, CONJUNTOS } from '../../exercises/respuesta.js';
+
+interface Props {
+	exercise: any;
+	lang: 'es' | 'en';
+	inline: (text: string) => string;
+	id: string;
+}
+
+const { exercise, lang, inline, id } = Astro.props;
+const t = (key: string) => Astro.locals.t(`grafos.respuesta.${key}` as any) as string;
+
+const variante = varianteDe(exercise.respuesta);
+const ayuda =
+	variante === 'numero' ? 'numero'
+	: variante === 'aristas' ? (exercise.respuesta.dirigido ? 'arcos' : 'aristas')
+	: variante === 'construir' ? (CONJUNTOS.includes(exercise.respuesta.construir.que) ? 'conjunto.letras' : 'lista.letras')
+	: `${variante}.${usaLetras(exercise.respuesta) ? 'letras' : 'numeros'}`;
+
+const motivos = {
+	numero: ['formato'],
+	lista: ['formato', 'longitud', 'orden', 'elemento'],
+	conjunto: ['formato', 'distinto', 'sobran', 'faltan'],
+	aristas: ['formato', 'distinto', 'sobran', 'faltan'],
+	construir: ['formato', 'vertice', 'tamano', 'unidos', 'separados', 'sin-cubrir', 'sin-dominar', 'sin-arista', 'sin-cerrar', 'arista-repetida', 'faltan-aristas', 'vertice-repetido', 'faltan-vertices'],
+}[variante];
+const mensajes = Object.fromEntries(motivos.map((motivo) => [motivo, t(`motivo.${motivo}`)]));
+---
+
+<grafos-calculo
+	class="grafos-calculo not-content"
+	data-csp-answer
+	data-respuesta={JSON.stringify(exercise.respuesta)}
+	data-solucion={solucion(exercise.respuesta)}
+	data-mensajes={JSON.stringify(mensajes)}
+>
+	<label class="grafos-calculo-etiqueta" for={`${id}-respuesta`}>
+		{exercise.etiqueta ? <span set:html={inline(exercise.etiqueta[lang])} /> : t('etiqueta')}
+	</label>
+	<input
+		id={`${id}-respuesta`}
+		class="grafos-calculo-campo"
+		type="text"
+		autocomplete="off"
+		autocapitalize="off"
+		spellcheck="false"
+		aria-describedby={`${id}-ayuda`}
+	/>
+	<p class="grafos-calculo-ayuda" id={`${id}-ayuda`}>{t(`ayuda.${ayuda}`)}</p>
+	<p class="grafos-calculo-resultado" aria-live="polite"></p>
+</grafos-calculo>
+
+<script>
+	import { corregir } from '../../exercises/respuesta.js';
+
+	class Calculo extends HTMLElement {
+		respuesta = JSON.parse(this.dataset.respuesta ?? '{}');
+		mensajes: Record<string, string> = JSON.parse(this.dataset.mensajes ?? '{}');
+		campo = this.querySelector('input') as HTMLInputElement;
+		resultado = this.querySelector('.grafos-calculo-resultado') as HTMLElement;
+
+		connectedCallback() {
+			this.campo.addEventListener('input', () => this.muestra(''));
+			this.campo.addEventListener('keydown', (event) => {
+				if (event.key !== 'Enter') return;
+				event.preventDefault();
+				// Solo si "Comprobar" está a la vista: en un examen no se corrige hasta entregar.
+				const check = this.closest('csp-exercise')?.querySelector<HTMLButtonElement>('[data-action="check"]');
+				if (check && check.offsetParent !== null) check.click();
+			});
+		}
+
+		check() {
+			const correccion = corregir(this.respuesta, this.campo.value);
+			if (!correccion) return null;
+			this.muestra((this.mensajes[correccion.motivo ?? ''] ?? '').replace('{detalle}', correccion.detalle ?? ''), correccion.motivo === 'formato');
+			return { correct: correccion.correcta, score: correccion.correcta ? 1 : 0 };
+		}
+
+		reveal() {
+			this.campo.value = this.dataset.solucion ?? '';
+			this.muestra('');
+		}
+
+		muestra(mensaje: string, invalido = false) {
+			this.resultado.textContent = mensaje;
+			if (invalido) this.campo.setAttribute('aria-invalid', 'true');
+			else this.campo.removeAttribute('aria-invalid');
+		}
+	}
+
+	if (!customElements.get('grafos-calculo')) customElements.define('grafos-calculo', Calculo);
+</script>
+
+<style>
+	@layer starlight.components {
+		.grafos-calculo {
+			display: grid;
+			gap: 0.5rem;
+			margin-top: 1rem;
+		}
+
+		.grafos-calculo-etiqueta {
+			font-weight: 600;
+			color: var(--sl-color-white);
+		}
+
+		.grafos-calculo-campo {
+			width: 100%;
+			padding: 0.5rem 0.75rem;
+			font-size: var(--sl-text-lg);
+			font-family: var(--sl-font-mono);
+			color: var(--sl-color-white);
+			background: var(--sl-color-black);
+			border: 1px solid var(--sl-color-gray-5);
+			border-radius: 0.5rem;
+		}
+
+		.grafos-calculo-campo:focus-visible {
+			outline: 2px solid var(--sl-color-text-accent);
+			outline-offset: 1px;
+		}
+
+		.grafos-calculo-campo[aria-invalid='true'] {
+			border-color: var(--sl-color-red);
+		}
+
+		.grafos-calculo-ayuda,
+		.grafos-calculo-resultado {
+			margin: 0;
+			font-size: var(--sl-text-sm);
+			color: var(--sl-color-gray-3);
+		}
+
+		.grafos-calculo-resultado {
+			font-size: var(--sl-text-base);
+			color: var(--sl-color-red-high);
+		}
+
+		.grafos-calculo-resultado:empty {
+			display: none;
+		}
+	}
+</style>
