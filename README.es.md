@@ -1,0 +1,68 @@
+# Grafos y Complejidad
+
+Asignatura de Grafos y Complejidad de **Computer Science Practice**, un proyecto con material de
+refuerzo para el Grado en Ingeniería Informática. Explica la teoría de grafos, los algoritmos para
+recorrerlos y encontrar caminos, y la complejidad computacional. El contenido sigue los planes de
+estudio de las universidades españolas.
+
+Web: https://computer-science-practice.github.io/grafos/
+
+## Contenido
+
+| Sección | Qué incluye |
+|---|---|
+| Temario | Explicación completa de cada tema, con ejemplos propios. |
+| Conceptos | Una ficha por concepto: definiciones, propiedades, algoritmos… |
+| Resumen | Versión condensada de cada tema, para repasar. |
+| Referencias | De dónde sale el material, con la bibliografía de la asignatura. |
+
+Todo está en español y en inglés. El español es la versión de referencia. Los temas se publican
+por bloques.
+
+## Temario
+
+Once temas en tres bloques:
+
+**Fundamentos**
+
+1. Funciones y conteo
+2. Algoritmos y su coste
+
+**Teoría de grafos**
+
+3. Grafos
+4. Recorridos
+5. Conectividad
+6. Caminos mínimos
+7. Árboles
+8. Árboles generadores mínimos
+9. Grafos eulerianos y hamiltonianos
+
+**Complejidad computacional**
+
+10. Clases de complejidad
+11. Reducciones y NP-completitud
+
+## Estructura
+
+```
+src/content/docs/        ← páginas en español
+src/content/docs/en/     ← las mismas páginas en inglés
+src/content/conceptos/   ← fichas de concepto (una por archivo YAML, en los dos idiomas)
+astro.config.mjs         ← configuración de la asignatura
+```
+
+La configuración común, el encabezado, el pie, las fórmulas y el despliegue vienen del
+repositorio compartido [toolkit](https://github.com/computer-science-practice/toolkit).
+
+## Despliegue
+
+Cada cambio que llega a `main` publica la web en GitHub Pages automáticamente.
+
+## Licencia
+
+- **Contenido** (todo lo que hay en `src/content/`: temario, conceptos, resúmenes, ejercicios y
+  exámenes): [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es)
+  ([texto legal](LICENSE-CONTENT)). Puedes compartirlo y adaptarlo citando a Computer Science
+  Practice, sin fines comerciales y con la misma licencia.
+- **Código** (el resto): [licencia MIT](LICENSE).
