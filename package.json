@@ -1,0 +1,19 @@
+{
+  "name": "grafos",
+  "version": "0.0.0",
+  "description": "Grafos y Complejidad — asignatura de Computer Science Practice.",
+  "license": "MIT AND CC-BY-NC-SA-4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "node --test 'test/**/*.test.js'"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.43.2",
+    "@computer-science-practice/toolkit": "github:computer-science-practice/toolkit",
+    "astro": "^7.4.14"
+  }
+}
