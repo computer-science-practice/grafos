@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- viajante
+enunciado:
+  es: Los minutos entre los sitios A, B, C, D y E, en ese orden, son $\begin{pmatrix} 0 & 15 & 10 & 19
+    & 21 \\ 15 & 0 & 8 & 4 & 7 \\ 10 & 8 & 0 & 11 & 13 \\ 19 & 4 & 11 & 0 & 3 \\ 21 & 7 & 13 & 3 & 0 \end{pmatrix}$.
+    Se sale de A y se va siempre al sitio más cercano sin visitar; al final se vuelve a A. ¿Cuántos minutos
+    se tarda?
+  en: The minutes between the places A, B, C, D and E, in that order, are $\begin{pmatrix} 0 & 15 & 10
+    & 19 & 21 \\ 15 & 0 & 8 & 4 & 7 \\ 10 & 8 & 0 & 11 & 13 \\ 19 & 4 & 11 & 0 & 3 \\ 21 & 7 & 13 & 3
+    & 0 \end{pmatrix}$. You start at A and always go to the nearest unvisited place; at the end you return
+    to A. How many minutes does it take?
+respuesta:
+  numero: 46
+pistas:
+- es: No olvides el viaje de vuelta.
+  en: Do not forget the trip back.
+explicacion:
+  es: 'La ruta es A, C, B, D, E, A: $10 + 8 + 4 + 3 + 21 = 46$. La mejor posible tarda $45$.'
+  en: 'The route is A, C, B, D, E, A: $10 + 8 + 4 + 3 + 21 = 46$. The best possible takes $45$.'

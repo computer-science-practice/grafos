@@ -1,0 +1,33 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- viajante
+enunciado:
+  es: Halla el peso del ciclo hamiltoniano de menor peso del grafo de la figura.
+  en: Find the weight of the lightest Hamiltonian cycle in the graph in the figure.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 0
+      - 2
+      B:
+      - 1.7
+      - 1.2
+      C:
+      - 3.4
+      - 2
+      D:
+      - 1.7
+      - -0.6
+    aristas: A-B:5 A-C:6 A-D:10 B-C:11 B-D:13 C-D:8
+respuesta:
+  numero: 32
+pistas:
+- es: 'Con $4$ vértices no hay tantos ciclos distintos: pruébalos todos.'
+  en: 'With $4$ vertices there are not that many different cycles: try them all.'
+explicacion:
+  es: 'Hay $\frac{3!}{2} = 3$ ciclos: A, B, D, C, A, $32$; A, B, C, D, A, $34$; A, C, B, D, A, $40$. El
+    menor pesa $32$.'
+  en: 'There are $\frac{3!}{2} = 3$ cycles: A, B, D, C, A, $32$; A, B, C, D, A, $34$; A, C, B, D, A, $40$.
+    The lightest weighs $32$.'

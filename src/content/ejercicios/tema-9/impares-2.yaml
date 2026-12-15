@@ -1,0 +1,47 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- teorema-de-euler
+enunciado:
+  es: ¿Qué vértices impiden que el grafo de la figura sea euleriano?
+  en: Which vertices prevent the graph in the figure from being Eulerian?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 0
+      - 1.5
+      B:
+      - 3
+      - 1.5
+      C:
+      - 4.5
+      - 1.5
+      D:
+      - 1.5
+      - 1.5
+      E:
+      - 3
+      - 0
+      F:
+      - 4.5
+      - 0
+      G:
+      - 1.5
+      - 0
+      H:
+      - 0
+      - 0
+    aristas: A-D A-H B-C B-D B-E C-E D-E D-G D-H E-F G-H
+respuesta:
+  conjunto:
+  - B
+  - D
+  - F
+  - H
+pistas:
+- es: Repasa el grado de cada vértice.
+  en: Check the degree of each vertex.
+explicacion:
+  es: 'Los de grado impar: $g(B) = 3$, $g(D) = 5$, $g(F) = 1$, $g(H) = 3$.'
+  en: 'Those of odd degree: $g(B) = 3$, $g(D) = 5$, $g(F) = 1$, $g(H) = 3$.'

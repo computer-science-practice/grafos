@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- teorema-de-euler
+enunciado:
+  es: Un grafo dirigido es fuertemente conexo. ¿Qué más tiene que cumplir para tener un circuito euleriano?
+  en: A directed graph is strongly connected. What else must it satisfy to have an Eulerian circuit?
+opciones:
+- texto:
+    es: Que en cada vértice entren tantos arcos como salen
+    en: That as many arcs enter each vertex as leave it
+  correcta: true
+  porque:
+    es: Cada vez que se llega hay que poder salir por un arco nuevo.
+    en: Each time you arrive, you must be able to leave by a new arc.
+- texto:
+    es: Que tenga un número par de arcos
+    en: That it has an even number of arcs
+  porque:
+    es: Un ciclo de tres arcos es euleriano.
+    en: A cycle with three arcs is Eulerian.
+- texto:
+    es: Que no tenga ciclos
+    en: That it has no cycles
+  porque:
+    es: Si es fuertemente conexo y tiene más de un vértice, los tiene.
+    en: If it is strongly connected with more than one vertex, it has some.
+- texto:
+    es: Que de cada vértice salga un número par de arcos
+    en: That an even number of arcs leave each vertex
+  porque:
+    es: En un ciclo sale uno de cada vértice.
+    en: In a cycle, one leaves each vertex.
+pistas:
+- es: Cada visita a un vértice gasta un arco de entrada y otro de salida.
+  en: Each visit to a vertex uses one incoming and one outgoing arc.
+explicacion:
+  es: En un digrafo, en lugar de grados pares se pide $g^+(v) = g^-(v)$ en todos los vértices.
+  en: In a digraph, instead of even degrees we require $g^+(v) = g^-(v)$ at every vertex.

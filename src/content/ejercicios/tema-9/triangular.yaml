@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- aproximacion-del-viajante
+enunciado:
+  es: ¿En qué paso hace falta la desigualdad triangular para asegurar que la ruta aproximada no cuesta
+    más del doble que la óptima?
+  en: In which step is the triangle inequality needed to guarantee that the approximate route costs no
+    more than twice the optimum?
+opciones:
+- texto:
+    es: Al hallar el árbol generador mínimo
+    en: When finding the minimum spanning tree
+  porque:
+    es: Kruskal y Prim funcionan con cualquier peso.
+    en: Kruskal and Prim work with any weights.
+- texto:
+    es: En ninguno, no hace falta
+    en: In none, it is not needed
+  porque:
+    es: Sin ella, un atajo puede salir carísimo.
+    en: Without it, a shortcut may be hugely expensive.
+- texto:
+    es: Al saltar los sitios repetidos de la vuelta al árbol
+    en: When skipping repeated places in the walk around the tree
+  correcta: true
+  porque:
+    es: Ir directo no puede ser más caro que el rodeo.
+    en: Going straight cannot cost more than the detour.
+- texto:
+    es: Al comparar el árbol con la ruta óptima
+    en: When comparing the tree with the optimal route
+  porque:
+    es: Basta con quitar una arista de la ruta para tener un árbol generador.
+    en: Removing one edge from the route is enough to get a spanning tree.
+pistas:
+- es: ¿Dónde se cambian varias aristas por una sola?
+  en: Where are several edges replaced by a single one?
+explicacion:
+  es: La vuelta al árbol cuesta $2 \cdot w(T)$. Los atajos solo la mantienen o la acortan si ir directo
+    nunca es más caro.
+  en: The walk around the tree costs $2 \cdot w(T)$. Shortcuts keep or shorten it only if going straight
+    is never more expensive.

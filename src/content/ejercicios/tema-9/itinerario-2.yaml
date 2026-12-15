@@ -1,0 +1,58 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- itinerario-euleriano
+enunciado:
+  es: Escribe un itinerario que pase una vez por cada arista del grafo de la figura. Vale cualquiera.
+  en: Write a trail that goes once along each edge of the graph in the figure. Any one will do.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 3.2
+      - 2
+      B:
+      - 0
+      - 1
+      C:
+      - 3.2
+      - 0
+      D:
+      - 4.7
+      - 1
+      E:
+      - 1.5
+      - 0
+      F:
+      - 1.5
+      - 2
+      G:
+      - 2.35
+      - 1
+    aristas: A-C A-F B-E B-F C-D C-E C-G E-F E-G F-G
+respuesta:
+  construir:
+    que: itinerario-euleriano
+    grafo: A-C A-F B-E B-F C-D C-E C-G E-F E-G F-G
+    ejemplo:
+    - D
+    - C
+    - A
+    - F
+    - B
+    - E
+    - C
+    - G
+    - E
+    - F
+    - G
+pistas:
+- es: No se puede empezar en cualquier vértice.
+  en: You cannot start at just any vertex.
+- es: Empieza en D o en G, los de grado impar.
+  en: Start at D or G, those of odd degree.
+explicacion:
+  es: 'Hay que empezar en D y acabar en G, o al revés, porque son los únicos de grado impar. Por ejemplo:
+    D, C, A, F, B, E, C, G, E, F, G.'
+  en: 'You must start at D and end at G, or the other way round, because they are the only ones of odd
+    degree. For example: D, C, A, F, B, E, C, G, E, F, G.'

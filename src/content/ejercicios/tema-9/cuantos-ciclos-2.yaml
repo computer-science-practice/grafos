@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- viajante
+- ciclo-hamiltoniano
+enunciado:
+  es: ¿Cuántos ciclos hamiltonianos distintos tiene $K_8$? Un ciclo y el mismo en sentido contrario cuentan
+    como uno.
+  en: How many different Hamiltonian cycles does $K_8$ have? A cycle and its reverse count as one.
+respuesta:
+  numero: 2520
+pistas:
+- es: Fija el vértice inicial y ordena los demás.
+  en: Fix the starting vertex and order the others.
+explicacion:
+  es: $\frac{7!}{2} = 2520$.
+  en: $\frac{7!}{2} = 2520$.

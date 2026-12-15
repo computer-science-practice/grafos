@@ -1,0 +1,59 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- circuito-euleriano
+- hierholzer
+enunciado:
+  es: Escribe un circuito euleriano del grafo de la figura. Vale cualquiera.
+  en: Write an Eulerian circuit of the graph in the figure. Any one will do.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.5
+      - 0
+      B:
+      - 1.5
+      - 2
+      C:
+      - 0
+      - 1
+      D:
+      - 4.7
+      - 1
+      E:
+      - 2.35
+      - 1
+      F:
+      - 3.2
+      - 2
+      G:
+      - 3.2
+      - 0
+    aristas: A-B A-C A-E A-G B-C B-E B-F D-F D-G E-F E-G F-G
+respuesta:
+  construir:
+    que: circuito-euleriano
+    grafo: A-B A-C A-E A-G B-C B-E B-F D-F D-G E-F E-G F-G
+    ejemplo:
+    - A
+    - B
+    - C
+    - A
+    - E
+    - B
+    - F
+    - D
+    - G
+    - E
+    - F
+    - G
+    - A
+pistas:
+- es: Da una vuelta cualquiera y mira qué aristas quedan sin usar.
+  en: Go round any loop and see which edges are left unused.
+- es: Inserta en tu vuelta otro circuito con las que quedan.
+  en: Insert into your loop another circuit made of those left.
+explicacion:
+  es: 'Todos los grados son pares, así que existe. Por ejemplo: A, B, C, A, E, B, F, D, G, E, F, G, A.'
+  en: 'All the degrees are even, so it exists. For example: A, B, C, A, E, B, F, D, G, E, F, G, A.'

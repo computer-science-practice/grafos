@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- aproximacion-del-viajante
+enunciado:
+  es: Un árbol generador mínimo de una red de visitas, que cumple la desigualdad triangular, pesa $74$.
+    ¿Cuánto cuesta, como mucho, la ruta que da el método aproximado?
+  en: A minimum spanning tree of a network of visits, which satisfies the triangle inequality, weighs
+    $74$. At most how much does the route given by the approximate method cost?
+respuesta:
+  numero: 148
+pistas:
+- es: Piensa en dar la vuelta completa al árbol.
+  en: Think about going all the way round the tree.
+explicacion:
+  es: 'La vuelta completa recorre cada arista dos veces, y los atajos no la alargan: $2 \cdot 74 = 148$.'
+  en: 'Going all the way round uses each edge twice, and shortcuts never lengthen it: $2 \cdot 74 = 148$.'

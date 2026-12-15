@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- viajante
+enunciado:
+  es: En el problema del viajante, ir siempre al sitio más cercano sin visitar…
+  en: In the travelling salesman problem, always going to the nearest unvisited place…
+opciones:
+- texto:
+    es: Da siempre la mejor ruta
+    en: Always gives the best route
+  porque:
+    es: Eso pasa en los árboles generadores mínimos, no aquí.
+    en: That happens with minimum spanning trees, not here.
+- texto:
+    es: Cuesta lo mismo que probar todas las rutas
+    en: Costs the same as trying every route
+  porque:
+    es: 'Es mucho más rápido: cuesta $O(n^2)$.'
+    en: 'It is far faster: it costs $O(n^2)$.'
+- texto:
+    es: No siempre encuentra una ruta
+    en: Does not always find a route
+  porque:
+    es: En un grafo completo siempre se puede seguir y volver.
+    en: In a complete graph you can always go on and return.
+- texto:
+    es: Es rápido, pero puede no dar la mejor ruta
+    en: Is fast, but may not give the best route
+  correcta: true
+  porque:
+    es: Al final puede quedar un viaje de vuelta muy largo.
+    en: A very long trip back may be left for the end.
+pistas:
+- es: Piensa en el último viaje, el de vuelta.
+  en: Think about the last trip, the one back.
+explicacion:
+  es: La estrategia voraz elige bien cada paso, pero no mira lo que deja para el final.
+  en: The greedy strategy makes each step well, but does not look at what it leaves for the end.

@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- hierholzer
+enunciado:
+  es: En el algoritmo de Hierholzer ya se tiene el circuito A, B, C, D, A. Se encuentra otro, C, E, F,
+    C. ¿Qué circuito queda al insertarlo, sin cambiar su sentido?
+  en: In Hierholzer's algorithm the circuit A, B, C, D, A has been found. Then another one, C, E, F, C.
+    What circuit results from inserting it, keeping its direction?
+respuesta:
+  lista:
+  - A
+  - B
+  - C
+  - E
+  - F
+  - C
+  - D
+  - A
+pistas:
+- es: ¿En qué punto del primero se puede dar la vuelta del segundo?
+  en: At which point of the first can you go round the second?
+explicacion:
+  es: 'Al llegar a C se da la segunda vuelta y se sigue: A, B, C, E, F, C, D, A.'
+  en: 'On reaching C, go round the second loop and continue: A, B, C, E, F, C, D, A.'

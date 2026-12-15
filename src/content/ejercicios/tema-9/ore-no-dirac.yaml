@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- condiciones-suficientes-hamiltoniano
+enunciado:
+  es: Un grafo simple de orden $8$ tiene un vértice de grado $3$, y los demás, de grado $5$ o $6$. ¿Qué
+    se puede asegurar?
+  en: A simple graph of order $8$ has one vertex of degree $3$, and the others have degree $5$ or $6$.
+    What can be said for certain?
+opciones:
+- texto:
+    es: Que es hamiltoniano, por el teorema de Ore
+    en: That it is Hamiltonian, by Ore's theorem
+  correcta: true
+  porque:
+    es: Cualquier pareja suma al menos $3 + 5 = 8$.
+    en: Any pair adds up to at least $3 + 5 = 8$.
+- texto:
+    es: Nada, ningún teorema sirve
+    en: Nothing, no theorem applies
+  porque:
+    es: Hay otro que mira parejas de vértices.
+    en: There is another one that looks at pairs of vertices.
+- texto:
+    es: Que no es hamiltoniano, porque falla Dirac
+    en: That it is not Hamiltonian, because Dirac fails
+  porque:
+    es: Que falle una condición suficiente no demuestra nada.
+    en: Failing a sufficient condition proves nothing.
+- texto:
+    es: Que es hamiltoniano, por el teorema de Dirac
+    en: That it is Hamiltonian, by Dirac's theorem
+  porque:
+    es: Dirac pide grado $4$ en todos, y hay uno de $3$.
+    en: Dirac requires degree $4$ everywhere, and one has $3$.
+pistas:
+- es: Suma los grados de dos vértices no vecinos en el peor caso.
+  en: Add the degrees of two non-neighbouring vertices in the worst case.
+explicacion:
+  es: Ore pide $g(u) + g(v) \ge n$ para cada dos no vecinos. Aquí el peor caso es $3 + 5 = 8$.
+  en: Ore requires $g(u) + g(v) \ge n$ for any two non-neighbours. Here the worst case is $3 + 5 = 8$.

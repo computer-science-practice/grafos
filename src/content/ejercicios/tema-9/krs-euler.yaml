@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- teorema-de-euler
+enunciado:
+  es: ¿Cuándo es euleriano $K_{r,s}$, con $r, s \ge 2$?
+  en: When is $K_{r,s}$ Eulerian, with $r, s \ge 2$?
+opciones:
+- texto:
+    es: Cuando alguno de los dos es par
+    en: When at least one of them is even
+  porque:
+    es: En $K_{2,3}$ hay vértices de grado $3$.
+    en: In $K_{2,3}$ some vertices have degree $3$.
+- texto:
+    es: Cuando $r$ y $s$ son iguales
+    en: When $r$ and $s$ are equal
+  porque:
+    es: Esa es la condición para que sea hamiltoniano.
+    en: That is the condition for being Hamiltonian.
+- texto:
+    es: Cuando $r$ y $s$ son los dos pares
+    en: When $r$ and $s$ are both even
+  correcta: true
+  porque:
+    es: Los vértices de un grupo tienen grado $s$ y los del otro, $r$.
+    en: The vertices in one group have degree $s$ and those in the other, $r$.
+- texto:
+    es: Cuando $r + s$ es par
+    en: When $r + s$ is even
+  porque:
+    es: Con $K_{3,3}$ la suma es par y los grados son impares.
+    en: In $K_{3,3}$ the sum is even and the degrees are odd.
+pistas:
+- es: ¿Qué grado tienen los vértices de cada grupo?
+  en: What degree do the vertices in each group have?
+explicacion:
+  es: Todos los grados son $r$ o $s$, así que los dos tienen que ser pares.
+  en: All the degrees are $r$ or $s$, so both must be even.

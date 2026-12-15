@@ -1,0 +1,45 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- teorema-de-euler
+enunciado:
+  es: ¿Cuántas aristas hay que añadir al grafo de la figura, como mínimo, para que sea euleriano? Se admiten
+    aristas repetidas.
+  en: What is the minimum number of edges that must be added to the graph in the figure to make it Eulerian?
+    Repeated edges are allowed.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.5
+      - 1.5
+      B:
+      - 0
+      - 0
+      C:
+      - 4.5
+      - 0
+      D:
+      - 0
+      - 1.5
+      E:
+      - 3
+      - 1.5
+      F:
+      - 1.5
+      - 0
+      G:
+      - 4.5
+      - 1.5
+      H:
+      - 3
+      - 0
+    aristas: A-B A-E A-F A-H B-D B-F C-G C-H E-G E-H F-H G-H
+respuesta:
+  numero: 3
+pistas:
+- es: Cada arista nueva cambia el grado de dos vértices.
+  en: Each new edge changes the degree of two vertices.
+explicacion:
+  es: 'Tienen grado impar B, D, E, F, G y H. Cada arista arregla dos: $3$.'
+  en: 'B, D, E, F, G and H have odd degree. Each edge fixes two: $3$.'

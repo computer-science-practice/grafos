@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- teorema-de-euler
+enunciado:
+  es: ¿Cuál de estos grafos es euleriano?
+  en: Which of these graphs is Eulerian?
+opciones:
+- texto:
+    es: El bipartito completo $K_{3,4}$
+    en: The complete bipartite graph $K_{3,4}$
+  porque:
+    es: Hay cuatro vértices de grado $3$.
+    en: Four vertices have degree $3$.
+- texto:
+    es: El completo $K_7$
+    en: The complete graph $K_7$
+  correcta: true
+  porque:
+    es: Es conexo y todos los grados son $6$.
+    en: It is connected and all the degrees are $6$.
+- texto:
+    es: El completo $K_8$
+    en: The complete graph $K_8$
+  porque:
+    es: Todos los grados son $7$, impares.
+    en: All the degrees are $7$, odd.
+- texto:
+    es: El trayecto $T_7$
+    en: The path graph $T_7$
+  porque:
+    es: Los dos extremos tienen grado $1$.
+    en: Both ends have degree $1$.
+pistas:
+- es: Calcula los grados de cada uno.
+  en: Work out the degrees of each one.
+explicacion:
+  es: '$K_n$ es $(n-1)$-regular: es euleriano si $n$ es impar.'
+  en: '$K_n$ is $(n-1)$-regular: it is Eulerian if $n$ is odd.'

@@ -1,0 +1,55 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- ciclo-hamiltoniano
+enunciado:
+  es: Escribe un ciclo hamiltoniano del grafo de la figura. Vale cualquiera.
+  en: Write a Hamiltonian cycle of the graph in the figure. Any one will do.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 0
+      - 1.5
+      B:
+      - 1.5
+      - 0
+      C:
+      - 1.5
+      - 1.5
+      D:
+      - 3
+      - 1.5
+      E:
+      - 4.5
+      - 1.5
+      F:
+      - 0
+      - 0
+      G:
+      - 4.5
+      - 0
+      H:
+      - 3
+      - 0
+    aristas: A-C A-F B-C B-F B-H C-D C-H D-E D-H E-G G-H
+respuesta:
+  construir:
+    que: ciclo-hamiltoniano
+    grafo: A-C A-F B-C B-F B-H C-D C-H D-E D-H E-G G-H
+    ejemplo:
+    - A
+    - C
+    - D
+    - E
+    - G
+    - H
+    - B
+    - F
+    - A
+pistas:
+- es: Si un vértice tiene grado $2$, el ciclo usa a la fuerza sus dos aristas.
+  en: If a vertex has degree $2$, the cycle is forced to use both its edges.
+explicacion:
+  es: 'Por ejemplo: A, C, D, E, G, H, B, F, A. Pasa una vez por cada vértice y vuelve al inicio.'
+  en: 'For example: A, C, D, E, G, H, B, F, A. It visits each vertex once and returns to the start.'

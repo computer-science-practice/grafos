@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- circuito-euleriano
+- ciclo-hamiltoniano
+enunciado:
+  es: Un repartidor tiene que pasar por doce casas, una vez por cada una, y volver al almacén. ¿Qué busca?
+  en: A courier must visit twelve houses, each once, and return to the warehouse. What are they looking
+    for?
+opciones:
+- texto:
+    es: Un ciclo hamiltoniano
+    en: A Hamiltonian cycle
+  correcta: true
+  porque:
+    es: Pasa una vez por cada vértice y vuelve.
+    en: It visits each vertex once and returns.
+- texto:
+    es: Un árbol generador
+    en: A spanning tree
+  porque:
+    es: Une las casas, pero no es una ruta cerrada.
+    en: It joins the houses, but is not a closed route.
+- texto:
+    es: Un itinerario euleriano
+    en: An Eulerian trail
+  porque:
+    es: Pasa por todas las aristas y no vuelve.
+    en: It goes along all the edges and does not return.
+- texto:
+    es: Un circuito euleriano
+    en: An Eulerian circuit
+  porque:
+    es: No hace falta usar todas las calles.
+    en: There is no need to use every street.
+pistas:
+- es: Lo que se visita son los sitios.
+  en: What is visited are the places.
+explicacion:
+  es: Pasar una vez por cada vértice y volver al inicio es un ciclo hamiltoniano.
+  en: Visiting each vertex once and returning to the start is a Hamiltonian cycle.

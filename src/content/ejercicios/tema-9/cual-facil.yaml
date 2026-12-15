@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- teorema-de-euler
+- ciclo-hamiltoniano
+enunciado:
+  es: ¿Cuál de las dos preguntas sabe responder un algoritmo polinómico conocido, para cualquier grafo?
+  en: Which of the two questions can a known polynomial algorithm answer, for any graph?
+opciones:
+- texto:
+    es: Si el grafo es hamiltoniano
+    en: Whether the graph is Hamiltonian
+  porque:
+    es: Nadie conoce un método polinómico que sirva siempre.
+    en: Nobody knows a polynomial method that always works.
+- texto:
+    es: Las dos
+    en: Both
+  porque:
+    es: Para una de las dos no se conoce ninguno.
+    en: For one of them none is known.
+- texto:
+    es: Si el grafo es euleriano
+    en: Whether the graph is Eulerian
+  correcta: true
+  porque:
+    es: 'Basta con mirar los grados y la conexión: $O(n + m)$.'
+    en: 'Checking the degrees and connection is enough: $O(n + m)$.'
+- texto:
+    es: Ninguna de las dos
+    en: Neither
+  porque:
+    es: Una se responde con los grados.
+    en: One is answered with the degrees.
+pistas:
+- es: ¿Para cuál hay un teorema que lo dice mirando solo los grados?
+  en: For which is there a theorem that decides by just looking at the degrees?
+explicacion:
+  es: El teorema de Euler resuelve la primera. Para la segunda solo hay condiciones que sirven a veces.
+  en: Euler's theorem settles the first. For the second there are only conditions that work sometimes.

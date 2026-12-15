@@ -22,3 +22,5 @@ momento.
 5. [Conectividad](tema-5/) · [examen](tema-5/examen/)
 6. [Caminos mínimos](tema-6/) · [examen](tema-6/examen/)
 7. [Árboles](tema-7/) · [examen](tema-7/examen/)
+8. [Árboles generadores mínimos](tema-8/) · [examen](tema-8/examen/)
+9. [Grafos eulerianos y hamiltonianos](tema-9/) · [examen](tema-9/examen/)

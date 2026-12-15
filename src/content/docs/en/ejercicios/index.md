@@ -21,3 +21,5 @@ you write the result: a number, an order of vertices, a set or some edges. They 
 5. [Connectivity](tema-5/) · [exam](tema-5/examen/)
 6. [Shortest paths](tema-6/) · [exam](tema-6/examen/)
 7. [Trees](tema-7/) · [exam](tema-7/examen/)
+8. [Minimum spanning trees](tema-8/) · [exam](tema-8/examen/)
+9. [Eulerian and Hamiltonian graphs](tema-9/) · [exam](tema-9/examen/)

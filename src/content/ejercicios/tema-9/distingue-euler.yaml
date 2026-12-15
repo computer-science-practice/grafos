@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- circuito-euleriano
+- ciclo-hamiltoniano
+enunciado:
+  es: Un camión de basura tiene que pasar por todas las calles de un barrio, sin repetir ninguna, y volver
+    a la cochera. Los cruces son vértices y las calles, aristas. ¿Qué busca?
+  en: A rubbish lorry must go along every street in a district without repeating any, and return to its
+    depot. Junctions are vertices and streets are edges. What is it looking for?
+opciones:
+- texto:
+    es: Un ciclo hamiltoniano
+    en: A Hamiltonian cycle
+  porque:
+    es: Ese pasa una vez por cada vértice, no por cada arista.
+    en: That visits each vertex once, not each edge.
+- texto:
+    es: Un circuito euleriano
+    en: An Eulerian circuit
+  correcta: true
+  porque:
+    es: Pasa una vez por cada arista y vuelve al inicio.
+    en: It goes once along each edge and returns to the start.
+- texto:
+    es: Un camino mínimo
+    en: A shortest path
+  porque:
+    es: Solo une dos puntos.
+    en: It only joins two points.
+- texto:
+    es: Un árbol generador mínimo
+    en: A minimum spanning tree
+  porque:
+    es: No pasa por todas las calles ni vuelve.
+    en: It does not go along every street, nor return.
+pistas:
+- es: ¿Lo que hay que visitar son los puntos o las líneas?
+  en: Are the things to be visited the dots or the lines?
+explicacion:
+  es: 'Pasar por todas las **aristas**: euleriano. Pasar por todos los **vértices**: hamiltoniano.'
+  en: 'Going along all the **edges**: Eulerian. Visiting all the **vertices**: Hamiltonian.'

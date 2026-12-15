@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- condiciones-necesarias-hamiltoniano
+enunciado:
+  es: ¿Cuándo es hamiltoniano $K_{r,s}$, con $r, s \ge 2$?
+  en: When is $K_{r,s}$ Hamiltonian, with $r, s \ge 2$?
+opciones:
+- texto:
+    es: Cuando $r$ y $s$ son los dos pares
+    en: When $r$ and $s$ are both even
+  porque:
+    es: $K_{2,4}$ no es hamiltoniano.
+    en: $K_{2,4}$ is not Hamiltonian.
+- texto:
+    es: Nunca, porque es bipartito
+    en: Never, because it is bipartite
+  porque:
+    es: $K_{2,2}$ es $C_4$, que es un ciclo.
+    en: $K_{2,2}$ is $C_4$, which is a cycle.
+- texto:
+    es: Cuando $r$ y $s$ son iguales
+    en: When $r$ and $s$ are equal
+  correcta: true
+  porque:
+    es: El ciclo va alternando de grupo, así que gasta los mismos de cada uno.
+    en: The cycle alternates between groups, so it uses the same number from each.
+- texto:
+    es: Siempre, porque es completo
+    en: Always, because it is complete
+  porque:
+    es: No tiene aristas dentro de cada grupo.
+    en: It has no edges within each group.
+pistas:
+- es: Al avanzar, ¿de qué grupo es el vértice siguiente?
+  en: As you move on, which group is the next vertex in?
+explicacion:
+  es: Al alternar, hacen falta tantos de un grupo como del otro. Si $r = s$, se alternan sin problema,
+    porque están todas las aristas entre grupos.
+  en: Alternating needs as many from one group as from the other. If $r = s$, they alternate without trouble,
+    because all the edges between groups are there.

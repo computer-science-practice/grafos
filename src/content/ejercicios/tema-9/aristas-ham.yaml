@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ciclo-hamiltoniano
+enunciado:
+  es: Un grafo tiene $15$ vértices y $40$ aristas. ¿Cuántas aristas usa uno de sus ciclos hamiltonianos?
+  en: A graph has $15$ vertices and $40$ edges. How many edges does one of its Hamiltonian cycles use?
+opciones:
+- texto:
+    es: Depende del ciclo
+    en: It depends on the cycle
+  porque:
+    es: Todos pasan por los $15$ vértices.
+    en: They all visit the $15$ vertices.
+- texto:
+    es: Usa quince aristas
+    en: It uses fifteen edges
+  correcta: true
+  porque:
+    es: Una para salir de cada vértice.
+    en: One to leave each vertex.
+- texto:
+    es: Usa cuarenta aristas
+    en: It uses forty edges
+  porque:
+    es: Eso sería un circuito euleriano.
+    en: That would be an Eulerian circuit.
+- texto:
+    es: Usa catorce aristas
+    en: It uses fourteen edges
+  porque:
+    es: Eso es un camino hamiltoniano, que no vuelve.
+    en: That is a Hamiltonian path, which does not return.
+pistas:
+- es: ¿Cuántas aristas tiene un ciclo de $n$ vértices?
+  en: How many edges does a cycle with $n$ vertices have?
+explicacion:
+  es: Un ciclo que pasa por $n$ vértices tiene $n$ aristas.
+  en: A cycle visiting $n$ vertices has $n$ edges.

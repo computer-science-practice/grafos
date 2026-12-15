@@ -1,0 +1,58 @@
+tipo: test
+dificultad: media
+conceptos:
+- condiciones-necesarias-hamiltoniano
+enunciado:
+  es: El grafo de la figura no es hamiltoniano. ¿Qué lo demuestra?
+  en: The graph in the figure is not Hamiltonian. What proves it?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 4.7
+      - 1
+      B:
+      - 0
+      - 1
+      C:
+      - 3.2
+      - 0
+      D:
+      - 3.2
+      - 2
+      E:
+      - 1.5
+      - 0
+      F:
+      - 2.35
+      - 1
+      G:
+      - 1.5
+      - 2
+    aristas: A-C A-D B-E B-G C-D D-F D-G E-F E-G F-G
+opciones:
+- texto:
+    es: Tiene un vértice de grado $1$
+    en: It has a vertex of degree $1$
+  porque:
+    es: Todos los vértices tienen grado $2$ o más.
+    en: Every vertex has degree $2$ or more.
+- texto:
+    es: Tiene un vértice de corte, aunque ningún vértice de grado $1$
+    en: It has a cut vertex, although no vertex of degree $1$
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Es bipartito con dos grupos de distinto tamaño
+    en: It is bipartite with two groups of different sizes
+  porque:
+    es: No es bipartito, o sus grupos son iguales, o hay un motivo más directo.
+    en: It is not bipartite, or its groups are equal, or there is a more direct reason.
+pistas:
+- es: Comprueba las condiciones una a una, empezando por los grados.
+  en: Check the conditions one by one, starting with the degrees.
+explicacion:
+  es: Sin D, el grafo se parte. Un ciclo tendría que pasar dos veces por ahí.
+  en: Without D the graph splits. A cycle would have to go through it twice.

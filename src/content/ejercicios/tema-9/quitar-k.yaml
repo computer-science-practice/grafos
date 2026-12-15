@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- condiciones-necesarias-hamiltoniano
+enunciado:
+  es: Al quitar $3$ vértices de un grafo quedan $4$ componentes. ¿Qué se puede asegurar?
+  en: Removing $3$ vertices from a graph leaves $4$ components. What can be said for certain?
+opciones:
+- texto:
+    es: Que es hamiltoniano
+    en: That it is Hamiltonian
+  porque:
+    es: Esa condición solo sirve para decir que no.
+    en: That condition can only be used to say no.
+- texto:
+    es: Que no es conexo
+    en: That it is not connected
+  porque:
+    es: Antes de quitar los vértices puede ser conexo.
+    en: Before the vertices are removed it may be connected.
+- texto:
+    es: Que no es hamiltoniano
+    en: That it is not Hamiltonian
+  correcta: true
+  porque:
+    es: Un ciclo sin tres de sus vértices se rompe en tres trozos como mucho.
+    en: A cycle without three of its vertices breaks into at most three parts.
+- texto:
+    es: Que no es euleriano
+    en: That it is not Eulerian
+  porque:
+    es: 'Puede serlo, si todos sus grados son pares: en $K_{2,4}$ se quitan dos y quedan cuatro trozos.'
+    en: 'It may be, if all its degrees are even: removing two vertices from $K_{2,4}$ leaves four parts.'
+pistas:
+- es: ¿En cuántos trozos se rompe un ciclo al quitarle $3$ vértices?
+  en: Into how many parts does a cycle break when $3$ vertices are removed?
+explicacion:
+  es: El ciclo hamiltoniano, sin esos $3$ vértices, deja como mucho $3$ trozos que cubren todo lo demás.
+    No puede haber $4$ componentes.
+  en: The Hamiltonian cycle without those $3$ vertices leaves at most $3$ parts covering everything else.
+    There cannot be $4$ components.

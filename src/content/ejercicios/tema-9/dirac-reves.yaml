@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- condiciones-suficientes-hamiltoniano
+enunciado:
+  es: ¿Verdadero o falso? Un grafo no cumple la condición de Dirac. Entonces no es hamiltoniano.
+  en: True or false? A graph does not satisfy Dirac's condition. Then it is not Hamiltonian.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Prueba con un ciclo largo.
+  en: Try a long cycle.
+explicacion:
+  es: 'Dirac es una condición suficiente: si se cumple, lo es; si no, no dice nada. $C_{10}$ tiene grados
+    $2 < 5$ y es hamiltoniano.'
+  en: 'Dirac is a sufficient condition: if it holds, the graph is Hamiltonian; if not, it says nothing.
+    $C_{10}$ has degrees $2 < 5$ and is Hamiltonian.'

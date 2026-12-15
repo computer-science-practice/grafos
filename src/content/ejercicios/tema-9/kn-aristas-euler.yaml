@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- circuito-euleriano
+- teorema-de-euler
+enunciado:
+  es: ¿Cuántas aristas recorre un circuito euleriano de $K_9$?
+  en: How many edges does an Eulerian circuit of $K_9$ go along?
+respuesta:
+  numero: 36
+pistas:
+- es: Un circuito así pasa por todas.
+  en: Such a circuit goes along all of them.
+explicacion:
+  es: Todos los grados son $8$, así que existe, y pasa por las $\frac{9 \cdot 8}{2} = 36$ aristas.
+  en: All the degrees are $8$, so it exists, and it goes along all $\frac{9 \cdot 8}{2} = 36$ edges.

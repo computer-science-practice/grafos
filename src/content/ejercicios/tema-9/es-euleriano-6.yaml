@@ -1,0 +1,65 @@
+tipo: test
+dificultad: media
+conceptos:
+- teorema-de-euler
+- itinerario-euleriano
+enunciado:
+  es: ¿Se puede recorrer el grafo de la figura pasando una vez por cada arista?
+  en: Can the graph in the figure be traversed going once along each edge?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 2.8
+      - 0
+      B:
+      - 2.8
+      - 1.3
+      C:
+      - 2.8
+      - 2.6
+      D:
+      - 1.4
+      - 2.6
+      E:
+      - 0
+      - 2.6
+      F:
+      - 1.4
+      - 1.3
+      G:
+      - 1.4
+      - 0
+      H:
+      - 0
+      - 1.3
+      I:
+      - 0
+      - 0
+    aristas: A-F A-G B-C B-F C-F D-E D-F E-F F-H G-I H-I
+opciones:
+- texto:
+    es: Tiene un circuito euleriano
+    en: It has an Eulerian circuit
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Tiene un itinerario euleriano, pero no un circuito
+    en: It has an Eulerian trail, but not a circuit
+  porque:
+    es: Para eso tiene que haber exactamente dos vértices de grado impar.
+    en: For that, there must be exactly two vertices of odd degree.
+- texto:
+    es: Ni lo uno ni lo otro
+    en: Neither one nor the other
+  porque:
+    es: 'Cuenta los vértices de grado impar: no hay más de dos.'
+    en: 'Count the odd-degree vertices: there are no more than two.'
+pistas:
+- es: Apunta el grado de cada vértice.
+  en: Note the degree of each vertex.
+explicacion:
+  es: Es conexo y todos los grados son pares.
+  en: It is connected and all the degrees are even.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- condiciones-suficientes-hamiltoniano
+enunciado:
+  es: Un grafo simple de orden $10$ tiene todos los grados iguales a $5$ o más. ¿Qué se puede asegurar?
+  en: A simple graph of order $10$ has all its degrees equal to $5$ or more. What can be said for certain?
+opciones:
+- texto:
+    es: Nada, hay que buscar el ciclo
+    en: Nothing, the cycle must be searched for
+  porque:
+    es: Hay un teorema que lo asegura.
+    en: There is a theorem that guarantees it.
+- texto:
+    es: Que es euleriano
+    en: That it is Eulerian
+  porque:
+    es: Puede haber grados impares.
+    en: There may be odd degrees.
+- texto:
+    es: Que no es hamiltoniano
+    en: That it is not Hamiltonian
+  porque:
+    es: Es justo lo contrario.
+    en: It is exactly the opposite.
+- texto:
+    es: Que es hamiltoniano
+    en: That it is Hamiltonian
+  correcta: true
+  porque:
+    es: 'Por el teorema de Dirac: $5 = \frac{10}{2}$.'
+    en: 'By Dirac''s theorem: $5 = \frac{10}{2}$.'
+pistas:
+- es: Compara los grados con la mitad del orden.
+  en: Compare the degrees with half the order.
+explicacion:
+  es: 'Dirac: en un grafo simple de orden $n \ge 3$, si todos los grados son al menos $\frac{n}{2}$, es
+    hamiltoniano.'
+  en: 'Dirac: in a simple graph of order $n \ge 3$, if all the degrees are at least $\frac{n}{2}$, it
+    is Hamiltonian.'

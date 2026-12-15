@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- aproximacion-del-viajante
+enunciado:
+  es: 'Los minutos entre los sitios A, B, C, D, E y F, en ese orden, son $\begin{pmatrix} 0 & 19 & 12
+    & 18 & 21 & 16 \\ 19 & 0 & 7 & 8 & 6 & 15 \\ 12 & 7 & 0 & 9 & 10 & 13 \\ 18 & 8 & 9 & 0 & 14 & 20
+    \\ 21 & 6 & 10 & 14 & 0 & 11 \\ 16 & 15 & 13 & 20 & 11 & 0 \end{pmatrix}$. Aplica el método aproximado:
+    árbol generador mínimo, preorden desde A (los hijos, en orden alfabético) y vuelta a A. ¿Cuántos minutos
+    tarda la ruta?'
+  en: 'The minutes between the places A, B, C, D, E and F, in that order, are $\begin{pmatrix} 0 & 19
+    & 12 & 18 & 21 & 16 \\ 19 & 0 & 7 & 8 & 6 & 15 \\ 12 & 7 & 0 & 9 & 10 & 13 \\ 18 & 8 & 9 & 0 & 14
+    & 20 \\ 21 & 6 & 10 & 14 & 0 & 11 \\ 16 & 15 & 13 & 20 & 11 & 0 \end{pmatrix}$. Apply the approximate
+    method: minimum spanning tree, preorder from A (children in alphabetical order) and back to A. How
+    many minutes does the route take?'
+respuesta:
+  numero: 68
+pistas:
+- es: Primero el árbol, con Kruskal o con Prim.
+  en: First the tree, with Kruskal or Prim.
+- es: El árbol tiene las aristas BE, BC, BD, EF, AC. Cuélgalo de A.
+  en: The tree has edges BE, BC, BD, EF, AC. Hang it from A.
+explicacion:
+  es: El árbol mínimo es BE, BC, BD, EF, AC y pesa $44$. El preorden es A, C, B, D, E, F, y la ruta suma
+    $12 + 7 + 8 + 14 + 11 + 16 = 68$. La óptima es $62$.
+  en: The minimum tree is BE, BC, BD, EF, AC and weighs $44$. The preorder is A, C, B, D, E, F, and the
+    route adds up to $12 + 7 + 8 + 14 + 11 + 16 = 68$. The optimum is $62$.

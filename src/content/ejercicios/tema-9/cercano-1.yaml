@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- viajante
+enunciado:
+  es: Los minutos entre los sitios A, B, C y D, en ese orden, son $\begin{pmatrix} 0 & 14 & 9 & 17 \\
+    14 & 0 & 10 & 19 \\ 9 & 10 & 0 & 11 \\ 17 & 19 & 11 & 0 \end{pmatrix}$. Se sale de A y se va siempre
+    al sitio más cercano sin visitar; al final se vuelve a A. ¿Cuántos minutos se tarda?
+  en: The minutes between the places A, B, C and D, in that order, are $\begin{pmatrix} 0 & 14 & 9 & 17
+    \\ 14 & 0 & 10 & 19 \\ 9 & 10 & 0 & 11 \\ 17 & 19 & 11 & 0 \end{pmatrix}$. You start at A and always
+    go to the nearest unvisited place; at the end you return to A. How many minutes does it take?
+respuesta:
+  numero: 55
+pistas:
+- es: No olvides el viaje de vuelta.
+  en: Do not forget the trip back.
+explicacion:
+  es: 'La ruta es A, C, B, D, A: $9 + 10 + 19 + 17 = 55$. La mejor posible tarda $52$.'
+  en: 'The route is A, C, B, D, A: $9 + 10 + 19 + 17 = 55$. The best possible takes $52$.'

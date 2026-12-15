@@ -34,8 +34,8 @@ The theory is complete; the exercises will be published block by block.
 5. [Connectivity](temario/tema-5/) · [summary](resumen/tema-5/) · [exercises](ejercicios/tema-5/) · [exam](ejercicios/tema-5/examen/)
 6. [Shortest paths](temario/tema-6/) · [summary](resumen/tema-6/) · [exercises](ejercicios/tema-6/) · [exam](ejercicios/tema-6/examen/)
 7. [Trees](temario/tema-7/) · [summary](resumen/tema-7/) · [exercises](ejercicios/tema-7/) · [exam](ejercicios/tema-7/examen/)
-8. [Minimum spanning trees](temario/tema-8/) · [summary](resumen/tema-8/)
-9. [Eulerian and Hamiltonian graphs](temario/tema-9/) · [summary](resumen/tema-9/)
+8. [Minimum spanning trees](temario/tema-8/) · [summary](resumen/tema-8/) · [exercises](ejercicios/tema-8/) · [exam](ejercicios/tema-8/examen/)
+9. [Eulerian and Hamiltonian graphs](temario/tema-9/) · [summary](resumen/tema-9/) · [exercises](ejercicios/tema-9/) · [exam](ejercicios/tema-9/examen/)
 
 ### Computational complexity
 

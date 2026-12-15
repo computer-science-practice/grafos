@@ -1,0 +1,25 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- aproximacion-del-viajante
+enunciado:
+  es: 'Los minutos entre los sitios A, B, C, D y E, en ese orden, son $\begin{pmatrix} 0 & 15 & 14 & 3
+    & 18 \\ 15 & 0 & 9 & 16 & 13 \\ 14 & 9 & 0 & 17 & 5 \\ 3 & 16 & 17 & 0 & 20 \\ 18 & 13 & 5 & 20 &
+    0 \end{pmatrix}$. Aplica el método aproximado: árbol generador mínimo, preorden desde A (los hijos,
+    en orden alfabético) y vuelta a A. ¿Cuántos minutos tarda la ruta?'
+  en: 'The minutes between the places A, B, C, D and E, in that order, are $\begin{pmatrix} 0 & 15 & 14
+    & 3 & 18 \\ 15 & 0 & 9 & 16 & 13 \\ 14 & 9 & 0 & 17 & 5 \\ 3 & 16 & 17 & 0 & 20 \\ 18 & 13 & 5 & 20
+    & 0 \end{pmatrix}$. Apply the approximate method: minimum spanning tree, preorder from A (children
+    in alphabetical order) and back to A. How many minutes does the route take?'
+respuesta:
+  numero: 59
+pistas:
+- es: Primero el árbol, con Kruskal o con Prim.
+  en: First the tree, with Kruskal or Prim.
+- es: El árbol tiene las aristas AD, CE, BC, AC. Cuélgalo de A.
+  en: The tree has edges AD, CE, BC, AC. Hang it from A.
+explicacion:
+  es: El árbol mínimo es AD, CE, BC, AC y pesa $31$. El preorden es A, C, B, E, D, y la ruta suma $14
+    + 9 + 13 + 20 + 3 = 59$. La óptima es $51$.
+  en: The minimum tree is AD, CE, BC, AC and weighs $31$. The preorder is A, C, B, E, D, and the route
+    adds up to $14 + 9 + 13 + 20 + 3 = 59$. The optimum is $51$.

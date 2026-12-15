@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- itinerario-euleriano
+- teorema-de-euler
+enunciado:
+  es: ¿Puede un grafo conexo tener exactamente un vértice de grado impar?
+  en: Can a connected graph have exactly one vertex of odd degree?
+opciones:
+- texto:
+    es: Sí, y entonces tiene un circuito euleriano
+    en: Yes, and then it has an Eulerian circuit
+  porque:
+    es: El circuito pide que todos sean pares.
+    en: The circuit requires all of them to be even.
+- texto:
+    es: Sí, y entonces tiene un itinerario euleriano
+    en: Yes, and then it has an Eulerian trail
+  porque:
+    es: El itinerario pide dos impares, y uno solo no puede haber.
+    en: The trail requires two odd ones, and there cannot be just one.
+- texto:
+    es: Solo si tiene un número impar de vértices
+    en: Only if it has an odd number of vertices
+  porque:
+    es: No depende del orden.
+    en: It does not depend on the order.
+- texto:
+    es: No, nunca
+    en: No, never
+  correcta: true
+  porque:
+    es: La suma de los grados sería impar.
+    en: The sum of the degrees would be odd.
+pistas:
+- es: Recuerda cuánto suman los grados.
+  en: Recall what the degrees add up to.
+explicacion:
+  es: Por el [[lema-del-apreton-de-manos|lema del apretón de manos]], el número de vértices de grado impar
+    es par.
+  en: By the [[lema-del-apreton-de-manos|handshaking lemma]], the number of odd-degree vertices is even.

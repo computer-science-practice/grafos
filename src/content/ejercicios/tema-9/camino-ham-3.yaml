@@ -1,0 +1,59 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- ciclo-hamiltoniano
+enunciado:
+  es: El grafo de la figura no tiene ningún ciclo hamiltoniano, pero sí un camino hamiltoniano. Escribe
+    uno.
+  en: The graph in the figure has no Hamiltonian cycle, but it does have a Hamiltonian path. Write one.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.4
+      - 0
+      B:
+      - 2.8
+      - 2.6
+      C:
+      - 2.8
+      - 1.3
+      D:
+      - 1.4
+      - 2.6
+      E:
+      - 0
+      - 0
+      F:
+      - 0
+      - 2.6
+      G:
+      - 2.8
+      - 0
+      H:
+      - 1.4
+      - 1.3
+      I:
+      - 0
+      - 1.3
+    aristas: A-E A-G A-H B-C B-D B-H D-F E-I F-H F-I G-H H-I
+respuesta:
+  construir:
+    que: camino-hamiltoniano
+    grafo: A-E A-G A-H B-C B-D B-H D-F E-I F-H F-I G-H H-I
+    ejemplo:
+    - C
+    - B
+    - D
+    - F
+    - H
+    - G
+    - A
+    - E
+    - I
+pistas:
+- es: Un vértice de grado $1$ solo puede ser un extremo.
+  en: A vertex of degree $1$ can only be an end.
+explicacion:
+  es: 'Por ejemplo: C, B, D, F, H, G, A, E, I.'
+  en: 'For example: C, B, D, F, H, G, A, E, I.'

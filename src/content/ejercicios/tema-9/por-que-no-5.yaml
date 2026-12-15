@@ -1,0 +1,66 @@
+tipo: test
+dificultad: alta
+conceptos:
+- condiciones-necesarias-hamiltoniano
+enunciado:
+  es: El grafo de la figura no es hamiltoniano. ¿Qué lo demuestra?
+  en: The graph in the figure is not Hamiltonian. What proves it?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.4
+      - 0
+      B:
+      - 2.8
+      - 1.3
+      C:
+      - 2.8
+      - 0
+      D:
+      - 1.4
+      - 1.3
+      E:
+      - 0
+      - 2.6
+      F:
+      - 0
+      - 1.3
+      G:
+      - 2.8
+      - 2.6
+      H:
+      - 1.4
+      - 2.6
+      I:
+      - 0
+      - 0
+    aristas: A-C A-I B-C B-G C-D D-E D-G D-I E-F E-H F-I G-H
+opciones:
+- texto:
+    es: Tiene un vértice de grado $1$
+    en: It has a vertex of degree $1$
+  porque:
+    es: Todos los vértices tienen grado $2$ o más.
+    en: Every vertex has degree $2$ or more.
+- texto:
+    es: Tiene un vértice de corte, aunque ningún vértice de grado $1$
+    en: It has a cut vertex, although no vertex of degree $1$
+  porque:
+    es: Comprueba si al quitar algún vértice se parte, y si hay alguno de grado $1$.
+    en: Check whether removing some vertex splits it, and whether any has degree $1$.
+- texto:
+    es: Es bipartito con dos grupos de distinto tamaño
+    en: It is bipartite with two groups of different sizes
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Comprueba las condiciones una a una, empezando por los grados.
+  en: Check the conditions one by one, starting with the degrees.
+explicacion:
+  es: Los grupos son {A, B, D, F, H} y {C, E, G, I}. El ciclo alterna, así que necesitaría los mismos
+    de cada uno.
+  en: The groups are {A, B, D, F, H} and {C, E, G, I}. A cycle alternates, so it would need the same number
+    from each.
