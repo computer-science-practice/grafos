@@ -1,0 +1,13 @@
+nombre: { es: "Coste de un algoritmo", en: "Cost of an algorithm" }
+tipo: definicion
+definicion:
+  es: 'El coste temporal de un algoritmo, $T(n)$, es el número de operaciones elementales que hace en función del tamaño $n$ de la entrada.'
+  en: 'The time cost of an algorithm, $T(n)$, is the number of elementary operations it performs as a function of the input size $n$.'
+ejemplo:
+  es: 'Buscar el máximo de una lista de $n$ números comparando cada uno con el mayor visto cuesta $n - 1$ comparaciones.'
+  en: 'Finding the maximum of a list of $n$ numbers by comparing each one with the largest seen takes $n - 1$ comparisons.'
+alias: { es: ["complejidad temporal", "operación elemental", "tiempo de ejecución", "tamaño de la entrada"], en: ["time complexity", "elementary operation", "running time", "input size"] }
+relacionados: [algoritmo, caso-peor, notacion-o]
+errores:
+  - es: 'Medir el coste en segundos: los segundos dependen del ordenador; el número de operaciones, no.'
+    en: 'Measuring the cost in seconds: seconds depend on the computer; the number of operations does not.'

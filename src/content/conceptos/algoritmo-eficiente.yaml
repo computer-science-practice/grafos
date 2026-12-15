@@ -1,0 +1,13 @@
+nombre: { es: "Algoritmo eficiente", en: "Efficient algorithm" }
+tipo: definicion
+definicion:
+  es: 'Un algoritmo se considera eficiente si su coste en el caso peor es polinómico: $O(n^k)$ para algún $k$ fijo. Los de coste exponencial o factorial no lo son.'
+  en: 'An algorithm is considered efficient if its worst-case cost is polynomial: $O(n^k)$ for some fixed $k$. Those with exponential or factorial cost are not.'
+ejemplo:
+  es: '$O(n \log n)$ y $O(n^3)$ son eficientes; $O(2^n)$ y $O(n!)$, no.'
+  en: '$O(n \log n)$ and $O(n^3)$ are efficient; $O(2^n)$ and $O(n!)$ are not.'
+alias: { es: ["coste polinómico", "tiempo polinómico", "fuerza bruta"], en: ["polynomial cost", "polynomial time", "brute force"] }
+relacionados: [ordenes-de-crecimiento, notacion-o]
+errores:
+  - es: 'Confiar en que un ordenador más rápido arregle un coste exponencial: con uno $1000$ veces más rápido, $2^n$ solo permite $10$ elementos más.'
+    en: 'Trusting a faster computer to fix an exponential cost: with one $1000$ times faster, $2^n$ only allows $10$ more elements.'

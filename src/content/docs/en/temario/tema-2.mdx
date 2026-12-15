@@ -1,0 +1,232 @@
+---
+title: 'Topic 2. Algorithms and their cost'
+description: What an algorithm is and how to write it in pseudocode; elementary operations, worst case, big O notation, orders of growth, cost of loops, binary search and efficient algorithms.
+sidebar:
+  label: '2. Algorithms and their cost'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Two programs give the same answer. With $100$ pieces of data both take an instant; with a million, one takes
+an instant and the other several days. This topic teaches you to see the difference **before** running them,
+by counting steps. It will be used for every graph algorithm and is the basis of the last block, which
+studies problems for which nobody knows a fast method.
+
+## Algorithms and pseudocode
+
+<Explica concepto="algoritmo">
+
+An **algorithm** is a finite list of precise steps that, for **any** valid input, finishes and gives the
+correct answer. To describe it without tying it to a programming language we use **pseudocode**. This one finds
+the largest number in a list $L$ with $n$ elements:
+
+```
+function maximum(L)
+    m ← L[1]
+    for i ← 2 to n
+        if L[i] > m then
+            m ← L[i]
+    return m
+```
+
+The arrow ← stores a value in a variable, and $L[i]$ is the element at position $i$, starting from $1$. The
+indentation shows what is inside each loop and each condition.
+
+Why is it correct? Because after each pass $m$ is the largest of the elements seen so far. When all of them have
+been seen, it is the largest in the list. A few tests may find a mistake, but only an argument like this one
+guarantees that there is none.
+
+</Explica>
+
+## Counting operations
+
+<Explica concepto="coste-de-un-algoritmo">
+
+Measuring seconds is no use for comparing algorithms: they depend on the computer, on the language and on whatever
+else is running. What we count is **elementary operations**: adding, comparing or storing two numbers, steps that
+take a fixed time whatever the input.
+
+The **time cost** $T(n)$ is the number of those operations as a function of the **size** $n$ of the input. For a
+list, the size is the number of elements; for a graph, we will use the number of vertices and the number of edges.
+The algorithm above compares $L[i] > m$ once for each $i$ from $2$ to $n$: it makes $n - 1$ comparisons. If the
+list is twice as long, it works twice as much.
+
+</Explica>
+
+<Explica concepto="caso-peor">
+
+Sometimes the cost does not depend on the size alone. To look for a name in an unsorted list, its elements are
+checked one by one:
+
+```
+function search(L, x)
+    for i ← 1 to n
+        if L[i] = x then
+            return i
+    return "not found"
+```
+
+If the name comes first, one comparison is enough: that is the **best case**. If it comes last, or is missing, $n$
+are needed: that is the **worst case**. Unless stated otherwise, the cost of an algorithm is that of the worst case,
+because it is a guarantee: with an input of that size it will never take longer.
+
+</Explica>
+
+## Big O notation
+
+<Explica concepto="notacion-o">
+
+Counting every operation exactly is tedious and adds little. An algorithm that performs $3n^2 + 10n + 5$ operations
+and another that performs $n^2$ behave in the same way as the input grows: if $n$ doubles, the work is multiplied by
+roughly four in both. **Big O notation** keeps just that.
+
+We say that $f(n)$ is $O(g(n))$ if there are a constant $c > 0$ and an $n_0$ such that
+
+$$
+f(n) \le c \cdot g(n) \quad \text{for all } n \ge n_0.
+$$
+
+That is: from some size on, $f$ stays below $g$ multiplied by a constant. In the example, if $n \ge 1$ then
+$n \le n^2$ and $1 \le n^2$, so
+
+$$
+3n^2 + 10n + 5 \le 3n^2 + 10n^2 + 5n^2 = 18n^2.
+$$
+
+With $c = 18$ and $n_0 = 1$, this proves that it is $O(n^2)$.
+
+Big O is a **ceiling**, not an equality: $5n$ is $O(n)$, but also $O(n^2)$. What is useful is to give the tightest
+ceiling. When $f$ is $O(g)$ and $g$ is also $O(f)$, both grow equally fast, and we write $\Theta(g(n))$.
+
+</Explica>
+
+<Explica concepto="ordenes-de-crecimiento">
+
+To find the order of a function there is no need to look for constants every time. Two rules are enough:
+
+- In a **sum**, keep the term that grows fastest.
+- Drop the **constants** that multiply.
+
+So $5n \log n + 100n + n^2$ is $O(n^2)$, and $7 \cdot 2^n + n^{10}$ is $O(2^n)$. To know which term rules, this is the
+scale, from slowest to fastest growth:
+
+$$
+1 < \log n < n < n \log n < n^2 < n^3 < 2^n < n!
+$$
+
+The logarithm is in base $2$, although inside the O it makes no difference: changing the base only multiplies by a
+constant. The table shows how many operations that means, rounded:
+
+| $n$ | $\log_2 n$ | $n \log_2 n$ | $n^2$ | $n^3$ | $2^n$ |
+|---:|---:|---:|---:|---:|---:|
+| $10$ | $3{,}3$ | $33$ | $100$ | $1000$ | $1024$ |
+| $50$ | $5{,}6$ | $282$ | $2500$ | $125\,000$ | $1{,}1 \cdot 10^{15}$ |
+| $1000$ | $10$ | $9966$ | $10^6$ | $10^9$ | $1{,}1 \cdot 10^{301}$ |
+
+At a billion operations per second, $n^3$ with $n = 50$ is a tenth of a millisecond. With the same $n$, $2^n$ is about
+$13$ days, and $n!$ goes far beyond the age of the universe.
+
+</Explica>
+
+## Working out the cost of an algorithm
+
+<Explica concepto="coste-de-bucles">
+
+The order of almost any algorithm follows from three rules:
+
+- **One after the other: add**, and the largest remains. An $O(n)$ piece followed by an $O(n^2)$ one is $O(n^2)$.
+- **Loop: add up the cost of every pass.** If they all cost the same, multiply the number of passes by the cost of
+  one.
+- **Conditional: the most expensive branch**, plus the cost of the condition.
+
+This algorithm checks whether a list has a repeated element by comparing each one with those after it:
+
+```
+function has_repeats(L)
+    for i ← 1 to n − 1
+        for j ← i + 1 to n
+            if L[i] = L[j] then
+                return true
+    return false
+```
+
+In the worst case there are no repeats and every comparison is made. The inner loop does not always run the same
+number of times: it is $n - 1$ the first time, $n - 2$ the second, and so on down to $1$. In total:
+
+$$
+(n-1) + (n-2) + \dots + 1 = \frac{n(n-1)}{2}.
+$$
+
+This is $O(n^2)$. Incidentally, it is the number of pairs that can be formed with $n$ elements, $\binom{n}{2}$ (see
+[[combinaciones|combinations]]). With $1000$ elements it is $499\,500$ comparisons.
+
+</Explica>
+
+<Explica concepto="coste-logaritmico">
+
+If the list is **sorted**, there is a much better way to search than checking one by one. **Binary search** looks at
+the middle element. If it is the target, it has finished. If not, it knows which half the target may be in and
+discards the other:
+
+```
+function binary_search(L, x)
+    a ← 1;  b ← n
+    while a ≤ b
+        m ← integer part of (a + b) / 2
+        if L[m] = x then
+            return m
+        if L[m] < x then
+            a ← m + 1
+        else
+            b ← m − 1
+    return "not found"
+```
+
+Looking for $33$ in the list $4, 9, 15, 21, 28, 33, 40, 52, 61, 70$:
+
+| Step | $a$ | $b$ | $m$ | $L[m]$ | Decision |
+|---:|---:|---:|---:|---:|---|
+| 1 | $1$ | $10$ | $5$ | $28$ | smaller: continue to the right |
+| 2 | $6$ | $10$ | $8$ | $52$ | larger: continue to the left |
+| 3 | $6$ | $7$ | $6$ | $33$ | found |
+
+Each step leaves at most half of the elements. The number of times $n$ can be halved before reaching $1$ is roughly
+$\log_2 n$, so the cost is $O(\log n)$. To be precise, $\lfloor \log_2 n \rfloor + 1$ steps are enough (the logarithm
+rounded down, plus one): $10$ for a thousand elements and $20$ for a million.
+
+This is how to recognise a logarithmic cost: a loop in which what remains **is divided** at each pass, instead of going
+down one by one.
+
+</Explica>
+
+## What an efficient algorithm is
+
+<Explica concepto="algoritmo-eficiente">
+
+An algorithm is considered **efficient** if its worst-case cost is **polynomial**: $O(n^k)$ for some fixed exponent $k$.
+That includes $O(\log n)$, $O(n \log n)$ and $O(n^3)$, but not $O(2^n)$ or $O(n!)$.
+
+The line is drawn there because a better computer helps the first group and hardly helps the second. With a machine
+$1000$ times faster and the same amount of time:
+
+- with cost $n^3$, we can solve cases $10$ times larger, because $10^3 = 1000$;
+- with cost $2^n$, we can only add about $10$ elements, because $2^{10} \approx 1000$.
+
+Exponential costs appear with **brute force**: trying every possibility. If all the subsets of $n$ elements must be
+tried, there are $2^n$; if all the orderings, $n!$. Counting as in topic 1 helps you find out in time that it is not a
+good idea.
+
+This does not mean that polynomial is always fast: $n^{20}$ is no use in practice either. But the polynomial algorithms
+that are actually used tend to have small exponents.
+
+</Explica>
+
+## For practice
+
+1. Give the order of $4n^3 + 2n^2 \log n + 500$ and of $3 \cdot 2^n + n^5$.
+2. Find $c$ and $n_0$ that prove that $6n + 20$ is $O(n)$.
+3. How many checks does binary search need at most in a list of $500$ elements?
+4. An algorithm goes through a list of $n$ elements and, for each one, runs a binary search in another sorted list of
+   $n$ elements. What is its cost?
+5. An $O(n^2)$ algorithm takes $2$ seconds with $n = 1000$. Roughly how long will it take with $n = 5000$?

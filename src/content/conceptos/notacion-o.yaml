@@ -1,0 +1,14 @@
+nombre: { es: "Notación O", en: "Big O notation" }
+tipo: definicion
+definicion:
+  es: 'Se dice que $f(n)$ es $O(g(n))$ si hay una constante $c > 0$ y un $n_0$ tales que $f(n) \le c \cdot g(n)$ para todo $n \ge n_0$: a partir de cierto tamaño, $f$ no crece más deprisa que $g$, salvo una constante.'
+  en: 'We say that $f(n)$ is $O(g(n))$ if there are a constant $c > 0$ and an $n_0$ such that $f(n) \le c \cdot g(n)$ for all $n \ge n_0$: from some size on, $f$ grows no faster than $g$, up to a constant.'
+formula: '$f(n) \le c \cdot g(n), \qquad n \ge n_0$'
+ejemplo:
+  es: '$3n^2 + 10n + 5$ es $O(n^2)$: para $n \ge 1$ no pasa de $18 n^2$.'
+  en: '$3n^2 + 10n + 5$ is $O(n^2)$: for $n \ge 1$ it is at most $18 n^2$.'
+alias: { es: ["O grande", "cota asintótica", "orden de una función", "notación theta"], en: ["big oh", "asymptotic bound", "order of a function", "theta notation"] }
+relacionados: [ordenes-de-crecimiento, caso-peor, coste-de-bucles]
+errores:
+  - es: 'Leer O como "es igual de rápido": es un tope, y $5n$ también es $O(n^2)$, aunque lo más útil sea decir $O(n)$.'
+    en: 'Reading O as "equally fast": it is a ceiling, and $5n$ is also $O(n^2)$, although saying $O(n)$ is more useful.'

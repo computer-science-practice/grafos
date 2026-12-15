@@ -1,0 +1,14 @@
+nombre: { es: "Órdenes de crecimiento", en: "Orders of growth" }
+tipo: regla
+definicion:
+  es: 'De menor a mayor: constante, logarítmico, lineal, $n \log n$, cuadrático, cúbico, exponencial y factorial. En una suma manda el término que más crece, y las constantes que multiplican no cuentan.'
+  en: 'From slowest to fastest growing: constant, logarithmic, linear, $n \log n$, quadratic, cubic, exponential and factorial. In a sum the fastest-growing term rules, and constant factors do not count.'
+formula: '$1 < \log n < n < n \log n < n^2 < n^3 < 2^n < n!$'
+ejemplo:
+  es: '$5n \log n + 100 n + n^2$ es $O(n^2)$.'
+  en: '$5n \log n + 100 n + n^2$ is $O(n^2)$.'
+alias: { es: ["crecimiento lineal", "crecimiento cuadrático", "crecimiento exponencial", "término dominante"], en: ["linear growth", "quadratic growth", "exponential growth", "dominant term"] }
+relacionados: [notacion-o, algoritmo-eficiente]
+errores:
+  - es: 'Confundir $n^2$ con $2^n$: en el primero la base crece; en el segundo crece el exponente, y pronto es enorme.'
+    en: 'Confusing $n^2$ with $2^n$: in the first the base grows; in the second the exponent grows, and it soon becomes huge.'

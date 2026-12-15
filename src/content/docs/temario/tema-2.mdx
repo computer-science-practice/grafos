@@ -1,0 +1,235 @@
+---
+title: 'Tema 2. Algoritmos y su coste'
+description: Qué es un algoritmo y cómo se escribe en pseudocódigo; operaciones elementales, caso peor, notación O, órdenes de crecimiento, coste de bucles, búsqueda binaria y algoritmos eficientes.
+sidebar:
+  label: '2. Algoritmos y su coste'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Dos programas dan la misma respuesta. Con $100$ datos los dos tardan un instante; con un millón, uno
+tarda un instante y el otro, varios días. Este tema enseña a ver la diferencia **antes** de ejecutarlos,
+contando pasos. Se usará en cada algoritmo sobre grafos y es la base del último bloque, donde se
+estudian problemas para los que nadie conoce un método rápido.
+
+## Algoritmos y pseudocódigo
+
+<Explica concepto="algoritmo">
+
+Un **algoritmo** es una lista finita de pasos precisos que, para **cualquier** entrada válida, termina
+y da la respuesta correcta. Para describirlo sin atarse a un lenguaje de programación se usa
+**pseudocódigo**. Este encuentra el mayor número de una lista $L$ con $n$ elementos:
+
+```
+función máximo(L)
+    m ← L[1]
+    para i ← 2 hasta n
+        si L[i] > m entonces
+            m ← L[i]
+    devolver m
+```
+
+La flecha ← guarda un valor en una variable, y $L[i]$ es el elemento que ocupa el puesto $i$, empezando
+por el $1$. El sangrado indica qué queda dentro de cada bucle y de cada condición.
+
+¿Por qué es correcto? Porque tras cada vuelta $m$ es el mayor de los elementos mirados hasta entonces.
+Cuando se han mirado todos, es el mayor de la lista. Unas cuantas pruebas pueden encontrar un fallo,
+pero solo un razonamiento así asegura que no lo hay.
+
+</Explica>
+
+## Contar operaciones
+
+<Explica concepto="coste-de-un-algoritmo">
+
+Medir segundos no sirve para comparar algoritmos: dependen del ordenador, del lenguaje y de qué más se
+esté ejecutando. Lo que se cuenta son **operaciones elementales**: sumar, comparar o guardar dos números,
+pasos que tardan un tiempo fijo, sea cual sea la entrada.
+
+El **coste temporal** $T(n)$ es el número de esas operaciones en función del **tamaño** $n$ de la
+entrada. En una lista, el tamaño es el número de elementos; en un grafo, se usarán el número de vértices
+y el de aristas. El algoritmo anterior compara $L[i] > m$ una vez por cada $i$ de $2$ a $n$: hace
+$n - 1$ comparaciones. Si la lista es el doble de larga, trabaja el doble.
+
+</Explica>
+
+<Explica concepto="caso-peor">
+
+A veces el coste no depende solo del tamaño. Para buscar un nombre en una lista desordenada se miran sus
+elementos uno a uno:
+
+```
+función buscar(L, x)
+    para i ← 1 hasta n
+        si L[i] = x entonces
+            devolver i
+    devolver "no está"
+```
+
+Si el nombre es el primero, basta una comparación: es el **caso mejor**. Si es el último, o no está, hacen
+falta $n$: es el **caso peor**. Salvo que se diga otra cosa, el coste de un algoritmo es el del caso peor,
+porque es una garantía: con una entrada de ese tamaño nunca tardará más.
+
+</Explica>
+
+## La notación O
+
+<Explica concepto="notacion-o">
+
+Contar todas las operaciones con exactitud es pesado y aporta poco. Un algoritmo que hace $3n^2 + 10n + 5$
+operaciones y otro que hace $n^2$ se comportan igual al crecer la entrada: si $n$ se duplica, el
+trabajo se multiplica más o menos por cuatro en los dos. La **notación O** se queda con eso.
+
+Se dice que $f(n)$ es $O(g(n))$ si hay una constante $c > 0$ y un $n_0$ tales que
+
+$$
+f(n) \le c \cdot g(n) \quad \text{para todo } n \ge n_0.
+$$
+
+Es decir: a partir de cierto tamaño, $f$ queda por debajo de $g$ multiplicada por una constante. En el ejemplo, si
+$n \ge 1$ se cumple $n \le n^2$ y $1 \le n^2$, así que
+
+$$
+3n^2 + 10n + 5 \le 3n^2 + 10n^2 + 5n^2 = 18n^2.
+$$
+
+Con $c = 18$ y $n_0 = 1$ queda demostrado que es $O(n^2)$.
+
+La O es un **tope**, no una igualdad: $5n$ es $O(n)$, pero también $O(n^2)$. Lo útil es dar el tope
+más ajustado. Cuando $f$ es $O(g)$ y además $g$ es $O(f)$, las dos crecen igual de deprisa, y se escribe
+$\Theta(g(n))$.
+
+</Explica>
+
+<Explica concepto="ordenes-de-crecimiento">
+
+Para hallar el orden de una función no hace falta buscar constantes cada vez. Bastan dos reglas:
+
+- En una **suma**, se queda el término que más crece.
+- Las **constantes** que multiplican se quitan.
+
+Así, $5n \log n + 100n + n^2$ es $O(n^2)$, y $7 \cdot 2^n + n^{10}$ es $O(2^n)$. Para saber qué término manda, esta es
+la escala, de menor a mayor crecimiento:
+
+$$
+1 < \log n < n < n \log n < n^2 < n^3 < 2^n < n!
+$$
+
+El logaritmo es en base $2$, aunque dentro de la O da igual: cambiar de base solo multiplica por una
+constante. La tabla muestra cuántas operaciones son, redondeando:
+
+| $n$ | $\log_2 n$ | $n \log_2 n$ | $n^2$ | $n^3$ | $2^n$ |
+|---:|---:|---:|---:|---:|---:|
+| $10$ | $3{,}3$ | $33$ | $100$ | $1000$ | $1024$ |
+| $50$ | $5{,}6$ | $282$ | $2500$ | $125\,000$ | $1{,}1 \cdot 10^{15}$ |
+| $1000$ | $10$ | $9966$ | $10^6$ | $10^9$ | $1{,}1 \cdot 10^{301}$ |
+
+A mil millones de operaciones por segundo, $n^3$ con $n = 50$ es una décima de milisegundo. Con el mismo
+$n$, $2^n$ son unos $13$ días, y $n!$ está muy lejos de la edad del universo.
+
+</Explica>
+
+## Calcular el coste de un algoritmo
+
+<Explica concepto="coste-de-bucles">
+
+El orden de casi cualquier algoritmo se saca con tres reglas:
+
+- **Uno tras otro: se suman**, y queda el mayor. Un trozo $O(n)$ seguido de otro $O(n^2)$ es $O(n^2)$.
+- **Bucle: se suma lo que cuesta cada vuelta.** Si todas cuestan lo mismo, se multiplica el número de
+  vueltas por el coste de una.
+- **Condicional: la rama más cara**, más lo que cueste la condición.
+
+Este algoritmo comprueba si una lista tiene algún elemento repetido comparando cada uno con los que van
+detrás:
+
+```
+función hay_repetidos(L)
+    para i ← 1 hasta n − 1
+        para j ← i + 1 hasta n
+            si L[i] = L[j] entonces
+                devolver cierto
+    devolver falso
+```
+
+En el caso peor no hay repetidos y se hacen todas las comparaciones. El bucle interior no da siempre las
+mismas vueltas: son $n - 1$ la primera vez, $n - 2$ la segunda y así hasta $1$. En total:
+
+$$
+(n-1) + (n-2) + \dots + 1 = \frac{n(n-1)}{2}.
+$$
+
+Es $O(n^2)$. De paso, es el número de parejas que se pueden formar con $n$ elementos,
+$\binom{n}{2}$ (ver [[combinaciones]]). Con $1000$ elementos son $499\,500$ comparaciones.
+
+</Explica>
+
+<Explica concepto="coste-logaritmico">
+
+Si la lista está **ordenada**, hay una forma de buscar mucho mejor que mirar uno a uno. La **búsqueda
+binaria** mira el elemento del centro. Si es el buscado, ha terminado. Si no, sabe en qué mitad puede
+estar y descarta la otra:
+
+```
+función búsqueda_binaria(L, x)
+    a ← 1;  b ← n
+    mientras a ≤ b
+        m ← parte entera de (a + b) / 2
+        si L[m] = x entonces
+            devolver m
+        si L[m] < x entonces
+            a ← m + 1
+        si no
+            b ← m − 1
+    devolver "no está"
+```
+
+Buscar el $33$ en la lista $4, 9, 15, 21, 28, 33, 40, 52, 61, 70$:
+
+| Paso | $a$ | $b$ | $m$ | $L[m]$ | Decisión |
+|---:|---:|---:|---:|---:|---|
+| 1 | $1$ | $10$ | $5$ | $28$ | es menor: seguir a la derecha |
+| 2 | $6$ | $10$ | $8$ | $52$ | es mayor: seguir a la izquierda |
+| 3 | $6$ | $7$ | $6$ | $33$ | encontrado |
+
+Cada paso deja como mucho la mitad de los elementos. El número de veces que se puede partir $n$ por la
+mitad hasta llegar a $1$ es, más o menos, $\log_2 n$, así que el coste es $O(\log n)$. En concreto, bastan
+$\lfloor \log_2 n \rfloor + 1$ pasos (el logaritmo redondeado hacia abajo, más uno): $10$ para mil elementos y
+$20$ para un millón.
+
+Esta es la señal para reconocer un coste logarítmico: un bucle en el que lo que queda **se divide** en cada
+vuelta, en lugar de bajar de uno en uno.
+
+</Explica>
+
+## Qué es un algoritmo eficiente
+
+<Explica concepto="algoritmo-eficiente">
+
+Un algoritmo se considera **eficiente** si su coste en el caso peor es **polinómico**: $O(n^k)$ para algún
+exponente $k$ fijo. Entran $O(\log n)$, $O(n \log n)$ u $O(n^3)$, pero no $O(2^n)$ ni $O(n!)$.
+
+La frontera está ahí porque un ordenador mejor ayuda a unos y apenas a los otros. Con una máquina $1000$ veces más
+rápida y en el mismo tiempo:
+
+- con coste $n^3$, se resuelven casos $10$ veces más grandes, porque $10^3 = 1000$;
+- con coste $2^n$, solo se pueden añadir unos $10$ elementos, porque $2^{10} \approx 1000$.
+
+Los costes exponenciales aparecen con la **fuerza bruta**: probar todas las posibilidades. Si hay que probar
+todos los subconjuntos de $n$ elementos, son $2^n$; si hay que probar todas las ordenaciones, $n!$. Contar como
+en el tema 1 sirve para descubrir a tiempo que no es buena idea.
+
+No significa que polinómico sea siempre rápido: $n^{20}$ tampoco sirve en la práctica. Pero los
+algoritmos polinómicos que se usan suelen tener exponentes pequeños.
+
+</Explica>
+
+## Para practicar
+
+1. Da el orden de $4n^3 + 2n^2 \log n + 500$ y el de $3 \cdot 2^n + n^5$.
+2. Encuentra $c$ y $n_0$ que demuestren que $6n + 20$ es $O(n)$.
+3. ¿Cuántas comprobaciones necesita como mucho la búsqueda binaria en una lista de $500$ elementos?
+4. Un algoritmo recorre una lista de $n$ elementos y, para cada uno, hace una búsqueda binaria en otra
+   lista ordenada de $n$ elementos. ¿Cuál es su coste?
+5. Un algoritmo $O(n^2)$ tarda $2$ segundos con $n = 1000$. ¿Cuánto tardará, más o menos, con $n = 5000$?

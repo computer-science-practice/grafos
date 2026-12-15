@@ -1,0 +1,13 @@
+nombre: { es: "Caso peor", en: "Worst case" }
+tipo: definicion
+definicion:
+  es: 'El coste en el caso peor es el mayor número de operaciones que el algoritmo puede necesitar entre todas las entradas de tamaño $n$.'
+  en: 'The worst-case cost is the largest number of operations the algorithm may need over all the inputs of size $n$.'
+ejemplo:
+  es: 'Buscar un nombre en una lista desordenada cuesta $1$ comparación si está el primero y $n$ si está el último o no está: el caso peor es $n$.'
+  en: 'Looking for a name in an unsorted list takes $1$ comparison if it comes first and $n$ if it comes last or is missing: the worst case is $n$.'
+alias: { es: ["peor caso", "caso mejor", "caso medio"], en: ["worst-case cost", "best case", "average case"] }
+relacionados: [coste-de-un-algoritmo, notacion-o]
+errores:
+  - es: 'Pensar que el caso peor es el de una entrada muy grande: se comparan entradas del mismo tamaño.'
+    en: 'Thinking the worst case means a very large input: it compares inputs of the same size.'

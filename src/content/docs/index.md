@@ -25,7 +25,7 @@ Los temas se publican uno a uno, por bloques.
 ### Fundamentos
 
 1. [Funciones y conteo](temario/tema-1/) · [resumen](resumen/tema-1/)
-2. Algoritmos y su coste
+2. [Algoritmos y su coste](temario/tema-2/) · [resumen](resumen/tema-2/)
 
 ### Teoría de grafos
 

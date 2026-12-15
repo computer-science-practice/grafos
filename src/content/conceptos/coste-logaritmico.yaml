@@ -1,0 +1,14 @@
+nombre: { es: "Búsqueda binaria y coste logarítmico", en: "Binary search and logarithmic cost" }
+tipo: metodo
+definicion:
+  es: 'La búsqueda binaria busca en una lista ordenada mirando el elemento central y descartando la mitad donde no puede estar. Todo algoritmo que en cada paso, de coste constante, reduce el problema a la mitad cuesta $O(\log n)$.'
+  en: 'Binary search looks in a sorted list by checking the middle element and discarding the half where the target cannot be. Any algorithm that halves the problem at each constant-cost step costs $O(\log n)$.'
+formula: '$\lfloor \log_2 n \rfloor + 1$'
+ejemplo:
+  es: 'En una lista ordenada de $1000$ elementos bastan $10$ comprobaciones; en una de un millón, $20$.'
+  en: 'In a sorted list of $1000$ elements $10$ checks are enough; in one of a million, $20$.'
+alias: { es: ["búsqueda binaria", "búsqueda dicotómica", "búsqueda lineal", "logaritmo"], en: ["binary search", "linear search", "logarithm"] }
+relacionados: [coste-de-bucles, ordenes-de-crecimiento]
+errores:
+  - es: 'Usar la búsqueda binaria en una lista desordenada: no se sabría qué mitad descartar.'
+    en: 'Using binary search on an unsorted list: there would be no way to know which half to discard.'

@@ -1,0 +1,13 @@
+nombre: { es: "Contar el coste de un algoritmo", en: "Working out the cost of an algorithm" }
+tipo: metodo
+definicion:
+  es: 'Los trozos que van uno tras otro se suman y queda el mayor. En un bucle se suma lo que cuesta cada vuelta. En un condicional se toma la rama más cara.'
+  en: 'Pieces that run one after another are added, and the largest remains. For a loop, add up the cost of every pass. For a conditional, take the most expensive branch.'
+ejemplo:
+  es: 'Comparar cada elemento con los que van detrás cuesta $(n-1) + (n-2) + \dots + 1 = \frac{n(n-1)}{2}$ comparaciones: $O(n^2)$.'
+  en: 'Comparing each element with those after it takes $(n-1) + (n-2) + \dots + 1 = \frac{n(n-1)}{2}$ comparisons: $O(n^2)$.'
+alias: { es: ["bucles anidados", "coste de un bucle"], en: ["nested loops", "cost of a loop"] }
+relacionados: [coste-de-un-algoritmo, notacion-o, coste-logaritmico]
+errores:
+  - es: 'Multiplicar dos bucles que van seguidos: solo se multiplican cuando uno está dentro del otro.'
+    en: 'Multiplying two loops that run one after the other: they multiply only when one is inside the other.'

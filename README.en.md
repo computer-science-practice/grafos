@@ -25,7 +25,7 @@ Eleven topics in three blocks:
 **Foundations**
 
 1. [Functions and counting](https://computer-science-practice.github.io/grafos/en/temario/tema-1/)
-2. Algorithms and their cost
+2. [Algorithms and their cost](https://computer-science-practice.github.io/grafos/en/temario/tema-2/)
 
 **Graph theory**
 

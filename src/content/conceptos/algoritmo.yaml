@@ -1,0 +1,13 @@
+nombre: { es: "Algoritmo", en: "Algorithm" }
+tipo: definicion
+definicion:
+  es: 'Un algoritmo es una lista finita de pasos precisos que, para cualquier entrada válida, termina y da la respuesta correcta.'
+  en: 'An algorithm is a finite list of precise steps that, for any valid input, finishes and gives the correct answer.'
+ejemplo:
+  es: 'Recorrer una lista guardando el mayor valor visto hasta el momento es un algoritmo que encuentra el máximo.'
+  en: 'Going through a list keeping the largest value seen so far is an algorithm that finds the maximum.'
+alias: { es: ["pseudocódigo", "procedimiento"], en: ["pseudocode", "procedure"] }
+relacionados: [coste-de-un-algoritmo, algoritmo-eficiente]
+errores:
+  - es: 'Dar por bueno un algoritmo porque acierta en unos cuantos ejemplos: tiene que acertar con cualquier entrada válida.'
+    en: 'Accepting an algorithm because it works on a few examples: it must work for every valid input.'

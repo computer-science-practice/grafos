@@ -11,7 +11,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican por b
 ## Fundamentos
 
 1. [Funciones y conteo](tema-1/)
-2. Algoritmos y su coste
+2. [Algoritmos y su coste](tema-2/)
 
 ## Teoría de grafos
 

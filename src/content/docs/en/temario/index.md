@@ -11,7 +11,7 @@ A full explanation of each topic of the course. Topics are published block by bl
 ## Foundations
 
 1. [Functions and counting](tema-1/)
-2. Algorithms and their cost
+2. [Algorithms and their cost](tema-2/)
 
 ## Graph theory
 

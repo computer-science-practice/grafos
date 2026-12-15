@@ -25,7 +25,7 @@ Topics are published one at a time, block by block.
 ### Foundations
 
 1. [Functions and counting](temario/tema-1/) · [summary](resumen/tema-1/)
-2. Algorithms and their cost
+2. [Algorithms and their cost](temario/tema-2/) · [summary](resumen/tema-2/)
 
 ### Graph theory
 

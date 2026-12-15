@@ -26,7 +26,7 @@ Once temas en tres bloques:
 **Fundamentos**
 
 1. [Funciones y conteo](https://computer-science-practice.github.io/grafos/temario/tema-1/)
-2. Algoritmos y su coste
+2. [Algoritmos y su coste](https://computer-science-practice.github.io/grafos/temario/tema-2/)
 
 **Teoría de grafos**
 
