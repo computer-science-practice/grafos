@@ -1,0 +1,29 @@
+---
+title: Summary
+description: Graphs and Complexity summaries for revision.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+A condensed version of each topic, meant for review.
+
+## Foundations
+
+1. Functions and counting
+2. Algorithms and their cost
+
+## Graph theory
+
+3. Graphs
+4. Traversals
+5. Connectivity
+6. Shortest paths
+7. Trees
+8. Minimum spanning trees
+9. Eulerian and Hamiltonian graphs
+
+## Computational complexity
+
+10. Complexity classes
+11. Reductions and NP-completeness

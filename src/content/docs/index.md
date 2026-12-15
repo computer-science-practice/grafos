@@ -1,0 +1,43 @@
+---
+title: Grafos y Complejidad
+description: Material de refuerzo sobre teoría de grafos, algoritmos y complejidad computacional, para el Grado en Ingeniería Informática.
+tableOfContents: false
+---
+
+Un grafo es un dibujo de puntos unidos por líneas, y con él se representa casi cualquier cosa
+conectada: ciudades y carreteras, ordenadores en una red, tareas que dependen unas de otras. Esta
+asignatura enseña a trabajar con esas redes: recorrerlas, encontrar el camino más corto o unir todos
+los puntos con el menor coste. Y termina con una pregunta de fondo: qué problemas puede resolver un
+ordenador en un tiempo razonable y cuáles, hasta donde se sabe, no.
+
+## Qué vas a encontrar
+
+- **Temario**: la explicación completa de cada tema, con ejemplos propios.
+- **Conceptos**: una ficha por definición, propiedad o algoritmo. Los términos enlazados del texto
+  abren una ventanita con la definición, sin salir de la página.
+- **Resumen**: cada tema en una página, para repasar.
+- **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
+
+Los temas se publican uno a uno, por bloques.
+
+## Los temas
+
+### Fundamentos
+
+1. Funciones y conteo
+2. Algoritmos y su coste
+
+### Teoría de grafos
+
+3. Grafos
+4. Recorridos
+5. Conectividad
+6. Caminos mínimos
+7. Árboles
+8. Árboles generadores mínimos
+9. Grafos eulerianos y hamiltonianos
+
+### Complejidad computacional
+
+10. Clases de complejidad
+11. Reducciones y NP-completitud

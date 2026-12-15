@@ -1,0 +1,29 @@
+---
+title: Resumen
+description: Resúmenes de Grafos y Complejidad para repasar.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Versión condensada de cada tema, pensada para repasar.
+
+## Fundamentos
+
+1. Funciones y conteo
+2. Algoritmos y su coste
+
+## Teoría de grafos
+
+3. Grafos
+4. Recorridos
+5. Conectividad
+6. Caminos mínimos
+7. Árboles
+8. Árboles generadores mínimos
+9. Grafos eulerianos y hamiltonianos
+
+## Complejidad computacional
+
+10. Clases de complejidad
+11. Reducciones y NP-completitud

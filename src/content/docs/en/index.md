@@ -1,0 +1,43 @@
+---
+title: Graphs and Complexity
+description: Study material on graph theory, algorithms and computational complexity, for Computer Science degree students.
+tableOfContents: false
+---
+
+A graph is a drawing of points joined by lines, and it can represent almost anything that is
+connected: cities and roads, computers on a network, tasks that depend on one another. This subject
+teaches you to work with these networks: traversing them, finding the shortest path or joining all
+the points at the lowest cost. And it ends with a deeper question: which problems a computer can
+solve in a reasonable time and which, as far as anyone knows, it cannot.
+
+## What you will find
+
+- **Lessons**: the full explanation of each topic, with original examples.
+- **Concepts**: one card per definition, property or algorithm. Linked terms in the text open a small
+  window with the definition, without leaving the page.
+- **Summary**: each topic on one page, for revision.
+- **[References](referencias/)**: where the material comes from, with the subject's bibliography.
+
+Topics are published one at a time, block by block.
+
+## The topics
+
+### Foundations
+
+1. Functions and counting
+2. Algorithms and their cost
+
+### Graph theory
+
+3. Graphs
+4. Traversals
+5. Connectivity
+6. Shortest paths
+7. Trees
+8. Minimum spanning trees
+9. Eulerian and Hamiltonian graphs
+
+### Computational complexity
+
+10. Complexity classes
+11. Reductions and NP-completeness

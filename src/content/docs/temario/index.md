@@ -1,0 +1,29 @@
+---
+title: Temario
+description: Temario de Grafos y Complejidad, tema a tema.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Explicación completa de cada tema de la asignatura. Los temas se publican por bloques.
+
+## Fundamentos
+
+1. Funciones y conteo
+2. Algoritmos y su coste
+
+## Teoría de grafos
+
+3. Grafos
+4. Recorridos
+5. Conectividad
+6. Caminos mínimos
+7. Árboles
+8. Árboles generadores mínimos
+9. Grafos eulerianos y hamiltonianos
+
+## Complejidad computacional
+
+10. Clases de complejidad
+11. Reducciones y NP-completitud
