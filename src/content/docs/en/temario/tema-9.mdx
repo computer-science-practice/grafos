@@ -1,0 +1,195 @@
+---
+title: 'Topic 9. Eulerian and Hamiltonian graphs'
+description: Eulerian circuits, Euler's theorem, open trails and Hierholzer's algorithm; Hamiltonian cycles, necessary and sufficient conditions; the travelling salesman problem and how to approximate it.
+sidebar:
+  label: '9. Eulerian and Hamiltonian graphs'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafo from '../../../../components/Grafo.astro';
+
+A snowplough has to go along every **street**. A courier has to go to every **address**. They look like the same problem, but they are not: the
+first is solved in an instant by looking at the degrees; for the second, nobody knows a fast method that always works. This topic studies both and
+prepares the last block.
+
+## Going along every edge
+
+<Explica concepto="circuito-euleriano">
+
+In the 18th century, the people of Königsberg wondered whether it was possible to take a walk crossing each of its seven bridges only once and
+return home. Leonhard Euler answered in 1736, in what is considered the first work on graphs. The areas of the city are vertices, and the bridges
+are edges:
+
+<Grafo de="puentes" />
+
+An **Eulerian circuit** is a circuit that goes along **every edge**, exactly once each. It may repeat vertices. A connected graph that has one is an
+**Eulerian graph**.
+
+</Explica>
+
+<Explica concepto="teorema-de-euler">
+
+Each time the walk reaches a vertex, it has to leave it along another edge: it uses them up two at a time. On returning to the start, the last edge
+pairs up with the first. So all the degrees must be even. Euler saw that this condition is also enough:
+
+**A connected graph is Eulerian if and only if all its vertices have even degree.**
+
+In Königsberg the degrees are $5, 3, 3, 3$. No such walk is possible. $K_n$ is $(n-1)$-regular, so, for $n \ge 3$, it is Eulerian when $n$ is odd.
+Checking the degrees and the connectivity costs $O(n + m)$.
+
+For a directed graph, the condition is that it is [[fuertemente-conexo|strongly connected]] and that each vertex has as many incoming arcs as
+outgoing ones.
+
+</Explica>
+
+<Explica concepto="itinerario-euleriano">
+
+If there is no need to return to the starting point, we look for an **open Eulerian trail**. The first vertex and the last may be left with an
+unpaired edge. **A connected graph has one if and only if there are exactly two vertices of odd degree**, and you have to start at one of them and
+end at the other.
+
+<Grafo de="casa" />
+
+This house can be drawn in one stroke, but only starting at a bottom corner: for example, $A, B, C, D, E, A, C, E, B$.
+
+If there are four or more odd vertices, you have to repeat some edge or lift the pencil. And there is never exactly one, by the
+[[lema-del-apreton-de-manos|handshaking lemma]].
+
+</Explica>
+
+<Explica concepto="hierholzer">
+
+**Hierholzer's algorithm** builds the circuit in parts:
+
+1. From a vertex, move along unused edges until you return to it. With all the degrees even, the only place where you can get stuck is the start.
+2. If there are edges left, choose a vertex of the circuit with some unused edge, form another circuit from there and **insert it** at that point.
+3. Repeat until all of them are used.
+
+<Grafo de="ronda" />
+
+| New circuit | Full circuit |
+|---|---|
+| $A, B, C, A$ | $A, B, C, A$ |
+| $C, D, E, C$ | $A, B, \mathbf{C, D, E, C}, A$ |
+| $E, F, G, E$ | $A, B, C, D, \mathbf{E, F, G, E}, C, A$ |
+
+That is $9$ edges, all those in the graph. Each one is used once, and the cost is $O(n + m)$.
+
+</Explica>
+
+## Going through every vertex
+
+<Explica concepto="ciclo-hamiltoniano">
+
+A **Hamiltonian cycle** goes through **every vertex** exactly once and returns to the start. It need not use all the edges: it uses exactly $n$. A
+graph that has one is **Hamiltonian**. If returning is not required, it is a **Hamiltonian path**.
+
+<Grafo de="prisma-hamiltoniano no-hamiltoniano" />
+
+Being Eulerian and being Hamiltonian are unrelated. $C_4$ is both. The prism, the first of these two graphs, is Hamiltonian and not Eulerian,
+because its degrees are $3$. The two triangles sharing a vertex in topic 4 form an Eulerian graph, but not a Hamiltonian one.
+
+Here there is no theorem like Euler's. There are conditions that let us say no and others that let us say yes, but many graphs remain in between.
+
+</Explica>
+
+<Explica concepto="condiciones-necesarias-hamiltoniano">
+
+**To prove that a graph is not Hamiltonian**, it is enough for it to fail something that every Hamiltonian graph satisfies:
+
+- it is connected and has no vertices of degree $1$: you go in and out of every vertex;
+- it has no [[vertice-de-corte-y-puente|cut vertices]];
+- after removing $k$ vertices there are **at most $k$ components** left, because a cycle without $k$ of its vertices breaks into $k$ pieces or
+  fewer;
+- if it is [[grafo-bipartito|bipartite]], the two groups have the same number of vertices, because the cycle alternates.
+
+$K_{2,3}$ fails the last two: its groups have $2$ and $3$ vertices.
+
+Satisfying all of them proves nothing.
+
+</Explica>
+
+<Explica concepto="condiciones-suficientes-hamiltoniano">
+
+**To prove that it is Hamiltonian**, you can give the cycle or use one of these theorems, valid for simple graphs of order $n \ge 3$:
+
+- **Dirac:** if every vertex has degree at least $\frac{n}{2}$, it is Hamiltonian.
+- **Ore:** if any two **non-neighbouring** vertices satisfy $g(u) + g(v) \ge n$, it is Hamiltonian.
+
+In the prism, $n = 6$ and all the degrees are $3 = \frac{6}{2}$: it is Hamiltonian by Dirac, with no need to look for the cycle. Every graph that
+satisfies Dirac's condition also satisfies Ore's, but Ore's works for some more.
+
+Failing them proves nothing either: $C_6$ has degrees $2 < 3$ and is Hamiltonian.
+
+</Explica>
+
+## The travelling salesman
+
+<Explica concepto="viajante">
+
+In the **travelling salesman problem** (TSP) you have to visit several places and return to the start at the lowest cost. That is: in a complete
+weighted graph, find the **Hamiltonian cycle of smallest weight**. There is certainly a cycle, because all the edges are there. The hard part is
+finding the best one.
+
+A technician who visits four customers from the office, $A$, knows the minutes between any two places:
+
+| | $B$ | $C$ | $D$ | $E$ |
+|---|---:|---:|---:|---:|
+| $A$ | $20$ | $10$ | $11$ | $6$ |
+| $B$ | | $14$ | $12$ | $16$ |
+| $C$ | | | $13$ | $7$ |
+| $D$ | | | | $17$ |
+
+**Trying everything.** Once the start is fixed, there are $(n-1)!$ orderings left, and each cycle appears in both directions: there are
+$\frac{(n-1)!}{2}$ cycles. With $5$ places that is $12$, and the best is $A, D, B, C, E, A$, with $50$ minutes. With $20$ places there are already more
+than $6 \cdot 10^{16}$.
+
+**Always going to the nearest.** It is fast, but it does not give the best one: $A, E, C, D, B, A$ adds up to $6 + 7 + 13 + 12 + 20 = 58$. The return
+from $B$ is very expensive. The greedy strategy, which was perfect in topic 8, fails here.
+
+</Explica>
+
+<Explica concepto="aproximacion-del-viajante">
+
+If no fast and exact method is known, we can look for a fast one that is **guaranteed not to be too far off**. The weights must satisfy the
+[[distancia|triangle inequality]]: going directly is never more expensive than taking a detour. With real distances or times this is usually the case.
+
+1. Find a [[arbol-generador-minimo|minimum spanning tree]] $T$.
+2. Traverse it in [[recorridos-de-un-arbol|preorder]] from the start.
+3. Visit the places in that order and return.
+
+<Grafo de="visitas-arbol visitas-aproximado visitas-optimo" />
+
+The tree weighs $6 + 7 + 11 + 12 = 36$. Its preorder from $A$ is $A, D, B, E, C$, and the cycle adds up to $11 + 12 + 16 + 7 + 10 = 56$ minutes: it is not
+the best, but it is close.
+
+**Why it cannot go very wrong.** If an edge is removed from the optimal cycle $C^*$, what remains is a spanning tree, so it weighs at least as much as
+$T$. On the other hand, going all the way round the tree uses each edge twice, and the approximate cycle $C$ is that tour with shortcuts, which do not
+make it longer. So
+
+$$
+w(T) \le w(C^*) \le w(C) \le 2 \cdot w(T) \le 2 \cdot w(C^*).
+$$
+
+**It never costs more than twice the optimum.** Here: $36 \le 50 \le 56 \le 72$. And it is computed in $O(n^2)$.
+
+</Explica>
+
+## Two similar problems, two levels of difficulty
+
+| | Eulerian | Hamiltonian |
+|---|---|---|
+| Goes once through each | edge | vertex |
+| How to know whether it exists | even degrees and connected: $O(n + m)$ | no polynomial method is known |
+| How to find it | Hierholzer, $O(n + m)$ | in general, trying many possibilities |
+
+Is it that nobody has been clever enough, or that there cannot be a fast method for the second one? That question is what the last block is about.
+
+## For practice
+
+1. For which values of $r$ and $s$ is $K_{r,s}$ Eulerian? And Hamiltonian?
+2. How many bridges, at least, would have to be added in Königsberg for the circuit to exist? And for an open trail?
+3. Find an Eulerian circuit in $K_5$ with Hierholzer's algorithm.
+4. A graph of order $9$ has all its degrees greater than or equal to $5$. Is it Hamiltonian?
+5. With the technician's table, work out the route obtained by always going to the nearest place starting at $B$.

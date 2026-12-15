@@ -21,7 +21,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican por b
 6. [Caminos mínimos](tema-6/)
 7. [Árboles](tema-7/)
 8. [Árboles generadores mínimos](tema-8/)
-9. Grafos eulerianos y hamiltonianos
+9. [Grafos eulerianos y hamiltonianos](tema-9/)
 
 ## Complejidad computacional
 

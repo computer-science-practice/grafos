@@ -36,7 +36,7 @@ Once temas en tres bloques:
 6. [Caminos mínimos](https://computer-science-practice.github.io/grafos/temario/tema-6/)
 7. [Árboles](https://computer-science-practice.github.io/grafos/temario/tema-7/)
 8. [Árboles generadores mínimos](https://computer-science-practice.github.io/grafos/temario/tema-8/)
-9. Grafos eulerianos y hamiltonianos
+9. [Grafos eulerianos y hamiltonianos](https://computer-science-practice.github.io/grafos/temario/tema-9/)
 
 **Complejidad computacional**
 

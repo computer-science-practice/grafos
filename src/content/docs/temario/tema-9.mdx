@@ -1,0 +1,202 @@
+---
+title: 'Tema 9. Grafos eulerianos y hamiltonianos'
+description: Circuitos eulerianos, teorema de Euler, itinerarios abiertos y algoritmo de Hierholzer; ciclos hamiltonianos, condiciones necesarias y suficientes; problema del viajante y cómo aproximarlo.
+sidebar:
+  label: '9. Grafos eulerianos y hamiltonianos'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafo from '../../../components/Grafo.astro';
+
+Un camión quitanieves tiene que pasar por todas las **calles**. Un repartidor tiene que pasar por todas las **direcciones**.
+Parecen el mismo problema, pero no lo son: el primero se resuelve en un instante mirando los grados; para el segundo, nadie
+conoce un método rápido que funcione siempre. Este tema estudia los dos y prepara el último bloque.
+
+## Pasar por todas las aristas
+
+<Explica concepto="circuito-euleriano">
+
+En el siglo XVIII, los habitantes de Königsberg se preguntaban si se podía dar un paseo cruzando sus siete puentes una
+sola vez y volver a casa. Leonhard Euler lo respondió en 1736, en el que se considera el primer trabajo sobre grafos. Las zonas
+de la ciudad son vértices, y los puentes, aristas:
+
+<Grafo de="puentes" />
+
+Un **circuito euleriano** es un circuito que pasa por **todas las aristas**, una sola vez por cada una. Puede repetir
+vértices. Un grafo conexo que tiene alguno es un **grafo euleriano**.
+
+</Explica>
+
+<Explica concepto="teorema-de-euler">
+
+Cada vez que el paseo llega a un vértice, tiene que salir de él por otra arista: las va gastando de dos en dos. Al volver al
+inicio, la última arista hace pareja con la primera. Por tanto, todos los grados tienen que ser pares. Euler vio que esa
+condición también basta:
+
+**Un grafo conexo es euleriano si y solo si todos sus vértices tienen grado par.**
+
+En Königsberg los grados son $5, 3, 3, 3$. No hay paseo posible. $K_n$ es $(n-1)$-regular, así que, con $n \ge 3$, es euleriano
+cuando $n$ es impar. Comprobar los grados y la conexión cuesta $O(n + m)$.
+
+En un grafo dirigido la condición es que sea [[fuertemente-conexo|fuertemente conexo]] y que en cada vértice entren tantos arcos
+como salen.
+
+</Explica>
+
+<Explica concepto="itinerario-euleriano">
+
+Si no hace falta volver al punto de partida, se busca un **itinerario euleriano abierto**. El primer vértice y el último pueden
+quedarse con una arista sin pareja. **Un grafo conexo lo tiene si y solo si hay exactamente dos vértices de grado impar**, y hay
+que empezar en uno de ellos y acabar en el otro.
+
+<Grafo de="casa" />
+
+Esta casa se dibuja de un trazo, pero solo empezando por una esquina de abajo: por ejemplo, $A, B, C, D, E, A, C, E, B$.
+
+Si hay cuatro o más vértices impares, hay que repetir alguna arista o levantar el lápiz. Y nunca hay exactamente uno, por el
+[[lema-del-apreton-de-manos|lema del apretón de manos]].
+
+</Explica>
+
+<Explica concepto="hierholzer">
+
+El **algoritmo de Hierholzer** construye el circuito por partes:
+
+1. Desde un vértice, avanzar por aristas sin usar hasta volver a él. Con todos los grados pares, solo se puede uno quedar
+   parado en el inicio.
+2. Si quedan aristas, elegir un vértice del circuito del que salga alguna, formar otro circuito desde allí e **insertarlo** en ese
+   punto.
+3. Repetir hasta gastarlas todas.
+
+<Grafo de="ronda" />
+
+| Circuito nuevo | Circuito completo |
+|---|---|
+| $A, B, C, A$ | $A, B, C, A$ |
+| $C, D, E, C$ | $A, B, \mathbf{C, D, E, C}, A$ |
+| $E, F, G, E$ | $A, B, C, D, \mathbf{E, F, G, E}, C, A$ |
+
+Son $9$ aristas, todas las del grafo. Cada una se usa una vez, y el coste es $O(n + m)$.
+
+</Explica>
+
+## Pasar por todos los vértices
+
+<Explica concepto="ciclo-hamiltoniano">
+
+Un **ciclo hamiltoniano** pasa por **todos los vértices** una sola vez y vuelve al inicio. No tiene que usar todas las aristas: usa
+exactamente $n$. Un grafo que tiene alguno es **hamiltoniano**. Si no se exige volver, es un **camino hamiltoniano**.
+
+<Grafo de="prisma-hamiltoniano no-hamiltoniano" />
+
+Ser euleriano y ser hamiltoniano no tienen relación. $C_4$ es las dos cosas. El prisma, el primero de estos dos, es hamiltoniano y no
+euleriano, porque sus grados son $3$. Los dos triángulos con un vértice común del tema 4 son un grafo euleriano, pero no
+hamiltoniano.
+
+Aquí no hay un teorema como el de Euler. Existen condiciones que sirven para decir que no y otras que sirven para decir que sí, pero
+quedan muchos grafos en medio.
+
+</Explica>
+
+<Explica concepto="condiciones-necesarias-hamiltoniano">
+
+**Para demostrar que no lo es**, basta con que falle algo que todo grafo hamiltoniano cumple:
+
+- es conexo y no tiene vértices de grado $1$: por cada vértice se entra y se sale;
+- no tiene [[vertice-de-corte-y-puente|vértices de corte]];
+- al quitar $k$ vértices quedan **como mucho $k$ componentes**, porque un ciclo sin $k$ de sus vértices se rompe en $k$ trozos o
+  menos;
+- si es [[grafo-bipartito|bipartito]], los dos grupos tienen el mismo número de vértices, porque el ciclo va alternando.
+
+$K_{2,3}$ falla en las dos últimas: sus grupos son de $2$ y de $3$.
+
+Cumplirlas todas no demuestra nada.
+
+</Explica>
+
+<Explica concepto="condiciones-suficientes-hamiltoniano">
+
+**Para demostrar que sí lo es**, se puede dar el ciclo o usar uno de estos teoremas, válidos en grafos simples de orden $n \ge 3$:
+
+- **Dirac:** si todos los vértices tienen grado al menos $\frac{n}{2}$, es hamiltoniano.
+- **Ore:** si cada dos vértices **no vecinos** cumplen $g(u) + g(v) \ge n$, es hamiltoniano.
+
+En el prisma, $n = 6$ y todos los grados son $3 = \frac{6}{2}$: es hamiltoniano por Dirac, sin necesidad de buscar el ciclo. Todo
+grafo que cumple la condición de Dirac cumple también la de Ore, pero la de Ore sirve para algunos más.
+
+Que no se cumplan tampoco demuestra nada: $C_6$ tiene grados $2 < 3$ y es hamiltoniano.
+
+</Explica>
+
+## El viajante
+
+<Explica concepto="viajante">
+
+En el **problema del viajante** (TSP, *travelling salesman problem*) hay que visitar varios sitios y volver al inicio por el menor
+coste. Es decir: en un grafo completo con pesos, hallar el **ciclo hamiltoniano de menor peso**. Que haya un ciclo es seguro, porque
+están todas las aristas. Lo difícil es encontrar el mejor.
+
+Una técnica que visita a cuatro clientes desde su oficina, $A$, conoce los minutos entre cada dos sitios:
+
+| | $B$ | $C$ | $D$ | $E$ |
+|---|---:|---:|---:|---:|
+| $A$ | $20$ | $10$ | $11$ | $6$ |
+| $B$ | | $14$ | $12$ | $16$ |
+| $C$ | | | $13$ | $7$ |
+| $D$ | | | | $17$ |
+
+**Probarlo todo.** Fijado el inicio, quedan $(n-1)!$ ordenaciones, y cada ciclo aparece en los dos sentidos: hay
+$\frac{(n-1)!}{2}$ ciclos. Con $5$ sitios son $12$, y el mejor es $A, D, B, C, E, A$, con $50$ minutos. Con $20$ sitios ya son más de
+$6 \cdot 10^{16}$.
+
+**Ir siempre al más cercano.** Es rápido, pero no da el mejor: $A, E, C, D, B, A$ suma $6 + 7 + 13 + 12 + 20 = 58$. El regreso desde $B$
+sale carísimo. La estrategia voraz, que en el tema 8 era perfecta, aquí falla.
+
+</Explica>
+
+<Explica concepto="aproximacion-del-viajante">
+
+Si no se conoce un método rápido y exacto, se puede buscar uno rápido que **asegure no equivocarse demasiado**. Hace falta que los
+pesos cumplan la [[distancia|desigualdad triangular]]: ir directo nunca es más caro que dar un rodeo. Con distancias o tiempos reales
+suele ocurrir.
+
+1. Hallar un [[arbol-generador-minimo|árbol generador mínimo]] $T$.
+2. Recorrerlo en [[recorridos-de-un-arbol|preorden]] desde el inicio.
+3. Visitar los sitios en ese orden y volver.
+
+<Grafo de="visitas-arbol visitas-aproximado visitas-optimo" />
+
+El árbol pesa $6 + 7 + 11 + 12 = 36$. Su preorden desde $A$ es $A, D, B, E, C$, y el ciclo suma $11 + 12 + 16 + 7 + 10 = 56$ minutos: no es el
+mejor, pero está cerca.
+
+**Por qué no puede ir muy mal.** Si al ciclo óptimo $C^*$ se le quita una arista, queda un árbol generador, así que pesa al menos lo
+mismo que $T$. Por otro lado, dar la vuelta completa al árbol recorre cada arista dos veces, y el ciclo aproximado $C$ es esa vuelta con
+atajos, que no la alargan. Entonces
+
+$$
+w(T) \le w(C^*) \le w(C) \le 2 \cdot w(T) \le 2 \cdot w(C^*).
+$$
+
+**Nunca cuesta más del doble que el óptimo.** Aquí: $36 \le 50 \le 56 \le 72$. Y se calcula en $O(n^2)$.
+
+</Explica>
+
+## Dos problemas parecidos, dos dificultades
+
+| | Euleriano | Hamiltoniano |
+|---|---|---|
+| Pasa una vez por cada | arista | vértice |
+| Cómo saber si existe | grados pares y conexo: $O(n + m)$ | no se conoce ningún método polinómico |
+| Cómo encontrarlo | Hierholzer, $O(n + m)$ | en general, probar muchas posibilidades |
+
+¿Es que nadie ha sido lo bastante listo, o es que no puede haber un método rápido para el segundo? De esa pregunta trata el último
+bloque.
+
+## Para practicar
+
+1. ¿Para qué valores de $r$ y $s$ es euleriano $K_{r,s}$? ¿Y hamiltoniano?
+2. ¿Cuántos puentes habría que añadir en Königsberg, como mínimo, para que existiera el circuito? ¿Y para un itinerario abierto?
+3. Busca un circuito euleriano en $K_5$ con el algoritmo de Hierholzer.
+4. Un grafo de orden $9$ tiene todos los grados mayores o iguales que $5$. ¿Es hamiltoniano?
+5. Con la tabla de la técnica, calcula la ruta que sale de ir siempre al más cercano empezando en $B$.

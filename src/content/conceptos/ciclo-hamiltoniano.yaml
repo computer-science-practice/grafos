@@ -1,0 +1,13 @@
+nombre: { es: "Ciclo hamiltoniano", en: "Hamiltonian cycle" }
+tipo: definicion
+definicion:
+  es: 'Un ciclo hamiltoniano es un ciclo que pasa por todos los vértices del grafo, una sola vez por cada uno. Un grafo que lo tiene se llama hamiltoniano.'
+  en: 'A Hamiltonian cycle is a cycle that goes through every vertex of the graph, exactly once each. A graph that has one is called Hamiltonian.'
+ejemplo:
+  es: '$C_n$ y $K_n$, con $n \ge 3$, son hamiltonianos.'
+  en: '$C_n$ and $K_n$, with $n \ge 3$, are Hamiltonian.'
+alias: { es: ["hamiltoniano", "grafo hamiltoniano", "camino hamiltoniano"], en: ["Hamiltonian", "Hamiltonian graph", "Hamiltonian path"] }
+relacionados: [tipos-de-recorrido, circuito-euleriano, viajante]
+errores:
+  - es: 'Confundirlo con el euleriano: este pasa por todas las aristas; el hamiltoniano, por todos los vértices.'
+    en: 'Confusing it with the Eulerian one: that one goes along all the edges; the Hamiltonian, through all the vertices.'

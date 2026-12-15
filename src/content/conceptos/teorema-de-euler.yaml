@@ -1,0 +1,13 @@
+nombre: { es: "Teorema de Euler", en: "Euler's theorem" }
+tipo: teorema
+definicion:
+  es: 'Un grafo conexo es euleriano si y solo si todos sus vértices tienen grado par. En un grafo dirigido, si es fuertemente conexo y en cada vértice entran tantos arcos como salen.'
+  en: 'A connected graph is Eulerian if and only if all its vertices have even degree. For a directed graph, if it is strongly connected and each vertex has as many incoming arcs as outgoing ones.'
+ejemplo:
+  es: '$K_5$ es euleriano, porque todos sus grados son $4$. $K_4$ no, porque son $3$.'
+  en: '$K_5$ is Eulerian, because all its degrees are $4$. $K_4$ is not, because they are $3$.'
+alias: { es: ["puentes de Königsberg", "grados pares"], en: ["bridges of Königsberg", "even degrees"] }
+relacionados: [circuito-euleriano, grado, itinerario-euleriano]
+errores:
+  - es: 'Mirar solo los grados y no comprobar que el grafo es conexo.'
+    en: 'Looking only at the degrees without checking that the graph is connected.'

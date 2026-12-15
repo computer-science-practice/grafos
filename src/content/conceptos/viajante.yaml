@@ -1,0 +1,13 @@
+nombre: { es: "Problema del viajante (TSP)", en: "Travelling salesman problem (TSP)" }
+tipo: definicion
+definicion:
+  es: 'En un grafo completo con pesos, consiste en hallar el ciclo hamiltoniano de menor peso: visitar todos los sitios una vez y volver al inicio por el menor coste.'
+  en: 'In a complete weighted graph, the task is to find the Hamiltonian cycle of smallest weight: visit every place once and return to the start at the lowest cost.'
+ejemplo:
+  es: 'Una furgoneta de reparto que sale del almacén, visita a todos los clientes y vuelve.'
+  en: 'A delivery van that leaves the warehouse, visits all the customers and comes back.'
+alias: { es: ["TSP", "viajante de comercio", "problema del viajante de comercio"], en: ["TSP", "travelling salesperson problem"] }
+relacionados: [ciclo-hamiltoniano, grafo-ponderado, aproximacion-del-viajante]
+errores:
+  - es: 'Creer que ir siempre al sitio más cercano da la mejor ruta: muchas veces obliga a un regreso muy caro.'
+    en: 'Believing that always going to the nearest place gives the best route: it often forces a very expensive return.'

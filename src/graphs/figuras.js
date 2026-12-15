@@ -139,5 +139,31 @@ const tema8 = {
 	},
 };
 
+// Tema 9. Grafos eulerianos y hamiltonianos
+const visitas = circulo('A D B C E', 1.25);
+const tema9 = {
+	'puentes': { vertices: { A: [0, 1.2], B: [0, 0], C: [0, 2.4], D: [1.9, 1.2] }, aristas: 'A-B A-B A-C A-C A-D B-D C-D' },
+	'ronda': {
+		vertices: { A: [0, 0], B: [0, 1.2], C: [1, 0.6], D: [2, 0], E: [3, 0.6], F: [4, 0], G: [4, 1.2] },
+		aristas: 'A-B B-C A-C C-D D-E C-E E-F F-G E-G',
+	},
+	'casa': {
+		vertices: { A: [0, 1.9], B: [1.4, 1.9], C: [1.4, 0.8], D: [0.7, 0], E: [0, 0.8] }, aristas: 'A-B B-C C-D D-E A-E C-E A-C B-E', marcar: 'A B',
+		pie: { es: 'Los vértices de grado impar, rellenos', en: 'Vertices of odd degree are filled' },
+	},
+	'prisma-hamiltoniano': {
+		...tema3.prisma, resaltar: 'A-B B-E D-E D-F C-F A-C', pie: { es: 'Con ciclo hamiltoniano', en: 'With a Hamiltonian cycle' },
+	},
+	'no-hamiltoniano': { ...tema3['bipartito-2-3'], pie: { es: '$K_{2,3}$ no tiene', en: '$K_{2,3}$ has none' } },
+	'visitas-arbol': {
+		vertices: visitas, aristas: 'A-E:6 C-E:7 A-D:11 B-D:12', pie: { es: 'Árbol generador mínimo: $36$', en: 'Minimum spanning tree: $36$' },
+	},
+	'visitas-aproximado': {
+		vertices: visitas, aristas: 'A-D:11 B-D:12 B-E:16 C-E:7 A-C:10', pesosEn: { 'B-E': 0.35, 'A-C': 0.35 },
+		pie: { es: 'Ciclo aproximado: $56$', en: 'Approximate cycle: $56$' },
+	},
+	'visitas-optimo': { vertices: visitas, aristas: 'A-D:11 B-D:12 B-C:14 C-E:7 A-E:6', pie: { es: 'Ciclo óptimo: $50$', en: 'Optimal cycle: $50$' } },
+};
+
 /** @type {Record<string, any>} */
-export const figuras = { ...tema3, ...tema4, ...tema5, ...tema6, ...tema7, ...tema8 };
+export const figuras = { ...tema3, ...tema4, ...tema5, ...tema6, ...tema7, ...tema8, ...tema9 };

@@ -1,0 +1,13 @@
+nombre: { es: "Condiciones necesarias para ser hamiltoniano", en: "Necessary conditions to be Hamiltonian" }
+tipo: teorema
+definicion:
+  es: 'Un grafo hamiltoniano es conexo, no tiene vértices de grado $1$ ni vértices de corte y, al quitar $k$ vértices cualesquiera, queda como mucho con $k$ componentes. Si es bipartito, sus dos grupos tienen el mismo tamaño.'
+  en: 'A Hamiltonian graph is connected, has no vertices of degree $1$ and no cut vertices and, after removing any $k$ vertices, has at most $k$ components left. If it is bipartite, its two groups have the same size.'
+ejemplo:
+  es: '$K_{2,3}$ no es hamiltoniano: al quitar los $2$ vértices de un grupo quedan $3$ componentes.'
+  en: '$K_{2,3}$ is not Hamiltonian: removing the $2$ vertices of one group leaves $3$ components.'
+alias: { es: ["demostrar que no es hamiltoniano"], en: ["proving a graph is not Hamiltonian"] }
+relacionados: [ciclo-hamiltoniano, vertice-de-corte-y-puente, grafo-bipartito]
+errores:
+  - es: 'Usarlas al revés: cumplirlas no demuestra que el grafo sea hamiltoniano.'
+    en: 'Using them backwards: satisfying them does not prove that the graph is Hamiltonian.'

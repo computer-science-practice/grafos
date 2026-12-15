@@ -1,0 +1,14 @@
+nombre: { es: "Teoremas de Dirac y de Ore", en: "Dirac's and Ore's theorems" }
+tipo: teorema
+definicion:
+  es: 'Sea un grafo simple de orden $n \ge 3$. Dirac: si todos los grados son al menos $n/2$, es hamiltoniano. Ore: si los grados de cada dos vértices no vecinos suman al menos $n$, es hamiltoniano.'
+  en: 'Take a simple graph of order $n \ge 3$. Dirac: if all the degrees are at least $n/2$, it is Hamiltonian. Ore: if the degrees of any two non-neighbouring vertices add up to at least $n$, it is Hamiltonian.'
+formula: '$g(v) \ge \dfrac{n}{2} \ \ \forall v$'
+ejemplo:
+  es: 'Un grafo $5$-regular de orden $10$ es hamiltoniano por el teorema de Dirac.'
+  en: 'A $5$-regular graph of order $10$ is Hamiltonian by Dirac''s theorem.'
+alias: { es: ["teorema de Dirac", "teorema de Ore"], en: ["Dirac's theorem", "Ore's theorem"] }
+relacionados: [ciclo-hamiltoniano, grado]
+errores:
+  - es: 'Concluir que no es hamiltoniano porque no las cumple: $C_6$ no las cumple y lo es.'
+    en: 'Concluding that a graph is not Hamiltonian because it fails them: $C_6$ fails them and is Hamiltonian.'

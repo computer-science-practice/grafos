@@ -21,7 +21,7 @@ A full explanation of each topic of the course. Topics are published block by bl
 6. [Shortest paths](tema-6/)
 7. [Trees](tema-7/)
 8. [Minimum spanning trees](tema-8/)
-9. Eulerian and Hamiltonian graphs
+9. [Eulerian and Hamiltonian graphs](tema-9/)
 
 ## Computational complexity
 

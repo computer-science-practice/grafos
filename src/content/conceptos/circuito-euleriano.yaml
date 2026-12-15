@@ -1,0 +1,13 @@
+nombre: { es: "Circuito euleriano", en: "Eulerian circuit" }
+tipo: definicion
+definicion:
+  es: 'Un circuito euleriano es un circuito que pasa por todas las aristas del grafo, una sola vez por cada una. Un grafo conexo que lo tiene se llama euleriano.'
+  en: 'An Eulerian circuit is a circuit that goes along every edge of the graph, exactly once each. A connected graph that has one is called Eulerian.'
+ejemplo:
+  es: 'Dibujar una figura de un solo trazo, sin repasar ninguna línea y acabando donde se empezó.'
+  en: 'Drawing a figure in a single stroke, without going over any line and ending where you started.'
+alias: { es: ["euleriano", "grafo euleriano", "de un solo trazo"], en: ["Eulerian", "Eulerian graph", "single stroke"] }
+relacionados: [teorema-de-euler, tipos-de-recorrido, ciclo-hamiltoniano]
+errores:
+  - es: 'Pensar que no puede repetir vértices: lo que no repite son aristas.'
+    en: 'Thinking it cannot repeat vertices: what it does not repeat is edges.'

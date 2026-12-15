@@ -1,0 +1,14 @@
+nombre: { es: "Aproximación del viajante con un árbol", en: "Tree approximation for the TSP" }
+tipo: metodo
+definicion:
+  es: 'Si se cumple la desigualdad triangular: se halla un árbol generador mínimo, se recorre en preorden y se vuelve al inicio. El ciclo $C$ que sale nunca pesa más del doble que el árbol $T$ ni, por tanto, que el óptimo $C^*$. Cuesta $O(n^2)$.'
+  en: 'If the triangle inequality holds: find a minimum spanning tree, traverse it in preorder and return to the start. The resulting cycle $C$ never weighs more than twice the tree $T$ nor, therefore, twice the optimum $C^*$. It costs $O(n^2)$.'
+formula: '$w(T) \le w(C^*) \le w(C) \le 2 \cdot w(T)$'
+ejemplo:
+  es: 'Si el árbol pesa $36$, el ciclo óptimo pesa al menos $36$ y el aproximado, como mucho $72$.'
+  en: 'If the tree weighs $36$, the optimal cycle weighs at least $36$ and the approximate one, at most $72$.'
+alias: { es: ["algoritmo de aproximación", "heurística", "TSP aproximado"], en: ["approximation algorithm", "heuristic", "approximate TSP"] }
+relacionados: [viajante, arbol-generador-minimo, recorridos-de-un-arbol, distancia]
+errores:
+  - es: 'Aplicarlo sin desigualdad triangular: los atajos podrían ser más caros y se pierde la garantía.'
+    en: 'Applying it without the triangle inequality: the shortcuts could be more expensive and the guarantee is lost.'

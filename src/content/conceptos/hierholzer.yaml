@@ -1,0 +1,10 @@
+nombre: { es: "Algoritmo de Hierholzer", en: "Hierholzer's algorithm" }
+tipo: metodo
+definicion:
+  es: 'Construye un circuito euleriano uniendo circuitos: se forma uno cualquiera y, mientras queden aristas, se toma un vértice suyo del que salga alguna sin usar, se forma otro circuito desde ahí y se inserta en ese punto. Cuesta $O(n + m)$.'
+  en: 'It builds an Eulerian circuit by joining circuits: form any circuit and, while there are edges left, take one of its vertices with some unused edge, form another circuit from there and insert it at that point. It costs $O(n + m)$.'
+ejemplo:
+  es: 'Si $A, B, C, A$ deja sin usar $C, D, E, C$, al insertarlo queda $A, B, C, D, E, C, A$.'
+  en: 'If $A, B, C, A$ leaves $C, D, E, C$ unused, inserting it gives $A, B, C, D, E, C, A$.'
+alias: { es: ["Hierholzer", "construir un circuito euleriano"], en: ["Hierholzer", "building an Eulerian circuit"] }
+relacionados: [circuito-euleriano, teorema-de-euler]

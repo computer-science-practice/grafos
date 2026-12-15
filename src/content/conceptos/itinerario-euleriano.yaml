@@ -1,0 +1,13 @@
+nombre: { es: "Itinerario euleriano abierto", en: "Open Eulerian trail" }
+tipo: teorema
+definicion:
+  es: 'Un grafo conexo tiene un itinerario que pasa una vez por cada arista, empezando y acabando en vértices distintos, si y solo si tiene exactamente dos vértices de grado impar. Empieza en uno y acaba en el otro.'
+  en: 'A connected graph has a trail that goes once along each edge, starting and ending at different vertices, if and only if it has exactly two vertices of odd degree. It starts at one and ends at the other.'
+ejemplo:
+  es: 'El trayecto $T_n$, con $n \ge 2$, tiene exactamente dos vértices de grado impar: sus extremos.'
+  en: 'The path $T_n$, with $n \ge 2$, has exactly two vertices of odd degree: its ends.'
+alias: { es: ["recorrido euleriano", "camino euleriano", "dibujar de un trazo"], en: ["Eulerian path", "Eulerian trail", "drawing in one stroke"] }
+relacionados: [teorema-de-euler, circuito-euleriano]
+errores:
+  - es: 'Empezar en un vértice de grado par: se acabaría atascado antes de tiempo.'
+    en: 'Starting at a vertex of even degree: you would get stuck too soon.'
