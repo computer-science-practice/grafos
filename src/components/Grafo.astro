@@ -1,0 +1,24 @@
+---
+// Dibujo de un grafo. Las figuras de la teoría están en `src/graphs/figuras.js`, una sola vez para
+// los dos idiomas: <Grafo de="nombre" />. El dibujo y sus opciones, en `src/graphs/dibujo.js`.
+import { dibujarGrafo } from '../graphs/dibujo.js';
+import { figuras } from '../graphs/figuras.js';
+
+interface Props {
+	/** Nombres de una o varias figuras, separados por espacios: varias se ponen una al lado de otra. */
+	de: string;
+}
+
+const lang = Astro.currentLocale === 'en' ? 'en' : 'es';
+const html = Astro.props.de.split(/\s+/).map((nombre) => {
+	const datos = figuras[nombre];
+	if (!datos) throw new Error(`<Grafo de="${nombre}">: no está en src/graphs/figuras.js`);
+	try {
+		return dibujarGrafo(datos, lang);
+	} catch (error) {
+		throw new Error(`<Grafo de="${nombre}">: ${(error as Error).message}`);
+	}
+});
+---
+
+{html.length > 1 ? <div class="grafos not-content" set:html={html.join('')} /> : <Fragment set:html={html[0]} />}
