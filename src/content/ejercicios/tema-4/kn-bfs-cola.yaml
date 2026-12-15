@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- busqueda-en-anchura
+- pila-y-cola
+enunciado:
+  es: Se hace una búsqueda en anchura en el bipartito completo $K_{4,9}$, empezando en un vértice del
+    grupo de $4$. ¿Cuántos vértices llega a haber a la vez en la cola?
+  en: A breadth-first search is run on the complete bipartite graph $K_{4,9}$, starting at a vertex in
+    the group of $4$. How many vertices are in the queue at the same time, at most?
+respuesta:
+  numero: 11
+pistas:
+- es: Escribe las capas.
+  en: Write down the layers.
+- es: Al salir el primero del otro grupo, ¿quiénes entran?
+  en: When the first of the other group comes out, who goes in?
+explicacion:
+  es: Al salir el inicio entran los $9$ del otro grupo. Al salir el primero de ellos entran los $3$ que
+    faltan, y quedan $8 + 3 = 11$. Después ya solo salen.
+  en: When the start comes out, the $9$ of the other group go in. When the first of them comes out, the
+    $3$ remaining go in, leaving $8 + 3 = 11$. After that they only come out.

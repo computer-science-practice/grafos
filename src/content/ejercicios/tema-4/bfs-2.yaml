@@ -1,0 +1,45 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- busqueda-en-anchura
+enunciado:
+  es: Haz una búsqueda en anchura desde A en el grafo de la figura. Los vecinos entran en la cola por
+    orden alfabético. ¿En qué orden se visitan los vértices?
+  en: Run a breadth-first search from A on the graph in the figure. Neighbours join the queue in alphabetical
+    order. In what order are the vertices visited?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.3
+      - 0
+      B:
+      - 0
+      - 1
+      C:
+      - 1.3
+      - 2
+      D:
+      - 4.3
+      - 1
+      E:
+      - 3
+      - 0
+      F:
+      - 3
+      - 2
+    aristas: A-B A-C A-E A-F D-E D-F E-F
+respuesta:
+  lista:
+  - A
+  - B
+  - C
+  - E
+  - F
+  - D
+pistas:
+- es: Visita a todos los vecinos del inicio antes de alejarte más.
+  en: Visit all the neighbours of the start before going further.
+explicacion:
+  es: 'Por capas: {A}; {B, C, E, F}; {D}. El orden es A, B, C, E, F, D.'
+  en: 'By layers: {A}; {B, C, E, F}; {D}. The order is A, B, C, E, F, D.'

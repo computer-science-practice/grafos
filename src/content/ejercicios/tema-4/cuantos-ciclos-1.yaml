@@ -1,0 +1,42 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- tipos-de-recorrido
+enunciado:
+  es: ¿Cuántos ciclos distintos tiene el grafo de la figura? Dos ciclos son el mismo si tienen las mismas
+    aristas.
+  en: How many different cycles does the graph in the figure have? Two cycles are the same if they have
+    the same edges.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.5
+      - 0
+      B:
+      - 4.7
+      - 1
+      C:
+      - 3.2
+      - 2
+      D:
+      - 0
+      - 1
+      E:
+      - 2.35
+      - 1
+      F:
+      - 1.5
+      - 2
+      G:
+      - 3.2
+      - 0
+    aristas: A-D A-E A-F B-G C-E C-F E-F E-G
+respuesta:
+  numero: 3
+pistas:
+- es: Cuenta los pequeños y después los que se forman al juntar dos.
+  en: Count the small ones and then those formed by joining two.
+explicacion:
+  es: 'Son $3$: A, E, C, F, A; A, E, F, A; C, E, F, C.'
+  en: 'There are $3$: A, E, C, F, A; A, E, F, A; C, E, F, C.'

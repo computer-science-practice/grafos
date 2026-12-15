@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- busqueda-en-anchura
+enunciado:
+  es: Se hace una búsqueda en anchura completa en un grafo conexo de $500$ vértices y $1200$ aristas guardado
+    con listas de adyacencia. ¿Cuántos elementos de las listas se miran en total?
+  en: A full breadth-first search is run on a connected graph with $500$ vertices and $1200$ edges, stored
+    with adjacency lists. How many list items are looked at in total?
+respuesta:
+  numero: 2400
+pistas:
+- es: La lista de cada vértice se mira una vez. ¿Cuánto suman todas las listas?
+  en: The list of each vertex is looked at once. How long are all the lists together?
+explicacion:
+  es: 'Cada arista aparece en dos listas, una por extremo: $2 \cdot 1200 = 2400$. Por eso el coste es
+    $O(n + m)$.'
+  en: 'Each edge appears in two lists, one per end: $2 \cdot 1200 = 2400$. That is why the cost is $O(n
+    + m)$.'

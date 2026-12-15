@@ -1,0 +1,70 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-recorrido
+enunciado:
+  es: En el grafo de la figura, ¿qué es B, E, C, D, G, A, D, B? Elige el nombre más preciso.
+  en: In the graph in the figure, what is B, E, C, D, G, A, D, B? Choose the most precise name.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 4.7
+      - 1
+      B:
+      - 1.5
+      - 0
+      C:
+      - 2.35
+      - 1
+      D:
+      - 3.2
+      - 0
+      E:
+      - 1.5
+      - 2
+      F:
+      - 0
+      - 1
+      G:
+      - 3.2
+      - 2
+    aristas: A-D A-G B-C B-D B-E C-D C-E D-G E-F E-G
+opciones:
+- texto:
+    es: Un camino
+    en: A path
+  porque:
+    es: En un camino no se repite ningún vértice.
+    en: A path repeats no vertices.
+- texto:
+    es: Un ciclo
+    en: A cycle
+  porque:
+    es: Un ciclo es cerrado y solo repite el primer vértice, al final.
+    en: A cycle is closed and repeats only the first vertex, at the end.
+- texto:
+    es: Un itinerario que no es un camino
+    en: A trail that is not a path
+  porque:
+    es: Sería abierto, con algún vértice repetido y ninguna arista repetida.
+    en: It would be open, with some repeated vertex and no repeated edge.
+- texto:
+    es: Un circuito que no es un ciclo
+    en: A circuit that is not a cycle
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Un recorrido que repite alguna arista
+    en: A walk that repeats an edge
+  porque:
+    es: 'Comprueba las aristas una por una: no se repite ninguna.'
+    en: 'Check the edges one by one: none is repeated.'
+pistas:
+- es: 'Mira tres cosas: si es cerrado, si repite vértices y si repite aristas.'
+  en: 'Check three things: whether it is closed, whether it repeats vertices and whether it repeats edges.'
+explicacion:
+  es: Es cerrado y no repite aristas, pero vuelve a pasar por D antes de terminar.
+  en: It is closed and repeats no edges, but it passes through D again before finishing.

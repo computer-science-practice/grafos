@@ -1,0 +1,49 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-en-profundidad
+- pila-y-cola
+enunciado:
+  es: Se hace una búsqueda en profundidad desde A. Si hay varios vecinos posibles, se elige el primero
+    por orden alfabético. ¿Qué hay en la pila, de abajo arriba, justo después de entrar E?
+  en: A depth-first search is run from A. If there are several possible neighbours, the first in alphabetical
+    order is chosen. What is in the stack, from bottom to top, just after E goes in?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 3.2
+      - 0
+      B:
+      - 3.2
+      - 2
+      C:
+      - 4.7
+      - 1
+      D:
+      - 0
+      - 1
+      E:
+      - 1.5
+      - 0
+      F:
+      - 1.5
+      - 2
+      G:
+      - 2.35
+      - 1
+    aristas: A-B A-C A-E A-G B-C D-E E-F E-G F-G
+respuesta:
+  lista:
+  - A
+  - E
+pistas:
+- es: Los vértices de los que ya se ha retrocedido no están en la pila.
+  en: Vertices the search has already backed out of are not in the stack.
+- es: Haz la búsqueda apuntando la pila en cada paso, hasta que entre E.
+  en: Run the search writing down the stack at each step, until E goes in.
+explicacion:
+  es: 'Se visitan A, B, C, E, pero antes de entrar E salen los que ya no tienen vecinos nuevos. Quedan
+    A, E: el camino desde A hasta E.'
+  en: 'A, B, C, E are visited, but before E goes in, those with no new neighbours come out. What remains
+    is A, E: the path from A to E.'

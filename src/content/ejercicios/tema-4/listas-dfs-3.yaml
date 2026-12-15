@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- busqueda-en-profundidad
+enunciado:
+  es: 'Un grafo tiene estas listas de adyacencia: A: E, F, H; B: F; C: G; D: E, H; E: A, D, H; F: A, B,
+    G, H; G: C, F; H: A, D, E, F. ¿En qué orden visita los vértices una búsqueda en profundidad desde
+    D, con los vecinos en orden alfabético?'
+  en: 'A graph has these adjacency lists: A: E, F, H; B: F; C: G; D: E, H; E: A, D, H; F: A, B, G, H;
+    G: C, F; H: A, D, E, F. In what order does a depth-first search from D visit the vertices, with neighbours
+    in alphabetical order?'
+respuesta:
+  lista:
+  - D
+  - E
+  - A
+  - F
+  - B
+  - G
+  - C
+  - H
+pistas:
+- es: 'No hace falta dibujarlo: tacha cada vértice de las listas según lo visitas.'
+  en: 'No need to draw it: cross each vertex out of the lists as you visit it.'
+explicacion:
+  es: El orden es D, E, A, F, B, G, C, H.
+  en: The order is D, E, A, F, B, G, C, H.

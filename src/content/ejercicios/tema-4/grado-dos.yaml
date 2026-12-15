@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- grado-y-ciclos
+enunciado:
+  es: En un grafo, todos los vértices tienen grado $2$ o más. ¿Qué se puede asegurar?
+  en: In a graph, every vertex has degree $2$ or more. What can be said for certain?
+opciones:
+- texto:
+    es: Que se puede ir de cualquier vértice a cualquier otro
+    en: That you can get from any vertex to any other
+  porque:
+    es: Dos triángulos separados lo cumplen.
+    en: Two separate triangles satisfy the condition.
+- texto:
+    es: Que tiene un número par de vértices
+    en: That it has an even number of vertices
+  porque:
+    es: Un triángulo lo cumple.
+    en: A triangle satisfies it.
+- texto:
+    es: Que tiene algún ciclo
+    en: That it has some cycle
+  correcta: true
+  porque:
+    es: Siempre se puede seguir andando, hasta volver a un vértice ya visitado.
+    en: You can always keep walking, until you return to a visited vertex.
+- texto:
+    es: Que es un ciclo
+    en: That it is a cycle
+  porque:
+    es: $K_4$ lo cumple y no es un ciclo.
+    en: $K_4$ satisfies it and is not a cycle.
+pistas:
+- es: Imagina que paseas sin volver nunca por la arista por la que acabas de llegar.
+  en: Imagine walking without ever going back along the edge you just used.
+explicacion:
+  es: Como de cada vértice sale al menos otra arista, se puede seguir siempre. Al haber un número finito
+    de vértices, alguno se repite y se cierra un ciclo.
+  en: Since every vertex has at least one other edge, you can always go on. With finitely many vertices,
+    one repeats and a cycle closes.

@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- pila-y-cola
+enunciado:
+  es: 'Una pila empieza vacía y se hacen estas operaciones: meter 1, meter 2, meter 3, sacar, sacar, meter
+    4, meter 5, sacar. ¿Qué queda, en el orden en que entró?'
+  en: 'A stack starts empty and these operations are performed: push 1, push 2, push 3, pop, pop, push
+    4, push 5, pop. What is left, in the order it went in?'
+respuesta:
+  lista:
+  - 1
+  - 4
+pistas:
+- es: '¿Cuál sale primero: el último que entró o el que lleva más tiempo?'
+  en: 'Which comes out first: the last one in, or the one that has waited longest?'
+explicacion:
+  es: En una pila sale siempre lo último que entró. Quedan 1, 4.
+  en: In a stack, the last one in is the first out. What is left is 1, 4.

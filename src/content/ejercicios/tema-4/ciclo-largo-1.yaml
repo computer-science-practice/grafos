@@ -1,0 +1,42 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- tipos-de-recorrido
+enunciado:
+  es: ¿Qué longitud tiene el ciclo más largo del grafo de la figura?
+  en: What is the length of the longest cycle in the graph in the figure?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.5
+      - 2
+      B:
+      - 0
+      - 1
+      C:
+      - 4.7
+      - 1
+      D:
+      - 1.5
+      - 0
+      E:
+      - 3.2
+      - 0
+      F:
+      - 2.35
+      - 1
+      G:
+      - 3.2
+      - 2
+    aristas: A-B A-D A-F A-G B-D C-E C-G E-F F-G
+respuesta:
+  numero: 5
+pistas:
+- es: Un ciclo no puede pasar por un vértice de grado $1$, ni repetir vértices.
+  en: A cycle cannot pass through a vertex of degree $1$, nor repeat vertices.
+- es: Empieza por el contorno del dibujo y mira si puedes alargarlo.
+  en: Start with the outline of the drawing and see whether you can make it longer.
+explicacion:
+  es: Un ciclo de longitud $5$ es A, F, E, C, G, A, y no hay ninguno más largo.
+  en: A cycle of length $5$ is A, F, E, C, G, A, and there is none longer.

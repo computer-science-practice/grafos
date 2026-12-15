@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-en-profundidad
+- busqueda-en-anchura
+enunciado:
+  es: ¿En qué grafo visitan los vértices en el mismo orden las dos búsquedas, empezando en A y con los
+    vecinos en orden alfabético?
+  en: In which graph do both searches visit the vertices in the same order, starting at A and with neighbours
+    in alphabetical order?
+opciones:
+- texto:
+    es: En un grafo donde A se une a B y D, y B se une a C
+    en: In a graph where A is joined to B and D, and B to C
+  porque:
+    es: En profundidad, C va antes que D; en anchura, después.
+    en: In depth-first, C comes before D; in breadth-first, after.
+- texto:
+    es: En el completo $K_5$
+    en: In the complete graph $K_5$
+  correcta: true
+  porque:
+    es: En las dos se visitan $A, B, C, D, E$.
+    en: Both visit $A, B, C, D, E$.
+- texto:
+    es: En ninguno, siempre son distintos
+    en: In none, they are always different
+  porque:
+    es: Puede coincidir.
+    en: They may coincide.
+- texto:
+    es: En el ciclo A, B, C, D, E, A
+    en: In the cycle A, B, C, D, E, A
+  porque:
+    es: En anchura, E entra nada más empezar.
+    en: In breadth-first, E goes in right at the start.
+pistas:
+- es: Haz las dos en cada caso, que son pequeños.
+  en: Run both in each case; they are small.
+explicacion:
+  es: 'En $K_5$ todos son vecinos: la búsqueda en anchura los mete de golpe, por orden, y la de profundidad
+    va pasando de cada uno al siguiente.'
+  en: 'In $K_5$ they are all neighbours: breadth-first adds them all at once, in order, and depth-first
+    goes from each one to the next.'

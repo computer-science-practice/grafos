@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-recorrido
+enunciado:
+  es: ¿Cuál es la longitud mínima de un ciclo en un grafo simple?
+  en: What is the minimum length of a cycle in a simple graph?
+opciones:
+- texto:
+    es: Dos aristas
+    en: Two edges
+  porque:
+    es: Ir y volver repite la misma arista.
+    en: Going and coming back repeats the same edge.
+- texto:
+    es: Una arista
+    en: One edge
+  porque:
+    es: Sería un lazo, y un grafo simple no los tiene.
+    en: That would be a loop, and a simple graph has none.
+- texto:
+    es: Cuatro aristas
+    en: Four edges
+  porque:
+    es: Hay ciclos más cortos.
+    en: There are shorter cycles.
+- texto:
+    es: Tres aristas
+    en: Three edges
+  correcta: true
+  porque:
+    es: Un triángulo.
+    en: A triangle.
+pistas:
+- es: Entre dos vértices hay como mucho una arista.
+  en: There is at most one edge between two vertices.
+explicacion:
+  es: En un grafo simple no hay lazos ni aristas repetidas, así que el ciclo más corto es un triángulo.
+  en: A simple graph has no loops or repeated edges, so the shortest cycle is a triangle.

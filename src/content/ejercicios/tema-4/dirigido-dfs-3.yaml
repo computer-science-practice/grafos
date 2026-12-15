@@ -1,0 +1,50 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- busqueda-en-profundidad
+enunciado:
+  es: Haz una búsqueda en profundidad desde A en el grafo dirigido de la figura, con los vecinos en orden
+    alfabético. ¿Qué vértices se visitan y en qué orden?
+  en: Run a depth-first search from A on the directed graph in the figure, with neighbours in alphabetical
+    order. Which vertices are visited, and in what order?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 3.2
+      - 2
+      B:
+      - 2.35
+      - 1
+      C:
+      - 0
+      - 1
+      D:
+      - 3.2
+      - 0
+      E:
+      - 4.7
+      - 1
+      F:
+      - 1.5
+      - 0
+      G:
+      - 1.5
+      - 2
+    aristas: A-B A-E B-F C-G D-B D-E F-C F-D G-A G-B G-F
+    dirigido: true
+respuesta:
+  lista:
+  - A
+  - B
+  - F
+  - C
+  - G
+  - D
+  - E
+pistas:
+- es: Los arcos solo se pueden seguir en el sentido de la flecha.
+  en: Arcs can only be followed in the direction of the arrow.
+explicacion:
+  es: El orden es A, B, F, C, G, D, E.
+  en: The order is A, B, F, C, G, D, E.

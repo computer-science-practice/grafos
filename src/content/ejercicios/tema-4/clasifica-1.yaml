@@ -1,0 +1,70 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-recorrido
+enunciado:
+  es: En el grafo de la figura, ¿qué es D, A, G, C, E? Elige el nombre más preciso.
+  en: In the graph in the figure, what is D, A, G, C, E? Choose the most precise name.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.5
+      - 0
+      B:
+      - 4.7
+      - 1
+      C:
+      - 3.2
+      - 0
+      D:
+      - 0
+      - 1
+      E:
+      - 3.2
+      - 2
+      F:
+      - 1.5
+      - 2
+      G:
+      - 2.35
+      - 1
+    aristas: A-D A-F A-G B-C C-E C-G D-F E-F E-G F-G
+opciones:
+- texto:
+    es: Un camino
+    en: A path
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Un ciclo
+    en: A cycle
+  porque:
+    es: Un ciclo es cerrado y solo repite el primer vértice, al final.
+    en: A cycle is closed and repeats only the first vertex, at the end.
+- texto:
+    es: Un itinerario que no es un camino
+    en: A trail that is not a path
+  porque:
+    es: Sería abierto, con algún vértice repetido y ninguna arista repetida.
+    en: It would be open, with some repeated vertex and no repeated edge.
+- texto:
+    es: Un circuito que no es un ciclo
+    en: A circuit that is not a cycle
+  porque:
+    es: Sería cerrado, sin repetir aristas y pasando otra vez por algún vértice intermedio.
+    en: It would be closed, with no repeated edges and passing again through some vertex in between.
+- texto:
+    es: Un recorrido que repite alguna arista
+    en: A walk that repeats an edge
+  porque:
+    es: 'Comprueba las aristas una por una: no se repite ninguna.'
+    en: 'Check the edges one by one: none is repeated.'
+pistas:
+- es: 'Mira tres cosas: si es cerrado, si repite vértices y si repite aristas.'
+  en: 'Check three things: whether it is closed, whether it repeats vertices and whether it repeats edges.'
+explicacion:
+  es: 'No se repite ningún vértice: es un camino.'
+  en: 'No vertex is repeated: it is a path.'

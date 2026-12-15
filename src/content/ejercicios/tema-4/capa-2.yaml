@@ -1,0 +1,49 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-en-anchura
+enunciado:
+  es: En una búsqueda en anchura desde A, la capa 0 es A y la capa 1, sus vecinos. ¿Qué vértices forman
+    la capa 2?
+  en: In a breadth-first search from A, layer 0 is A and layer 1 is its neighbours. Which vertices make
+    up layer 2?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 0
+      - 1.5
+      B:
+      - 3
+      - 0
+      C:
+      - 1.5
+      - 1.5
+      D:
+      - 3
+      - 1.5
+      E:
+      - 4.5
+      - 1.5
+      F:
+      - 4.5
+      - 0
+      G:
+      - 0
+      - 0
+      H:
+      - 1.5
+      - 0
+    aristas: A-C B-C B-D B-E B-H C-D C-G C-H E-F G-H
+respuesta:
+  conjunto:
+  - B
+  - D
+  - G
+  - H
+pistas:
+- es: Busca los vecinos de la capa 1 que todavía no han salido.
+  en: Look for the neighbours of layer 1 that have not appeared yet.
+explicacion:
+  es: 'La capa 1 es C. Sus vecinos nuevos son B, D, G y H: la capa 2.'
+  en: 'Layer 1 is C. Their new neighbours are B, D, G and H: layer 2.'

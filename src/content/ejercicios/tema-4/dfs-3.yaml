@@ -1,0 +1,47 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- busqueda-en-profundidad
+enunciado:
+  es: Haz una búsqueda en profundidad desde B en el grafo de la figura. Si hay varios vecinos posibles,
+    se elige el primero por orden alfabético. ¿En qué orden se visitan los vértices?
+  en: Run a depth-first search from B on the graph in the figure. If there are several possible neighbours,
+    the first in alphabetical order is chosen. In what order are the vertices visited?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.3
+      - 0
+      B:
+      - 4.3
+      - 1
+      C:
+      - 0
+      - 1
+      D:
+      - 1.3
+      - 2
+      E:
+      - 3
+      - 0
+      F:
+      - 3
+      - 2
+    aristas: A-C A-D A-E A-F B-F C-D D-F E-F
+respuesta:
+  lista:
+  - B
+  - F
+  - A
+  - C
+  - D
+  - E
+pistas:
+- es: Avanza mientras puedas. Solo se retrocede cuando no quedan vecinos sin visitar.
+  en: Keep going while you can. Only go back when no unvisited neighbours remain.
+explicacion:
+  es: El orden es B, F, A, C, D, E. Por ejemplo, al llegar a D no quedan vecinos nuevos, se retrocede
+    hasta A y se sigue por E.
+  en: The order is B, F, A, C, D, E. For example, on reaching D there are no new neighbours left, so the
+    search goes back to A and continues with E.

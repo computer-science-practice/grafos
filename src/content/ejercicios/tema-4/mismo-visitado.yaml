@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- busqueda-en-profundidad
+- busqueda-en-anchura
+enunciado:
+  es: ¿Verdadero o falso? Desde un mismo vértice, la búsqueda en profundidad y la búsqueda en anchura
+    visitan los mismos vértices, aunque en distinto orden.
+  en: True or false? From the same vertex, depth-first and breadth-first search visit the same vertices,
+    although in a different order.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: ¿A qué vértices puede llegar cada una?
+  en: Which vertices can each one reach?
+explicacion:
+  es: Las dos visitan todos los vértices a los que se puede llegar desde el inicio, y ninguno más.
+  en: Both visit every vertex that can be reached from the start, and no others.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- busqueda-en-anchura
+enunciado:
+  es: Las aristas de un grafo son AB, AC, BD, CE y DE. Se hace una búsqueda en anchura desde A, pero los
+    vecinos se pueden elegir en **cualquier** orden. ¿Cuál de estos órdenes es posible?
+  en: The edges of a graph are AB, AC, BD, CE and DE. A breadth-first search is run from A, but neighbours
+    may be chosen in **any** order. Which of these orders is possible?
+opciones:
+- texto:
+    es: El orden A, C, B, E, D
+    en: The order A, C, B, E, D
+  correcta: true
+  porque:
+    es: C entra antes que B, así que el vecino de C entra antes que el de B.
+    en: C goes in before B, so the neighbour of C goes in before that of B.
+- texto:
+    es: El orden A, C, B, D, E
+    en: The order A, C, B, D, E
+  porque:
+    es: Si C sale antes que B, E entra antes que D.
+    en: If C comes out before B, E goes in before D.
+- texto:
+    es: El orden A, B, C, E, D
+    en: The order A, B, C, E, D
+  porque:
+    es: Si B sale antes que C, D entra antes que E.
+    en: If B comes out before C, D goes in before E.
+- texto:
+    es: El orden A, B, D, E, C
+    en: The order A, B, D, E, C
+  porque:
+    es: Los dos vecinos de A van antes que todos los demás.
+    en: Both neighbours of A come before all the rest.
+pistas:
+- es: En una cola, quien entra antes sale antes, y mete antes a sus vecinos.
+  en: In a queue, whoever goes in first comes out first, and adds its neighbours first.
+explicacion:
+  es: 'Primero van B y C, en cualquier orden, y después los vecinos de cada uno en ese mismo orden: A,
+    B, C, D, E o A, C, B, E, D.'
+  en: 'B and C come first, in either order, and then the neighbours of each in that same order: A, B,
+    C, D, E or A, C, B, E, D.'

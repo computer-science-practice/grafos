@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-en-anchura
+enunciado:
+  es: Quieres saber por cuántas personas hay que pasar, como mínimo, para llegar de ti a un desconocido
+    en una red social. ¿Qué búsqueda conviene?
+  en: You want to know the smallest number of people you must go through to reach a stranger on a social
+    network. Which search is best?
+opciones:
+- texto:
+    es: Ninguna, hay que probar todos los caminos
+    en: Neither, every path must be tried
+  porque:
+    es: Los caminos pueden ser muchísimos, y no hace falta.
+    en: There can be a huge number of paths, and it is not necessary.
+- texto:
+    es: En profundidad, porque llega más lejos
+    en: Depth-first, because it goes further
+  porque:
+    es: Puede encontrar a esa persona dando un rodeo enorme.
+    en: It may find that person by a huge detour.
+- texto:
+    es: En anchura, porque avanza por capas
+    en: Breadth-first, because it goes by layers
+  correcta: true
+  porque:
+    es: Cuando llega a alguien, lo hace con el menor número de aristas.
+    en: When it reaches someone, it does so with the fewest edges.
+- texto:
+    es: Cualquiera, porque visitan lo mismo
+    en: Either, because they visit the same vertices
+  porque:
+    es: Visitan los mismos vértices, pero no llegan por el mismo sitio.
+    en: They visit the same vertices, but do not reach them the same way.
+pistas:
+- es: ¿Cuál visita a los cercanos antes que a los lejanos?
+  en: Which one visits the nearby before the far away?
+explicacion:
+  es: La búsqueda en anchura visita primero los que están a una arista, luego los que están a dos, etc.
+  en: Breadth-first visits those one edge away first, then those two away, and so on.

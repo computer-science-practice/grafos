@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- busqueda-en-profundidad
+- pila-y-cola
+enunciado:
+  es: Se hace una búsqueda en profundidad en el grafo completo $K_{20}$. ¿Cuántos vértices llega a haber
+    a la vez en la pila?
+  en: A depth-first search is run on the complete graph $K_{20}$. How many vertices are in the stack at
+    the same time, at most?
+respuesta:
+  numero: 20
+pistas:
+- es: ¿Cuándo se retrocede por primera vez?
+  en: When does the search first back up?
+explicacion:
+  es: Desde cualquier vértice siempre hay vecinos sin visitar hasta que se han visitado todos. No se retrocede
+    antes, así que los $20$ llegan a estar en la pila.
+  en: From any vertex there are always unvisited neighbours until all have been visited. The search never
+    backs up before that, so all $20$ end up in the stack.

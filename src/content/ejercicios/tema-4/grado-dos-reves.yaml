@@ -1,0 +1,28 @@
+tipo: test
+dificultad: media
+conceptos:
+- grado-y-ciclos
+enunciado:
+  es: ¿Verdadero o falso? Si un grafo tiene un ciclo, todos sus vértices tienen grado $2$ o más.
+  en: True or false? If a graph has a cycle, all its vertices have degree $2$ or more.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Intenta añadir un vértice a un triángulo.
+  en: Try adding a vertex to a triangle.
+explicacion:
+  es: Un triángulo con un vértice más colgando de uno de los suyos tiene un ciclo y un vértice de grado
+    $1$.
+  en: A triangle with one extra vertex hanging from it has a cycle and a vertex of degree $1$.

@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- pila-y-cola
+enunciado:
+  es: 'Una cola empieza vacía y se hacen estas operaciones: meter 4, meter 7, sacar, meter 2, meter 9,
+    sacar, meter 5. ¿Qué queda, en el orden en que entró?'
+  en: 'A queue starts empty and these operations are performed: add 4, add 7, remove, add 2, add 9, remove,
+    add 5. What is left, in the order it went in?'
+respuesta:
+  lista:
+  - 2
+  - 9
+  - 5
+pistas:
+- es: '¿Cuál sale primero: el último que entró o el que lleva más tiempo?'
+  en: 'Which comes out first: the last one in, or the one that has waited longest?'
+explicacion:
+  es: En una cola sale siempre lo primero que entró. Quedan 2, 9, 5.
+  en: In a queue, the first one in is the first out. What is left is 2, 9, 5.

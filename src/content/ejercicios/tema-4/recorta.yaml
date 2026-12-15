@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-recorrido
+- recorrido
+enunciado:
+  es: Se sabe que hay un recorrido de A a B que repite varios vértices. ¿Qué se puede asegurar?
+  en: There is known to be a walk from A to B that repeats several vertices. What can be said for certain?
+opciones:
+- texto:
+    es: Que hay dos caminos distintos de A a B
+    en: That there are two different paths from A to B
+  porque:
+    es: Puede haber solo uno.
+    en: There may be only one.
+- texto:
+    es: Que A y B son vecinos
+    en: That A and B are neighbours
+  porque:
+    es: Pueden estar lejos.
+    en: They may be far apart.
+- texto:
+    es: Que hay un camino de A a B
+    en: That there is a path from A to B
+  correcta: true
+  porque:
+    es: Se recortan las vueltas y no queda nada repetido.
+    en: Cut out the detours and nothing repeated remains.
+- texto:
+    es: Que hay un ciclo que pasa por A
+    en: That there is a cycle through A
+  porque:
+    es: El recorrido puede repetir vértices yendo y volviendo por la misma arista.
+    en: The walk may repeat vertices by going back and forth along the same edge.
+pistas:
+- es: ¿Qué pasa si quitas el trozo que hay entre dos visitas al mismo vértice?
+  en: What happens if you remove the part between two visits to the same vertex?
+explicacion:
+  es: Al quitar lo que hay entre la primera y la segunda visita a un vértice sigue siendo un recorrido.
+    Repitiéndolo se llega a un camino.
+  en: Removing what lies between the first and second visit to a vertex still leaves a walk. Repeating
+    this gives a path.

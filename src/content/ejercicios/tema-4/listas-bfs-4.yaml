@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- busqueda-en-anchura
+enunciado:
+  es: 'Un grafo tiene estas listas de adyacencia: A: C, H; B: C, D, E, F, G; C: A, B, F; D: B, E; E: B,
+    D, F; F: B, C, E, H; G: B; H: A, F. ¿En qué orden visita los vértices una búsqueda en anchura desde
+    F, con los vecinos en orden alfabético?'
+  en: 'A graph has these adjacency lists: A: C, H; B: C, D, E, F, G; C: A, B, F; D: B, E; E: B, D, F;
+    F: B, C, E, H; G: B; H: A, F. In what order does a breadth-first search from F visit the vertices,
+    with neighbours in alphabetical order?'
+respuesta:
+  lista:
+  - F
+  - B
+  - C
+  - E
+  - H
+  - D
+  - G
+  - A
+pistas:
+- es: 'No hace falta dibujarlo: tacha cada vértice de las listas según lo visitas.'
+  en: 'No need to draw it: cross each vertex out of the lists as you visit it.'
+explicacion:
+  es: El orden es F, B, C, E, H, D, G, A.
+  en: The order is F, B, C, E, H, D, G, A.

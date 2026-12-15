@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- busqueda-en-anchura
+enunciado:
+  es: En una búsqueda en anchura, ¿entre qué capas puede haber aristas del grafo (no dirigido)?
+  en: In a breadth-first search, between which layers can there be edges of the (undirected) graph?
+opciones:
+- texto:
+    es: Entre dos capas cualesquiera
+    en: Between any two layers
+  porque:
+    es: Si un vértice de la capa 1 fuera vecino de uno de la 3, este estaría en la 2.
+    en: If a layer 1 vertex were a neighbour of one in layer 3, the latter would be in layer 2.
+- texto:
+    es: Solo entre dos capas seguidas
+    en: Only between consecutive layers
+  porque:
+    es: También puede haberlas dentro de una capa, como en un triángulo.
+    en: There can also be some within a layer, as in a triangle.
+- texto:
+    es: Solo dentro de una misma capa
+    en: Only within the same layer
+  porque:
+    es: Entonces no se podría pasar de una a otra.
+    en: Then you could not go from one layer to the next.
+- texto:
+    es: Solo dentro de una capa o entre dos seguidas
+    en: Only within a layer or between consecutive ones
+  correcta: true
+  porque:
+    es: Un vecino de la capa $k$ está como mucho en la $k + 1$.
+    en: A neighbour of layer $k$ is at most in layer $k + 1$.
+pistas:
+- es: ¿En qué capa entran, como muy tarde, los vecinos de un vértice de la capa $k$?
+  en: At the latest, in which layer do the neighbours of a layer $k$ vertex go?
+explicacion:
+  es: Al sacar un vértice de la capa $k$ entran sus vecinos sin visitar, en la $k + 1$. Ninguno puede
+    quedar para más tarde.
+  en: When a vertex of layer $k$ comes out, its unvisited neighbours go into layer $k + 1$. None can be
+    left for later.

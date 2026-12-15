@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- busqueda-en-profundidad
+enunciado:
+  es: Las aristas de un grafo son AB, AC, BD, CD y CE. Se hace una búsqueda en profundidad desde A, pero
+    los vecinos se pueden elegir en **cualquier** orden. ¿Cuál de estos órdenes es imposible?
+  en: The edges of a graph are AB, AC, BD, CD and CE. A depth-first search is run from A, but neighbours
+    may be chosen in **any** order. Which of these orders is impossible?
+opciones:
+- texto:
+    es: El orden A, B, C, D, E
+    en: The order A, B, C, D, E
+  correcta: true
+  porque:
+    es: Desde B hay que seguir por D, su único vecino sin visitar. C no es vecino de B.
+    en: From B the search must go on to D, its only unvisited neighbour. C is not a neighbour of B.
+- texto:
+    es: El orden A, C, D, B, E
+    en: The order A, C, D, B, E
+  porque:
+    es: 'Posible: de B se retrocede hasta C y se va a E.'
+    en: 'Possible: from B the search backs up to C and goes to E.'
+- texto:
+    es: El orden A, C, E, D, B
+    en: The order A, C, E, D, B
+  porque:
+    es: 'Posible: de E se retrocede a C y se sigue por D.'
+    en: 'Possible: from E the search backs up to C and continues with D.'
+- texto:
+    es: El orden A, B, D, C, E
+    en: The order A, B, D, C, E
+  porque:
+    es: 'Posible: cada uno es vecino del anterior.'
+    en: 'Possible: each is a neighbour of the previous one.'
+pistas:
+- es: Comprueba si alguna vez se retrocede cuando todavía se podía avanzar.
+  en: Check whether the search ever backs up when it could still go on.
+explicacion:
+  es: En profundidad solo se retrocede si no quedan vecinos sin visitar. Desde B quedaba D, así que C
+    no puede ir justo después.
+  en: Depth-first only backs up when no unvisited neighbours remain. From B, D was left, so C cannot come
+    right after.

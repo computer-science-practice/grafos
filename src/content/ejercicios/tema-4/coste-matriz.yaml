@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- busqueda-en-anchura
+enunciado:
+  es: La misma búsqueda en anchura se hace con una matriz de adyacencia. El grafo es conexo y tiene $300$
+    vértices y $400$ aristas. ¿Cuántas casillas se miran en total?
+  en: The same breadth-first search is run with an adjacency matrix. The graph is connected and has $300$
+    vertices and $400$ edges. How many cells are looked at in total?
+respuesta:
+  numero: 90000
+pistas:
+- es: Para encontrar los vecinos de un vértice hay que mirar su fila entera.
+  en: To find the neighbours of a vertex you must look at its whole row.
+explicacion:
+  es: 'Son $300$ filas de $300$ casillas: $90\,000$. El coste es $O(n^2)$, da igual cuántas aristas haya.'
+  en: 'There are $300$ rows of $300$ cells: $90\,000$. The cost is $O(n^2)$, however many edges there
+    are.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pila-y-cola
+- busqueda-en-profundidad
+- busqueda-en-anchura
+enunciado:
+  es: ¿Qué estructura guarda los pendientes en cada búsqueda?
+  en: Which structure holds the pending vertices in each search?
+opciones:
+- texto:
+    es: Cola en profundidad y pila en anchura
+    en: Queue for depth-first, stack for breadth-first
+  porque:
+    es: Es justo al revés.
+    en: It is exactly the other way round.
+- texto:
+    es: Pila en las dos
+    en: A stack in both
+  porque:
+    es: Con una pila no se avanza por capas.
+    en: With a stack the search does not go by layers.
+- texto:
+    es: Cola en las dos
+    en: A queue in both
+  porque:
+    es: Con una cola no se llega al fondo antes de retroceder.
+    en: With a queue the search does not go all the way before backing up.
+- texto:
+    es: Pila en profundidad y cola en anchura
+    en: Stack for depth-first, queue for breadth-first
+  correcta: true
+  porque:
+    es: Seguir por el último lleva lejos; atender al primero lleva por capas.
+    en: Following the last one takes you far; serving the first goes layer by layer.
+pistas:
+- es: En profundidad se sigue siempre desde el último vértice al que se ha llegado.
+  en: Depth-first always continues from the last vertex reached.
+explicacion:
+  es: En la pila sale lo último que entró, y por eso la búsqueda avanza mientras puede. En la cola sale
+    lo primero, y por eso va por capas.
+  en: A stack releases the last one in, so the search keeps going while it can. A queue releases the first,
+    so it goes by layers.

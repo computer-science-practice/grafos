@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recorrido
+enunciado:
+  es: Un recorrido pasa por los vértices A, B, C, B, D. ¿Cuál es su longitud?
+  en: A walk goes through the vertices A, B, C, B, D. What is its length?
+opciones:
+- texto:
+    es: Su longitud es cuatro
+    en: Its length is four
+  correcta: true
+  porque:
+    es: 'Son cuatro pasos: AB, BC, CB y BD.'
+    en: 'It has four steps: AB, BC, CB and BD.'
+- texto:
+    es: Su longitud es tres
+    en: Its length is three
+  porque:
+    es: La arista BC se usa dos veces y cuenta dos veces.
+    en: Edge BC is used twice and counts twice.
+- texto:
+    es: Su longitud es cinco
+    en: Its length is five
+  porque:
+    es: Son cinco vértices, pero se cuentan las aristas.
+    en: There are five vertices, but edges are counted.
+pistas:
+- es: Cuenta los pasos, no los puntos.
+  en: Count the steps, not the points.
+explicacion:
+  es: 'La longitud es el número de aristas por las que pasa, contando las repetidas: $4$.'
+  en: 'The length is the number of edges it goes through, counting repeats: $4$.'
