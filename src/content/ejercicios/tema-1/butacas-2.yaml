@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- combinaciones
+enunciado:
+  es: En una fila de $9$ plazas de aparcamiento se van a ocupar $3$, de modo que no haya dos ocupadas
+    seguidas. Si solo importa qué plazas se ocupan, ¿de cuántas formas se puede hacer?
+  en: In a row of $9$ parking spaces, $3$ will be taken so that no two taken spaces are next to each other.
+    If only which spaces are taken matters, in how many ways can this be done?
+respuesta:
+  numero: 35
+pistas:
+- es: Coloca primero las plazas vacías y mira dónde se pueden meter las ocupadas.
+  en: Place the empty spaces first and see where the taken ones can fit.
+explicacion:
+  es: 'Las $6$ plazas vacías dejan $7$ huecos, contando los extremos, y en cada uno cabe como mucho una
+    ocupada: $\binom{7}{3} = 35$.'
+  en: 'The $6$ empty spaces leave $7$ gaps, counting both ends, and each fits at most one taken space:
+    $\binom{7}{3} = 35$.'

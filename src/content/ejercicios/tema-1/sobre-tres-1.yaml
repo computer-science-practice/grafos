@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- numero-de-funciones
+- regla-de-la-suma
+enunciado:
+  es: ¿De cuántas formas se pueden repartir $4$ proyectos distintos entre $3$ equipos para que ninguno
+    se quede sin nada?
+  en: In how many ways can you share $4$ different projects among $3$ teams so that none is left with
+    nothing?
+respuesta:
+  numero: 36
+pistas:
+- es: Cuenta todos los repartos y quita los que dejan a alguien fuera.
+  en: Count all the ways and remove those that leave someone out.
+- es: 'Cuidado: los repartos que lo dan todo a uno solo dejan fuera a dos, y los quitas dos veces.'
+  en: 'Careful: the ways that give everything to just one leave two out, and you remove them twice.'
+explicacion:
+  es: 'Hay $3^4 = 81$ repartos. Los que dejan fuera a uno concreto son $2^4 = 16$, y hay tres posibles.
+    Al restar $3 \cdot 16$, los $3$ repartos que lo dan todo a uno solo se han quitado dos veces, así
+    que se suman una: $81 - 48 + 3 = 36$.'
+  en: 'There are $3^4 = 81$ ways. Those leaving out one in particular are $2^4 = 16$, and there are three
+    choices. Subtracting $3 \cdot 16$ removes the $3$ ways that give everything to just one twice, so
+    they are added back once: $81 - 48 + 3 = 36$.'

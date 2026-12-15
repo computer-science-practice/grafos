@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- producto-cartesiano
+enunciado:
+  es: Si un videojuego tiene $12$ personajes y $3$ niveles de dificultad, ¿cuántos pares ordenados distintos
+    se pueden formar con un elemento de cada conjunto?
+  en: If a video game has $12$ characters and $3$ difficulty levels, how many different ordered pairs
+    can be formed with one element from each set?
+respuesta:
+  numero: 36
+pistas:
+- es: Piensa cuántas parejas salen con un solo elemento del primer conjunto.
+  en: Think how many pairs you get with just one element of the first set.
+explicacion:
+  es: Los pares son los elementos de $A \times B$, y $|A \times B| = |A| \cdot |B| = 12 \cdot 3 = 36$.
+  en: The pairs are the elements of $A \times B$, and $|A \times B| = |A| \cdot |B| = 12 \cdot 3 = 36$.

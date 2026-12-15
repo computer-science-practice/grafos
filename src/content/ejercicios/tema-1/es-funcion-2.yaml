@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion
+- relacion-binaria
+enunciado:
+  es: Sea $A = \{1, 2, 3\}$ y $B = \{x, y\}$. ¿Cuál de estas relaciones es una función de $A$ en $B$?
+  en: Let $A = \{1, 2, 3\}$ and $B = \{x, y\}$. Which of these relations is a function from $A$ to $B$?
+opciones:
+- texto:
+    es: La relación $\{(1, x), (2, y)\}$
+    en: The relation $\{(1, x), (2, y)\}$
+  porque:
+    es: El $3$ se queda sin imagen.
+    en: $3$ has no image.
+- texto:
+    es: La relación $\{(1, x), (2, x), (3, x)\}$
+    en: The relation $\{(1, x), (2, x), (3, x)\}$
+  correcta: true
+  porque:
+    es: Cada elemento de $A$ aparece una sola vez como primero. Que compartan imagen está permitido.
+    en: Each element of $A$ appears exactly once as the first item. Sharing an image is allowed.
+- texto:
+    es: La relación $\{(1, x), (1, y), (2, x), (3, y)\}$
+    en: The relation $\{(1, x), (1, y), (2, x), (3, y)\}$
+  porque:
+    es: El $1$ tiene dos imágenes.
+    en: $1$ has two images.
+- texto:
+    es: La relación $\{(x, 1), (y, 2)\}$
+    en: The relation $\{(x, 1), (y, 2)\}$
+  porque:
+    es: Los pares van de $B$ a $A$, al revés de lo que se pide.
+    en: The pairs go from $B$ to $A$, the other way round.
+pistas:
+- es: Cuenta cuántas veces aparece cada elemento de $A$ en el primer lugar de un par.
+  en: Count how many times each element of $A$ appears first in a pair.
+explicacion:
+  es: Es función si cada elemento de $A$ aparece exactamente una vez como primer elemento. Solo lo cumple
+    la que lleva los tres a $x$.
+  en: It is a function if each element of $A$ appears exactly once as the first item. Only the one sending
+    all three to $x$ satisfies this.

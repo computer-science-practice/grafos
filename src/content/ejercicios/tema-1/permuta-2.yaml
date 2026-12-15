@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- variaciones
+enunciado:
+  es: ¿De cuántas formas se pueden repartir $4$ turnos distintos entre $4$ personas, uno a cada una?
+  en: In how many ways can you give $4$ different shifts to $4$ people, one each?
+respuesta:
+  numero: 24
+pistas:
+- es: 'Empieza por el primer puesto: ¿cuántas opciones hay? ¿Y para el siguiente?'
+  en: 'Start with the first place: how many options are there? And for the next one?'
+explicacion:
+  es: 'Se colocan todos los elementos en orden y sin repetir: $4! = 24$.'
+  en: 'All the elements are placed in order without repetition: $4! = 24$.'

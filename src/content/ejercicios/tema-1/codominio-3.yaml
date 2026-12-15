@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- tipos-de-funcion
+enunciado:
+  es: La función $f(x) = \dfrac{6x + 1}{2x - 8}$, con dominio $\mathbb{R} \setminus \{4\}$, es inyectiva.
+    Para que sea biyectiva, hay un número que hay que quitar del codominio $\mathbb{R}$. ¿Cuál?
+  en: The function $f(x) = \dfrac{6x + 1}{2x - 8}$, with domain $\mathbb{R} \setminus \{4\}$, is injective.
+    To make it bijective, one number has to be removed from the codomain $\mathbb{R}$. Which one?
+respuesta:
+  numero: 3
+pistas:
+- es: 'Busca qué valor de $y$ no se puede alcanzar: iguala a $y$ y despeja $x$.'
+  en: 'Find the value of $y$ that cannot be reached: set it equal to $y$ and solve for $x$.'
+explicacion:
+  es: De $y(2x - 8) = 6x + 1$ sale $x(2y - 6) = 1 + 8y$. No hay solución cuando $2y = 6$, es decir, $y
+    = 3$. Ese es el valor que $f$ no toma.
+  en: From $y(2x - 8) = 6x + 1$ we get $x(2y - 6) = 1 + 8y$. There is no solution when $2y = 6$, that
+    is, $y = 3$. That is the value $f$ never takes.

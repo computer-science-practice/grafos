@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- regla-de-la-suma
+enunciado:
+  es: ¿Cuántos números del $1$ al $200$ son múltiplos de $6$ o de $9$?
+  en: How many numbers from $1$ to $200$ are multiples of $6$ or of $9$?
+respuesta:
+  numero: 44
+pistas:
+- es: Algunos números cumplen las dos cosas. ¿Cuántas veces los estás contando?
+  en: Some numbers satisfy both conditions. How many times are you counting them?
+explicacion:
+  es: 'Hay $33$ múltiplos de $6$ y $22$ de $9$. Los que son las dos cosas son los múltiplos de $18$, que
+    son $11$ y se han contado dos veces: $33 + 22 - 11 = 44$.'
+  en: 'There are $33$ multiples of $6$ and $22$ of $9$. Those that are both are the multiples of $18$;
+    there are $11$ and they have been counted twice: $33 + 22 - 11 = 44$.'

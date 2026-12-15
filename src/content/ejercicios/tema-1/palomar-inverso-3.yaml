@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- principio-del-palomar
+enunciado:
+  es: Un balanceador reparte peticiones entre $6$ servidores sin ningún criterio. ¿Cuántas tienen que
+    llegar como mínimo para asegurar que algún servidor recibe al menos $10$?
+  en: A load balancer sends requests to $6$ servers with no particular rule. What is the minimum number
+    that must arrive to be sure that some server gets at least $10$?
+respuesta:
+  numero: 55
+pistas:
+- es: Busca el mayor número con el que todavía se puede evitar, y suma uno.
+  en: Find the largest number for which it can still be avoided, and add one.
+explicacion:
+  es: 'Con $6 \cdot 9 = 54$ todavía se puede evitar, con $9$ en cada grupo. Con una más ya no: $55$.'
+  en: 'With $6 \cdot 9 = 54$ it can still be avoided, with $9$ in each group. With one more it cannot:
+    $55$.'

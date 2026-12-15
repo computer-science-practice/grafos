@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- regla-de-la-suma
+enunciado:
+  es: ¿Cuántos números del $1$ al $90$ son múltiplos de $2$ o de $5$?
+  en: How many numbers from $1$ to $90$ are multiples of $2$ or of $5$?
+respuesta:
+  numero: 54
+pistas:
+- es: Algunos números cumplen las dos cosas. ¿Cuántas veces los estás contando?
+  en: Some numbers satisfy both conditions. How many times are you counting them?
+explicacion:
+  es: 'Hay $45$ múltiplos de $2$ y $18$ de $5$. Los que son las dos cosas son los múltiplos de $10$, que
+    son $9$ y se han contado dos veces: $45 + 18 - 9 = 54$.'
+  en: 'There are $45$ multiples of $2$ and $18$ of $5$. Those that are both are the multiples of $10$;
+    there are $9$ and they have been counted twice: $45 + 18 - 9 = 54$.'

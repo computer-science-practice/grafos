@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- combinaciones-con-repeticion
+enunciado:
+  es: ¿De cuántas formas se reparten $9$ caramelos iguales entre $3$ niños si cada uno recibe al menos
+    uno?
+  en: In how many ways can $9$ identical sweets be shared among $3$ children if each gets at least one?
+respuesta:
+  numero: 28
+pistas:
+- es: 'Cumple primero la condición: da uno a cada uno y mira cuántos quedan.'
+  en: 'Meet the condition first: give one to each and see how many are left.'
+explicacion:
+  es: 'Se da uno a cada uno y quedan $6$ para repartir libremente entre $3$: $\binom{3 + 6 - 1}{6} = 28$.'
+  en: 'Give one to each, which leaves $6$ to share freely among $3$: $\binom{3 + 6 - 1}{6} = 28$.'

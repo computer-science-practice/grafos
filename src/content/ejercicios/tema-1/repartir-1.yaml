@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- combinaciones-con-repeticion
+enunciado:
+  es: Se compran $7$ helados de una carta con $4$ sabores. Solo importa cuántos hay de cada sabor. ¿Cuántas
+    compras distintas hay?
+  en: You buy $7$ ice creams from a menu with $4$ flavours. Only the number of each flavour matters. How
+    many different purchases are there?
+respuesta:
+  numero: 120
+pistas:
+- es: Dibuja los objetos como puntos y sepáralos con barras. ¿Cuántas barras hacen falta?
+  en: Draw the objects as dots and separate them with bars. How many bars do you need?
+explicacion:
+  es: 'Son $7$ objetos iguales en $4$ cajas: $7$ puntos y $3$ barras. Se elige el sitio de los puntos:
+    $\binom{10}{7} = 120$.'
+  en: 'These are $7$ identical objects in $4$ boxes: $7$ dots and $3$ bars. Choose where the dots go:
+    $\binom{10}{7} = 120$.'

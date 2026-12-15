@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- numero-de-funciones
+enunciado:
+  es: Se asignan $5$ trabajos distintos a $2$ impresoras y ninguna puede quedarse sin trabajo. ¿De cuántas
+    formas se puede hacer?
+  en: $5$ different print jobs are assigned to $2$ printers, and neither can be left without a job. In
+    how many ways can this be done?
+respuesta:
+  numero: 30
+pistas:
+- es: Cuenta todas las asignaciones y piensa cuáles no valen.
+  en: Count all the assignments and think which ones are not allowed.
+explicacion:
+  es: 'Hay $2^5 = 32$ asignaciones y solo $2$ dejan a una impresora sin nada (todo a una o todo a la otra):
+    $32 - 2 = 30$. Son las funciones sobreyectivas.'
+  en: 'There are $2^5 = 32$ assignments and only $2$ leave a printer with nothing (everything to one or
+    everything to the other): $32 - 2 = 30$. These are the surjective functions.'

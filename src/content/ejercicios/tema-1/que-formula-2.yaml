@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- combinaciones
+enunciado:
+  es: Se elige un grupo de $3$ voluntarios entre $8$ personas. ¿Cómo se cuenta?
+  en: A group of $3$ volunteers is chosen from $8$ people. How is it counted?
+opciones:
+- texto:
+    es: Con $8 \cdot 7 \cdot 6 = 336$ formas
+    en: With $8 \cdot 7 \cdot 6 = 336$ ways
+  porque:
+    es: Esto es con orden y sin repetir.
+    en: This is with order and without repetition.
+- texto:
+    es: Con $\binom{8}{3} = 56$ formas
+    en: With $\binom{8}{3} = 56$ ways
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Con $8^3 = 512$ formas
+    en: With $8^3 = 512$ ways
+  porque:
+    es: Esto es con orden y repitiendo.
+    en: This is with order and with repetition.
+- texto:
+    es: Con $\binom{10}{3} = 120$ formas
+    en: With $\binom{10}{3} = 120$ ways
+  porque:
+    es: Esto es sin orden y repitiendo.
+    en: This is without order and with repetition.
+pistas:
+- es: 'Hazte dos preguntas: ¿importa el orden? ¿Se puede repetir?'
+  en: 'Ask two questions: does order matter? Can items repeat?'
+explicacion:
+  es: No importa el orden y no se repite a nadie.
+  en: Order does not matter and nobody is repeated.

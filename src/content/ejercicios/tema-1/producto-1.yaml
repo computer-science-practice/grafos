@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- regla-del-producto
+enunciado:
+  es: ¿Cuántas matrículas hay de $2$ letras (de un alfabeto de $26$) seguidas de $3$ cifras?
+  en: How many number plates are there with $2$ letters (from an alphabet of $26$) followed by $3$ digits?
+respuesta:
+  numero: 676000
+pistas:
+- es: Ve paso a paso y apunta cuántas opciones hay en cada uno.
+  en: Go step by step and note how many options there are in each.
+explicacion:
+  es: 'Se elige por pasos y en cada uno hay siempre las mismas opciones, así que se multiplican: $26^2
+    \cdot 10^3 = 676\,000$.'
+  en: 'You choose in steps, and each step always has the same number of options, so you multiply: $26^2
+    \cdot 10^3 = 676\,000$.'

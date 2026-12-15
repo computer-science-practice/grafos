@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- regla-del-producto
+enunciado:
+  es: ¿Cuántas cadenas de $8$ bits hay?
+  en: How many strings of $8$ bits are there?
+respuesta:
+  numero: 256
+pistas:
+- es: Ve paso a paso y apunta cuántas opciones hay en cada uno.
+  en: Go step by step and note how many options there are in each.
+explicacion:
+  es: 'Se elige por pasos y en cada uno hay siempre las mismas opciones, así que se multiplican: $2^8
+    = 256$.'
+  en: 'You choose in steps, and each step always has the same number of options, so you multiply: $2^8
+    = 256$.'

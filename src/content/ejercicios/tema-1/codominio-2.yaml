@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- tipos-de-funcion
+enunciado:
+  es: La función $f(x) = \dfrac{2x - 5}{x + 4}$, con dominio $\mathbb{R} \setminus \{-4\}$, es inyectiva.
+    Para que sea biyectiva, hay un número que hay que quitar del codominio $\mathbb{R}$. ¿Cuál?
+  en: The function $f(x) = \dfrac{2x - 5}{x + 4}$, with domain $\mathbb{R} \setminus \{-4\}$, is injective.
+    To make it bijective, one number has to be removed from the codomain $\mathbb{R}$. Which one?
+respuesta:
+  numero: 2
+pistas:
+- es: 'Busca qué valor de $y$ no se puede alcanzar: iguala a $y$ y despeja $x$.'
+  en: 'Find the value of $y$ that cannot be reached: set it equal to $y$ and solve for $x$.'
+explicacion:
+  es: De $y(x + 4) = 2x - 5$ sale $x(y - 2) = -5 - 4y$. No hay solución cuando $y = 2$, es decir, $y =
+    2$. Ese es el valor que $f$ no toma.
+  en: From $y(x + 4) = 2x - 5$ we get $x(y - 2) = -5 - 4y$. There is no solution when $y = 2$, that is,
+    $y = 2$. That is the value $f$ never takes.

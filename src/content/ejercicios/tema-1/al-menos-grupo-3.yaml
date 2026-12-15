@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- combinaciones
+- regla-de-la-suma
+enunciado:
+  es: En una lista de $12$ canciones, $5$ son en inglés. ¿Cuántas selecciones de $4$ canciones tienen
+    al menos $2$ en inglés?
+  en: In a list of $12$ songs, $5$ are in English. How many selections of $4$ songs include at least $2$
+    in English?
+respuesta:
+  numero: 285
+pistas:
+- es: Separa en casos según cuántos hay exactamente del tipo que te piden.
+  en: Split into cases by exactly how many of the required type there are.
+- es: Elegir primero los mínimos y después "cualesquiera" cuenta grupos varias veces.
+  en: Choosing the minimum first and then "any others" counts some groups several times.
+explicacion:
+  es: 'Los casos no se solapan, así que se suman: $\binom{5}{2}\binom{7}{2} + \binom{5}{3}\binom{7}{1}
+    + \binom{5}{4}\binom{7}{0} = 210 + 70 + 5 = 285$.'
+  en: 'The cases do not overlap, so they are added: $\binom{5}{2}\binom{7}{2} + \binom{5}{3}\binom{7}{1}
+    + \binom{5}{4}\binom{7}{0} = 210 + 70 + 5 = 285$.'

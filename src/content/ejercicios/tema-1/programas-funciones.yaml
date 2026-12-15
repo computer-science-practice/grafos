@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conjunto-numerable
+enunciado:
+  es: ¿Por qué hay funciones de $\mathbb{N}$ en $\{0, 1\}$ que ningún programa calcula?
+  en: Why are there functions from $\mathbb{N}$ to $\{0, 1\}$ that no program computes?
+opciones:
+- texto:
+    es: Porque hay infinitas funciones y solo un número finito de programas
+    en: Because there are infinitely many functions and only finitely many programs
+  porque:
+    es: También hay infinitos programas.
+    en: There are infinitely many programs too.
+- texto:
+    es: Porque los programas son numerables y esas funciones no
+    en: Because programs are countable and those functions are not
+  correcta: true
+  porque:
+    es: Si cada función tuviera su programa, las funciones se podrían poner en una lista.
+    en: If every function had its program, the functions could be listed.
+- texto:
+    es: Porque la memoria de un ordenador es limitada
+    en: Because a computer's memory is limited
+  porque:
+    es: No depende de la máquina, sino de cuántos programas se pueden escribir.
+    en: It does not depend on the machine, but on how many programs can be written.
+- texto:
+    es: Porque algunas funciones tardan demasiado en calcularse
+    en: Because some functions take too long to compute
+  porque:
+    es: 'El argumento no habla de tiempo: ningún programa las calcula, tarde lo que tarde.'
+    en: 'The argument is not about time: no program computes them, however long it takes.'
+pistas:
+- es: Los dos conjuntos son infinitos. ¿Se pueden poner los dos en una lista?
+  en: Both sets are infinite. Can both be listed?
+explicacion:
+  es: 'Los programas son textos finitos: se pueden poner en una lista. Las funciones de $\mathbb{N}$ en
+    $\{0, 1\}$ no, por el argumento de la diagonal. No hay programas para todas.'
+  en: Programs are finite texts, so they can be listed. Functions from $\mathbb{N}$ to $\{0, 1\}$ cannot,
+    by the diagonal argument. There are not enough programs for all of them.

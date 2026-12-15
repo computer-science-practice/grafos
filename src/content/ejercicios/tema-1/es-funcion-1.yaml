@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion
+enunciado:
+  es: ¿Cuál de estas reglas define una función de las personas de una clase en los números naturales?
+  en: Which of these rules defines a function from the people in a class to the natural numbers?
+opciones:
+- texto:
+    es: A cada persona, su edad en años
+    en: To each person, their age in years
+  correcta: true
+  porque:
+    es: Todas tienen edad, y cada una solo una.
+    en: Everyone has an age, and only one.
+- texto:
+    es: A cada persona, un número que le guste
+    en: To each person, a number they like
+  porque:
+    es: A una persona le pueden gustar varios números o ninguno.
+    en: A person may like several numbers or none.
+- texto:
+    es: A cada persona, la edad de sus hermanos
+    en: To each person, the age of their siblings
+  porque:
+    es: Quien no tiene hermanos se queda sin imagen, y quien tiene varios tendría más de una.
+    en: Someone with no siblings would have no image, and someone with several would have more than one.
+- texto:
+    es: A cada persona, la matrícula de su coche
+    en: To each person, their car's number plate
+  porque:
+    es: Hay quien no tiene coche, y una matrícula no es un número natural.
+    en: Some people have no car, and a number plate is not a natural number.
+pistas:
+- es: Cada persona tiene que recibir un valor, y solo uno.
+  en: Each person must be given one value, and only one.
+explicacion:
+  es: 'En una [[funcion|función]], a cada elemento del dominio le corresponde exactamente un elemento
+    del codominio: ni cero ni dos.'
+  en: 'In a [[funcion|function]], each element of the domain is given exactly one element of the codomain:
+    neither zero nor two.'

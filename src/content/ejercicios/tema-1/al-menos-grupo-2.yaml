@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- combinaciones
+- regla-de-la-suma
+enunciado:
+  es: Una caja tiene $10$ piezas distintas, de las que $6$ son nuevas. ¿Cuántas selecciones de $4$ piezas
+    tienen al menos $3$ nuevas?
+  en: A box holds $10$ different parts, $6$ of which are new. How many selections of $4$ parts include
+    at least $3$ new ones?
+respuesta:
+  numero: 95
+pistas:
+- es: Separa en casos según cuántos hay exactamente del tipo que te piden.
+  en: Split into cases by exactly how many of the required type there are.
+- es: Elegir primero los mínimos y después "cualesquiera" cuenta grupos varias veces.
+  en: Choosing the minimum first and then "any others" counts some groups several times.
+explicacion:
+  es: 'Los casos no se solapan, así que se suman: $\binom{6}{3}\binom{4}{1} + \binom{6}{4}\binom{4}{0}
+    = 80 + 15 = 95$.'
+  en: 'The cases do not overlap, so they are added: $\binom{6}{3}\binom{4}{1} + \binom{6}{4}\binom{4}{0}
+    = 80 + 15 = 95$.'

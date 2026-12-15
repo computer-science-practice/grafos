@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- principio-del-palomar
+enunciado:
+  es: Se reparten $100$ correos entre $7$ bandejas. Como mínimo, ¿cuántos hay con seguridad en la bandeja
+    más llena?
+  en: $100$ emails are shared out among $7$ folders. At least how many must be in the fullest folder?
+respuesta:
+  numero: 15
+pistas:
+- es: Intenta repartirlos lo más igualado posible y mira qué sobra.
+  en: Try sharing them out as evenly as possible and see what is left over.
+explicacion:
+  es: Alguna caja recibe al menos $\lceil 100/7 \rceil = 15$. Con $14$ o menos en cada una cabrían como
+    mucho $7 \cdot 14 = 98$.
+  en: Some box gets at least $\lceil 100/7 \rceil = 15$. With $14$ or fewer in each, at most $7 \cdot
+    14 = 98$ would fit.

@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- numero-de-funciones
+enunciado:
+  es: ¿Cuántas funciones inyectivas hay de un conjunto de $2$ elementos en uno de $9$?
+  en: How many injective functions are there from a set of $2$ elements to one of $9$?
+respuesta:
+  numero: 72
+pistas:
+- es: Cuando un elemento ya ha usado una imagen, los siguientes no la pueden usar.
+  en: Once an element has used an image, the following ones cannot use it.
+explicacion:
+  es: 'Cada elemento elige una imagen que no se haya usado: $9 \cdot 8 = 72$.'
+  en: 'Each element picks an image that has not been used: $9 \cdot 8 = 72$.'

@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- tipos-de-funcion
+enunciado:
+  es: La función $f(x) = \dfrac{3x + 1}{x - 2}$, con dominio $\mathbb{R} \setminus \{2\}$, es inyectiva.
+    Para que sea biyectiva, hay un número que hay que quitar del codominio $\mathbb{R}$. ¿Cuál?
+  en: The function $f(x) = \dfrac{3x + 1}{x - 2}$, with domain $\mathbb{R} \setminus \{2\}$, is injective.
+    To make it bijective, one number has to be removed from the codomain $\mathbb{R}$. Which one?
+respuesta:
+  numero: 3
+pistas:
+- es: 'Busca qué valor de $y$ no se puede alcanzar: iguala a $y$ y despeja $x$.'
+  en: 'Find the value of $y$ that cannot be reached: set it equal to $y$ and solve for $x$.'
+explicacion:
+  es: De $y(x - 2) = 3x + 1$ sale $x(y - 3) = 1 + 2y$. No hay solución cuando $y = 3$, es decir, $y =
+    3$. Ese es el valor que $f$ no toma.
+  en: From $y(x - 2) = 3x + 1$ we get $x(y - 3) = 1 + 2y$. There is no solution when $y = 3$, that is,
+    $y = 3$. That is the value $f$ never takes.

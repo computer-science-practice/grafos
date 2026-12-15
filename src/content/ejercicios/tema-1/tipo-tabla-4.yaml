@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-funcion
+enunciado:
+  es: 'Sea $f: \{a, b, c, d\} \to \{1, 2, 3, 4\}$ con $f(a) = 1, f(b) = 4, f(c) = 1, f(d) = 2$. ¿Cómo
+    es $f$?'
+  en: 'Let $f: \{a, b, c, d\} \to \{1, 2, 3, 4\}$ with $f(a) = 1, f(b) = 4, f(c) = 1, f(d) = 2$. What
+    kind of function is $f$?'
+opciones:
+- texto:
+    es: Inyectiva, pero no sobreyectiva
+    en: Injective, but not surjective
+  porque:
+    es: Mira si hay imágenes repetidas y si queda algún elemento del codominio sin antiimagen.
+    en: Check for repeated images and for elements of the codomain with no preimage.
+- texto:
+    es: Sobreyectiva, pero no inyectiva
+    en: Surjective, but not injective
+  porque:
+    es: Mira si hay imágenes repetidas y si queda algún elemento del codominio sin antiimagen.
+    en: Check for repeated images and for elements of the codomain with no preimage.
+- texto:
+    es: Biyectiva
+    en: Bijective
+  porque:
+    es: Tendría que llegar exactamente una flecha a cada elemento del codominio.
+    en: Exactly one arrow would have to reach each element of the codomain.
+- texto:
+    es: Ni inyectiva ni sobreyectiva
+    en: Neither injective nor surjective
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Cuenta cuántas flechas llegan a cada elemento del codominio.
+  en: Count how many arrows reach each element of the codomain.
+explicacion:
+  es: 'Hay dos elementos con la misma imagen: no es inyectiva. A $3$ no llega nadie: no es sobreyectiva.'
+  en: 'Two elements share the same image: it is not injective. Nothing maps to $3$: it is not surjective.'

@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- regla-de-la-suma
+enunciado:
+  es: ¿Cuántas cifras se escriben al numerar las páginas de un libro, de la $1$ a la $1200$?
+  en: How many digits are written when numbering the pages of a book from $1$ to $1200$?
+respuesta:
+  numero: 3693
+pistas:
+- es: No todas las páginas gastan las mismas cifras. Sepáralas en grupos.
+  en: Not every page uses the same number of digits. Split them into groups.
+explicacion:
+  es: 'Se separan las páginas según cuántas cifras tienen y se suma: $9 \cdot 1 + 90 \cdot 2 + 900 \cdot
+    3 + 201 \cdot 4 = 3693$.'
+  en: 'Split the pages by how many digits they have and add: $9 \cdot 1 + 90 \cdot 2 + 900 \cdot 3 + 201
+    \cdot 4 = 3693$.'

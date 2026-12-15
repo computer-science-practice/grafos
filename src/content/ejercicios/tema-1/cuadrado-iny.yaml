@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-funcion
+enunciado:
+  es: ¿Con qué dominio es inyectiva la función $f(x) = x^2$ con valores en $\mathbb{R}$?
+  en: On which domain is the function $f(x) = x^2$, with values in $\mathbb{R}$, injective?
+opciones:
+- texto:
+    es: En todos los números enteros
+    en: All the integers
+  porque:
+    es: También tiene al $-1$ y al $1$, con la misma imagen.
+    en: It also contains $-1$ and $1$, which share an image.
+- texto:
+    es: En los números reales no negativos
+    en: The non-negative real numbers
+  correcta: true
+  porque:
+    es: Ahí siempre crece, así que no repite valores.
+    en: It always increases there, so it repeats no values.
+- texto:
+    es: En el intervalo $[-1, 3]$
+    en: The interval $[-1, 3]$
+  porque:
+    es: Contiene $-1$ y $1$, con la misma imagen.
+    en: It contains $-1$ and $1$, which share an image.
+- texto:
+    es: En todos los números reales
+    en: All the real numbers
+  porque:
+    es: $f(-2) = f(2) = 4$.
+    en: $f(-2) = f(2) = 4$.
+pistas:
+- es: Busca en cada dominio dos números distintos con el mismo cuadrado.
+  en: Look in each domain for two different numbers with the same square.
+explicacion:
+  es: Dos números opuestos tienen el mismo cuadrado, así que el dominio no puede contener un número y
+    su opuesto (salvo el $0$).
+  en: Opposite numbers have the same square, so the domain cannot contain a number and its opposite (except
+    $0$).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- variaciones
+enunciado:
+  es: Se escribe una clave de $3$ símbolos con un teclado de $8$ teclas. ¿Cómo se cuenta?
+  en: A $3$-symbol key is typed on a keypad with $8$ keys. How is it counted?
+opciones:
+- texto:
+    es: Con $8 \cdot 7 \cdot 6 = 336$ formas
+    en: With $8 \cdot 7 \cdot 6 = 336$ ways
+  porque:
+    es: Esto es con orden y sin repetir.
+    en: This is with order and without repetition.
+- texto:
+    es: Con $\binom{8}{3} = 56$ formas
+    en: With $\binom{8}{3} = 56$ ways
+  porque:
+    es: Esto es sin orden y sin repetir.
+    en: This is without order and without repetition.
+- texto:
+    es: Con $8^3 = 512$ formas
+    en: With $8^3 = 512$ ways
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Con $\binom{10}{3} = 120$ formas
+    en: With $\binom{10}{3} = 120$ ways
+  porque:
+    es: Esto es sin orden y repitiendo.
+    en: This is without order and with repetition.
+pistas:
+- es: 'Hazte dos preguntas: ¿importa el orden? ¿Se puede repetir?'
+  en: 'Ask two questions: does order matter? Can items repeat?'
+explicacion:
+  es: Importa el orden y una tecla se puede repetir.
+  en: Order matters and a key may be repeated.

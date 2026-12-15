@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- permutaciones-con-repeticion
+enunciado:
+  es: ¿Cuántas palabras distintas, tengan sentido o no, se forman ordenando todas las letras de CARRERA?
+  en: How many different words, meaningful or not, can be formed by ordering all the letters of CARRERA?
+respuesta:
+  numero: 420
+pistas:
+- es: Cambiar entre sí dos letras iguales no da una palabra nueva.
+  en: Swapping two equal letters does not give a new word.
+explicacion:
+  es: 'Son $7$ letras y se repiten: la A 2 veces, la R 3 veces. Se divide entre las formas de ordenar
+    las iguales: $\frac{7!}{2! \cdot 3!} = 420$.'
+  en: 'There are $7$ letters, and some repeat: A 2 times, R 3 times. Divide by the ways of ordering the
+    equal ones: $\frac{7!}{2! \cdot 3!} = 420$.'

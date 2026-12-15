@@ -1,0 +1,49 @@
+tipo: test
+dificultad: media
+conceptos:
+- conjunto-numerable
+enunciado:
+  es: Marca los conjuntos que son numerables.
+  en: Select the sets that are countable.
+opciones:
+- texto:
+    es: El conjunto de los múltiplos de $10$
+    en: The set of multiples of $10$
+  correcta: true
+  porque:
+    es: $0, 10, -10, 20, -20, \dots$ es una lista con todos.
+    en: $0, 10, -10, 20, -20, \dots$ is a list of all of them.
+- texto:
+    es: El conjunto de los números racionales
+    en: The set of rational numbers
+  correcta: true
+  porque:
+    es: Se pueden poner en una lista, aunque entre dos de ellos siempre haya otro.
+    en: They can be listed, even though there is always another one between any two.
+- texto:
+    es: El conjunto de los programas escritos en Python
+    en: The set of programs written in Python
+  correcta: true
+  porque:
+    es: 'Son textos finitos: se ordenan por longitud y alfabéticamente.'
+    en: 'They are finite texts: order them by length and then alphabetically.'
+- texto:
+    es: El conjunto de los números reales entre $0$ y $1$
+    en: The set of real numbers between $0$ and $1$
+  porque:
+    es: El argumento de la diagonal construye uno que no está en la lista.
+    en: The diagonal argument builds one that is not in the list.
+- texto:
+    es: El conjunto de las funciones de $\mathbb{N}$ en $\{0, 1\}$
+    en: The set of functions from $\mathbb{N}$ to $\{0, 1\}$
+  porque:
+    es: La diagonal da una función que no está en la lista.
+    en: The diagonal gives a function that is not in the list.
+pistas:
+- es: Para cada uno, piensa si sabrías hacer una lista en la que todos tengan su puesto.
+  en: For each one, think whether you could make a list in which every element has its place.
+explicacion:
+  es: Es numerable lo que se puede poner en una lista. Los racionales, los textos finitos y los múltiplos
+    de $10$ se pueden; los reales y las sucesiones infinitas de ceros y unos, no.
+  en: A set is countable if its elements can be listed. Rationals, finite texts and multiples of $10$
+    can; real numbers and infinite sequences of zeros and ones cannot.

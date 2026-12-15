@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- regla-de-la-suma
+- variaciones
+enunciado:
+  es: ¿Cuántas palabras de $3$ letras (de un alfabeto de $26$, tengan sentido o no) tienen al menos una
+    vocal, A, E, I, O o U?
+  en: How many $3$-letter words (from an alphabet of $26$, meaningful or not) contain at least one vowel,
+    A, E, I, O or U?
+respuesta:
+  numero: 8315
+pistas:
+- es: Contar los que tienen uno, dos, tres… es largo. ¿Es más fácil contar los que no te sirven?
+  en: Counting those with one, two, three… takes long. Is it easier to count the ones you do not want?
+explicacion:
+  es: 'Se cuentan todos, $26^3 = 17\,576$, y se restan los que quedan sin vocales, $21^3 = 9261$: $17\,576
+    - 9261 = 8315$.'
+  en: 'Count them all, $26^3 = 17\,576$, and subtract those with no vowels, $21^3 = 9261$: $17\,576 -
+    9261 = 8315$.'

@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- permutaciones-con-repeticion
+enunciado:
+  es: ¿Cuántas palabras distintas, tengan sentido o no, se forman ordenando todas las letras de BANANA?
+  en: How many different words, meaningful or not, can be formed by ordering all the letters of BANANA?
+respuesta:
+  numero: 60
+pistas:
+- es: Cambiar entre sí dos letras iguales no da una palabra nueva.
+  en: Swapping two equal letters does not give a new word.
+explicacion:
+  es: 'Son $6$ letras y se repiten: la A 3 veces, la N 2 veces. Se divide entre las formas de ordenar
+    las iguales: $\frac{6!}{3! \cdot 2!} = 60$.'
+  en: 'There are $6$ letters, and some repeat: A 3 times, N 2 times. Divide by the ways of ordering the
+    equal ones: $\frac{6!}{3! \cdot 2!} = 60$.'

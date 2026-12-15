@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conjunto-numerable
+enunciado:
+  es: ¿Verdadero o falso? Todos los conjuntos infinitos tienen el mismo cardinal.
+  en: True or false? All infinite sets have the same cardinality.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Piensa si los números reales se pueden poner en una lista.
+  en: Think about whether the real numbers can be put in a list.
+explicacion:
+  es: 'Los números naturales son numerables y los reales no, así que no hay una biyección entre ellos:
+    hay infinitos más grandes que otros.'
+  en: 'The natural numbers are countable and the real numbers are not, so there is no bijection between
+    them: some infinities are larger than others.'

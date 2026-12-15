@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cardinal
+- tipos-de-funcion
+enunciado:
+  es: 'Entre dos conjuntos finitos $A$ y $B$ hay una función $f: A \to B$ inyectiva. ¿Qué se sabe seguro?'
+  en: 'There is an injective function $f: A \to B$ between two finite sets $A$ and $B$. What is certain?'
+opciones:
+- texto:
+    es: No se sabe nada de sus tamaños
+    en: Nothing is known about their sizes
+  porque:
+    es: 'Sí: no puede haber más elementos en $A$ que imágenes distintas en $B$.'
+    en: 'It is: there cannot be more elements in $A$ than different images in $B$.'
+- texto:
+    es: Que los dos tienen los mismos elementos
+    en: That both have the same number of elements
+  porque:
+    es: Eso lo asegura una función biyectiva.
+    en: That is what a bijective function guarantees.
+- texto:
+    es: Que $A$ tiene al menos tantos elementos como $B$
+    en: That $A$ has at least as many elements as $B$
+  porque:
+    es: Eso lo asegura una función sobreyectiva.
+    en: That is what a surjective function guarantees.
+- texto:
+    es: Que $A$ tiene como mucho tantos elementos como $B$
+    en: That $A$ has at most as many elements as $B$
+  correcta: true
+  porque:
+    es: Cada elemento de $A$ ocupa uno distinto de $B$.
+    en: Each element of $A$ takes up a different one in $B$.
+pistas:
+- es: Imagina que cada elemento de $A$ se sienta en una silla de $B$ y nadie comparte.
+  en: Imagine each element of $A$ sits on a chair of $B$ and nobody shares.
+explicacion:
+  es: Con una función inyectiva, $|A| \le |B|$. Puede sobrar sitio en $B$, pero no faltar.
+  en: With an injective function, $|A| \le |B|$. There may be room to spare in $B$, but never too little.

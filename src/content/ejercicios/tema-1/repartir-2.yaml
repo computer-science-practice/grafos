@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- combinaciones-con-repeticion
+enunciado:
+  es: ¿De cuántas formas se reparten $10$ monedas iguales entre $3$ personas, si alguna puede quedarse
+    sin nada?
+  en: In how many ways can $10$ identical coins be shared among $3$ people, if some may get nothing?
+respuesta:
+  numero: 66
+pistas:
+- es: Dibuja los objetos como puntos y sepáralos con barras. ¿Cuántas barras hacen falta?
+  en: Draw the objects as dots and separate them with bars. How many bars do you need?
+explicacion:
+  es: 'Son $10$ objetos iguales en $3$ cajas: $10$ puntos y $2$ barras. Se elige el sitio de los puntos:
+    $\binom{12}{10} = 66$.'
+  en: 'These are $10$ identical objects in $3$ boxes: $10$ dots and $2$ bars. Choose where the dots go:
+    $\binom{12}{10} = 66$.'

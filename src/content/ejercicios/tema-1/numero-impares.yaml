@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- variaciones
+- regla-del-producto
+enunciado:
+  es: ¿Cuántos números de $4$ cifras distintas empiezan y terminan en una cifra impar?
+  en: How many numbers with $4$ different digits start and end with an odd digit?
+respuesta:
+  numero: 1120
+pistas:
+- es: Empieza por los puestos que tienen una condición.
+  en: Start with the places that have a condition.
+explicacion:
+  es: 'La primera cifra tiene $5$ opciones y la última, $4$ impares restantes. Las dos del centro salen
+    de las $8$ cifras que quedan: $5 \cdot 4 \cdot 8 \cdot 7 = 1120$.'
+  en: 'The first digit has $5$ options and the last one, the $4$ remaining odd digits. The two in the
+    middle come from the $8$ digits left: $5 \cdot 4 \cdot 8 \cdot 7 = 1120$.'

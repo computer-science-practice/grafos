@@ -24,7 +24,7 @@ The theory is complete; the exercises will be published block by block.
 
 ### Foundations
 
-1. [Functions and counting](temario/tema-1/) · [summary](resumen/tema-1/)
+1. [Functions and counting](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/) · [exam](ejercicios/tema-1/examen/)
 2. [Algorithms and their cost](temario/tema-2/) · [summary](resumen/tema-2/)
 
 ### Graph theory

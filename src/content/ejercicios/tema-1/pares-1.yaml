@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- producto-cartesiano
+enunciado:
+  es: Si una cafetería ofrece $4$ tipos de café en $6$ tamaños, ¿cuántos pares ordenados distintos se
+    pueden formar con un elemento de cada conjunto?
+  en: If a café offers $4$ types of coffee in $6$ sizes, how many different ordered pairs can be formed
+    with one element from each set?
+respuesta:
+  numero: 24
+pistas:
+- es: Piensa cuántas parejas salen con un solo elemento del primer conjunto.
+  en: Think how many pairs you get with just one element of the first set.
+explicacion:
+  es: Los pares son los elementos de $A \times B$, y $|A \times B| = |A| \cdot |B| = 4 \cdot 6 = 24$.
+  en: The pairs are the elements of $A \times B$, and $|A \times B| = |A| \cdot |B| = 4 \cdot 6 = 24$.

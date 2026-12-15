@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- permutaciones-con-repeticion
+- regla-de-la-suma
+enunciado:
+  es: Se ordenan las letras de PATATAS. ¿Cuántas ordenaciones distintas no tienen las tres A seguidas?
+  en: The letters of PATATAS are put in order. How many different arrangements do not have the three As
+    in a row?
+respuesta:
+  numero: 360
+pistas:
+- es: Cuenta todas y quita las que no valen, donde las tres A van como una sola letra.
+  en: Count them all and remove the ones not allowed, in which the three As act as a single letter.
+explicacion:
+  es: 'En total hay $\frac{7!}{3! \cdot 2!} = 420$. Con las tres A juntas quedan $5$ piezas (AAA, P, T,
+    T, S): $\frac{5!}{2!} = 60$. Valen $420 - 60 = 360$.'
+  en: 'In total there are $\frac{7!}{3! \cdot 2!} = 420$. With the three As together there are $5$ pieces
+    (AAA, P, T, T, S): $\frac{5!}{2!} = 60$. That leaves $420 - 60 = 360$.'

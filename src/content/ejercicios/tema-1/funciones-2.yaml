@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- numero-de-funciones
+enunciado:
+  es: ¿De cuántas formas se pueden asignar $5$ alumnos a $2$ grupos, aunque alguno quede vacío?
+  en: In how many ways can you assign $5$ students to $2$ groups, even if one is left empty?
+respuesta:
+  numero: 32
+pistas:
+- es: 'Ve uno por uno: ¿cuántos destinos posibles tiene cada elemento que se asigna?'
+  en: 'Go one by one: how many possible destinations does each assigned element have?'
+explicacion:
+  es: 'Cada asignación es una función de un conjunto de $5$ elementos en uno de $2$: hay $2^5 = 32$.'
+  en: 'Each assignment is a function from a set of $5$ elements to one of $2$: there are $2^5 = 32$.'

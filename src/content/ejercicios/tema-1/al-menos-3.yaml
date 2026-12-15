@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- regla-de-la-suma
+- variaciones
+enunciado:
+  es: ¿Cuántos resultados de lanzar $5$ veces un dado, en orden, tienen al menos un seis?
+  en: How many outcomes of rolling a die $5$ times, in order, contain at least one six?
+respuesta:
+  numero: 4651
+pistas:
+- es: Contar los que tienen uno, dos, tres… es largo. ¿Es más fácil contar los que no te sirven?
+  en: Counting those with one, two, three… takes long. Is it easier to count the ones you do not want?
+explicacion:
+  es: 'Se cuentan todos, $6^5 = 7776$, y se restan los que quedan sin ningún seis, $5^5 = 3125$: $7776
+    - 3125 = 4651$.'
+  en: 'Count them all, $6^5 = 7776$, and subtract those with no six, $5^5 = 3125$: $7776 - 3125 = 4651$.'

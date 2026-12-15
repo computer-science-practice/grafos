@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conjunto-numerable
+enunciado:
+  es: ¿Verdadero o falso? El conjunto de los números enteros es numerable.
+  en: True or false? The set of integers is countable.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Intenta escribirlos todos en una lista que empiece por el $0$.
+  en: Try writing them all in a list starting with $0$.
+explicacion:
+  es: 'Se pueden poner en fila alternando signos: $0, 1, -1, 2, -2, \dots$ Cada entero tiene su puesto,
+    así que es numerable.'
+  en: 'They can be lined up by alternating signs: $0, 1, -1, 2, -2, \dots$ Every integer has its place,
+    so the set is countable.'

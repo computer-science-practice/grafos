@@ -1,0 +1,38 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-de-la-suma
+- regla-del-producto
+enunciado:
+  es: Para ir a trabajar puedes coger uno de $5$ autobuses o una de $3$ líneas de metro, y nunca las dos
+    cosas. ¿Cómo se cuentan las formas de ir?
+  en: To get to work you can take one of $5$ buses or one of $3$ underground lines, never both. How do
+    you count the ways to travel?
+opciones:
+- texto:
+    es: Se restan, porque no se pueden hacer las dos
+    en: You subtract, because you cannot do both
+  porque:
+    es: Solo se resta lo que se ha contado dos veces, y aquí no hay nada repetido.
+    en: You only subtract what has been counted twice, and nothing is repeated here.
+- texto:
+    es: Se multiplican, porque hay dos conjuntos
+    en: You multiply, because there are two sets
+  porque:
+    es: Se multiplicaría si hubiera que coger un autobús y después un metro.
+    en: You would multiply if you had to take a bus and then the underground.
+- texto:
+    es: Se suman, porque se elige una cosa o la otra
+    en: You add, because you choose one thing or the other
+  correcta: true
+  porque:
+    es: 'Son casos que no se solapan: $5 + 3 = 8$.'
+    en: 'The cases do not overlap: $5 + 3 = 8$.'
+pistas:
+- es: Fíjate en si en un mismo viaje haces las dos elecciones o solo una.
+  en: Notice whether a single trip involves both choices or only one.
+explicacion:
+  es: 'Elegir una cosa **o** la otra suma: $5 + 3 = 8$ formas. Si fuera una **y** después la otra, serían
+    $5 \cdot 3 = 15$.'
+  en: 'Choosing one thing **or** the other adds up: $5 + 3 = 8$ ways. If it were one **and** then the
+    other, there would be $5 \cdot 3 = 15$.'

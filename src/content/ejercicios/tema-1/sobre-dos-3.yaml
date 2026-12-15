@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- numero-de-funciones
+enunciado:
+  es: Se asignan $6$ trabajos distintos a $2$ impresoras y ninguna puede quedarse sin trabajo. ¿De cuántas
+    formas se puede hacer?
+  en: $6$ different print jobs are assigned to $2$ printers, and neither can be left without a job. In
+    how many ways can this be done?
+respuesta:
+  numero: 62
+pistas:
+- es: Cuenta todas las asignaciones y piensa cuáles no valen.
+  en: Count all the assignments and think which ones are not allowed.
+explicacion:
+  es: 'Hay $2^6 = 64$ asignaciones y solo $2$ dejan a una impresora sin nada (todo a una o todo a la otra):
+    $64 - 2 = 62$. Son las funciones sobreyectivas.'
+  en: 'There are $2^6 = 64$ assignments and only $2$ leave a printer with nothing (everything to one or
+    everything to the other): $64 - 2 = 62$. These are the surjective functions.'

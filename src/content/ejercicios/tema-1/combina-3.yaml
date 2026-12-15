@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- combinaciones
+enunciado:
+  es: ¿De cuántas formas se pueden elegir $4$ preguntas de un examen de $10$?
+  en: In how many ways can you choose $4$ questions from an exam with $10$?
+respuesta:
+  numero: 210
+pistas:
+- es: Pregúntate si cambiar el orden de lo elegido da algo distinto.
+  en: Ask yourself whether changing the order of what you choose gives something different.
+explicacion:
+  es: 'El orden da igual y no se repite: $\binom{10}{4} = \frac{10 \cdot 9 \cdot 8 \cdot 7}{4!} = 210$.'
+  en: 'Order does not matter and there is no repetition: $\binom{10}{4} = \frac{10 \cdot 9 \cdot 8 \cdot
+    7}{4!} = 210$.'

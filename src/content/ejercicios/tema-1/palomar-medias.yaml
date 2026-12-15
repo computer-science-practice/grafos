@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- principio-del-palomar
+enunciado:
+  es: En un cajón hay calcetines sueltos de $4$ colores. Sin mirar, ¿cuántos hay que sacar como mínimo
+    para tener seguro dos del mismo color?
+  en: A drawer holds loose socks of $4$ colours. Without looking, what is the minimum you must take out
+    to be sure of two of the same colour?
+opciones:
+- texto:
+    es: Hay que sacar dos
+    en: You must take out two
+  porque:
+    es: Los dos primeros pueden ser de distinto color.
+    en: The first two may be different colours.
+- texto:
+    es: Hay que sacar cinco
+    en: You must take out five
+  correcta: true
+  porque:
+    es: Con cuatro podrían ser todos de colores distintos; el quinto repite.
+    en: Four could all be different colours; the fifth repeats one.
+- texto:
+    es: Hay que sacar cuatro
+    en: You must take out four
+  porque:
+    es: Podría salir uno de cada color.
+    en: You could get one of each colour.
+- texto:
+    es: Hay que sacar ocho
+    en: You must take out eight
+  porque:
+    es: 'Basta con menos: no se pide un color concreto.'
+    en: 'Fewer are enough: no particular colour is required.'
+pistas:
+- es: Piensa en la peor suerte posible.
+  en: Think of the worst possible luck.
+explicacion:
+  es: Los colores son los nidos. Con $4$ calcetines puede haber uno por color, y con $5$ ya hay más calcetines
+    que colores.
+  en: The colours are the pigeonholes. With $4$ socks there may be one per colour; with $5$ there are
+    more socks than colours.

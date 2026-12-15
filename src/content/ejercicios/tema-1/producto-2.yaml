@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- regla-del-producto
+enunciado:
+  es: ¿Cuántos menús hay si se elige uno de $4$ primeros, uno de $5$ segundos y uno de $3$ postres?
+  en: How many menus are there if you choose one of $4$ starters, one of $5$ main courses and one of $3$
+    desserts?
+respuesta:
+  numero: 60
+pistas:
+- es: Ve paso a paso y apunta cuántas opciones hay en cada uno.
+  en: Go step by step and note how many options there are in each.
+explicacion:
+  es: 'Se elige por pasos y en cada uno hay siempre las mismas opciones, así que se multiplican: $4 \cdot
+    5 \cdot 3 = 60$.'
+  en: 'You choose in steps, and each step always has the same number of options, so you multiply: $4 \cdot
+    5 \cdot 3 = 60$.'

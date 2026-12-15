@@ -24,7 +24,7 @@ La teoría está completa; los ejercicios se publicarán por bloques.
 
 ### Fundamentos
 
-1. [Funciones y conteo](temario/tema-1/) · [resumen](resumen/tema-1/)
+1. [Funciones y conteo](temario/tema-1/) · [resumen](resumen/tema-1/) · [ejercicios](ejercicios/tema-1/) · [examen](ejercicios/tema-1/examen/)
 2. [Algoritmos y su coste](temario/tema-2/) · [resumen](resumen/tema-2/)
 
 ### Teoría de grafos

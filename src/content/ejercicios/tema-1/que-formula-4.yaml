@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- combinaciones-con-repeticion
+enunciado:
+  es: Se compran $3$ refrescos de una máquina con $8$ marcas, y solo importa cuántos hay de cada una.
+    ¿Cómo se cuenta?
+  en: $3$ drinks are bought from a machine with $8$ brands, and only how many of each matters. How is
+    it counted?
+opciones:
+- texto:
+    es: Con $8 \cdot 7 \cdot 6 = 336$ formas
+    en: With $8 \cdot 7 \cdot 6 = 336$ ways
+  porque:
+    es: Esto es con orden y sin repetir.
+    en: This is with order and without repetition.
+- texto:
+    es: Con $\binom{8}{3} = 56$ formas
+    en: With $\binom{8}{3} = 56$ ways
+  porque:
+    es: Esto es sin orden y sin repetir.
+    en: This is without order and without repetition.
+- texto:
+    es: Con $8^3 = 512$ formas
+    en: With $8^3 = 512$ ways
+  porque:
+    es: Esto es con orden y repitiendo.
+    en: This is with order and with repetition.
+- texto:
+    es: Con $\binom{10}{3} = 120$ formas
+    en: With $\binom{10}{3} = 120$ ways
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: 'Hazte dos preguntas: ¿importa el orden? ¿Se puede repetir?'
+  en: 'Ask two questions: does order matter? Can items repeat?'
+explicacion:
+  es: No importa el orden y una marca se puede repetir.
+  en: Order does not matter and a brand may be repeated.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cardinal
+- conjunto-numerable
+enunciado:
+  es: ¿Cuál de estas afirmaciones es cierta para conjuntos finitos, pero falsa para conjuntos infinitos?
+  en: Which of these statements is true for finite sets but false for infinite ones?
+opciones:
+- texto:
+    es: Una función biyectiva tiene inversa
+    en: A bijective function has an inverse
+  porque:
+    es: Vale para cualquier conjunto.
+    en: It holds for any set.
+- texto:
+    es: Una función biyectiva es inyectiva
+    en: A bijective function is injective
+  porque:
+    es: Es parte de la definición, para cualquier conjunto.
+    en: It is part of the definition, for any set.
+- texto:
+    es: Si hay una biyección entre $A$ y $B$, tienen el mismo cardinal
+    en: If there is a bijection between $A$ and $B$, they have the same cardinality
+  porque:
+    es: Esa es la definición en los dos casos.
+    en: That is the definition in both cases.
+- texto:
+    es: Toda función inyectiva de $A$ en $A$ es sobreyectiva
+    en: Every injective function from $A$ to $A$ is surjective
+  correcta: true
+  porque:
+    es: En $\mathbb{N}$, $f(n) = n + 1$ es inyectiva y no llega al primero.
+    en: In $\mathbb{N}$, $f(n) = n + 1$ is injective and never reaches the first number.
+pistas:
+- es: Prueba cada una con los números naturales y una función que los desplace.
+  en: Test each one with the natural numbers and a function that shifts them.
+explicacion:
+  es: 'En un conjunto finito, si nadie comparte imagen, se ocupan todas. En uno infinito no: $f(n) = n
+    + 1$ deja libre el primer número.'
+  en: 'In a finite set, if nobody shares an image, all images are used. In an infinite one this fails:
+    $f(n) = n + 1$ leaves the first number free.'

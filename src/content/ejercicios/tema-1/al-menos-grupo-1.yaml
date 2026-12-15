@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- combinaciones
+- regla-de-la-suma
+enunciado:
+  es: De un equipo de $11$ personas, $4$ saben programar. ¿Cuántos grupos de $5$ tienen al menos $2$ que
+    sepan programar?
+  en: In a team of $11$ people, $4$ can program. How many groups of $5$ include at least $2$ who can program?
+respuesta:
+  numero: 301
+pistas:
+- es: Separa en casos según cuántos hay exactamente del tipo que te piden.
+  en: Split into cases by exactly how many of the required type there are.
+- es: Elegir primero los mínimos y después "cualesquiera" cuenta grupos varias veces.
+  en: Choosing the minimum first and then "any others" counts some groups several times.
+explicacion:
+  es: 'Los casos no se solapan, así que se suman: $\binom{4}{2}\binom{7}{3} + \binom{4}{3}\binom{7}{2}
+    + \binom{4}{4}\binom{7}{1} = 210 + 84 + 7 = 301$.'
+  en: 'The cases do not overlap, so they are added: $\binom{4}{2}\binom{7}{3} + \binom{4}{3}\binom{7}{2}
+    + \binom{4}{4}\binom{7}{1} = 210 + 84 + 7 = 301$.'

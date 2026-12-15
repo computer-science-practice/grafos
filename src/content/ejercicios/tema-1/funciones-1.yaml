@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- numero-de-funciones
+enunciado:
+  es: ¿De cuántas formas se pueden asignar $3$ tareas distintas a $4$ servidores, sin límite de tareas
+    por servidor?
+  en: In how many ways can you assign $3$ different tasks to $4$ servers, with no limit on tasks per server?
+respuesta:
+  numero: 64
+pistas:
+- es: 'Ve uno por uno: ¿cuántos destinos posibles tiene cada elemento que se asigna?'
+  en: 'Go one by one: how many possible destinations does each assigned element have?'
+explicacion:
+  es: 'Cada asignación es una función de un conjunto de $3$ elementos en uno de $4$: hay $4^3 = 64$.'
+  en: 'Each assignment is a function from a set of $3$ elements to one of $4$: there are $4^3 = 64$.'

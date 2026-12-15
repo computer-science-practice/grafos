@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- regla-de-la-suma
+- variaciones
+enunciado:
+  es: ¿Cuántos códigos de $4$ cifras tienen al menos un $7$?
+  en: How many $4$-digit codes contain at least one $7$?
+respuesta:
+  numero: 3439
+pistas:
+- es: Contar los que tienen uno, dos, tres… es largo. ¿Es más fácil contar los que no te sirven?
+  en: Counting those with one, two, three… takes long. Is it easier to count the ones you do not want?
+explicacion:
+  es: 'Se cuentan todos, $10^4 = 10\,000$, y se restan los que quedan sin ningún $7$, $9^4 = 6561$: $10\,000
+    - 6561 = 3439$.'
+  en: 'Count them all, $10^4 = 10\,000$, and subtract those with no $7$, $9^4 = 6561$: $10\,000 - 6561
+    = 3439$.'

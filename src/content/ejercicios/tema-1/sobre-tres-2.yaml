@@ -1,0 +1,23 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- numero-de-funciones
+- regla-de-la-suma
+enunciado:
+  es: ¿De cuántas formas se pueden repartir $5$ tareas distintas entre $3$ servidores para que ninguno
+    se quede sin nada?
+  en: In how many ways can you share $5$ different tasks among $3$ servers so that none is left with nothing?
+respuesta:
+  numero: 150
+pistas:
+- es: Cuenta todos los repartos y quita los que dejan a alguien fuera.
+  en: Count all the ways and remove those that leave someone out.
+- es: 'Cuidado: los repartos que lo dan todo a uno solo dejan fuera a dos, y los quitas dos veces.'
+  en: 'Careful: the ways that give everything to just one leave two out, and you remove them twice.'
+explicacion:
+  es: 'Hay $3^5 = 243$ repartos. Los que dejan fuera a uno concreto son $2^5 = 32$, y hay tres posibles.
+    Al restar $3 \cdot 32$, los $3$ repartos que lo dan todo a uno solo se han quitado dos veces, así
+    que se suman una: $243 - 96 + 3 = 150$.'
+  en: 'There are $3^5 = 243$ ways. Those leaving out one in particular are $2^5 = 32$, and there are three
+    choices. Subtracting $3 \cdot 32$ removes the $3$ ways that give everything to just one twice, so
+    they are added back once: $243 - 96 + 3 = 150$.'

@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- principio-del-palomar
+enunciado:
+  es: ¿Cuántas personas hacen falta como mínimo para asegurar que al menos $5$ han nacido el mismo mes?
+  en: What is the minimum number of people needed to be sure that at least $5$ were born in the same month?
+respuesta:
+  numero: 49
+pistas:
+- es: Busca el mayor número con el que todavía se puede evitar, y suma uno.
+  en: Find the largest number for which it can still be avoided, and add one.
+explicacion:
+  es: 'Con $12 \cdot 4 = 48$ todavía se puede evitar, con $4$ en cada grupo. Con una más ya no: $49$.'
+  en: 'With $12 \cdot 4 = 48$ it can still be avoided, with $4$ in each group. With one more it cannot:
+    $49$.'

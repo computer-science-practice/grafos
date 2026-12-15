@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- principio-del-palomar
+enunciado:
+  es: ¿Cuántas personas hacen falta como mínimo para asegurar que al menos $4$ han nacido el mismo día
+    de la semana?
+  en: What is the minimum number of people needed to be sure that at least $4$ were born on the same day
+    of the week?
+respuesta:
+  numero: 22
+pistas:
+- es: Busca el mayor número con el que todavía se puede evitar, y suma uno.
+  en: Find the largest number for which it can still be avoided, and add one.
+explicacion:
+  es: 'Con $7 \cdot 3 = 21$ todavía se puede evitar, con $3$ en cada grupo. Con una más ya no: $22$.'
+  en: 'With $7 \cdot 3 = 21$ it can still be avoided, with $3$ in each group. With one more it cannot:
+    $22$.'

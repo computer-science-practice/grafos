@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- variaciones
+- regla-del-producto
+enunciado:
+  es: $5$ personas se sientan en una fila de $5$ butacas, y $2$ de ellas quieren estar todas juntas. ¿De
+    cuántas formas se pueden sentar?
+  en: $5$ people sit in a row of $5$ seats, and $2$ of them want to be all together. In how many ways
+    can they sit?
+respuesta:
+  numero: 48
+pistas:
+- es: Trata a las que van juntas como si fueran una sola persona.
+  en: Treat those who stay together as if they were a single person.
+explicacion:
+  es: 'Con las $2$ como un bloque hay $4$ elementos que ordenar, $4!$, y dentro del bloque se ordenan
+    de $2!$ formas: $4! \cdot 2! = 48$.'
+  en: 'With the $2$ as a block there are $4$ items to order, $4!$, and inside the block they can be ordered
+    in $2!$ ways: $4! \cdot 2! = 48$.'

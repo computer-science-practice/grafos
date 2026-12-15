@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- variaciones
+- regla-de-la-suma
+enunciado:
+  es: ¿Cuántos números del $1000$ al $9999$ repiten alguna cifra?
+  en: How many numbers from $1000$ to $9999$ repeat some digit?
+respuesta:
+  numero: 4464
+pistas:
+- es: Cuenta los que tienen todas las cifras distintas, con cuidado en la primera.
+  en: Count those whose digits are all different, being careful with the first one.
+explicacion:
+  es: De los $9000$ números, los que tienen las cuatro cifras distintas son $9 \cdot 9 \cdot 8 \cdot 7
+    = 4536$ (la primera no puede ser $0$). Repiten alguna $4464$.
+  en: Of the $9000$ numbers, those with four different digits are $9 \cdot 9 \cdot 8 \cdot 7 = 4536$ (the
+    first cannot be $0$). $4464$ repeat some digit.

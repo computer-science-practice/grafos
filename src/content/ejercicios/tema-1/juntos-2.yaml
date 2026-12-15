@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- variaciones
+- regla-del-producto
+enunciado:
+  es: $7$ personas se sientan en una fila de $7$ butacas, y $3$ de ellas quieren estar todas juntas. ¿De
+    cuántas formas se pueden sentar?
+  en: $7$ people sit in a row of $7$ seats, and $3$ of them want to be all together. In how many ways
+    can they sit?
+respuesta:
+  numero: 720
+pistas:
+- es: Trata a las que van juntas como si fueran una sola persona.
+  en: Treat those who stay together as if they were a single person.
+explicacion:
+  es: 'Con las $3$ como un bloque hay $5$ elementos que ordenar, $5!$, y dentro del bloque se ordenan
+    de $3!$ formas: $5! \cdot 3! = 720$.'
+  en: 'With the $3$ as a block there are $5$ items to order, $5!$, and inside the block they can be ordered
+    in $3!$ ways: $5! \cdot 3! = 720$.'

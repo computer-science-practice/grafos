@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- regla-de-la-suma
+enunciado:
+  es: ¿Cuántos números del $1$ al $60$ son múltiplos de $4$ o de $6$?
+  en: How many numbers from $1$ to $60$ are multiples of $4$ or of $6$?
+respuesta:
+  numero: 20
+pistas:
+- es: Algunos números cumplen las dos cosas. ¿Cuántas veces los estás contando?
+  en: Some numbers satisfy both conditions. How many times are you counting them?
+explicacion:
+  es: 'Hay $15$ múltiplos de $4$ y $10$ de $6$. Los que son las dos cosas son los múltiplos de $12$, que
+    son $5$ y se han contado dos veces: $15 + 10 - 5 = 20$.'
+  en: 'There are $15$ multiples of $4$ and $10$ of $6$. Those that are both are the multiples of $12$;
+    there are $5$ and they have been counted twice: $15 + 10 - 5 = 20$.'

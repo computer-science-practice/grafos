@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- combinaciones-con-repeticion
+enunciado:
+  es: ¿Cuántas ternas $(x, y, z)$ de enteros mayores o iguales que $0$ cumplen $x + y + z \le 7$?
+  en: How many triples $(x, y, z)$ of integers greater than or equal to $0$ satisfy $x + y + z \le 7$?
+respuesta:
+  numero: 120
+pistas:
+- es: Lo que falta para llegar a $7$ también se puede guardar en algún sitio.
+  en: Whatever is missing to reach $7$ can also be stored somewhere.
+explicacion:
+  es: 'Se añade una cuarta variable con lo que sobra: $x + y + z + t = 7$. Son $7$ objetos iguales en
+    $4$ cajas: $\binom{10}{7} = 120$.'
+  en: 'Add a fourth variable for what is left over: $x + y + z + t = 7$. These are $7$ identical objects
+    in $4$ boxes: $\binom{10}{7} = 120$.'

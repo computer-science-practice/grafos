@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-funcion
+enunciado:
+  es: ¿Con qué dominio y codominio es biyectiva $f(x) = \sqrt{2x + 8}$?
+  en: With which domain and codomain is $f(x) = \sqrt{2x + 8}$ bijective?
+opciones:
+- texto:
+    es: De $[0, +\infty)$ en $[0, +\infty)$
+    en: From $[0, +\infty)$ to $[0, +\infty)$
+  porque:
+    es: 'Con $x \ge 0$ el menor valor es $\sqrt{8}$: no se llega a los menores.'
+    en: 'With $x \ge 0$ the smallest value is $\sqrt{8}$: smaller ones are never reached.'
+- texto:
+    es: De $[-4, +\infty)$ en todo $\mathbb{R}$
+    en: From $[-4, +\infty)$ to all of $\mathbb{R}$
+  porque:
+    es: 'Una raíz cuadrada nunca da un número negativo: no sería sobreyectiva.'
+    en: 'A square root never gives a negative number: it would not be surjective.'
+- texto:
+    es: De $[4, +\infty)$ en $[0, +\infty)$
+    en: From $[4, +\infty)$ to $[0, +\infty)$
+  porque:
+    es: 'En $x = 4$ ya vale $4$: no se llega a los valores menores.'
+    en: 'At $x = 4$ it is already $4$: smaller values are never reached.'
+- texto:
+    es: De $[-4, +\infty)$ en $[0, +\infty)$
+    en: From $[-4, +\infty)$ to $[0, +\infty)$
+  correcta: true
+  porque:
+    es: Está definida desde $-4$, no repite valores y puede dar cualquier número no negativo.
+    en: It is defined from $-4$ onwards, repeats no values and can give any non-negative number.
+pistas:
+- es: Mira primero para qué valores de $x$ existe la raíz y después qué valores puede dar.
+  en: First see for which values of $x$ the root exists, and then which values it can give.
+explicacion:
+  es: La raíz existe si $2x + 8 \ge 0$, es decir, $x \ge -4$. Desde ahí crece de $0$ a $+\infty$ sin repetir,
+    así que su imagen es $[0, +\infty)$.
+  en: The root exists if $2x + 8 \ge 0$, that is, $x \ge -4$. From there it grows from $0$ to $+\infty$
+    without repeating, so its image is $[0, +\infty)$.

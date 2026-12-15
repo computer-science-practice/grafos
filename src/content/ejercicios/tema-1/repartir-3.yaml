@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- combinaciones-con-repeticion
+enunciado:
+  es: ¿Cuántas soluciones tiene $x_1 + x_2 + x_3 + x_4 + x_5 = 4$ si cada $x_i$ es un número entero mayor
+    o igual que $0$?
+  en: How many solutions does $x_1 + x_2 + x_3 + x_4 + x_5 = 4$ have if every $x_i$ is an integer greater
+    than or equal to $0$?
+respuesta:
+  numero: 70
+pistas:
+- es: Dibuja los objetos como puntos y sepáralos con barras. ¿Cuántas barras hacen falta?
+  en: Draw the objects as dots and separate them with bars. How many bars do you need?
+explicacion:
+  es: 'Son $4$ objetos iguales en $5$ cajas: $4$ puntos y $4$ barras. Se elige el sitio de los puntos:
+    $\binom{8}{4} = 70$.'
+  en: 'These are $4$ identical objects in $5$ boxes: $4$ dots and $4$ bars. Choose where the dots go:
+    $\binom{8}{4} = 70$.'

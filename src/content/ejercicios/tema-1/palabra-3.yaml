@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- permutaciones-con-repeticion
+enunciado:
+  es: ¿Cuántas palabras distintas, tengan sentido o no, se forman ordenando todas las letras de ESTRELLA?
+  en: How many different words, meaningful or not, can be formed by ordering all the letters of ESTRELLA?
+respuesta:
+  numero: 10080
+pistas:
+- es: Cambiar entre sí dos letras iguales no da una palabra nueva.
+  en: Swapping two equal letters does not give a new word.
+explicacion:
+  es: 'Son $8$ letras y se repiten: la E 2 veces, la L 2 veces. Se divide entre las formas de ordenar
+    las iguales: $\frac{8!}{2! \cdot 2!} = 10\,080$.'
+  en: 'There are $8$ letters, and some repeat: E 2 times, L 2 times. Divide by the ways of ordering the
+    equal ones: $\frac{8!}{2! \cdot 2!} = 10\,080$.'

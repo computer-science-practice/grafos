@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- regla-de-la-suma
+- regla-del-producto
+enunciado:
+  es: Una clave tiene $4$ o $5$ cifras y al menos un $0$. ¿Cuántas claves hay?
+  en: A key has $4$ or $5$ digits and at least one $0$. How many keys are there?
+respuesta:
+  numero: 44390
+pistas:
+- es: Separa según la longitud y, en cada caso, cuenta las que no sirven.
+  en: Split by length and, in each case, count the ones that do not qualify.
+explicacion:
+  es: 'De $4$ cifras hay $10^4 - 9^4 = 3439$ y de $5$, $10^5 - 9^5 = 40\,951$. Son casos separados: se
+    suman y dan $44\,390$.'
+  en: With $4$ digits there are $10^4 - 9^4 = 3439$ and with $5$, $10^5 - 9^5 = 40\,951$. The cases are
+    separate, so they add up to $44\,390$.

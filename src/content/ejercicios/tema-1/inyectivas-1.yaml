@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- numero-de-funciones
+enunciado:
+  es: ¿Cuántas funciones inyectivas hay de un conjunto de $3$ elementos en uno de $5$?
+  en: How many injective functions are there from a set of $3$ elements to one of $5$?
+respuesta:
+  numero: 60
+pistas:
+- es: Cuando un elemento ya ha usado una imagen, los siguientes no la pueden usar.
+  en: Once an element has used an image, the following ones cannot use it.
+explicacion:
+  es: 'Cada elemento elige una imagen que no se haya usado: $5 \cdot 4 \cdot 3 = 60$.'
+  en: 'Each element picks an image that has not been used: $5 \cdot 4 \cdot 3 = 60$.'

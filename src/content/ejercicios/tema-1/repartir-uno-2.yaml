@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- combinaciones-con-repeticion
+enunciado:
+  es: Se asignan $8$ máquinas idénticas a $4$ oficinas, y ninguna puede quedarse sin máquina. ¿Cuántos
+    repartos hay?
+  en: $8$ identical machines are assigned to $4$ offices, and none can be left without one. How many ways
+    are there?
+respuesta:
+  numero: 35
+pistas:
+- es: 'Cumple primero la condición: da uno a cada uno y mira cuántos quedan.'
+  en: 'Meet the condition first: give one to each and see how many are left.'
+explicacion:
+  es: 'Se da uno a cada uno y quedan $4$ para repartir libremente entre $4$: $\binom{4 + 4 - 1}{4} = 35$.'
+  en: 'Give one to each, which leaves $4$ to share freely among $4$: $\binom{4 + 4 - 1}{4} = 35$.'

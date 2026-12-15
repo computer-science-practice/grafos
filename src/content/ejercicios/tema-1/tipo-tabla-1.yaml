@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-funcion
+enunciado:
+  es: 'Sea $f: \{a, b, c\} \to \{1, 2, 3, 4, 5\}$ con $f(a) = 3, f(b) = 1, f(c) = 5$. ¿Cómo es $f$?'
+  en: 'Let $f: \{a, b, c\} \to \{1, 2, 3, 4, 5\}$ with $f(a) = 3, f(b) = 1, f(c) = 5$. What kind of function
+    is $f$?'
+opciones:
+- texto:
+    es: Inyectiva, pero no sobreyectiva
+    en: Injective, but not surjective
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Sobreyectiva, pero no inyectiva
+    en: Surjective, but not injective
+  porque:
+    es: Mira si hay imágenes repetidas y si queda algún elemento del codominio sin antiimagen.
+    en: Check for repeated images and for elements of the codomain with no preimage.
+- texto:
+    es: Biyectiva
+    en: Bijective
+  porque:
+    es: Tendría que llegar exactamente una flecha a cada elemento del codominio.
+    en: Exactly one arrow would have to reach each element of the codomain.
+- texto:
+    es: Ni inyectiva ni sobreyectiva
+    en: Neither injective nor surjective
+  porque:
+    es: 'Comprueba las dos propiedades por separado: se cumple alguna.'
+    en: 'Check the two properties separately: at least one holds.'
+pistas:
+- es: Cuenta cuántas flechas llegan a cada elemento del codominio.
+  en: Count how many arrows reach each element of the codomain.
+explicacion:
+  es: 'No se repite ninguna imagen: es inyectiva. A $2$ no llega nadie: no es sobreyectiva.'
+  en: 'No image is repeated: it is injective. Nothing maps to $2$: it is not surjective.'
