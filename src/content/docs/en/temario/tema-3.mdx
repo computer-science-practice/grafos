@@ -334,7 +334,7 @@ Which one is better? It depends on how many edges there are:
 | Is there an edge between $u$ and $v$? | $O(1)$ | $O(g(u))$ |
 | Going through the neighbours of $u$ | $O(n)$ | $O(g(u))$ |
 
-In a social network with a million people and a few hundred contacts each, the matrix would have a million million cells,
+In a social network with a million people and a few hundred contacts each, the matrix would have a trillion cells,
 almost all of them zero. When the graph has few edges (it is **sparse**) lists are used, and when it has many (it is
 **dense**), the matrix.
 
