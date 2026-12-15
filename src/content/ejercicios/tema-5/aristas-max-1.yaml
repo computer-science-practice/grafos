@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- aristas-y-componentes
+enunciado:
+  es: ¿Cuántas aristas tiene como máximo un grafo de orden $12$ con $3$ componentes conexas?
+  en: What is the maximum number of edges in a graph of order $12$ with $3$ connected components?
+respuesta:
+  numero: 45
+pistas:
+- es: ¿Conviene repartir los vértices por igual o juntar casi todos en una pieza?
+  en: Is it better to split the vertices evenly or to put nearly all of them in one piece?
+explicacion:
+  es: 'Lo mejor es dejar $2$ vértices aislados y un completo con los otros $10$: $\frac{10 \cdot 9}{2}
+    = 45$.'
+  en: 'The best is to leave $2$ isolated vertices and a complete graph on the other $10$: $\frac{10 \cdot
+    9}{2} = 45$.'

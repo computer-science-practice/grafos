@@ -1,0 +1,52 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- componente-conexa
+enunciado:
+  es: Escribe todos los vértices de la componente conexa de D en el grafo de la figura, incluido D.
+  en: Write all the vertices of the connected component of D in the graph in the figure, including D.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.4
+      - 0
+      B:
+      - 2.8
+      - 1.3
+      C:
+      - 0
+      - 1.3
+      D:
+      - 1.4
+      - 2.6
+      E:
+      - 1.4
+      - 1.3
+      F:
+      - 2.8
+      - 2.6
+      G:
+      - 0
+      - 0
+      H:
+      - 2.8
+      - 0
+      I:
+      - 0
+      - 2.6
+    aristas: A-H B-F C-E D-I E-H E-I
+respuesta:
+  conjunto:
+  - A
+  - C
+  - D
+  - E
+  - H
+  - I
+pistas:
+- es: Empieza en D y ve añadiendo vecinos, y vecinos de vecinos.
+  en: Start at D and keep adding neighbours, and neighbours of neighbours.
+explicacion:
+  es: Desde D se llega a {A, C, D, E, H, I} y a ninguno más.
+  en: From D you can reach {A, C, D, E, H, I} and no others.

@@ -1,0 +1,43 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- componente-conexa
+enunciado:
+  es: ¿Cuántas componentes conexas tiene el grafo de la figura?
+  en: How many connected components does the graph in the figure have?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 0
+      - 0
+      B:
+      - 0
+      - 1.5
+      C:
+      - 3
+      - 0
+      D:
+      - 1.5
+      - 0
+      E:
+      - 4.5
+      - 0
+      F:
+      - 1.5
+      - 1.5
+      G:
+      - 3
+      - 1.5
+      H:
+      - 4.5
+      - 1.5
+    aristas: C-E C-F C-G C-H D-F G-H
+respuesta:
+  numero: 3
+pistas:
+- es: Desde cada vértice, mira hasta dónde se puede llegar. Un vértice suelto también cuenta.
+  en: From each vertex, see how far you can get. A loose vertex counts too.
+explicacion:
+  es: 'Son $3$: {A}, {B}, {C, D, E, F, G, H}.'
+  en: 'There are $3$: {A}, {B}, {C, D, E, F, G, H}.'

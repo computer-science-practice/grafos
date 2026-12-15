@@ -1,0 +1,47 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- vertice-de-corte-y-puente
+enunciado:
+  es: ¿Qué aristas del grafo de la figura son puentes?
+  en: Which edges of the graph in the figure are bridges?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.5
+      - 0
+      B:
+      - 3
+      - 0
+      C:
+      - 0
+      - 1.5
+      D:
+      - 0
+      - 0
+      E:
+      - 4.5
+      - 1.5
+      F:
+      - 3
+      - 1.5
+      G:
+      - 4.5
+      - 0
+      H:
+      - 1.5
+      - 1.5
+    aristas: A-D A-H B-E B-F B-H C-D C-H E-F E-G
+respuesta:
+  aristas:
+  - B-H
+  - E-G
+pistas:
+- es: Al quitar un puente, el grafo se parte.
+  en: Removing a bridge splits the graph.
+- es: Descarta las aristas que están en algún ciclo.
+  en: Rule out the edges that lie on some cycle.
+explicacion:
+  es: 'Son puentes las aristas que no están en ningún ciclo: BH, EG.'
+  en: 'The bridges are the edges that lie on no cycle: BH, EG.'

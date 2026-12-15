@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- grafo-conexo
+- vertice-de-corte-y-puente
+enunciado:
+  es: Al quitar una arista de un grafo conexo, ¿cuántas componentes puede haber después?
+  en: If an edge is removed from a connected graph, how many components can there be afterwards?
+opciones:
+- texto:
+    es: Siempre dos
+    en: Always two
+  porque:
+    es: Si la arista está en un ciclo, sigue siendo conexo.
+    en: If the edge lies on a cycle, the graph stays connected.
+- texto:
+    es: Siempre una
+    en: Always one
+  porque:
+    es: Si es un puente, se parte.
+    en: If it is a bridge, the graph splits.
+- texto:
+    es: Una o dos
+    en: One or two
+  correcta: true
+  porque:
+    es: Una si la arista está en un ciclo; dos si es un puente.
+    en: One if the edge lies on a cycle; two if it is a bridge.
+- texto:
+    es: Cualquier número
+    en: Any number
+  porque:
+    es: Una arista solo une dos trozos. Eso puede pasar al quitar un vértice.
+    en: An edge only joins two parts. That can happen when removing a vertex.
+pistas:
+- es: ¿Cuántos trozos puede estar uniendo una sola arista?
+  en: How many parts can a single edge be joining?
+explicacion:
+  es: 'Una arista tiene dos extremos: al quitarla, lo que queda es como mucho la parte de uno y la parte
+    del otro.'
+  en: 'An edge has two ends: when it is removed, what is left is at most the part of one and the part
+    of the other.'

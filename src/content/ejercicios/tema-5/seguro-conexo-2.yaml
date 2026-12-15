@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- aristas-y-componentes
+enunciado:
+  es: ¿A partir de cuántas aristas es seguro que un grafo de orden $10$ es conexo, estén donde estén?
+  en: From how many edges on is a graph of order $10$ certain to be connected, wherever the edges are?
+respuesta:
+  numero: 37
+pistas:
+- es: Busca el grafo **no** conexo con más aristas.
+  en: Look for the graph with most edges that is **not** connected.
+- es: Con dos componentes, lo que más aristas permite es un vértice aislado y un completo.
+  en: With two components, the most edges come from an isolated vertex and a complete graph.
+explicacion:
+  es: Un grafo no conexo tiene como mucho $\frac{8 \cdot 9}{2} = 36$ aristas (un vértice aislado y $K_{9}$).
+    Con $37$ ya es conexo seguro.
+  en: A disconnected graph has at most $\frac{8 \cdot 9}{2} = 36$ edges (an isolated vertex and $K_{9}$).
+    With $37$ it is certainly connected.

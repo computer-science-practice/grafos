@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafo-conexo
+enunciado:
+  es: ¿Qué quiere decir que un grafo es conexo?
+  en: What does it mean for a graph to be connected?
+opciones:
+- texto:
+    es: Que hay un ciclo que pasa por todos
+    en: That some cycle goes through every vertex
+  porque:
+    es: Un trayecto es conexo y no tiene ciclos.
+    en: A path graph is connected and has no cycles.
+- texto:
+    es: Que ningún vértice tiene grado cero
+    en: That no vertex has degree zero
+  porque:
+    es: Dos triángulos separados no tienen vértices aislados y no son conexos.
+    en: Two separate triangles have no isolated vertices and are not connected.
+- texto:
+    es: Que cada dos vértices son vecinos
+    en: That any two vertices are neighbours
+  porque:
+    es: Eso es un grafo completo.
+    en: That is a complete graph.
+- texto:
+    es: Que entre cada dos vértices hay un camino
+    en: That there is a path between any two vertices
+  correcta: true
+  porque:
+    es: Aunque haya que dar un rodeo.
+    en: Even if it takes a detour.
+pistas:
+- es: Piensa en poder llegar, no en estar al lado.
+  en: Think about being able to get there, not about being next to each other.
+explicacion:
+  es: 'Conexo significa de una sola pieza: desde cualquier vértice se puede llegar a cualquier otro.'
+  en: 'Connected means in one piece: from any vertex you can reach any other.'

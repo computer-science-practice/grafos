@@ -1,0 +1,47 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- fuertemente-conexo
+enunciado:
+  es: Escribe los vértices de la componente fuertemente conexa de A en el grafo dirigido de la figura,
+    incluido A.
+  en: Write the vertices of the strongly connected component of A in the directed graph in the figure,
+    including A.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 2.35
+      - 1
+      B:
+      - 4.7
+      - 1
+      C:
+      - 0
+      - 1
+      D:
+      - 3.2
+      - 0
+      E:
+      - 1.5
+      - 0
+      F:
+      - 1.5
+      - 2
+      G:
+      - 3.2
+      - 2
+    aristas: A-D A-G B-D D-G E-C E-D E-F F-A F-C G-F
+    dirigido: true
+respuesta:
+  conjunto:
+  - A
+  - D
+  - F
+  - G
+pistas:
+- es: Mira a quién puedes llegar desde A. De esos, ¿quiénes pueden volver?
+  en: See whom you can reach from A. Of those, who can come back?
+explicacion:
+  es: Desde A también se llega a C, pero desde ahí no se puede volver. La componente es {A, D, F, G}.
+  en: From A you can also reach C, but there is no way back from there. The component is {A, D, F, G}.

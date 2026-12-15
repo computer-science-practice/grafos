@@ -17,3 +17,5 @@ you write the result: a number, an order of vertices, a set or some edges. They 
 ## Graph theory
 
 3. [Graphs](tema-3/) · [exam](tema-3/examen/)
+4. [Traversals](tema-4/) · [exam](tema-4/examen/)
+5. [Connectivity](tema-5/) · [exam](tema-5/examen/)

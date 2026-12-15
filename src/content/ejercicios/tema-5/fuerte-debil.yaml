@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- fuertemente-conexo
+enunciado:
+  es: Un digrafo tiene un vértice al que no llega ningún arco, y más de un vértice. ¿Qué se puede asegurar?
+  en: A digraph has more than one vertex, and one of them is reached by no arc. What can be said for certain?
+opciones:
+- texto:
+    es: Que no tiene ningún ciclo
+    en: That it has no cycles
+  porque:
+    es: Los puede haber entre los demás vértices.
+    en: There may be some among the other vertices.
+- texto:
+    es: Que no es débilmente conexo
+    en: That it is not weakly connected
+  porque:
+    es: Olvidando los sentidos puede ser de una pieza.
+    en: Ignoring directions it may be in one piece.
+- texto:
+    es: Que ese vértice está aislado
+    en: That the vertex is isolated
+  porque:
+    es: Pueden salir arcos de él.
+    en: Arcs may leave it.
+- texto:
+    es: Que no es fuertemente conexo
+    en: That it is not strongly connected
+  correcta: true
+  porque:
+    es: Nadie puede volver a ese vértice.
+    en: Nobody can get back to that vertex.
+pistas:
+- es: ¿Se puede ir desde otro vértice hasta ese?
+  en: Can you get from another vertex to that one?
+explicacion:
+  es: Para ser fuertemente conexo hay que poder ir de cualquiera a cualquiera. A ese vértice no se llega
+    desde ninguno.
+  en: Strongly connected means you can go from any vertex to any other. That vertex cannot be reached
+    from any.

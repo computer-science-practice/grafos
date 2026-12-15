@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ciclos-impares
+enunciado:
+  es: ¿Qué grafos son bipartitos?
+  en: Which graphs are bipartite?
+opciones:
+- texto:
+    es: Los que no tienen ciclos de longitud impar
+    en: Those with no cycles of odd length
+  correcta: true
+  porque:
+    es: Cada paso cambia de grupo, así que para volver hace falta un número par.
+    en: Each step changes group, so returning takes an even number.
+- texto:
+    es: Los que no son conexos
+    en: Those that are not connected
+  porque:
+    es: 'No tiene que ver: $C_4$ es conexo y bipartito.'
+    en: 'It is unrelated: $C_4$ is connected and bipartite.'
+- texto:
+    es: Los que tienen un número par de vértices
+    en: Those with an even number of vertices
+  porque:
+    es: $K_4$ tiene cuatro y no es bipartito.
+    en: $K_4$ has four and is not bipartite.
+- texto:
+    es: Los que no tienen ciclos de longitud par
+    en: Those with no cycles of even length
+  porque:
+    es: Un triángulo no tiene ciclos pares y no es bipartito.
+    en: A triangle has no even cycles and is not bipartite.
+pistas:
+- es: Da una vuelta a un ciclo cambiando de grupo en cada paso.
+  en: Go round a cycle changing group at each step.
+explicacion:
+  es: Un grafo es bipartito si y solo si no tiene ciclos impares.
+  en: A graph is bipartite if and only if it has no odd cycles.

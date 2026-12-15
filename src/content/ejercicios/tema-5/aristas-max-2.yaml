@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- aristas-y-componentes
+enunciado:
+  es: ¿Cuántas aristas tiene como máximo un grafo de orden $20$ con $5$ componentes conexas?
+  en: What is the maximum number of edges in a graph of order $20$ with $5$ connected components?
+respuesta:
+  numero: 120
+pistas:
+- es: ¿Conviene repartir los vértices por igual o juntar casi todos en una pieza?
+  en: Is it better to split the vertices evenly or to put nearly all of them in one piece?
+explicacion:
+  es: 'Lo mejor es dejar $4$ vértices aislados y un completo con los otros $16$: $\frac{16 \cdot 15}{2}
+    = 120$.'
+  en: 'The best is to leave $4$ isolated vertices and a complete graph on the other $16$: $\frac{16 \cdot
+    15}{2} = 120$.'

@@ -1,0 +1,36 @@
+tipo: test
+dificultad: alta
+conceptos:
+- aristas-y-componentes
+- grafo-conexo
+enunciado:
+  es: De un grafo se sabe que tiene $12$ vértices y $55$ aristas. ¿Es conexo?
+  en: A graph is known to have $12$ vertices and $55$ edges. Is it connected?
+opciones:
+- texto:
+    es: Es conexo, seguro
+    en: It is certainly connected
+  porque:
+    es: Puede haber un vértice aislado y todas las aristas entre los demás.
+    en: There may be an isolated vertex and all the edges among the others.
+- texto:
+    es: No es conexo, seguro
+    en: It is certainly not connected
+  porque:
+    es: Las aristas bastan para unirlo todo, si están bien colocadas.
+    en: The edges are enough to join everything, if well placed.
+- texto:
+    es: Puede serlo o no
+    en: It may or may not be
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Calcula el mínimo para ser conexo y el máximo que admite uno que no lo es.
+  en: Work out the minimum for being connected and the maximum a disconnected one allows.
+explicacion:
+  es: Hacen falta al menos $11$ aristas, y las tiene; pero hasta $55$ caben todas entre $11$ vértices,
+    dejando uno aislado.
+  en: At least $11$ edges are needed, and it has them; but up to $55$ fit among $11$ vertices, leaving
+    one isolated.

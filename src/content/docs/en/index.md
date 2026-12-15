@@ -30,8 +30,8 @@ The theory is complete; the exercises will be published block by block.
 ### Graph theory
 
 3. [Graphs](temario/tema-3/) · [summary](resumen/tema-3/) · [exercises](ejercicios/tema-3/) · [exam](ejercicios/tema-3/examen/)
-4. [Traversals](temario/tema-4/) · [summary](resumen/tema-4/)
-5. [Connectivity](temario/tema-5/) · [summary](resumen/tema-5/)
+4. [Traversals](temario/tema-4/) · [summary](resumen/tema-4/) · [exercises](ejercicios/tema-4/) · [exam](ejercicios/tema-4/examen/)
+5. [Connectivity](temario/tema-5/) · [summary](resumen/tema-5/) · [exercises](ejercicios/tema-5/) · [exam](ejercicios/tema-5/examen/)
 6. [Shortest paths](temario/tema-6/) · [summary](resumen/tema-6/)
 7. [Trees](temario/tema-7/) · [summary](resumen/tema-7/)
 8. [Minimum spanning trees](temario/tema-8/) · [summary](resumen/tema-8/)

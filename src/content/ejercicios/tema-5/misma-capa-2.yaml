@@ -1,0 +1,47 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- ciclos-impares
+enunciado:
+  es: Se hace una búsqueda en anchura desde A para ver si el grafo de la figura es bipartito. ¿Qué arista
+    une dos vértices de la misma capa?
+  en: A breadth-first search is run from A to see whether the graph in the figure is bipartite. Which
+    edge joins two vertices in the same layer?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 3
+      - 1.5
+      B:
+      - 0
+      - 0
+      C:
+      - 1.5
+      - 0
+      D:
+      - 1.5
+      - 1.5
+      E:
+      - 3
+      - 0
+      F:
+      - 4.5
+      - 1.5
+      G:
+      - 0
+      - 1.5
+      H:
+      - 4.5
+      - 0
+    aristas: A-D A-E A-F B-C B-G C-D C-E D-G E-F E-H
+respuesta:
+  aristas:
+  - E-F
+pistas:
+- es: Escribe primero la capa de cada vértice.
+  en: First write down the layer of each vertex.
+explicacion:
+  es: La arista EF une dos vértices de la capa $1$. Por eso hay un ciclo impar y el grafo no es bipartito.
+  en: Edge EF joins two vertices in layer $1$. That is why there is an odd cycle and the graph is not
+    bipartite.

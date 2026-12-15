@@ -30,8 +30,8 @@ La teoría está completa; los ejercicios se publicarán por bloques.
 ### Teoría de grafos
 
 3. [Grafos](temario/tema-3/) · [resumen](resumen/tema-3/) · [ejercicios](ejercicios/tema-3/) · [examen](ejercicios/tema-3/examen/)
-4. [Recorridos](temario/tema-4/) · [resumen](resumen/tema-4/)
-5. [Conectividad](temario/tema-5/) · [resumen](resumen/tema-5/)
+4. [Recorridos](temario/tema-4/) · [resumen](resumen/tema-4/) · [ejercicios](ejercicios/tema-4/) · [examen](ejercicios/tema-4/examen/)
+5. [Conectividad](temario/tema-5/) · [resumen](resumen/tema-5/) · [ejercicios](ejercicios/tema-5/) · [examen](ejercicios/tema-5/examen/)
 6. [Caminos mínimos](temario/tema-6/) · [resumen](resumen/tema-6/)
 7. [Árboles](temario/tema-7/) · [resumen](resumen/tema-7/)
 8. [Árboles generadores mínimos](temario/tema-8/) · [resumen](resumen/tema-8/)

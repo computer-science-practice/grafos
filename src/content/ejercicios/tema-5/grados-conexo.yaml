@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- grafo-conexo
+- componente-conexa
+enunciado:
+  es: En un grafo de orden $10$, todos los vértices tienen grado $5$ o más. ¿Es conexo?
+  en: In a graph of order $10$, every vertex has degree $5$ or more. Is it connected?
+opciones:
+- texto:
+    es: No se sabe, puede estar partido en dos piezas
+    en: It is unknown, it may be split into two pieces
+  porque:
+    es: Cada pieza tendría un vértice y sus cinco vecinos.
+    en: Each piece would contain a vertex and its five neighbours.
+- texto:
+    es: Sí, porque tiene más de nueve aristas
+    en: Yes, because it has more than nine edges
+  porque:
+    es: Tener $n - 1$ aristas no basta para ser conexo.
+    en: Having $n - 1$ edges is not enough to be connected.
+- texto:
+    es: Sí, porque cada componente tendría al menos seis vértices
+    en: Yes, because each component would have at least six vertices
+  correcta: true
+  porque:
+    es: Dos componentes necesitarían doce vértices.
+    en: Two components would need twelve vertices.
+- texto:
+    es: No, porque no es un grafo completo
+    en: No, because it is not a complete graph
+  porque:
+    es: No hace falta ser completo.
+    en: It need not be complete.
+pistas:
+- es: ¿Cuántos vértices tiene como mínimo la componente de un vértice de grado $5$?
+  en: What is the minimum size of the component of a vertex with degree $5$?
+explicacion:
+  es: 'Un vértice y sus vecinos están en la misma componente: al menos $6$. Dos componentes sumarían $12$
+    o más, y solo hay $10$.'
+  en: 'A vertex and its neighbours are in the same component: at least $6$. Two components would total
+    $12$ or more, and there are only $10$.'

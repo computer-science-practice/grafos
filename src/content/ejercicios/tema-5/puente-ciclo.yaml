@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- vertice-de-corte-y-puente
+enunciado:
+  es: ¿Verdadero o falso? Una arista que está en un ciclo puede ser un puente.
+  en: True or false? An edge that lies on a cycle can be a bridge.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Quita la arista e intenta ir de un extremo al otro.
+  en: Remove the edge and try to get from one end to the other.
+explicacion:
+  es: 'Si está en un ciclo, al quitarla se puede dar la vuelta por el resto del ciclo: el grafo sigue
+    igual de unido.'
+  en: 'If it lies on a cycle, when it is removed you can go round the rest of the cycle: the graph stays
+    just as connected.'

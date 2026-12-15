@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- grafo-conexo
+enunciado:
+  es: Un grafo no es conexo. ¿Qué pasa con su complementario?
+  en: A graph is not connected. What about its complement?
+opciones:
+- texto:
+    es: Depende de cuántas aristas tenga
+    en: It depends on how many edges it has
+  porque:
+    es: El argumento no usa la medida.
+    en: The argument does not use the size.
+- texto:
+    es: Depende de cuántas componentes tenga
+    en: It depends on how many components it has
+  porque:
+    es: Basta con que haya dos.
+    en: Having two is enough.
+- texto:
+    es: No es conexo nunca
+    en: It is never connected
+  porque:
+    es: El complementario de dos triángulos sueltos es $K_{3,3}$, que es conexo.
+    en: The complement of two separate triangles is $K_{3,3}$, which is connected.
+- texto:
+    es: Es conexo siempre
+    en: It is always connected
+  correcta: true
+  porque:
+    es: Dos vértices de componentes distintas pasan a ser vecinos, y dos de la misma tienen un vecino
+      común en otra.
+    en: Two vertices in different components become neighbours, and two in the same one share a neighbour
+      in another.
+pistas:
+- es: 'Toma dos vértices y separa dos casos: en la misma componente o en distintas.'
+  en: 'Take two vertices and split into two cases: same component or different ones.'
+explicacion:
+  es: Si $x$ e $y$ están en componentes distintas, no eran vecinos y ahora lo son. Si están en la misma,
+    cualquier $z$ de otra componente es vecino de los dos en el complementario.
+  en: If $x$ and $y$ are in different components, they were not neighbours and now they are. If they are
+    in the same one, any $z$ in another component is a neighbour of both in the complement.

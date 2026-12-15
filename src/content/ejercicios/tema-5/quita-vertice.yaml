@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- vertice-de-corte-y-puente
+enunciado:
+  es: Al quitar un vértice de un grafo conexo de orden $8$, ¿cuántas componentes puede haber como máximo?
+  en: If a vertex is removed from a connected graph of order $8$, at most how many components can there
+    be?
+opciones:
+- texto:
+    es: Una componente
+    en: One component
+  porque:
+    es: Puede partirse si es de corte.
+    en: It may split if it is a cut vertex.
+- texto:
+    es: Ocho componentes
+    en: Eight components
+  porque:
+    es: Solo quedan siete vértices.
+    en: Only seven vertices remain.
+- texto:
+    es: Siete componentes
+    en: Seven components
+  correcta: true
+  porque:
+    es: En una estrella, al quitar el centro quedan todos sueltos.
+    en: In a star, removing the centre leaves all the others loose.
+- texto:
+    es: Dos componentes
+    en: Two components
+  porque:
+    es: Eso es lo máximo al quitar una arista.
+    en: That is the maximum when removing an edge.
+pistas:
+- es: Busca un grafo en el que todos dependan de un solo vértice.
+  en: Look for a graph in which everything depends on one vertex.
+explicacion:
+  es: En la estrella, el centro está unido a los otros $7$, que no están unidos entre sí. Sin él quedan
+    $7$ vértices aislados.
+  en: In a star, the centre is joined to the other $7$, which are not joined to one another. Without it,
+    $7$ isolated vertices remain.

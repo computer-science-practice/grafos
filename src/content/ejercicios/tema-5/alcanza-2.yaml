@@ -1,0 +1,45 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- fuertemente-conexo
+enunciado:
+  es: ¿A qué vértices se puede llegar desde B siguiendo los arcos del grafo dirigido de la figura? Incluye
+    B.
+  en: Which vertices can be reached from B by following the arcs of the directed graph in the figure?
+    Include B.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 3
+      - 0
+      B:
+      - 1.3
+      - 0
+      C:
+      - 0
+      - 1
+      D:
+      - 4.3
+      - 1
+      E:
+      - 1.3
+      - 2
+      F:
+      - 3
+      - 2
+    aristas: A-D B-A B-E B-F C-B C-E F-A F-D
+    dirigido: true
+respuesta:
+  conjunto:
+  - A
+  - B
+  - D
+  - E
+  - F
+pistas:
+- es: Sigue las flechas solo en su sentido.
+  en: Follow the arrows only in their direction.
+explicacion:
+  es: Se llega a {A, B, D, E, F}. Como no son todos, el digrafo no es fuertemente conexo.
+  en: You can reach {A, B, D, E, F}. As these are not all of them, the digraph is not strongly connected.

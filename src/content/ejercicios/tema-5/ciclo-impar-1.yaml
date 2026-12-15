@@ -1,0 +1,45 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- ciclos-impares
+enunciado:
+  es: El grafo de la figura no es bipartito, porque tiene un único ciclo de longitud impar. ¿Qué vértices
+    forman ese ciclo?
+  en: The graph in the figure is not bipartite, because it has exactly one cycle of odd length. Which
+    vertices form that cycle?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.5
+      - 0
+      B:
+      - 0
+      - 1
+      C:
+      - 3.2
+      - 2
+      D:
+      - 4.7
+      - 1
+      E:
+      - 1.5
+      - 2
+      F:
+      - 2.35
+      - 1
+      G:
+      - 3.2
+      - 0
+    aristas: A-B A-E B-E C-E C-G D-G E-F F-G
+respuesta:
+  conjunto:
+  - A
+  - B
+  - E
+pistas:
+- es: Reparte los vértices en dos grupos alternando y mira dónde falla.
+  en: Split the vertices into two groups by alternating and see where it fails.
+explicacion:
+  es: El ciclo A, B, E, A tiene longitud $3$.
+  en: The cycle A, B, E, A has length $3$.

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- fuertemente-conexo
+- test-de-conexion
+enunciado:
+  es: Desde un vértice $v$ de un digrafo, una búsqueda llega a todos los demás. ¿Qué falta comprobar para
+    saber que es fuertemente conexo?
+  en: From a vertex $v$ of a digraph, a search reaches all the others. What remains to be checked to know
+    that it is strongly connected?
+opciones:
+- texto:
+    es: Que el número de arcos es al menos $n$
+    en: That there are at least $n$ arcs
+  porque:
+    es: No basta con contarlos.
+    en: Counting them is not enough.
+- texto:
+    es: Nada, ya es fuertemente conexo
+    en: Nothing, it already is
+  porque:
+    es: Poder ir no asegura poder volver.
+    en: Being able to go does not guarantee being able to return.
+- texto:
+    es: Que desde todos se puede volver a $v$
+    en: That every vertex can get back to $v$
+  correcta: true
+  porque:
+    es: Se hace con otra búsqueda, con los arcos al revés.
+    en: This is done with another search, with the arcs reversed.
+- texto:
+    es: Una búsqueda desde cada uno de los otros vértices
+    en: A search from each of the other vertices
+  porque:
+    es: Serviría, pero basta con una más.
+    en: That would work, but one more is enough.
+pistas:
+- es: Para ir de $x$ a $y$ se puede pasar por $v$.
+  en: To go from $x$ to $y$ you may pass through $v$.
+explicacion:
+  es: 'Si de $x$ se llega a $v$ y de $v$ a $y$, se llega de $x$ a $y$. Bastan dos búsquedas desde $v$:
+    una normal y otra con los arcos al revés.'
+  en: 'If $x$ reaches $v$ and $v$ reaches $y$, then $x$ reaches $y$. Two searches from $v$ are enough:
+    a normal one and one with the arcs reversed.'

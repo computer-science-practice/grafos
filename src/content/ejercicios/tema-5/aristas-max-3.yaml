@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- aristas-y-componentes
+enunciado:
+  es: ¿Cuántas aristas tiene como máximo un grafo de orden $9$ con $2$ componentes conexas?
+  en: What is the maximum number of edges in a graph of order $9$ with $2$ connected components?
+respuesta:
+  numero: 28
+pistas:
+- es: ¿Conviene repartir los vértices por igual o juntar casi todos en una pieza?
+  en: Is it better to split the vertices evenly or to put nearly all of them in one piece?
+explicacion:
+  es: 'Lo mejor es dejar $1$ vértice aislado y un completo con los otros $8$: $\frac{8 \cdot 7}{2} = 28$.'
+  en: 'The best is to leave $1$ isolated vertex and a complete graph on the other $8$: $\frac{8 \cdot
+    7}{2} = 28$.'

@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- aristas-y-componentes
+enunciado:
+  es: ¿Cuántas aristas tiene como mínimo un grafo de orden $12$ con $3$ componentes conexas?
+  en: What is the minimum number of edges in a graph of order $12$ with $3$ connected components?
+respuesta:
+  numero: 9
+pistas:
+- es: Empieza con todos los vértices sueltos y añade aristas de una en una.
+  en: Start with all the vertices loose and add edges one by one.
+explicacion:
+  es: 'Con $12$ vértices sueltos hay $12$ componentes y cada arista quita como mucho una: $12 - 3 = 9$.'
+  en: 'With $12$ loose vertices there are $12$ components, and each edge removes at most one: $12 - 3
+    = 9$.'

@@ -1,0 +1,41 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- fuertemente-conexo
+enunciado:
+  es: ¿Cuántas componentes fuertemente conexas tiene el grafo dirigido de la figura?
+  en: How many strongly connected components does the directed graph in the figure have?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 4.7
+      - 1
+      B:
+      - 3.2
+      - 0
+      C:
+      - 2.35
+      - 1
+      D:
+      - 1.5
+      - 0
+      E:
+      - 1.5
+      - 2
+      F:
+      - 3.2
+      - 2
+      G:
+      - 0
+      - 1
+    aristas: A-F B-A B-F C-E D-B D-C D-G E-D E-G F-C F-E
+    dirigido: true
+respuesta:
+  numero: 2
+pistas:
+- es: Dos vértices están juntos si se puede ir de uno a otro y también volver.
+  en: Two vertices belong together if you can go from one to the other and also come back.
+explicacion:
+  es: 'Son $2$: {A, B, C, D, E, F}, {G}.'
+  en: 'There are $2$: {A, B, C, D, E, F}, {G}.'

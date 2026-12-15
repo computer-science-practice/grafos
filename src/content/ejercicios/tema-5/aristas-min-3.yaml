@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- aristas-y-componentes
+enunciado:
+  es: ¿Cuántas aristas tiene como mínimo un grafo de orden $9$ con $2$ componentes conexas?
+  en: What is the minimum number of edges in a graph of order $9$ with $2$ connected components?
+respuesta:
+  numero: 7
+pistas:
+- es: Empieza con todos los vértices sueltos y añade aristas de una en una.
+  en: Start with all the vertices loose and add edges one by one.
+explicacion:
+  es: 'Con $9$ vértices sueltos hay $9$ componentes y cada arista quita como mucho una: $9 - 2 = 7$.'
+  en: 'With $9$ loose vertices there are $9$ components, and each edge removes at most one: $9 - 2 = 7$.'

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: alta
+conceptos:
+- vertice-de-corte-y-puente
+enunciado:
+  es: ¿Verdadero o falso? Si un grafo conexo no tiene vértices de corte y tiene al menos tres vértices,
+    tampoco tiene puentes.
+  en: True or false? If a connected graph has no cut vertices and at least three vertices, it has no bridges
+    either.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Supón que hay un puente y fíjate en sus extremos.
+  en: Suppose there is a bridge and look at its ends.
+explicacion:
+  es: 'Si $uv$ fuera un puente, uno de sus extremos tendría más vecinos, porque hay al menos tres vértices.
+    Al quitarlo, sus otros vecinos quedarían separados del otro extremo: sería de corte.'
+  en: 'If $uv$ were a bridge, one of its ends would have more neighbours, as there are at least three
+    vertices. Removing it would separate its other neighbours from the other end: it would be a cut vertex.'

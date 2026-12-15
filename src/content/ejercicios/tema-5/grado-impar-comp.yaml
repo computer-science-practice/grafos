@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- componente-conexa
+enunciado:
+  es: Un grafo tiene exactamente dos vértices de grado impar, $u$ y $v$. ¿Qué se puede asegurar?
+  en: A graph has exactly two vertices of odd degree, $u$ and $v$. What can be said for certain?
+opciones:
+- texto:
+    es: Que $u$ y $v$ son vecinos
+    en: That $u$ and $v$ are neighbours
+  porque:
+    es: En un trayecto largo están en los extremos.
+    en: In a long path graph they are at the ends.
+- texto:
+    es: Que la arista $uv$ es un puente
+    en: That the edge $uv$ is a bridge
+  porque:
+    es: Ni siquiera tiene por qué existir.
+    en: It need not even exist.
+- texto:
+    es: Que hay un camino de $u$ a $v$
+    en: That there is a path from $u$ to $v$
+  correcta: true
+  porque:
+    es: Están en la misma componente.
+    en: They are in the same component.
+- texto:
+    es: Que el grafo es conexo
+    en: That the graph is connected
+  porque:
+    es: Puede haber otras componentes con todos los grados pares.
+    en: There may be other components with all degrees even.
+pistas:
+- es: Aplica el lema del apretón de manos a cada componente por separado.
+  en: Apply the handshaking lemma to each component separately.
+explicacion:
+  es: Cada componente es un grafo, y en ella el número de vértices de grado impar es par ([[lema-del-apreton-de-manos|lema]]).
+    Si $u$ estuviera en una sin $v$, esa tendría uno solo.
+  en: Each component is a graph, and in it the number of odd-degree vertices is even ([[lema-del-apreton-de-manos|lemma]]).
+    If $u$ were in one without $v$, that one would have just one.

@@ -1,0 +1,46 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- componente-conexa
+enunciado:
+  es: ¿Cuántas componentes conexas tiene el grafo de la figura?
+  en: How many connected components does the graph in the figure have?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 2.8
+      - 1.3
+      B:
+      - 2.8
+      - 2.6
+      C:
+      - 1.4
+      - 1.3
+      D:
+      - 0
+      - 2.6
+      E:
+      - 1.4
+      - 0
+      F:
+      - 0
+      - 1.3
+      G:
+      - 1.4
+      - 2.6
+      H:
+      - 0
+      - 0
+      I:
+      - 2.8
+      - 0
+    aristas: A-C A-I C-D C-I D-F D-G E-H F-H
+respuesta:
+  numero: 2
+pistas:
+- es: Desde cada vértice, mira hasta dónde se puede llegar. Un vértice suelto también cuenta.
+  en: From each vertex, see how far you can get. A loose vertex counts too.
+explicacion:
+  es: 'Son $2$: {A, C, D, E, F, G, H, I}, {B}.'
+  en: 'There are $2$: {A, C, D, E, F, G, H, I}, {B}.'

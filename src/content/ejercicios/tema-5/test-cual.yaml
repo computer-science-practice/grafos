@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- test-de-conexion
+enunciado:
+  es: ¿Cómo se comprueba de forma eficiente si un grafo es conexo?
+  en: How do you check efficiently whether a graph is connected?
+opciones:
+- texto:
+    es: Buscando un camino para cada pareja de vértices
+    en: Looking for a path for each pair of vertices
+  porque:
+    es: Funciona, pero repite mucho trabajo.
+    en: It works, but it repeats a lot of work.
+- texto:
+    es: Contando si tiene al menos $n - 1$ aristas
+    en: Counting whether it has at least $n - 1$ edges
+  porque:
+    es: Es necesario, pero no suficiente.
+    en: It is necessary, but not sufficient.
+- texto:
+    es: Comprobando que ningún vértice tenga grado cero
+    en: Checking that no vertex has degree zero
+  porque:
+    es: 'No basta: puede haber varias piezas sin vértices aislados.'
+    en: 'Not enough: there may be several pieces with no isolated vertices.'
+- texto:
+    es: Con una búsqueda desde un vértice, contando cuántos visita
+    en: With one search from a vertex, counting how many it visits
+  correcta: true
+  porque:
+    es: Si visita los $n$, es conexo. Cuesta $O(n + m)$.
+    en: If it visits all $n$, it is connected. It costs $O(n + m)$.
+pistas:
+- es: ¿Qué vértices visita una búsqueda?
+  en: Which vertices does a search visit?
+explicacion:
+  es: Una búsqueda visita justo la componente del vértice inicial. Si son todos, hay una sola.
+  en: A search visits exactly the component of the starting vertex. If that is everything, there is only
+    one.

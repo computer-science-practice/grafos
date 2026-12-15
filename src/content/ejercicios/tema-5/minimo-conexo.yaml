@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- aristas-y-componentes
+enunciado:
+  es: ¿Cuántas aristas necesita como mínimo un grafo conexo de orden $n$?
+  en: What is the minimum number of edges a connected graph of order $n$ needs?
+opciones:
+- texto:
+    es: Necesita $n - 1$ aristas
+    en: It needs $n - 1$ edges
+  correcta: true
+  porque:
+    es: Cada arista junta como mucho dos componentes.
+    en: Each edge joins at most two components.
+- texto:
+    es: Necesita $\frac{n}{2}$ aristas
+    en: It needs $\frac{n}{2}$ edges
+  porque:
+    es: Así solo se forman parejas.
+    en: That only forms pairs.
+- texto:
+    es: Necesita $\frac{n(n-1)}{2}$ aristas
+    en: It needs $\frac{n(n-1)}{2}$ edges
+  porque:
+    es: Esas son todas las posibles.
+    en: Those are all the possible ones.
+- texto:
+    es: Necesita $n$ aristas
+    en: It needs $n$ edges
+  porque:
+    es: El trayecto $T_n$ es conexo con una menos.
+    en: The path graph $T_n$ is connected with one fewer.
+pistas:
+- es: ¿Cuántas componentes hay antes de poner la primera arista?
+  en: How many components are there before the first edge is added?
+explicacion:
+  es: 'Se parte de $n$ componentes y hay que llegar a una. Cada arista reduce el número en uno como mucho:
+    $n - 1$.'
+  en: 'You start from $n$ components and must get down to one. Each edge reduces the number by at most
+    one: $n - 1$.'

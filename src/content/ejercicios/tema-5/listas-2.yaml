@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- test-de-conexion
+- componente-conexa
+enunciado:
+  es: 'Un grafo tiene estas listas de adyacencia: A: B, E, H, I; B: A, G; C: —; D: E, I; E: A, D; F: —;
+    G: B; H: A; I: A, D. ¿Cuántas componentes conexas tiene?'
+  en: 'A graph has these adjacency lists: A: B, E, H, I; B: A, G; C: —; D: E, I; E: A, D; F: —; G: B;
+    H: A; I: A, D. How many connected components does it have?'
+respuesta:
+  numero: 3
+pistas:
+- es: Haz una búsqueda desde A y mira quién queda sin visitar.
+  en: Run a search from A and see who is left unvisited.
+explicacion:
+  es: 'Cada búsqueda descubre una componente: {A, B, D, E, G, H, I}, {C}, {F}. Son $3$.'
+  en: 'Each search finds one component: {A, B, D, E, G, H, I}, {C}, {F}. There are $3$.'

@@ -1,0 +1,41 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- vertice-de-corte-y-puente
+enunciado:
+  es: El grafo de la figura no tiene ningún puente. ¿Tiene algún vértice de corte? Escríbelo.
+  en: The graph in the figure has no bridges. Does it have a cut vertex? Write it.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 2.35
+      - 1
+      B:
+      - 0
+      - 1
+      C:
+      - 1.5
+      - 2
+      D:
+      - 4.7
+      - 1
+      E:
+      - 3.2
+      - 2
+      F:
+      - 3.2
+      - 0
+      G:
+      - 1.5
+      - 0
+    aristas: A-C A-F A-G B-C B-G D-E D-F E-F F-G
+respuesta:
+  conjunto:
+  - F
+pistas:
+- es: Busca un vértice por el que haya que pasar a la fuerza para ir de una parte a otra.
+  en: Look for a vertex you are forced to go through to get from one part to another.
+explicacion:
+  es: Sin F quedan separados {A, B, C, G}, {D, E}.
+  en: 'Without F these are separated: {A, B, C, G}, {D, E}.'

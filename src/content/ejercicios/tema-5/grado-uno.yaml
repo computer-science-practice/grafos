@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- vertice-de-corte-y-puente
+enunciado:
+  es: En un grafo conexo de más de dos vértices, A tiene grado $1$. ¿Qué se puede asegurar?
+  en: In a connected graph with more than two vertices, A has degree $1$. What can be said for certain?
+opciones:
+- texto:
+    es: Su arista es un puente y A no es de corte
+    en: Its edge is a bridge and A is not a cut vertex
+  correcta: true
+  porque:
+    es: Sin la arista, A queda suelto; sin A, los demás siguen unidos.
+    en: Without the edge, A is left loose; without A, the others stay joined.
+- texto:
+    es: Su arista no es un puente y A no es de corte
+    en: Its edge is not a bridge and A is not a cut vertex
+  porque:
+    es: Sin esa arista, A se queda aislado.
+    en: Without that edge, A is isolated.
+- texto:
+    es: Su arista es un puente y A es de corte
+    en: Its edge is a bridge and A is a cut vertex
+  porque:
+    es: Al quitar A, el resto sigue siendo de una pieza.
+    en: When A is removed, the rest is still in one piece.
+- texto:
+    es: No se puede asegurar nada sin ver el grafo
+    en: Nothing can be said without seeing the graph
+  porque:
+    es: El grado $1$ basta.
+    en: Degree $1$ is enough.
+pistas:
+- es: 'Haz las dos pruebas: quita la arista y quita el vértice.'
+  en: 'Run both tests: remove the edge and remove the vertex.'
+explicacion:
+  es: 'La arista de un vértice de grado $1$ no está en ningún ciclo, así que es un puente. El vértice
+    está en un extremo: nadie pasa por él para ir a otro sitio.'
+  en: 'The edge of a degree $1$ vertex lies on no cycle, so it is a bridge. The vertex is at the end:
+    nobody goes through it to get elsewhere.'

@@ -1,0 +1,42 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- vertice-de-corte-y-puente
+enunciado:
+  es: ¿Cuáles son los vértices de corte del grafo de la figura?
+  en: Which are the cut vertices of the graph in the figure?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 4.7
+      - 1
+      B:
+      - 2.35
+      - 1
+      C:
+      - 1.5
+      - 2
+      D:
+      - 1.5
+      - 0
+      E:
+      - 0
+      - 1
+      F:
+      - 3.2
+      - 0
+      G:
+      - 3.2
+      - 2
+    aristas: A-F B-C B-F C-D C-E C-G D-F F-G
+respuesta:
+  conjunto:
+  - C
+  - F
+pistas:
+- es: Tapa cada vértice con sus aristas y mira si el resto sigue siendo de una pieza.
+  en: Cover each vertex with its edges and see whether the rest is still in one piece.
+explicacion:
+  es: Son C y F. Por ejemplo, sin C quedan {A, B, D, F, G}, {E}.
+  en: They are C and F. For example, without C what remains is {A, B, D, F, G}, {E}.

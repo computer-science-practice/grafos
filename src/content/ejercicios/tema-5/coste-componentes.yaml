@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- test-de-conexion
+enunciado:
+  es: ¿Cuánto cuesta hallar todas las componentes conexas con listas de adyacencia?
+  en: How much does it cost to find all the connected components with adjacency lists?
+opciones:
+- texto:
+    es: Cuesta $O(2^n)$
+    en: It costs $O(2^n)$
+  porque:
+    es: No hay que probar subconjuntos.
+    en: There is no need to try subsets.
+- texto:
+    es: Cuesta $O(n^2)$, como poco
+    en: It costs $O(n^2)$, at least
+  porque:
+    es: Eso es con la matriz.
+    en: That is with the matrix.
+- texto:
+    es: Cuesta $O(n(n + m))$
+    en: It costs $O(n(n + m))$
+  porque:
+    es: 'No se repite trabajo: cada búsqueda va por una componente distinta.'
+    en: 'No work is repeated: each search covers a different component.'
+- texto:
+    es: Cuesta $O(n + m)$
+    en: It costs $O(n + m)$
+  correcta: true
+  porque:
+    es: Entre todas las búsquedas se mira cada vértice y cada arista una vez.
+    en: Across all the searches, each vertex and each edge is looked at once.
+pistas:
+- es: ¿Alguna arista se mira en dos búsquedas distintas?
+  en: Is any edge looked at in two different searches?
+explicacion:
+  es: Hay varias búsquedas, pero se reparten el grafo. La suma de sus costes es $O(n + m)$.
+  en: There are several searches, but they share out the graph. Their costs add up to $O(n + m)$.
