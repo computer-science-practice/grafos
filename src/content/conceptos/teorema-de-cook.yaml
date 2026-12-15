@@ -1,0 +1,10 @@
+nombre: { es: "Teorema de Cook-Levin", en: "Cook-Levin theorem" }
+tipo: teorema
+definicion:
+  es: 'SAT es NP-completo: todo problema de NP se puede traducir en tiempo polinómico a una fórmula que es satisfacible exactamente cuando la respuesta es sí. Fue el primer problema del que se demostró.'
+  en: 'SAT is NP-complete: every problem in NP can be translated in polynomial time into a formula that is satisfiable exactly when the answer is yes. It was the first problem shown to be so.'
+ejemplo:
+  es: 'Gracias a él, para demostrar que otros problemas son NP-completos basta con partir de SAT o de 3SAT.'
+  en: 'Thanks to it, proving that other problems are NP-complete only requires starting from SAT or 3SAT.'
+alias: { es: ["teorema de Cook", "Cook", "Levin"], en: ["Cook's theorem", "Cook", "Levin"] }
+relacionados: [satisfacibilidad, np-completo]

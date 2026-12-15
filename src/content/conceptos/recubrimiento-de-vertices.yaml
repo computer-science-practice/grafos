@@ -1,0 +1,10 @@
+nombre: { es: "Recubrimiento de vértices", en: "Vertex cover" }
+tipo: definicion
+definicion:
+  es: 'Es un conjunto de vértices que toca todas las aristas: cada arista tiene en él al menos un extremo. $S$ es un recubrimiento si y solo si el resto de los vértices forma un conjunto independiente. Decidir si hay alguno de $k$ vértices es NP-completo.'
+  en: 'It is a set of vertices that touches every edge: each edge has at least one end in it. $S$ is a vertex cover if and only if the rest of the vertices form an independent set. Deciding whether there is one with $k$ vertices is NP-complete.'
+ejemplo:
+  es: 'Poner cámaras en los cruces para vigilar todas las calles.'
+  en: 'Placing cameras at junctions to watch every street.'
+alias: { es: ["cubrimiento por vértices", "vertex cover"], en: ["vertex covering"] }
+relacionados: [clique-e-independiente, np-completo, conjunto-dominante]

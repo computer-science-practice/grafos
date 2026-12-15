@@ -1,0 +1,13 @@
+nombre: { es: "Problema de la mochila", en: "Knapsack problem" }
+tipo: definicion
+definicion:
+  es: 'Hay objetos con un peso y un valor, y una capacidad máxima. Se pide elegir los de mayor valor total sin pasarse de peso. En versión de decisión es NP-completo, aunque tiene un algoritmo pseudopolinómico, $O(n \cdot W)$ con capacidad $W$.'
+  en: 'There are objects with a weight and a value, and a maximum capacity. The task is to choose those with the largest total value without exceeding the weight. The decision version is NP-complete, although it has a pseudopolynomial algorithm, $O(n \cdot W)$ with capacity $W$.'
+ejemplo:
+  es: 'Elegir qué anuncios caben en una pausa de tres minutos para ganar lo máximo.'
+  en: 'Choosing which adverts fit into a three-minute break so as to earn the most.'
+alias: { es: ["mochila", "knapsack"], en: ["knapsack", "0-1 knapsack"] }
+relacionados: [tamano-de-la-entrada, np-completo, suma-de-subconjuntos]
+errores:
+  - es: 'Creer que $O(n \cdot W)$ es polinómico: $W$ es un número, y en la entrada solo ocupa sus cifras.'
+    en: 'Believing that $O(n \cdot W)$ is polynomial: $W$ is a number, and in the input it only takes its digits.'

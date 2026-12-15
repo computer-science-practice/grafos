@@ -173,5 +173,28 @@ const tema10 = {
 	},
 };
 
+// Tema 11. Reducciones y NP-completitud
+const hexagono = circulo('A B C D E F', 1.15, 30);
+const tema11 = {
+	'con-clique': { vertices: hexagono, aristas: 'A-B A-C A-D B-C B-D C-D D-E E-F', marcar: 'A B C D', pie: { es: '$G$, con un clique de $4$', en: '$G$, with a clique of $4$' } },
+	'con-independiente': {
+		vertices: hexagono, aristas: 'A-E A-F B-E B-F C-E C-F D-F', marcar: 'A B C D',
+		pie: { es: '$G^c$: los mismos $4$ son independientes', en: '$G^c$: the same $4$ are independent' },
+	},
+	'con-recubrimiento': {
+		vertices: hexagono, aristas: 'A-E A-F B-E B-F C-E C-F D-F', marcar: 'E F',
+		pie: { es: '$G^c$: los otros $2$ lo recubren', en: '$G^c$: the other $2$ cover it' },
+	},
+	'formula-a-grafo': {
+		vertices: { 'x1': [1, 0], 'y1': [1, 1.6], 'z1': [0, 0.8], '¬x2': [2.5, 0], '¬y2': [2.5, 1.6], 'z2': [3.5, 0.8] },
+		aristas: 'x1-y1 y1-z1 x1-z1 ¬x2-¬y2 ¬y2-z2 ¬x2-z2 x1-¬x2 y1-¬y2', marcar: 'y1 ¬x2',
+	},
+	'dominante': { ...red, marcar: 'A F', pie: { es: '$\\{A, F\\}$ es un conjunto dominante', en: '$\\{A, F\\}$ is a dominating set' } },
+	'tres-colores': {
+		...red, etiquetas: { A: '1', B: '2', C: '2', D: '2', E: '1', F: '3', G: '1', H: '1' },
+		pie: { es: 'Una coloración con $3$ colores', en: 'A colouring with $3$ colours' },
+	},
+};
+
 /** @type {Record<string, any>} */
-export const figuras = { ...tema3, ...tema4, ...tema5, ...tema6, ...tema7, ...tema8, ...tema9, ...tema10 };
+export const figuras = { ...tema3, ...tema4, ...tema5, ...tema6, ...tema7, ...tema8, ...tema9, ...tema10, ...tema11 };

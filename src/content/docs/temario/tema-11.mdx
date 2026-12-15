@@ -1,0 +1,228 @@
+---
+title: 'Tema 11. Reducciones y NP-completitud'
+description: Reducciones polinómicas, problemas NP-difíciles y NP-completos, teorema de Cook-Levin, cómo demostrar la NP-completitud, problemas NP-completos de grafos y de números, y qué hacer ante uno.
+sidebar:
+  label: '11. Reducciones y NP-completitud'
+  order: 11
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafo from '../../../components/Grafo.astro';
+
+Nadie sabe demostrar que el problema del viajante no tiene un algoritmo rápido. Pero sí se puede demostrar algo casi igual de
+convincente: si lo tuviera, lo tendrían también miles de problemas que llevan décadas resistiéndose. La herramienta para comparar
+problemas es la reducción, y con ella termina la asignatura.
+
+## Comparar problemas
+
+<Explica concepto="reduccion-polinomica">
+
+Una **reducción polinómica** de $A$ a $B$ es un algoritmo polinómico que convierte cada ejemplar de $A$ en un ejemplar de $B$ **con la
+misma respuesta**: sí cuando era sí, y no cuando era no. Se escribe $A \le_p B$.
+
+Si se sabe resolver $B$, se sabe resolver $A$: se traduce y se responde lo mismo. Por tanto, **$B$ es al menos tan difícil como $A$**.
+De ahí salen dos usos opuestos:
+
+| Si $A \le_p B$ y… | entonces… | Para qué sirve |
+|---|---|---|
+| $B$ está en P | $A$ también está en P | hallar un algoritmo para $A$ |
+| $A$ es difícil | $B$ también lo es | demostrar que $B$ es difícil |
+
+En el tema 10, para resolver 2SAT se construyó un grafo dirigido y se miraron sus componentes: era una reducción del primer tipo.
+
+Las reducciones se encadenan: si $A \le_p B$ y $B \le_p C$, entonces $A \le_p C$.
+
+</Explica>
+
+## Los más difíciles de NP
+
+<Explica concepto="np-completo">
+
+Un problema es **NP-difícil** si **todos** los problemas de NP se reducen a él. Es **NP-completo** si, además, él mismo está en
+[[clase-np|NP]].
+
+Los NP-completos son, por tanto, los más difíciles de NP, y todos igual de difíciles entre sí, porque cada uno se reduce a cualquier otro.
+La consecuencia es llamativa:
+
+- si **uno solo** tuviera un algoritmo polinómico, lo tendrían todos los de NP, y sería $P = NP$;
+- si $P \ne NP$, **ninguno** lo tiene.
+
+Un problema NP-difícil puede no estar en NP. La versión de optimización del viajante, "da el ciclo de menor peso", es NP-difícil, pero no es
+una pregunta de sí o no.
+
+</Explica>
+
+<Explica concepto="teorema-de-cook">
+
+¿Cómo se demuestra que **todos** los problemas de NP, infinitos, se reducen a uno? Stephen Cook lo consiguió en 1971, y Leonid Levin, por su cuenta,
+poco después: **SAT es NP-completo**. La idea es que un verificador es un programa, y cada paso de un programa se puede describir con una
+fórmula lógica. Uniéndolas sale una fórmula que es satisfacible exactamente cuando hay un certificado que convence al verificador.
+
+[[satisfacibilidad|3SAT]] también es NP-completo, porque cualquier fórmula de SAT se puede reescribir con tres literales por cláusula añadiendo
+algunas variables.
+
+</Explica>
+
+<Explica concepto="demostrar-np-completitud">
+
+Una vez que hay un primer problema, los demás son mucho más fáciles. Para demostrar que $B$ es NP-completo:
+
+1. **$B$ está en NP:** dar el certificado y decir cómo se comprueba.
+2. **$B$ es NP-difícil:** elegir un problema $A$ que ya se sepa NP-completo y dar una reducción $A \le_p B$. Hay que comprobar que es polinómica y que
+   la respuesta es la misma en los dos sentidos.
+
+**La reducción va del conocido al nuevo.** Es el error más frecuente: reducir $B$ a SAT no demuestra nada, porque eso lo cumplen todos los
+problemas de NP, incluidos los fáciles.
+
+**Ejemplo: el viajante.** Se sabe que el [[ciclo-hamiltoniano|ciclo hamiltoniano]] es NP-completo. El problema nuevo es: dados un grafo completo con
+pesos y un número $k$, ¿hay un ciclo hamiltoniano de peso $k$ o menos?
+
+1. Está en NP: el certificado es el ciclo. Se comprueba que pasa una vez por cada vértice y que los pesos suman $k$ o menos.
+2. Dado un grafo $G$ de orden $n$, se construye el grafo completo con los mismos vértices. Las aristas que están en $G$ pesan $1$, y las que no, $2$.
+   El límite es $k = n$. Un ciclo hamiltoniano usa $n$ aristas, así que pesa $n$ solo si todas pesan $1$, es decir, si todas son de $G$. Hay
+   ciclo de peso $n$ o menos **si y solo si** $G$ es hamiltoniano. Construirlo cuesta $O(n^2)$.
+
+</Explica>
+
+## Problemas NP-completos en grafos
+
+<Explica concepto="clique-e-independiente">
+
+Un **clique** es un conjunto de vértices unidos todos entre sí, y un **conjunto independiente**, uno en el que no hay dos unidos. Preguntar
+si un grafo tiene un clique, o un conjunto independiente, de $k$ vértices es NP-completo.
+
+**De 3SAT a conjunto independiente.** Se dibuja un triángulo por cláusula, con un vértice por literal, y se une cada literal con sus contrarios en
+las otras cláusulas. Con $(x \lor y \lor z) \land (\lnot x \lor \lnot y \lor z)$, donde el número indica la cláusula:
+
+<Grafo de="formula-a-grafo" />
+
+Se pregunta si hay tantos vértices independientes como cláusulas, aquí $2$. De cada triángulo solo se puede tomar uno: el literal que hace
+verdadera esa cláusula. Y las otras aristas impiden elegir una variable y su negación. Los vértices rellenos corresponden a $y$ verdadera y $x$
+falsa. La fórmula es satisfacible si y solo si existe ese conjunto.
+
+**De conjunto independiente a clique.** Al pasar al [[grafo-complementario|complementario]], los vértices no unidos quedan unidos. $G$ tiene un clique de $k$
+vértices si y solo si $G^c$ tiene un conjunto independiente de $k$.
+
+La $k$ forma parte de la entrada, y eso es lo que lo hace difícil. Buscar un triángulo, con $k = 3$ fijo, es polinómico: hay $\binom{n}{3}$ tríos.
+
+</Explica>
+
+<Explica concepto="recubrimiento-de-vertices">
+
+Un **recubrimiento de vértices** es un conjunto que toca todas las aristas: cada una tiene en él al menos un extremo. Aquí se buscan los
+**pequeños**: ¿hay alguno de $k$ vértices o menos?
+
+Es la otra cara del problema anterior. Si $S$ es independiente, ninguna arista tiene los dos extremos en $S$, así que los demás vértices las tocan todas. En un
+grafo de orden $n$, hay un conjunto independiente de $k$ vértices si y solo si hay un recubrimiento de $n - k$.
+
+<Grafo de="con-clique con-independiente con-recubrimiento" />
+
+</Explica>
+
+<Explica concepto="conjunto-dominante">
+
+Un **conjunto dominante** alcanza a todos los **vértices**: cada uno está en el conjunto o es vecino de alguien que lo está. Sirve para decidir dónde poner
+antenas, hospitales o servidores.
+
+<Grafo de="dominante" />
+
+No hay que confundirlo con un recubrimiento. En esta red, $A$ y $F$ dominan todos los vértices, pero no recubren las aristas: $BE$, por ejemplo, no toca
+a ninguno de los dos. Decidir si hay un conjunto dominante de $k$ vértices es también NP-completo.
+
+</Explica>
+
+<Explica concepto="coloracion">
+
+**Colorear** un grafo es dar un color a cada vértice de modo que dos vecinos tengan siempre colores distintos. El menor número de colores que basta es el
+**número cromático**. Se usa para repartir turnos de exámenes, frecuencias de radio o registros del procesador.
+
+<Grafo de="tres-colores" />
+
+Esta red necesita $3$, porque tiene un triángulo, y en un clique de $k$ vértices hacen falta $k$ colores. Con $2$ colores, la pregunta es si el grafo es
+[[ciclos-impares|bipartito]], que está en P. **Con $3$ ya es NP-completo.**
+
+</Explica>
+
+## Problemas con números
+
+<Explica concepto="suma-de-subconjuntos">
+
+En **suma de subconjuntos** se dan unos números enteros positivos y un objetivo $s$, y se pregunta si algunos suman exactamente $s$. En **partición** se pregunta si
+se pueden repartir en dos grupos que sumen lo mismo. Con $3, 5, 8, 9, 11, 14$, que suman $50$, se puede: $11 + 14$ y $3 + 5 + 8 + 9$, los dos $25$.
+
+Los dos son NP-completos. Partición se reduce a suma de subconjuntos enseguida: se toma como objetivo la mitad del total. Si el total es impar, la
+respuesta es que no.
+
+</Explica>
+
+<Explica concepto="mochila">
+
+En el **problema de la mochila** cada objeto tiene un peso y un valor, y se quiere llevar el mayor valor sin pasar de una capacidad $W$. En versión de
+decisión, "¿se puede conseguir un valor de $v$ o más?", es NP-completo.
+
+La estrategia voraz tampoco funciona aquí. Con $W = 10$ y tres objetos:
+
+| Objeto | Peso | Valor | Valor por kilo |
+|---|---:|---:|---:|
+| 1 | $6$ | $30$ | $5$ |
+| 2 | $5$ | $23$ | $4{,}6$ |
+| 3 | $5$ | $22$ | $4{,}4$ |
+
+Si se empieza por el que más vale por kilo, entra el 1 y ya no cabe nada más: $30$. Lo mejor es llevar el 2 y el 3: $45$.
+
+Existe un algoritmo exacto que cuesta $O(n \cdot W)$: calcula el mejor valor para cada capacidad de $0$ a $W$. No contradice nada: es
+[[tamano-de-la-entrada|pseudopolinómico]]. $W$ ocupa solo sus cifras, así que el coste es exponencial en el tamaño de la entrada. En la práctica, si los números son
+pequeños, va muy bien.
+
+</Explica>
+
+<Explica concepto="primalidad-y-factorizacion">
+
+Dos problemas muy parecidos tienen destinos distintos:
+
+- **Primalidad:** ¿es primo $N$? En 2002 se encontró un algoritmo polinómico en el número de cifras. Está en **P**.
+- **Factorización:** ¿tiene $N$ un divisor entre $2$ y $k$? Está en NP, porque el divisor es el certificado. No se conoce ningún algoritmo polinómico, pero tampoco
+  se cree que sea NP-completo.
+
+El cifrado **RSA**, uno de los que protegen las comunicaciones en internet, depende de esa diferencia: es fácil encontrar dos primos enormes y multiplicarlos, y
+nadie sabe recuperarlos en un tiempo razonable a partir del producto.
+
+</Explica>
+
+## Tan cerca y tan lejos
+
+Un cambio pequeño en la pregunta puede pasar de fácil a NP-completo. Conviene tenerlo en cuenta antes de buscar un algoritmo:
+
+| En P | NP-completo |
+|---|---|
+| 2SAT | 3SAT |
+| Circuito euleriano | Ciclo hamiltoniano |
+| Colorear con $2$ colores | Colorear con $3$ colores |
+| Árbol generador de peso $\le k$ | Ciclo del viajante de peso $\le k$ |
+| Camino de longitud $\le k$ entre dos vértices | Camino de longitud $\ge k$ entre dos vértices |
+
+## Y ahora, ¿qué?
+
+<Explica concepto="afrontar-un-problema-np-completo">
+
+Saber que un problema es NP-completo no es una derrota: evita perder meses buscando un algoritmo perfecto. Quedan varios caminos:
+
+- **Casos pequeños:** la fuerza bruta, o una búsqueda que descarte pronto lo que no puede funcionar, basta si $n$ es pequeño.
+- **Datos especiales:** muchos problemas se vuelven fáciles en árboles, en grafos bipartitos o con números pequeños.
+- **Aproximación con garantía:** una solución que no es la mejor, pero que seguro que no se aleja mucho, como la del
+  [[aproximacion-del-viajante|viajante]].
+- **Heurística:** un método que suele ir bien, aunque nada lo garantice.
+
+El recubrimiento de vértices tiene una aproximación muy corta: mientras quede alguna arista, se toma una cualquiera, se añaden **sus dos extremos** y se borran
+las aristas que tocan. Las aristas elegidas no comparten vértices, así que cualquier recubrimiento necesita al menos uno por cada una. El resultado tiene, como mucho, el
+doble de vértices que el mejor.
+
+</Explica>
+
+## Para practicar
+
+1. Si $A \le_p B$ y $B$ está en P, ¿qué se sabe de $A$? ¿Y si es $A$ quien está en P, qué se sabe de $B$?
+2. Dibuja el grafo de la reducción de 3SAT a conjunto independiente para $(x \lor y \lor \lnot z) \land (\lnot x \lor z \lor y)$.
+3. Un grafo de orden $12$ tiene un conjunto independiente de $7$ vértices. ¿Qué se puede decir de sus recubrimientos?
+4. Demuestra que el problema del conjunto dominante está en NP.
+5. Alguien reduce su problema al viajante en tiempo polinómico y concluye que es NP-completo. ¿Qué falla?

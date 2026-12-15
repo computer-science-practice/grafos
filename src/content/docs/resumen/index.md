@@ -26,4 +26,4 @@ Versión condensada de cada tema, pensada para repasar.
 ## Complejidad computacional
 
 10. [Clases de complejidad](tema-10/)
-11. Reducciones y NP-completitud
+11. [Reducciones y NP-completitud](tema-11/)

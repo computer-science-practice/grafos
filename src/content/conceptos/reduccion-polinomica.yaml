@@ -1,0 +1,13 @@
+nombre: { es: "Reducción polinómica", en: "Polynomial reduction" }
+tipo: definicion
+definicion:
+  es: 'Una reducción polinómica de un problema $A$ a otro $B$, $A \le_p B$, es un algoritmo polinómico que convierte cada ejemplar de $A$ en uno de $B$ con la misma respuesta. Significa que $B$ es al menos tan difícil como $A$.'
+  en: 'A polynomial reduction from a problem $A$ to another $B$, $A \le_p B$, is a polynomial algorithm that turns each instance of $A$ into one of $B$ with the same answer. It means that $B$ is at least as hard as $A$.'
+ejemplo:
+  es: 'Para saber si $G$ tiene un clique de $k$ vértices se puede preguntar si $G^c$ tiene un conjunto independiente de $k$.'
+  en: 'To know whether $G$ has a clique of $k$ vertices, you can ask whether $G^c$ has an independent set of $k$.'
+alias: { es: ["reducción", "reducible", "transformación polinómica"], en: ["reduction", "reducible", "polynomial transformation"] }
+relacionados: [clase-p, np-completo, problema-de-decision]
+errores:
+  - es: 'Reducir al revés: $A \le_p B$ con $B$ difícil no dice nada sobre lo difícil que es $A$.'
+    en: 'Reducing the wrong way round: $A \le_p B$ with $B$ hard says nothing about how hard $A$ is.'

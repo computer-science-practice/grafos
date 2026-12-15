@@ -40,7 +40,7 @@ Eleven topics in three blocks:
 **Computational complexity**
 
 10. [Complexity classes](https://computer-science-practice.github.io/grafos/en/temario/tema-10/)
-11. Reductions and NP-completeness
+11. [Reductions and NP-completeness](https://computer-science-practice.github.io/grafos/en/temario/tema-11/)
 
 ## Structure
 

@@ -40,4 +40,4 @@ Los temas se publican uno a uno, por bloques.
 ### Complejidad computacional
 
 10. [Clases de complejidad](temario/tema-10/) · [resumen](resumen/tema-10/)
-11. Reducciones y NP-completitud
+11. [Reducciones y NP-completitud](temario/tema-11/) · [resumen](resumen/tema-11/)

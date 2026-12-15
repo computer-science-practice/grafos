@@ -1,0 +1,13 @@
+nombre: { es: "Demostrar que un problema es NP-completo", en: "Proving that a problem is NP-complete" }
+tipo: metodo
+definicion:
+  es: 'Para demostrar que $B$ es NP-completo: primero, ver que está en NP, con un certificado y su verificador; segundo, elegir un problema $A$ que ya se sepa NP-completo y dar una reducción polinómica de $A$ a $B$.'
+  en: 'To prove that $B$ is NP-complete: first, show that it is in NP, with a certificate and its verifier; second, choose a problem $A$ already known to be NP-complete and give a polynomial reduction from $A$ to $B$.'
+ejemplo:
+  es: 'El viajante es NP-completo porque está en NP y el ciclo hamiltoniano se reduce a él: peso $1$ para las aristas del grafo, $2$ para las que faltan y límite $n$.'
+  en: 'The travelling salesman is NP-complete because it is in NP and the Hamiltonian cycle reduces to it: weight $1$ for the edges of the graph, $2$ for the missing ones and limit $n$.'
+alias: { es: ["demostración de NP-completitud"], en: ["NP-completeness proof"] }
+relacionados: [np-completo, reduccion-polinomica, clase-np]
+errores:
+  - es: 'Dar la reducción del problema nuevo al conocido: tiene que ir del conocido al nuevo.'
+    en: 'Giving the reduction from the new problem to the known one: it must go from the known to the new.'

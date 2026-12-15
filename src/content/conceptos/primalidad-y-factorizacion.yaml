@@ -1,0 +1,13 @@
+nombre: { es: "Primalidad y factorización", en: "Primality and factoring" }
+tipo: definicion
+definicion:
+  es: 'Primalidad: ¿es primo $N$? Está en P desde 2002. Factorización, en versión de decisión: ¿tiene $N$ un divisor $d$ con $1 < d \le k$? Está en NP, no se conoce algoritmo polinómico y no se cree que sea NP-completo.'
+  en: 'Primality: is $N$ prime? It has been known to be in P since 2002. Factoring, in its decision version: does $N$ have a divisor $d$ with $1 < d \le k$? It is in NP, no polynomial algorithm is known and it is not believed to be NP-complete.'
+ejemplo:
+  es: 'El cifrado RSA confía en que es fácil multiplicar dos primos enormes y muy difícil recuperarlos a partir del producto.'
+  en: 'RSA encryption relies on it being easy to multiply two huge primes and very hard to recover them from the product.'
+alias: { es: ["número primo", "factorizar", "RSA", "AKS"], en: ["prime number", "factorise", "RSA", "AKS"] }
+relacionados: [tamano-de-la-entrada, clase-np, p-frente-a-np]
+errores:
+  - es: 'Pensar que, como se sabe comprobar si $N$ es primo, se saben hallar sus factores: son dos problemas distintos.'
+    en: 'Thinking that because we can check whether $N$ is prime we can find its factors: they are two different problems.'

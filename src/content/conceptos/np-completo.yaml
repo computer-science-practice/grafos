@@ -1,0 +1,13 @@
+nombre: { es: "NP-difícil y NP-completo", en: "NP-hard and NP-complete" }
+tipo: definicion
+definicion:
+  es: 'Un problema es NP-difícil si todos los de NP se reducen a él. Es NP-completo si, además, está en NP. Los NP-completos son los más difíciles de NP: si uno solo estuviera en P, sería $P = NP$.'
+  en: 'A problem is NP-hard if all those in NP reduce to it. It is NP-complete if, in addition, it is in NP. NP-complete problems are the hardest in NP: if just one of them were in P, then $P = NP$.'
+ejemplo:
+  es: 'SAT, 3SAT, el ciclo hamiltoniano y el viajante en versión de decisión son NP-completos.'
+  en: 'SAT, 3SAT, the Hamiltonian cycle and the decision version of the travelling salesman are NP-complete.'
+alias: { es: ["NP-difícil", "NP-hard", "NP-completitud", "NP-completo", "intratable"], en: ["NP-hard", "NP-completeness", "intractable"] }
+relacionados: [reduccion-polinomica, clase-np, p-frente-a-np, teorema-de-cook]
+errores:
+  - es: 'Decir que los NP-completos no tienen algoritmo polinómico: no se conoce ninguno, que no es lo mismo.'
+    en: 'Saying NP-complete problems have no polynomial algorithm: none is known, which is not the same.'

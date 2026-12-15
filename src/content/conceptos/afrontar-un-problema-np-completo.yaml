@@ -1,0 +1,10 @@
+nombre: { es: "Qué hacer ante un problema NP-completo", en: "What to do with an NP-complete problem" }
+tipo: metodo
+definicion:
+  es: 'Que sea NP-completo no obliga a rendirse. Se puede usar un algoritmo exacto si los casos son pequeños, aprovechar que los datos son especiales, aceptar una aproximación con garantía o usar una heurística sin ella.'
+  en: 'Being NP-complete does not mean giving up. You can use an exact algorithm if the cases are small, take advantage of special data, accept an approximation with a guarantee or use a heuristic without one.'
+ejemplo:
+  es: 'Para el viajante con desigualdad triangular hay una aproximación que nunca pasa del doble del óptimo.'
+  en: 'For the travelling salesman with the triangle inequality there is an approximation that never exceeds twice the optimum.'
+alias: { es: ["heurística", "aproximación", "casos particulares", "ramificación y poda"], en: ["heuristic", "approximation", "special cases", "branch and bound"] }
+relacionados: [np-completo, aproximacion-del-viajante, recubrimiento-de-vertices]

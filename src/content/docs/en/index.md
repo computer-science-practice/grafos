@@ -40,4 +40,4 @@ Topics are published one at a time, block by block.
 ### Computational complexity
 
 10. [Complexity classes](temario/tema-10/) · [summary](resumen/tema-10/)
-11. Reductions and NP-completeness
+11. [Reductions and NP-completeness](temario/tema-11/) · [summary](resumen/tema-11/)

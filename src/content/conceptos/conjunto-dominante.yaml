@@ -1,0 +1,13 @@
+nombre: { es: "Conjunto dominante", en: "Dominating set" }
+tipo: definicion
+definicion:
+  es: 'Es un conjunto de vértices tal que cualquier otro vértice es vecino de alguno de ellos. Decidir si hay alguno de $k$ vértices es NP-completo.'
+  en: 'It is a set of vertices such that any other vertex is a neighbour of one of them. Deciding whether there is one with $k$ vertices is NP-complete.'
+ejemplo:
+  es: 'Elegir en qué pueblos poner un hospital para que los demás tengan uno en un pueblo vecino.'
+  en: 'Choosing in which villages to build a hospital so that the others have one in a neighbouring village.'
+alias: { es: ["dominación en grafos"], en: ["domination in graphs"] }
+relacionados: [recubrimiento-de-vertices, np-completo]
+errores:
+  - es: 'Confundirlo con un recubrimiento: el recubrimiento toca todas las aristas; el dominante, alcanza todos los vértices.'
+    en: 'Confusing it with a vertex cover: the cover touches every edge; the dominating set reaches every vertex.'

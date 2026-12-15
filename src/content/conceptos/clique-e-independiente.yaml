@@ -1,0 +1,13 @@
+nombre: { es: "Clique y conjunto independiente", en: "Clique and independent set" }
+tipo: definicion
+definicion:
+  es: 'Un clique es un conjunto de vértices unidos todos entre sí. Un conjunto independiente es uno en el que no hay dos vértices unidos. Un clique de $G$ es un conjunto independiente de $G^c$. Decidir si hay alguno de $k$ vértices es NP-completo.'
+  en: 'A clique is a set of vertices all joined to one another. An independent set is one in which no two vertices are joined. A clique of $G$ is an independent set of $G^c$. Deciding whether there is one with $k$ vertices is NP-complete.'
+ejemplo:
+  es: 'En una red social, un clique es un grupo en el que todos se conocen.'
+  en: 'In a social network, a clique is a group in which everybody knows everybody.'
+alias: { es: ["clique", "camarilla", "subgrafo completo", "conjunto independiente"], en: ["clique", "complete subgraph", "independent set"] }
+relacionados: [recubrimiento-de-vertices, grafo-complementario, np-completo]
+errores:
+  - es: 'Olvidar que $k$ forma parte de la entrada: para un $k$ fijo, como $3$, basta probar los tríos y es polinómico.'
+    en: 'Forgetting that $k$ is part of the input: for a fixed $k$, such as $3$, trying all the triples is enough and it is polynomial.'

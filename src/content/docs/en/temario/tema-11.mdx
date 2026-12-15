@@ -1,0 +1,216 @@
+---
+title: 'Topic 11. Reductions and NP-completeness'
+description: Polynomial reductions, NP-hard and NP-complete problems, the Cook-Levin theorem, how to prove NP-completeness, NP-complete problems on graphs and on numbers, and what to do with one.
+sidebar:
+  label: '11. Reductions and NP-completeness'
+  order: 11
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafo from '../../../../components/Grafo.astro';
+
+Nobody can prove that the travelling salesman problem has no fast algorithm. But something almost as convincing can be proved: if it had one, so would
+thousands of problems that have resisted for decades. The tool for comparing problems is the reduction, and with it the subject comes to an end.
+
+## Comparing problems
+
+<Explica concepto="reduccion-polinomica">
+
+A **polynomial reduction** from $A$ to $B$ is a polynomial algorithm that turns each instance of $A$ into an instance of $B$ **with the same answer**: yes when
+it was yes, and no when it was no. We write $A \le_p B$.
+
+If we can solve $B$, we can solve $A$: translate it and give the same answer. So **$B$ is at least as hard as $A$**. This has two opposite uses:
+
+| If $A \le_p B$ and… | then… | What it is for |
+|---|---|---|
+| $B$ is in P | $A$ is in P too | finding an algorithm for $A$ |
+| $A$ is hard | so is $B$ | proving that $B$ is hard |
+
+In topic 10, to solve 2SAT we built a directed graph and looked at its components: that was a reduction of the first kind.
+
+Reductions can be chained: if $A \le_p B$ and $B \le_p C$, then $A \le_p C$.
+
+</Explica>
+
+## The hardest in NP
+
+<Explica concepto="np-completo">
+
+A problem is **NP-hard** if **all** the problems in NP reduce to it. It is **NP-complete** if, in addition, it is itself in [[clase-np|NP]].
+
+So NP-complete problems are the hardest in NP, and all equally hard, because each one reduces to any other. The consequence is striking:
+
+- if **just one** had a polynomial algorithm, so would all those in NP, and then $P = NP$;
+- if $P \ne NP$, **none** of them has one.
+
+An NP-hard problem may not be in NP. The optimisation version of the travelling salesman, "give the cycle of smallest weight", is NP-hard, but it is not a
+yes-or-no question.
+
+</Explica>
+
+<Explica concepto="teorema-de-cook">
+
+How do you prove that **all** the problems in NP, which are infinitely many, reduce to one? Stephen Cook managed it in 1971, and Leonid Levin, independently, shortly
+afterwards: **SAT is NP-complete**. The idea is that a verifier is a program, and each step of a program can be described with a logical formula. Joining them gives a formula
+that is satisfiable exactly when there is a certificate that convinces the verifier.
+
+[[satisfacibilidad|3SAT]] is NP-complete too, because any SAT formula can be rewritten with three literals per clause by adding some variables.
+
+</Explica>
+
+<Explica concepto="demostrar-np-completitud">
+
+Once there is a first problem, the rest are much easier. To prove that $B$ is NP-complete:
+
+1. **$B$ is in NP:** give the certificate and say how it is checked.
+2. **$B$ is NP-hard:** choose a problem $A$ already known to be NP-complete and give a reduction $A \le_p B$. You must check that it is polynomial and that the answer is the
+   same in both directions.
+
+**The reduction goes from the known problem to the new one.** This is the most common mistake: reducing $B$ to SAT proves nothing, because every problem in NP satisfies that,
+including the easy ones.
+
+**Example: the travelling salesman.** The [[ciclo-hamiltoniano|Hamiltonian cycle]] is known to be NP-complete. The new problem is: given a complete weighted graph and a number
+$k$, is there a Hamiltonian cycle of weight $k$ or less?
+
+1. It is in NP: the certificate is the cycle. We check that it goes once through each vertex and that the weights add up to $k$ or less.
+2. Given a graph $G$ of order $n$, build the complete graph on the same vertices. The edges that are in $G$ weigh $1$, and those that are not, $2$. The limit is $k = n$. A
+   Hamiltonian cycle uses $n$ edges, so it weighs $n$ only if all of them weigh $1$, that is, if all of them are in $G$. There is a cycle of weight $n$ or less **if and only if**
+   $G$ is Hamiltonian. Building it costs $O(n^2)$.
+
+</Explica>
+
+## NP-complete problems on graphs
+
+<Explica concepto="clique-e-independiente">
+
+A **clique** is a set of vertices all joined to one another, and an **independent set** is one in which no two are joined. Asking whether a graph has a clique, or an independent
+set, of $k$ vertices is NP-complete.
+
+**From 3SAT to independent set.** Draw a triangle for each clause, with one vertex per literal, and join each literal to its opposites in the other clauses. With
+$(x \lor y \lor z) \land (\lnot x \lor \lnot y \lor z)$, where the number shows the clause:
+
+<Grafo de="formula-a-grafo" />
+
+The question is whether there are as many independent vertices as clauses, here $2$. From each triangle only one can be taken: the literal that makes that clause true. And the other
+edges prevent choosing a variable and its negation. The filled vertices correspond to $y$ true and $x$ false. The formula is satisfiable if and only if such a set exists.
+
+**From independent set to clique.** In the [[grafo-complementario|complement]], vertices that were not joined become joined. $G$ has a clique of $k$ vertices if and only if $G^c$ has an
+independent set of $k$.
+
+The number $k$ is part of the input, and that is what makes it hard. Looking for a triangle, with $k = 3$ fixed, is polynomial: there are $\binom{n}{3}$ triples.
+
+</Explica>
+
+<Explica concepto="recubrimiento-de-vertices">
+
+A **vertex cover** is a set that touches every edge: each one has at least one end in it. Here we look for **small** ones: is there one with $k$ vertices or fewer?
+
+It is the other side of the previous problem. If $S$ is independent, no edge has both ends in $S$, so the other vertices touch them all. In a graph of order $n$, there is an independent
+set of $k$ vertices if and only if there is a vertex cover of $n - k$.
+
+<Grafo de="con-clique con-independiente con-recubrimiento" />
+
+</Explica>
+
+<Explica concepto="conjunto-dominante">
+
+A **dominating set** reaches all the **vertices**: each one is in the set or is a neighbour of one that is. It is used to decide where to place antennas, hospitals or servers.
+
+<Grafo de="dominante" />
+
+It must not be confused with a vertex cover. In this network, $A$ and $F$ dominate all the vertices, but they do not cover the edges: $BE$, for example, touches neither of them.
+Deciding whether there is a dominating set of $k$ vertices is also NP-complete.
+
+</Explica>
+
+<Explica concepto="coloracion">
+
+**Colouring** a graph means giving each vertex a colour so that two neighbours always have different colours. The smallest number of colours that is enough is the **chromatic
+number**. It is used to assign exam slots, radio frequencies or processor registers.
+
+<Grafo de="tres-colores" />
+
+This network needs $3$, because it has a triangle, and a clique of $k$ vertices requires $k$ colours. With $2$ colours, the question is whether the graph is
+[[ciclos-impares|bipartite]], which is in P. **With $3$ it is already NP-complete.**
+
+</Explica>
+
+## Problems with numbers
+
+<Explica concepto="suma-de-subconjuntos">
+
+In **subset sum** we are given some positive integers and a target $s$, and asked whether some of them add up to exactly $s$. In **partition** we are asked whether they can be split into two
+groups with the same sum. With $3, 5, 8, 9, 11, 14$, which add up to $50$, it can be done: $11 + 14$ and $3 + 5 + 8 + 9$, both $25$.
+
+Both are NP-complete. Partition reduces to subset sum straight away: take half of the total as the target. If the total is odd, the answer is no.
+
+</Explica>
+
+<Explica concepto="mochila">
+
+In the **knapsack problem** each object has a weight and a value, and we want to carry the largest value without exceeding a capacity $W$. Its decision version, "can we get a value of $v$ or
+more?", is NP-complete.
+
+The greedy strategy does not work here either. With $W = 10$ and three objects:
+
+| Object | Weight | Value | Value per kilo |
+|---|---:|---:|---:|
+| 1 | $6$ | $30$ | $5$ |
+| 2 | $5$ | $23$ | $4{,}6$ |
+| 3 | $5$ | $22$ | $4{,}4$ |
+
+If we start with the one worth most per kilo, 1 goes in and nothing else fits: $30$. The best choice is to take 2 and 3: $45$.
+
+There is an exact algorithm that costs $O(n \cdot W)$: it computes the best value for each capacity from $0$ to $W$. This contradicts nothing: it is
+[[tamano-de-la-entrada|pseudopolynomial]]. $W$ only takes its digits, so the cost is exponential in the size of the input. In practice, if the numbers are small, it works very well.
+
+</Explica>
+
+<Explica concepto="primalidad-y-factorizacion">
+
+Two very similar problems have different fates:
+
+- **Primality:** is $N$ prime? In 2002 an algorithm was found that is polynomial in the number of digits. It is in **P**.
+- **Factoring:** does $N$ have a divisor between $2$ and $k$? It is in NP, because the divisor is the certificate. No polynomial algorithm is known, but it is not believed to be NP-complete
+  either.
+
+**RSA** encryption, one of those that protect communications on the internet, depends on that difference: it is easy to find two huge primes and multiply them, and nobody knows how to
+recover them from the product in a reasonable time.
+
+</Explica>
+
+## So near and yet so far
+
+A small change in the question can take it from easy to NP-complete. It is worth bearing in mind before looking for an algorithm:
+
+| In P | NP-complete |
+|---|---|
+| 2SAT | 3SAT |
+| Eulerian circuit | Hamiltonian cycle |
+| Colouring with $2$ colours | Colouring with $3$ colours |
+| Spanning tree of weight $\le k$ | Travelling salesman cycle of weight $\le k$ |
+| Path of length $\le k$ between two vertices | Path of length $\ge k$ between two vertices |
+
+## What now?
+
+<Explica concepto="afrontar-un-problema-np-completo">
+
+Knowing that a problem is NP-complete is not a defeat: it saves months of looking for a perfect algorithm. Several ways remain:
+
+- **Small cases:** brute force, or a search that discards early what cannot work, is enough if $n$ is small.
+- **Special data:** many problems become easy on trees, on bipartite graphs or with small numbers.
+- **Approximation with a guarantee:** a solution that is not the best, but is certain not to be far off, like the one for the [[aproximacion-del-viajante|travelling salesman]].
+- **Heuristic:** a method that usually works well, although nothing guarantees it.
+
+Vertex cover has a very short approximation: while there is some edge left, take any one, add **both its ends** and delete the edges they touch. The chosen edges share no vertices, so any
+cover needs at least one vertex for each of them. The result has at most twice as many vertices as the best.
+
+</Explica>
+
+## For practice
+
+1. If $A \le_p B$ and $B$ is in P, what do we know about $A$? And if it is $A$ that is in P, what do we know about $B$?
+2. Draw the graph of the reduction from 3SAT to independent set for $(x \lor y \lor \lnot z) \land (\lnot x \lor z \lor y)$.
+3. A graph of order $12$ has an independent set of $7$ vertices. What can be said about its vertex covers?
+4. Prove that the dominating set problem is in NP.
+5. Someone reduces their problem to the travelling salesman in polynomial time and concludes that it is NP-complete. What is wrong?

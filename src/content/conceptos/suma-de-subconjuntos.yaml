@@ -1,0 +1,10 @@
+nombre: { es: "Suma de subconjuntos y partición", en: "Subset sum and partition" }
+tipo: definicion
+definicion:
+  es: 'Suma de subconjuntos: dados unos números enteros positivos y un objetivo $s$, ¿hay algunos que sumen justo $s$? Partición: ¿se pueden repartir los números en dos grupos que sumen lo mismo? Los dos son NP-completos.'
+  en: 'Subset sum: given some positive integers and a target $s$, do some of them add up to exactly $s$? Partition: can the numbers be split into two groups with the same sum? Both are NP-complete.'
+ejemplo:
+  es: '$\{3, 5, 8, 9, 11, 14\}$ suma $50$ y se puede partir: $11 + 14 = 25$ y $3 + 5 + 8 + 9 = 25$.'
+  en: '$\{3, 5, 8, 9, 11, 14\}$ adds up to $50$ and can be split: $11 + 14 = 25$ and $3 + 5 + 8 + 9 = 25$.'
+alias: { es: ["partición", "subset sum", "repartir en dos grupos"], en: ["partition", "splitting into two groups"] }
+relacionados: [mochila, np-completo]

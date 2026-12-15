@@ -1,0 +1,10 @@
+nombre: { es: "Coloración de un grafo", en: "Graph colouring" }
+tipo: definicion
+definicion:
+  es: 'Colorear un grafo es dar un color a cada vértice sin que dos vecinos tengan el mismo. El número cromático es el mínimo de colores. Con $2$ colores es posible si y solo si el grafo es bipartito, y está en P; decidir si bastan $3$ es NP-completo.'
+  en: 'Colouring a graph means giving each vertex a colour so that no two neighbours share one. The chromatic number is the minimum number of colours. With $2$ colours it is possible if and only if the graph is bipartite, and that is in P; deciding whether $3$ are enough is NP-complete.'
+ejemplo:
+  es: 'Exámenes como vértices, unidos si algún estudiante tiene los dos; los colores son los turnos.'
+  en: 'Exams as vertices, joined if some student takes both; the colours are the time slots.'
+alias: { es: ["número cromático", "colorear", "3-coloración", "k-coloración"], en: ["chromatic number", "colour", "3-colouring", "k-colouring"] }
+relacionados: [grafo-bipartito, ciclos-impares, np-completo]
