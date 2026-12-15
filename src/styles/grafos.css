@@ -1,0 +1,15 @@
+/* Estilos propios de Grafos y Complejidad. */
+
+/* Paleta: el rosa de su logo (tono 328). Más claro en modo oscuro y más oscuro en modo claro,
+   para que el texto de acento tenga contraste. Los grises son los de Starlight. */
+:root {
+	--sl-color-accent-low: hsl(328, 45%, 18%);
+	--sl-color-accent: hsl(328, 84%, 64%);
+	--sl-color-accent-high: hsl(328, 95%, 86%);
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: hsl(328, 80%, 94%);
+	--sl-color-accent: hsl(328, 75%, 38%);
+	--sl-color-accent-high: hsl(328, 70%, 25%);
+}
