@@ -1,0 +1,13 @@
+nombre: { es: "Clase NP", en: "Class NP" }
+tipo: definicion
+definicion:
+  es: 'Es el conjunto de los problemas de decisión en los que, cuando la respuesta es sí, hay una prueba corta, el certificado, que se puede comprobar en tiempo polinómico.'
+  en: 'It is the set of decision problems in which, when the answer is yes, there is a short proof, the certificate, that can be checked in polynomial time.'
+ejemplo:
+  es: '¿Es hamiltoniano un grafo? El certificado es el ciclo: se comprueba enseguida que pasa una vez por cada vértice y que sus aristas existen.'
+  en: 'Is a graph Hamiltonian? The certificate is the cycle: it is quick to check that it goes once through each vertex and that its edges exist.'
+alias: { es: ["NP", "certificado", "verificador", "testigo"], en: ["NP", "certificate", "verifier", "witness"] }
+relacionados: [clase-p, p-frente-a-np, problema-de-decision]
+errores:
+  - es: 'Leer NP como "no polinómico": significa polinómico no determinista, y todo P está dentro de NP.'
+    en: 'Reading NP as "not polynomial": it means nondeterministic polynomial, and all of P is inside NP.'

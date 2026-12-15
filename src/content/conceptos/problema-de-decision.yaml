@@ -1,0 +1,10 @@
+nombre: { es: "Problema de decisión", en: "Decision problem" }
+tipo: definicion
+definicion:
+  es: 'Es un problema cuya respuesta solo puede ser sí o no. Uno de optimización se convierte en uno de decisión añadiendo un límite $k$: en lugar de "¿cuál es el mínimo?", "¿hay alguno de valor $k$ o menos?".'
+  en: 'It is a problem whose answer can only be yes or no. An optimisation problem becomes a decision problem by adding a limit $k$: instead of "what is the minimum?", "is there one of value $k$ or less?".'
+ejemplo:
+  es: 'Viajante, versión de decisión: dados un grafo con pesos y un número $k$, ¿hay un ciclo hamiltoniano de peso $k$ o menos?'
+  en: 'Travelling salesman, decision version: given a weighted graph and a number $k$, is there a Hamiltonian cycle of weight $k$ or less?'
+alias: { es: ["problema decisional", "respuesta sí o no"], en: ["yes-or-no problem"] }
+relacionados: [problema-computacional, clase-p, clase-np]

@@ -25,5 +25,5 @@ Explicación completa de cada tema de la asignatura. Los temas se publican por b
 
 ## Complejidad computacional
 
-10. Clases de complejidad
+10. [Clases de complejidad](tema-10/)
 11. Reducciones y NP-completitud

@@ -1,0 +1,13 @@
+nombre: { es: "Satisfacibilidad (SAT)", en: "Satisfiability (SAT)" }
+tipo: definicion
+definicion:
+  es: 'Dada una fórmula con variables que pueden ser verdaderas o falsas, ¿hay algún reparto de valores que la haga verdadera? Suele darse en forma normal conjuntiva: cláusulas unidas por "y", cada una con literales unidos por "o".'
+  en: 'Given a formula with variables that can be true or false, is there an assignment of values that makes it true? It is usually given in conjunctive normal form: clauses joined by "and", each with literals joined by "or".'
+ejemplo:
+  es: '$(x \lor y) \land (\lnot x \lor z)$ es satisfacible: por ejemplo, con $x$ y $z$ verdaderas.'
+  en: '$(x \lor y) \land (\lnot x \lor z)$ is satisfiable: for example, with $x$ and $z$ true.'
+alias: { es: ["SAT", "3SAT", "2SAT", "CNF", "forma normal conjuntiva", "cláusula", "literal"], en: ["SAT", "3SAT", "2SAT", "CNF", "conjunctive normal form", "clause", "literal"] }
+relacionados: [clase-np, problema-de-decision]
+errores:
+  - es: 'Confundir satisfacible con tautología: basta con que un reparto la haga verdadera, no hace falta que lo hagan todos.'
+    en: 'Confusing satisfiable with tautology: one assignment making it true is enough; they need not all do so.'

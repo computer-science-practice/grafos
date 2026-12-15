@@ -1,0 +1,13 @@
+nombre: { es: "P frente a NP", en: "P versus NP" }
+tipo: definicion
+definicion:
+  es: 'Es la pregunta abierta de si P y NP son iguales: si todo problema cuya solución es fácil de comprobar es también fácil de resolver. Se sabe que $P \subseteq NP$, y se cree que no son iguales.'
+  en: 'It is the open question of whether P and NP are equal: whether every problem whose solution is easy to check is also easy to solve. It is known that $P \subseteq NP$, and they are believed to be different.'
+ejemplo:
+  es: 'Es uno de los siete problemas del milenio, con un premio de un millón de dólares.'
+  en: 'It is one of the seven Millennium Prize Problems, with a million-dollar award.'
+alias: { es: ["P = NP", "problema del milenio"], en: ["P = NP", "millennium problem"] }
+relacionados: [clase-p, clase-np]
+errores:
+  - es: 'Dar por demostrado que $P \neq NP$: es lo que casi todo el mundo cree, pero nadie lo ha probado.'
+    en: 'Taking $P \neq NP$ as proven: it is what almost everyone believes, but nobody has proved it.'

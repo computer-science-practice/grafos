@@ -1,0 +1,206 @@
+---
+title: 'Tema 10. Clases de complejidad'
+description: Problemas de decisión, tamaño de la entrada, clases P, NP y EXP, verificadores y certificados, la pregunta P frente a NP, satisfacibilidad, coste espacial y problemas indecidibles.
+sidebar:
+  label: '10. Clases de complejidad'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafo from '../../../components/Grafo.astro';
+
+Hasta ahora la pregunta era cuánto cuesta un **algoritmo**. Ahora es cuánto cuesta un **problema**, es decir, cuánto cuesta el mejor
+algoritmo posible. Es una pregunta mucho más difícil, porque hay que pensar también en los algoritmos que nadie ha inventado todavía.
+Para ordenarla, los problemas se agrupan en clases según lo que se sabe hacer con ellos.
+
+## Problemas
+
+<Explica concepto="problema-computacional">
+
+Un **problema** es una pregunta general: dado un grafo, ¿es conexo? Un **ejemplar** o **instancia** es la pregunta con datos concretos: ¿es
+conexo $C_5$? Un algoritmo resuelve el problema si responde bien en **todos** los ejemplares.
+
+Según lo que se pida, hay varios tipos:
+
+| Tipo | Pregunta | Ejemplo del viajante |
+|---|---|---|
+| **Decisión** | ¿sí o no? | ¿hay un ciclo de peso $60$ o menos? |
+| **Cálculo** | halla una solución | da un ciclo de peso $60$ o menos |
+| **Optimización** | halla la mejor | da el ciclo de menor peso |
+
+</Explica>
+
+<Explica concepto="problema-de-decision">
+
+Las clases de este tema se definen para **problemas de decisión**, los de respuesta sí o no. Parece que se pierde mucho, pero no es así.
+Un problema de optimización se transforma en uno de decisión añadiendo un límite $k$: en lugar de "¿cuál es el ciclo más corto?", "¿hay
+alguno de peso $k$ o menos?".
+
+Y si se supiera responder a la segunda pregunta deprisa, también se hallaría deprisa el mínimo: se prueba con un $k$ intermedio, se
+descarta la mitad de los valores y se repite, como en la [[coste-logaritmico|búsqueda binaria]]. Las dos versiones son igual de difíciles,
+salvo un factor polinómico.
+
+</Explica>
+
+<Explica concepto="tamano-de-la-entrada">
+
+El coste se mide según el **tamaño de la entrada**: lo que ocupan los datos escritos. En una lista es su longitud; en un grafo, $n + m$ o
+$n^2$, según cómo se guarde.
+
+Con **números** hay que tener cuidado. Para escribir $N$ no hacen falta $N$ espacios, sino sus cifras, que son unas $\log N$. Este
+algoritmo comprueba si $N$ es primo:
+
+```
+función es_primo(N)
+    para d ← 2 hasta N − 1
+        si d divide a N entonces
+            devolver falso
+    devolver cierto
+```
+
+Da como mucho $N$ vueltas, y parece lineal. Pero si $N$ tiene $c$ cifras, $N$ es del orden de $10^c$: el coste es **exponencial** en el
+tamaño de la entrada. Con una cifra más, tarda diez veces más. Cuando un coste es polinómico en el valor de los números pero no en su número
+de cifras, se llama **pseudopolinómico**.
+
+</Explica>
+
+## Lo que se puede resolver: P y EXP
+
+<Explica concepto="clase-p">
+
+La clase **P** reúne los problemas de decisión que tienen algún [[algoritmo-eficiente|algoritmo polinómico]]. Casi todos los que se han
+resuelto en los temas anteriores están ahí, en su versión de decisión: si un grafo es conexo, bipartito o euleriano, si hay un camino de
+peso $k$ o menos de $u$ a $v$, o un árbol generador de peso $k$ o menos.
+
+Para demostrar que un problema está en P basta con dar un algoritmo. Demostrar que **no** está es otra cosa: hay que probar que ningún
+algoritmo, conocido o por conocer, es polinómico.
+
+</Explica>
+
+<Explica concepto="clase-exp">
+
+La clase **EXP** es más amplia: los problemas que se resuelven en tiempo $O(2^{p(n)})$, donde $p$ es un polinomio. Ahí entra todo lo que se
+puede hacer por fuerza bruta: probar los $2^n$ subconjuntos o las $n!$ ordenaciones.
+
+Todo lo que está en P está también en EXP, porque es un tope más alto. Y se sabe que son **distintas**: hay problemas de EXP que con seguridad
+no tienen algoritmo polinómico. Uno es decidir quién gana una posición de ajedrez generalizado a un tablero de $n \times n$.
+
+</Explica>
+
+## Lo que se puede comprobar: NP
+
+<Explica concepto="clase-np">
+
+Piensa en un sudoku grande. Resolverlo puede costar horas, pero comprobar uno ya resuelto cuesta un momento. Muchos problemas son así, y forman
+la clase **NP**.
+
+Un problema de decisión está en NP si, **cuando la respuesta es sí**, hay una prueba corta que lo demuestra y que se puede comprobar en tiempo
+polinómico. Esa prueba se llama **certificado**, y el algoritmo que la comprueba, **verificador**.
+
+| Problema | Certificado | Qué hace el verificador |
+|---|---|---|
+| ¿Tiene $G$ un ciclo hamiltoniano? | el ciclo | mira que pase una vez por cada vértice y que sus aristas existan |
+| ¿Hay una ruta del viajante de peso $\le k$? | la ruta | lo mismo, y suma los pesos |
+| ¿Es $N$ compuesto? | un divisor $d$, con $1 < d < N$ | divide y mira que el resto sea $0$ |
+
+Para demostrar que un problema está en NP hay que decir tres cosas: cuál es el certificado, que su tamaño es polinómico y cómo se comprueba en
+tiempo polinómico.
+
+No se pide nada para cuando la respuesta es **no**. ¿Cómo se convence a alguien de que un grafo no es hamiltoniano? En general no se conoce
+ninguna prueba corta.
+
+**Todo problema de P está en NP**: si se sabe resolver deprisa, el verificador no necesita ayuda, lo resuelve él mismo. El nombre no significa "no
+polinómico", sino "polinómico no determinista": el tiempo que tardaría una máquina capaz de adivinar el certificado.
+
+</Explica>
+
+<Explica concepto="p-frente-a-np">
+
+¿Son iguales P y NP? Es decir: si una solución es fácil de **comprobar**, ¿es siempre fácil de **encontrar**? Nadie lo sabe. Es la pregunta
+abierta más famosa de la informática, y quien la resuelva se llevará un millón de dólares del Instituto Clay.
+
+Casi todo el mundo cree que $P \ne NP$. Se lleva más de medio siglo buscando algoritmos polinómicos para miles de problemas de NP sin encontrar ni
+uno. Pero no encontrarlo no demuestra que no exista, así que hay que decirlo con cuidado: no se dice "no tiene algoritmo polinómico", sino **"no se
+conoce ninguno"**.
+
+Si resultara que $P = NP$, buena parte de la criptografía actual dejaría de ser segura, porque se basa en problemas fáciles de comprobar y difíciles
+de resolver.
+
+</Explica>
+
+## Un problema central: SAT
+
+<Explica concepto="satisfacibilidad">
+
+En una fórmula lógica cada variable vale verdadero o falso, y se combinan con "y" ($\land$), "o" ($\lor$) y "no" ($\lnot$). El problema de la
+**satisfacibilidad** (SAT) pregunta si hay algún reparto de valores que haga verdadera la fórmula.
+
+Suele darse en **forma normal conjuntiva**: varias **cláusulas** unidas por "y", y en cada una varios **literales**, que son variables o variables
+negadas, unidos por "o". Por ejemplo:
+
+$$
+(x \lor y) \land (\lnot x \lor z) \land (\lnot y \lor \lnot z).
+$$
+
+Hay que cumplir todas las cláusulas, y cada una se cumple con un solo literal verdadero. Si $x$ es verdadera, $z$ tiene que serlo por la segunda, e $y$
+falsa por la tercera: funciona, así que es **satisfacible**.
+
+Está en NP: el certificado es el reparto de valores, y comprobarlo es leer la fórmula una vez. Por fuerza bruta hay $2^n$ repartos. Con $100$
+variables, a mil millones por segundo, serían unos $40$ billones de años.
+
+El número de literales por cláusula lo cambia todo:
+
+- **2SAT**, con dos como mucho: está en P.
+- **3SAT**, con tres: no se conoce ningún algoritmo polinómico.
+
+**Por qué 2SAT es fácil.** Una cláusula $a \lor b$ dice dos cosas: si $a$ es falsa, $b$ es verdadera, y si $b$ es falsa, $a$ es verdadera. Son flechas
+$\lnot a \to b$ y $\lnot b \to a$. Con todas se forma un grafo dirigido. El de la fórmula anterior es:
+
+<Grafo de="implicaciones" />
+
+La fórmula es insatisfacible si y solo si alguna variable y su negación están en la misma
+[[fuertemente-conexo|componente fuertemente conexa]], porque entonces cada una obliga a la contraria. Aquí las componentes son
+$\{x, z, \lnot y\}$ y $\{\lnot x, y, \lnot z\}$, sin choques. Se comprueba con unas búsquedas, en tiempo polinómico.
+
+</Explica>
+
+## Memoria, y más allá
+
+<Explica concepto="coste-espacial">
+
+El tiempo no es el único recurso. El **coste espacial** es la memoria que necesita un algoritmo, y **PSPACE**, la clase de los problemas que se
+resuelven con memoria polinómica, sin límite de tiempo.
+
+La memoria se puede **reutilizar**. Para resolver SAT por fuerza bruta se borra cada reparto antes de escribir el siguiente: el tiempo es
+exponencial, pero la memoria, lineal. Con la misma idea, todo problema de NP está en PSPACE: se prueban todos los certificados uno a uno. En conjunto:
+
+$$
+P \subseteq NP \subseteq PSPACE \subseteq EXP.
+$$
+
+Se sabe que $P \ne EXP$, así que alguno de los tres pasos tiene que ser un salto de verdad. No se sabe cuál.
+
+</Explica>
+
+<Explica concepto="problema-indecidible">
+
+¿Hay problemas que no se resuelven ni con todo el tiempo del mundo? Sí. En el tema 1 se vio que hay más [[conjunto-numerable|funciones que
+programas]]. El ejemplo más conocido es el **problema de la parada**: dados un programa y una entrada, ¿termina o se queda en un bucle infinito?
+
+Alan Turing demostró en 1936 que ningún algoritmo lo resuelve. Supón que existe un programa $D$ que siempre acierta. Con él se puede escribir otro, $Q$,
+que recibe un programa, pregunta a $D$ si ese programa termina cuando se le da a sí mismo como entrada, y hace lo contrario: si termina, entra en un
+bucle; si no, termina. ¿Qué hace $Q$ cuando se le da a sí mismo? Si termina, no termina; si no termina, termina. Es imposible, así que $D$ no
+puede existir.
+
+Estos problemas se llaman **indecidibles**. No son lentos: no tienen algoritmo.
+
+</Explica>
+
+## Para practicar
+
+1. Escribe la versión de decisión de este problema: hallar el menor número de colores para pintar los vértices de un grafo sin que dos vecinos
+   tengan el mismo.
+2. Un algoritmo recibe un número $N$ y da $\sqrt{N}$ pasos. ¿Es polinómico en el tamaño de la entrada?
+3. Demuestra que está en NP: dados un grafo y un número $k$, ¿hay $k$ vértices unidos todos entre sí?
+4. ¿Es satisfacible $(x \lor y) \land (\lnot x \lor y) \land (x \lor \lnot y) \land (\lnot x \lor \lnot y)$?
+5. ¿Verdadero o falso? "Si un problema está en NP, no tiene algoritmo polinómico".

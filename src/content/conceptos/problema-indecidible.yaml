@@ -1,0 +1,13 @@
+nombre: { es: "Problema de la parada", en: "Halting problem" }
+tipo: teorema
+definicion:
+  es: 'Dados un programa y una entrada, ¿termina el programa o se queda dando vueltas para siempre? Ningún algoritmo puede responder bien en todos los casos: es un problema indecidible.'
+  en: 'Given a program and an input, does the program finish or does it loop forever? No algorithm can answer correctly in every case: it is an undecidable problem.'
+ejemplo:
+  es: 'Esperar a que termine no sirve: si no ha terminado, no se sabe si terminará más tarde.'
+  en: 'Waiting for it to finish is no use: if it has not finished, you cannot tell whether it will later.'
+alias: { es: ["indecidible", "problema de la parada", "Turing"], en: ["undecidable", "halting problem", "Turing"] }
+relacionados: [algoritmo, conjunto-numerable, clase-exp]
+errores:
+  - es: 'Confundir indecidible con muy lento: aquí no existe algoritmo, ni siquiera exponencial.'
+    en: 'Confusing undecidable with very slow: here there is no algorithm, not even an exponential one.'

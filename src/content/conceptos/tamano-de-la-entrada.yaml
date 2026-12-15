@@ -1,0 +1,13 @@
+nombre: { es: "Tamaño de la entrada", en: "Input size" }
+tipo: definicion
+definicion:
+  es: 'Es la cantidad de memoria que hace falta para escribir los datos. Una lista de $n$ datos pequeños ocupa $n$; un grafo, $n + m$ con listas; pero un número $N$ ocupa solo sus cifras, unas $\log N$.'
+  en: 'It is the amount of memory needed to write the data. A list of $n$ small items takes $n$; a graph, $n + m$ with lists; but a number $N$ only takes its digits, about $\log N$.'
+ejemplo:
+  es: 'El número $1\,000\,000$ tiene tamaño $7$, sus cifras, y no un millón.'
+  en: 'The number $1\,000\,000$ has size $7$, its digits, not a million.'
+alias: { es: ["medida de la entrada", "número de cifras", "pseudopolinómico"], en: ["size of the input", "number of digits", "pseudopolynomial"] }
+relacionados: [problema-computacional, coste-de-un-algoritmo, algoritmo-eficiente]
+errores:
+  - es: 'Llamar polinómico a un algoritmo que da $N$ pasos cuando la entrada es el número $N$: es exponencial en su número de cifras.'
+    en: 'Calling polynomial an algorithm that takes $N$ steps when the input is the number $N$: it is exponential in its number of digits.'

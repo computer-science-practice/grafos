@@ -1,0 +1,199 @@
+---
+title: 'Topic 10. Complexity classes'
+description: Decision problems, input size, classes P, NP and EXP, verifiers and certificates, the P versus NP question, satisfiability, space cost and undecidable problems.
+sidebar:
+  label: '10. Complexity classes'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafo from '../../../../components/Grafo.astro';
+
+So far the question was how much an **algorithm** costs. Now it is how much a **problem** costs, that is, the cost of the best possible algorithm. It is a
+much harder question, because we must also think about algorithms that nobody has invented yet. To bring some order, problems are grouped into classes
+according to what we know how to do with them.
+
+## Problems
+
+<Explica concepto="problema-computacional">
+
+A **problem** is a general question: given a graph, is it connected? An **instance** is the question with specific data: is $C_5$ connected? An algorithm
+solves the problem if it answers correctly on **all** the instances.
+
+Depending on what is asked, there are several types:
+
+| Type | Question | Travelling salesman example |
+|---|---|---|
+| **Decision** | yes or no? | is there a cycle of weight $60$ or less? |
+| **Computation** | find a solution | give a cycle of weight $60$ or less |
+| **Optimisation** | find the best one | give the cycle of smallest weight |
+
+</Explica>
+
+<Explica concepto="problema-de-decision">
+
+The classes in this topic are defined for **decision problems**, those with a yes-or-no answer. It seems that a lot is lost, but that is not so. An
+optimisation problem is turned into a decision problem by adding a limit $k$: instead of "what is the shortest cycle?", "is there one of weight $k$ or
+less?".
+
+And if we could answer the second question quickly, we would also find the minimum quickly: try an intermediate $k$, discard half of the values and repeat,
+as in [[coste-logaritmico|binary search]]. Both versions are equally hard, up to a polynomial factor.
+
+</Explica>
+
+<Explica concepto="tamano-de-la-entrada">
+
+Cost is measured against the **size of the input**: how much room the data take when written down. For a list it is its length; for a graph, $n + m$ or $n^2$,
+depending on how it is stored.
+
+With **numbers** we have to be careful. Writing $N$ does not take $N$ spaces, but its digits, which are about $\log N$. This algorithm checks whether $N$ is
+prime:
+
+```
+function is_prime(N)
+    for d ← 2 to N − 1
+        if d divides N then
+            return false
+    return true
+```
+
+It makes at most $N$ passes, and looks linear. But if $N$ has $c$ digits, $N$ is of the order of $10^c$: the cost is **exponential** in the size of the input. With
+one more digit, it takes ten times longer. When a cost is polynomial in the value of the numbers but not in their number of digits, it is called
+**pseudopolynomial**.
+
+</Explica>
+
+## What can be solved: P and EXP
+
+<Explica concepto="clase-p">
+
+The class **P** contains the decision problems that have some [[algoritmo-eficiente|polynomial algorithm]]. Almost all those solved in the previous topics are
+there, in their decision version: whether a graph is connected, bipartite or Eulerian, whether there is a path of weight $k$ or less from $u$ to $v$, or a
+spanning tree of weight $k$ or less.
+
+To prove that a problem is in P it is enough to give an algorithm. Proving that it is **not** is another matter: you must show that no algorithm, known or yet to be
+found, is polynomial.
+
+</Explica>
+
+<Explica concepto="clase-exp">
+
+The class **EXP** is broader: the problems that can be solved in time $O(2^{p(n)})$, where $p$ is a polynomial. It includes everything that can be done by brute
+force: trying the $2^n$ subsets or the $n!$ orderings.
+
+Everything in P is also in EXP, because it is a higher ceiling. And they are known to be **different**: there are problems in EXP that certainly have no polynomial
+algorithm. One of them is deciding who wins from a position in chess generalised to an $n \times n$ board.
+
+</Explica>
+
+## What can be checked: NP
+
+<Explica concepto="clase-np">
+
+Think of a large sudoku. Solving it may take hours, but checking one that is already solved takes a moment. Many problems are like this, and they form the class
+**NP**.
+
+A decision problem is in NP if, **when the answer is yes**, there is a short proof of it that can be checked in polynomial time. That proof is called a
+**certificate**, and the algorithm that checks it, a **verifier**.
+
+| Problem | Certificate | What the verifier does |
+|---|---|---|
+| Does $G$ have a Hamiltonian cycle? | the cycle | checks that it goes once through each vertex and that its edges exist |
+| Is there a travelling salesman route of weight $\le k$? | the route | the same, and adds up the weights |
+| Is $N$ composite? | a divisor $d$, with $1 < d < N$ | divides and checks that the remainder is $0$ |
+
+To prove that a problem is in NP you must say three things: what the certificate is, that its size is polynomial and how it is checked in polynomial time.
+
+Nothing is required for when the answer is **no**. How do you convince someone that a graph is not Hamiltonian? In general no short proof is known.
+
+**Every problem in P is in NP**: if it can be solved quickly, the verifier needs no help, it solves the problem itself. The name does not mean "not polynomial", but
+"nondeterministic polynomial": the time it would take a machine able to guess the certificate.
+
+</Explica>
+
+<Explica concepto="p-frente-a-np">
+
+Are P and NP equal? That is: if a solution is easy to **check**, is it always easy to **find**? Nobody knows. It is the most famous open question in computer science,
+and whoever settles it will receive a million dollars from the Clay Institute.
+
+Almost everyone believes that $P \ne NP$. For more than half a century people have looked for polynomial algorithms for thousands of problems in NP without finding a
+single one. But not finding it does not prove that it does not exist, so we have to word it carefully: we do not say "it has no polynomial algorithm", but **"none is
+known"**.
+
+If it turned out that $P = NP$, much of today's cryptography would no longer be secure, because it relies on problems that are easy to check and hard to solve.
+
+</Explica>
+
+## A central problem: SAT
+
+<Explica concepto="satisfacibilidad">
+
+In a logical formula each variable is true or false, and they are combined with "and" ($\land$), "or" ($\lor$) and "not" ($\lnot$). The **satisfiability** problem (SAT)
+asks whether there is an assignment of values that makes the formula true.
+
+It is usually given in **conjunctive normal form**: several **clauses** joined by "and", and in each one several **literals**, which are variables or negated
+variables, joined by "or". For example:
+
+$$
+(x \lor y) \land (\lnot x \lor z) \land (\lnot y \lor \lnot z).
+$$
+
+All the clauses must hold, and each one holds with a single true literal. If $x$ is true, $z$ has to be true because of the second, and $y$ false because of the third: it
+works, so it is **satisfiable**.
+
+It is in NP: the certificate is the assignment of values, and checking it means reading the formula once. By brute force there are $2^n$ assignments. With $100$ variables,
+at a billion per second, it would take about $40$ trillion years.
+
+The number of literals per clause changes everything:
+
+- **2SAT**, with at most two: it is in P.
+- **3SAT**, with three: no polynomial algorithm is known.
+
+**Why 2SAT is easy.** A clause $a \lor b$ says two things: if $a$ is false, $b$ is true, and if $b$ is false, $a$ is true. They are arrows $\lnot a \to b$ and
+$\lnot b \to a$. Together they form a directed graph. The one for the formula above is:
+
+<Grafo de="implicaciones" />
+
+The formula is unsatisfiable if and only if some variable and its negation are in the same [[fuertemente-conexo|strongly connected component]], because then each one
+forces the opposite. Here the components are $\{x, z, \lnot y\}$ and $\{\lnot x, y, \lnot z\}$, with no clashes. This is checked with a few searches, in polynomial time.
+
+</Explica>
+
+## Memory, and beyond
+
+<Explica concepto="coste-espacial">
+
+Time is not the only resource. The **space cost** is the memory an algorithm needs, and **PSPACE** is the class of problems that can be solved with polynomial memory, with no
+time limit.
+
+Memory can be **reused**. To solve SAT by brute force, each assignment is erased before writing the next one: the time is exponential, but the memory is linear. By the same
+idea, every problem in NP is in PSPACE: try all the certificates one by one. Altogether:
+
+$$
+P \subseteq NP \subseteq PSPACE \subseteq EXP.
+$$
+
+It is known that $P \ne EXP$, so at least one of the three steps must be a real jump. Nobody knows which.
+
+</Explica>
+
+<Explica concepto="problema-indecidible">
+
+Are there problems that cannot be solved even with all the time in the world? Yes. Topic 1 showed that there are more [[conjunto-numerable|functions than programs]]. The
+best-known example is the **halting problem**: given a program and an input, does it finish or does it get stuck in an infinite loop?
+
+Alan Turing proved in 1936 that no algorithm solves it. Suppose there is a program $D$ that is always right. With it we can write another one, $Q$, which receives a program,
+asks $D$ whether that program finishes when given itself as input, and does the opposite: if it finishes, $Q$ enters a loop; if not, $Q$ finishes. What does $Q$ do when given
+itself? If it finishes, it does not finish; if it does not finish, it finishes. That is impossible, so $D$ cannot exist.
+
+These problems are called **undecidable**. They are not slow: they have no algorithm.
+
+</Explica>
+
+## For practice
+
+1. Write the decision version of this problem: find the smallest number of colours needed to paint the vertices of a graph so that no two neighbours share one.
+2. An algorithm receives a number $N$ and takes $\sqrt{N}$ steps. Is it polynomial in the size of the input?
+3. Prove that this is in NP: given a graph and a number $k$, are there $k$ vertices all joined to one another?
+4. Is $(x \lor y) \land (\lnot x \lor y) \land (x \lor \lnot y) \land (\lnot x \lor \lnot y)$ satisfiable?
+5. True or false? "If a problem is in NP, it has no polynomial algorithm".

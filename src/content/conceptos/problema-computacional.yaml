@@ -1,0 +1,13 @@
+nombre: { es: "Problema y ejemplar", en: "Problem and instance" }
+tipo: definicion
+definicion:
+  es: 'Un problema es una pregunta general con unos datos de entrada sin concretar. Un ejemplar o instancia es esa pregunta con unos datos concretos. Un algoritmo resuelve el problema si acierta en todos sus ejemplares.'
+  en: 'A problem is a general question whose input data are left open. An instance is that question with specific data. An algorithm solves the problem if it is right on all its instances.'
+ejemplo:
+  es: 'Problema: dado un grafo, ¿es conexo? Ejemplar: ¿es conexo $C_5$?'
+  en: 'Problem: given a graph, is it connected? Instance: is $C_5$ connected?'
+alias: { es: ["instancia", "ejemplar", "problema de cálculo", "problema de optimización"], en: ["instance", "computation problem", "optimisation problem"] }
+relacionados: [algoritmo, problema-de-decision, tamano-de-la-entrada]
+errores:
+  - es: 'Pensar que la dificultad es de un ejemplar: la complejidad se mide para el problema entero, según crece la entrada.'
+    en: 'Thinking difficulty belongs to one instance: complexity is measured for the whole problem, as the input grows.'

@@ -1,0 +1,13 @@
+nombre: { es: "Clase EXP", en: "Class EXP" }
+tipo: definicion
+definicion:
+  es: 'Es el conjunto de los problemas de decisión que se resuelven en tiempo exponencial: $O(2^{p(n)})$, con $p$ un polinomio. Contiene a P, y se sabe que no son iguales.'
+  en: 'It is the set of decision problems that can be solved in exponential time: $O(2^{p(n)})$, where $p$ is a polynomial. It contains P, and the two are known to be different.'
+ejemplo:
+  es: 'Cualquier problema que se resuelva probando todos los subconjuntos o todas las ordenaciones.'
+  en: 'Any problem solved by trying all the subsets or all the orderings.'
+alias: { es: ["EXPTIME", "tiempo exponencial"], en: ["EXPTIME", "exponential time"] }
+relacionados: [clase-p, coste-espacial, ordenes-de-crecimiento]
+errores:
+  - es: 'Pensar que los problemas de EXP son todos difíciles: los de P también están dentro.'
+    en: 'Thinking all problems in EXP are hard: those in P are inside it too.'

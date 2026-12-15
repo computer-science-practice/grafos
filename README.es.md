@@ -40,7 +40,7 @@ Once temas en tres bloques:
 
 **Complejidad computacional**
 
-10. Clases de complejidad
+10. [Clases de complejidad](https://computer-science-practice.github.io/grafos/temario/tema-10/)
 11. Reducciones y NP-completitud
 
 ## Estructura

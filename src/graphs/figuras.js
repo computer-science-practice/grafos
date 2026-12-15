@@ -165,5 +165,13 @@ const tema9 = {
 	'visitas-optimo': { vertices: visitas, aristas: 'A-D:11 B-D:12 B-C:14 C-E:7 A-E:6', pie: { es: 'Ciclo óptimo: $50$', en: 'Optimal cycle: $50$' } },
 };
 
+// Tema 10. Clases de complejidad
+const tema10 = {
+	'implicaciones': {
+		vertices: { x: [0, 0.6], z: [1.2, 0], '¬y': [1.2, 1.2], '¬x': [2.6, 0.6], y: [3.8, 0], '¬z': [3.8, 1.2] }, aristas: 'x-z z-¬y ¬y-x ¬x-y y-¬z ¬z-¬x',
+		dirigido: true,
+	},
+};
+
 /** @type {Record<string, any>} */
-export const figuras = { ...tema3, ...tema4, ...tema5, ...tema6, ...tema7, ...tema8, ...tema9 };
+export const figuras = { ...tema3, ...tema4, ...tema5, ...tema6, ...tema7, ...tema8, ...tema9, ...tema10 };

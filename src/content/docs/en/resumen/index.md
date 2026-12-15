@@ -25,5 +25,5 @@ A condensed version of each topic, meant for review.
 
 ## Computational complexity
 
-10. Complexity classes
+10. [Complexity classes](tema-10/)
 11. Reductions and NP-completeness

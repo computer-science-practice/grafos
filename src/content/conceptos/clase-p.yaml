@@ -1,0 +1,13 @@
+nombre: { es: "Clase P", en: "Class P" }
+tipo: definicion
+definicion:
+  es: 'Es el conjunto de los problemas de decisión que se resuelven con un algoritmo de coste polinómico en el tamaño de la entrada.'
+  en: 'It is the set of decision problems that can be solved by an algorithm whose cost is polynomial in the size of the input.'
+ejemplo:
+  es: 'Saber si un grafo es conexo, si es bipartito o si es euleriano.'
+  en: 'Deciding whether a graph is connected, whether it is bipartite or whether it is Eulerian.'
+alias: { es: ["P", "tiempo polinómico", "problema tratable"], en: ["P", "polynomial time", "tractable problem"] }
+relacionados: [algoritmo-eficiente, problema-de-decision, clase-np, clase-exp]
+errores:
+  - es: 'Decir que un problema no está en P porque un algoritmo conocido es exponencial: puede haber otro mejor.'
+    en: 'Saying a problem is not in P because a known algorithm is exponential: there may be a better one.'

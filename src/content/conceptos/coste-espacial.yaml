@@ -1,0 +1,14 @@
+nombre: { es: "Coste espacial y PSPACE", en: "Space cost and PSPACE" }
+tipo: definicion
+definicion:
+  es: 'El coste espacial de un algoritmo es la memoria que usa según el tamaño de la entrada. PSPACE es el conjunto de los problemas de decisión que se resuelven con memoria polinómica, tarden lo que tarden.'
+  en: 'The space cost of an algorithm is the memory it uses depending on the input size. PSPACE is the set of decision problems that can be solved with polynomial memory, however long it takes.'
+formula: '$P \subseteq NP \subseteq PSPACE \subseteq EXP$'
+ejemplo:
+  es: 'Probar los $2^n$ repartos de SAT uno a uno tarda mucho, pero solo hace falta guardar el que se está probando: $O(n)$ de memoria.'
+  en: 'Trying the $2^n$ assignments of SAT one by one takes a long time, but only the current one has to be stored: $O(n)$ memory.'
+alias: { es: ["PSPACE", "memoria", "complejidad espacial"], en: ["PSPACE", "memory", "space complexity"] }
+relacionados: [clase-p, clase-exp, coste-de-un-algoritmo]
+errores:
+  - es: 'Suponer que mucho tiempo implica mucha memoria: la memoria se puede reutilizar; el tiempo, no.'
+    en: 'Assuming a lot of time implies a lot of memory: memory can be reused; time cannot.'
