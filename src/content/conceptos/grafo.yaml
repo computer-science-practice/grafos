@@ -1,0 +1,13 @@
+nombre: { es: "Grafo", en: "Graph" }
+tipo: definicion
+definicion:
+  es: 'Un grafo $G = (V, A)$ está formado por un conjunto finito y no vacío $V$ de vértices y un conjunto $A$ de aristas. Cada arista une dos vértices distintos, sin dirección, y entre dos vértices hay como mucho una.'
+  en: 'A graph $G = (V, A)$ consists of a finite, non-empty set $V$ of vertices and a set $A$ of edges. Each edge joins two different vertices, with no direction, and there is at most one between any two vertices.'
+ejemplo:
+  es: 'Ciudades (vértices) y carreteras directas entre ellas (aristas).'
+  en: 'Cities (vertices) and direct roads between them (edges).'
+alias: { es: ["vértice", "arista", "nodo", "grafo simple", "adyacente", "vecino", "incidente"], en: ["vertex", "edge", "node", "simple graph", "adjacent", "neighbour", "incident"] }
+relacionados: [orden-y-medida, relacion-binaria, multigrafo]
+errores:
+  - es: 'Fijarse en el dibujo: el mismo grafo se puede dibujar de muchas formas, y un cruce de aristas no es un vértice.'
+    en: 'Relying on the drawing: the same graph can be drawn in many ways, and a crossing of edges is not a vertex.'

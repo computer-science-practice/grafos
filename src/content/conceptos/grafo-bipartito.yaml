@@ -1,0 +1,13 @@
+nombre: { es: "Grafo bipartito", en: "Bipartite graph" }
+tipo: definicion
+definicion:
+  es: 'Un grafo es bipartito si sus vértices se pueden repartir en dos grupos de manera que todas las aristas vayan de un grupo al otro. En el bipartito completo $K_{r,s}$ están todas las aristas posibles entre un grupo de $r$ y otro de $s$.'
+  en: 'A graph is bipartite if its vertices can be split into two groups so that every edge goes from one group to the other. The complete bipartite graph $K_{r,s}$ has every possible edge between a group of $r$ and a group of $s$.'
+ejemplo:
+  es: 'Personas y tareas, con una arista cuando la persona sabe hacer la tarea. $K_{r,s}$ tiene $r + s$ vértices y $r \cdot s$ aristas.'
+  en: 'People and tasks, with an edge when the person can do the task. $K_{r,s}$ has $r + s$ vertices and $r \cdot s$ edges.'
+alias: { es: ["bipartito completo", "partición de vértices", "2-coloreable"], en: ["complete bipartite graph", "vertex partition", "2-colourable"] }
+relacionados: [grafo, grafos-elementales]
+errores:
+  - es: 'Pensar que en un bipartito están todas las aristas entre los dos grupos: eso es el bipartito completo.'
+    en: 'Thinking a bipartite graph has every edge between the two groups: that is the complete bipartite graph.'

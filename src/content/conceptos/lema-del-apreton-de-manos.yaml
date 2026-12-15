@@ -1,0 +1,14 @@
+nombre: { es: "Lema del apretón de manos", en: "Handshaking lemma" }
+tipo: teorema
+definicion:
+  es: 'La suma de los grados de todos los vértices es el doble del número de aristas. Por eso el número de vértices de grado impar es siempre par.'
+  en: 'The sum of the degrees of all the vertices is twice the number of edges. That is why the number of vertices with odd degree is always even.'
+formula: '$\displaystyle\sum_{v \in V} g(v) = 2m$'
+ejemplo:
+  es: 'No existe ningún grafo con $5$ vértices de grado $3$: la suma sería $15$, que es impar.'
+  en: 'There is no graph with $5$ vertices of degree $3$: the sum would be $15$, which is odd.'
+alias: { es: ["fórmula de los grados", "suma de grados"], en: ["degree sum formula", "sum of degrees"] }
+relacionados: [grado, orden-y-medida, secuencia-grafica]
+errores:
+  - es: 'Olvidar el dos: la suma de los grados es $2m$, no $m$, porque cada arista cuenta en sus dos extremos.'
+    en: 'Forgetting the two: the sum of the degrees is $2m$, not $m$, because each edge counts at both ends.'

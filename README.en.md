@@ -29,7 +29,7 @@ Eleven topics in three blocks:
 
 **Graph theory**
 
-3. Graphs
+3. [Graphs](https://computer-science-practice.github.io/grafos/en/temario/tema-3/)
 4. Traversals
 5. Connectivity
 6. Shortest paths

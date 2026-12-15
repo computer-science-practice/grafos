@@ -29,7 +29,7 @@ Topics are published one at a time, block by block.
 
 ### Graph theory
 
-3. Graphs
+3. [Graphs](temario/tema-3/) · [summary](resumen/tema-3/)
 4. Traversals
 5. Connectivity
 6. Shortest paths

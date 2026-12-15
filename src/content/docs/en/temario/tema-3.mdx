@@ -1,0 +1,349 @@
+---
+title: 'Topic 3. Graphs'
+description: Vertices, edges and degrees; handshaking lemma, basic, regular and bipartite graphs, subgraphs, graphical sequences, operations, isomorphism, directed and weighted graphs, adjacency matrix and list.
+sidebar:
+  label: '3. Graphs'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafo from '../../../../components/Grafo.astro';
+
+A social network, an underground map, web pages and their links, the tasks of a project and which ones come
+first. They are very different things with something in common: there are **objects** and **connections** between
+them. A graph keeps only that, and whatever we learn about graphs applies to all of them.
+
+## Vertices and edges
+
+<Explica concepto="grafo">
+
+A **graph** $G = (V, A)$ has a finite, non-empty set $V$ of **vertices** and a set $A$ of **edges**, which join two
+different vertices. (The letter $A$ comes from *aristas*, the Spanish word for edges; books in English write $E$.)
+In a **simple** graph, the one in this definition, edges have no direction and there is at most one between two
+vertices. Unless stated otherwise, "graph" will mean simple graph.
+
+This one shows which people in an office work together on some project:
+
+<Grafo de="oficina" />
+
+Here $V = \{A, B, C, D, E, F\}$, and the edge joining $A$ and $B$ is written $AB$ or $BA$: it is the same one. Two
+vertices joined by an edge are **neighbours** or **adjacent**, and the edge is **incident** to both.
+
+The drawing is only an aid. You can move the vertices, bend the edges or let them cross: as long as they join the
+same vertices, it is the same graph.
+
+</Explica>
+
+<Explica concepto="orden-y-medida">
+
+The **order** is the number of vertices, $n = |V|$, and the **size** is the number of edges, $m = |A|$. The office
+graph has order $6$ and size $7$.
+
+How many edges fit? One for each pair of vertices: $\binom{n}{2} = \frac{n(n-1)}{2}$. With $6$ vertices that is $15$.
+And since each of those edges may be present or not, with $n$ named vertices there are $2^{n(n-1)/2}$ different graphs:
+with only $6$ vertices there are already $2^{15} = 32\,768$.
+
+</Explica>
+
+## Degrees
+
+<Explica concepto="grado">
+
+The **degree** of a vertex, $g(v)$, is the number of edges that meet at it ($g$ is for *grado*; books in English often
+write $\deg(v)$). In the office, $g(A) = 2$, $g(B) = g(C) = g(E) = 3$, $g(D) = 2$ and $g(F) = 1$. A vertex of degree
+$0$ is called **isolated**. In a simple graph of order $n$, the largest possible degree is $n - 1$: being joined to all
+the others.
+
+</Explica>
+
+<Explica concepto="lema-del-apreton-de-manos">
+
+If we add up the hands each person has shaken at a meeting, every handshake is counted twice, once per person. The same
+happens with edges, and that gives the **handshaking lemma**:
+
+$$
+\sum_{v \in V} g(v) = 2m.
+$$
+
+In the office, $2 + 3 + 3 + 2 + 3 + 1 = 14 = 2 \cdot 7$.
+
+It has a very useful consequence: **the number of vertices with odd degree is even**. If it were odd, the sum would be
+odd and could not equal $2m$. That is why there is no network of $7$ computers in which each one is connected to exactly
+$3$ others.
+
+</Explica>
+
+It is also always true that, with two or more vertices, **two of them have the same degree**. The possible degrees go from
+$0$ to $n - 1$, which is $n$ values, but $0$ and $n - 1$ cannot both occur: if someone is joined to everybody, nobody is
+isolated. That leaves $n - 1$ values for $n$ vertices, and the [[principio-del-palomar|pigeonhole principle]] does the rest.
+
+## Families of graphs
+
+<Explica concepto="grafos-elementales">
+
+Some graphs turn up so often that they have a name:
+
+| Graph | What it is like | Size |
+|---|---|---|
+| **Null** $N_n$ | $n$ vertices with no edges | $0$ |
+| **Path** $T_n$ | the vertices in a row, each joined to the next | $n - 1$ |
+| **Cycle** $C_n$ ($n \ge 3$) | like a path, but the last one is joined to the first | $n$ |
+| **Complete** $K_n$ | every possible edge | $\frac{n(n-1)}{2}$ |
+
+<Grafo de="trayecto-4 ciclo-5 completo-5" />
+
+Many books write the path as $P_n$; the $T$ comes from the Spanish *trayecto*. Two more with a name are the **star**, a
+central vertex joined to all the others with no more edges, and the **wheel**, a cycle with one more vertex in the centre,
+joined to all of them.
+
+</Explica>
+
+<Explica concepto="grafo-regular">
+
+A graph is **$r$-regular** if all its vertices have the same degree $r$. Cycles are $2$-regular and $K_n$ is
+$(n-1)$-regular. By the lemma above, $n \cdot r = 2m$, so
+
+$$
+m = \frac{n \cdot r}{2}.
+$$
+
+A $3$-regular graph of order $8$ has $12$ edges. If $n$ and $r$ are both odd, there is none.
+
+</Explica>
+
+<Explica concepto="grafo-bipartito">
+
+A graph is **bipartite** if its vertices can be separated into two groups so that every edge goes from one group to the
+other: there are none inside a group. It is the natural choice when there are two kinds of objects: people and tasks, or
+students and courses.
+
+If moreover **every** edge between the two groups is present, it is the **complete bipartite** graph $K_{r,s}$, with
+$r + s$ vertices and $r \cdot s$ edges:
+
+<Grafo de="bipartito-2-3" />
+
+To check whether a graph is bipartite, try to split it: put a vertex in group 1, its neighbours in 2, their neighbours in
+1… If at some point an edge falls inside a group, it is not bipartite. $C_4$ is bipartite; $C_5$ is not, because on going
+round the last vertex clashes with the first.
+
+</Explica>
+
+## Subgraphs
+
+<Explica concepto="subgrafo">
+
+A **subgraph** of $G$ is formed with some of its vertices and some of the edges joining them. There are two important
+kinds:
+
+- **Induced** by a set of vertices: choose the vertices and keep **all** the edges between them.
+- **Spanning**: keep **all** the vertices, even if some edges are removed.
+
+The office graph gives, for example, these two:
+
+<Grafo de="subgrafo-inducido subgrafo-generador" />
+
+The first one is a cycle $C_4$. The second will come back in topic 8: it keeps everybody connected with as few edges as
+possible.
+
+</Explica>
+
+## Is there a graph with these degrees?
+
+<Explica concepto="secuencia-grafica">
+
+The **degree sequence** of a graph is the list of its degrees, from largest to smallest. That of the office is
+$3, 3, 3, 2, 2, 1$. Conversely, given a list of numbers, there may be no graph that has it. If there is one, the list is
+called **graphical**.
+
+Two quick checks rule out many lists:
+
+- the sum must be even;
+- no degree can exceed $n - 1$.
+
+They are not enough: $4, 4, 4, 1, 1$ adds up to $14$ and its maximum is $4 = n - 1$, but it is not graphical. Three
+vertices would have to be joined to everybody, and then nobody would have degree $1$.
+
+</Explica>
+
+<Explica concepto="havel-hakimi">
+
+The **Havel-Hakimi algorithm** always settles it. The idea is to join the vertex of largest degree to the next largest
+ones, and remove it:
+
+1. Sort the sequence from largest to smallest.
+2. Remove the first number, $d$, and subtract $1$ from the next $d$.
+3. Repeat. If only zeros remain, **it is graphical**. If there are not enough numbers to subtract from or a negative one
+   appears, **it is not**.
+
+With $4, 3, 3, 2, 2, 2$:
+
+| Sorted sequence | Removed | What remains |
+|---|---|---|
+| $4, 3, 3, 2, 2, 2$ | $4$ | $2, 2, 1, 1, 2$ |
+| $2, 2, 2, 1, 1$ | $2$ | $1, 1, 1, 1$ |
+| $1, 1, 1, 1$ | $1$ | $0, 1, 1$ |
+| $1, 1, 0$ | $1$ | $0, 0$ |
+
+It is graphical, and the graph has $\frac{16}{2} = 8$ edges. With $4, 4, 4, 1, 1$ we get $3, 3, 0, 0$. Removing the $3$
+means subtracting from three numbers, which gives $2, -1, -1$: it is not graphical.
+
+To **build** the graph, go back the other way: start with the isolated vertices at the end and add each removed vertex,
+joined to those from which $1$ was subtracted.
+
+</Explica>
+
+## Operations with graphs
+
+<Explica concepto="grafo-complementario">
+
+The **complement** $G^c$ has the same vertices as $G$ and exactly the edges that $G$ lacks. Together they make up $K_n$, so
+their sizes add up to $\frac{n(n-1)}{2}$, and a vertex of degree $g$ in $G$ has degree $n - 1 - g$ in $G^c$.
+
+<Grafo de="ciclo-5 complementario-5" />
+
+</Explica>
+
+<Explica concepto="operaciones-con-grafos">
+
+From a graph we can **delete an edge** or **delete a vertex**, in which case all its edges go too. **Contracting** an edge
+means merging its two ends into a single one, which inherits the neighbours of both.
+
+With two graphs that share no vertices, of orders $n_1$ and $n_2$ and sizes $m_1$ and $m_2$:
+
+| Operation | What it does | Order | Size |
+|---|---|---|---|
+| **Union** $G_1 \cup G_2$ | puts them together, adding nothing | $n_1 + n_2$ | $m_1 + m_2$ |
+| **Join** $G_1 + G_2$ | joins each vertex of one to all those of the other | $n_1 + n_2$ | $m_1 + m_2 + n_1 n_2$ |
+| **Product** $G_1 \times G_2$ | a copy of $G_1$ for each vertex of $G_2$, joined as $G_2$ says | $n_1 n_2$ | $n_1 m_2 + n_2 m_1$ |
+
+The wheel is the join of a cycle and a single vertex, and $K_{r,s} = N_r + N_s$. The product of two paths is a grid:
+
+<Grafo de="producto" />
+
+It has $3 \cdot 2 = 6$ vertices and $3 \cdot 1 + 2 \cdot 2 = 7$ edges. Its vertices are pairs, as in the
+[[producto-cartesiano|Cartesian product]] of sets, and two are neighbours if they agree in one part and are neighbours in
+the other.
+
+</Explica>
+
+## When two graphs are the same
+
+<Explica concepto="isomorfismo">
+
+These two graphs look different:
+
+<Grafo de="cuadrado lazo-cruzado" />
+
+But if we replace $A$ with $1$, $B$ with $3$, $C$ with $2$ and $D$ with $4$, the edges $AB, BC, CD, DA$ become
+$13, 32, 24, 41$: exactly those of $H$. They are **isomorphic**, $G \cong H$: there is a [[tipos-de-funcion|bijection]]
+between their vertices that turns edges into edges and non-edges into non-edges.
+
+To see that two graphs are **not** isomorphic, look for something that tells them apart and does not depend on the names:
+the order, the size, the degree sequence, the number of triangles… If something fails, they are not. If everything matches,
+**that is still not a proof**. These two have order $6$, size $9$ and all degrees equal to $3$, and yet they are not
+isomorphic: the first is $K_{3,3}$, with no triangles, and the second has two.
+
+<Grafo de="bipartito-3-3 prisma" />
+
+To prove that they are isomorphic you must give the bijection. It helps to start with the vertices whose degree is rare,
+which can only go to others of the same degree.
+
+</Explica>
+
+## Beyond simple graphs
+
+<Explica concepto="multigrafo">
+
+Sometimes the definition has to be relaxed. A **multigraph** may have several edges between the same two vertices, such as
+two roads between two villages. A **pseudograph** also allows **loops**, edges from a vertex to itself. A loop touches its
+vertex twice, so it adds $2$ to the degree, and the sum of the degrees is still $2m$.
+
+<Grafo de="pseudografo" />
+
+Here the degrees are $2$, $3$ and $3$: they add up to $8$, twice the $4$ edges.
+
+</Explica>
+
+<Explica concepto="grafo-dirigido">
+
+When the connection has a direction (following someone on a network, a one-way street) we use a **directed graph** or
+**digraph**. Its edges are called **arcs** and are ordered pairs: $(u, v)$ goes from $u$ to $v$. Each vertex has an
+**out-degree** $g^+$ and an **in-degree** $g^-$. Every arc leaves one place and reaches another, so both sums equal $m$.
+
+</Explica>
+
+<Explica concepto="grafo-ponderado">
+
+In a **weighted graph** each edge carries a number, its **weight**: kilometres, minutes, price, capacity… They will be used
+in the problems of topics 6 and 8.
+
+</Explica>
+
+<Grafo de="digrafo ponderado" />
+
+In the directed one, $g^+(A) = 2$ and $g^-(A) = 0$, while $g^+(B) = 1$ and $g^-(B) = 2$.
+
+## Storing a graph in a computer
+
+<Explica concepto="matriz-de-adyacencia">
+
+The **adjacency matrix** has one row and one column per vertex, with a $1$ where there is an edge and a $0$ where there is
+not. Those of the office graph and of the directed graph above, with the vertices in alphabetical order, are:
+
+$$
+\begin{pmatrix}
+0 & 1 & 1 & 0 & 0 & 0 \\
+1 & 0 & 1 & 1 & 0 & 0 \\
+1 & 1 & 0 & 0 & 1 & 0 \\
+0 & 1 & 0 & 0 & 1 & 0 \\
+0 & 0 & 1 & 1 & 0 & 1 \\
+0 & 0 & 0 & 0 & 1 & 0
+\end{pmatrix}
+\qquad
+\begin{pmatrix}
+0 & 1 & 1 & 0 \\
+0 & 0 & 1 & 0 \\
+0 & 0 & 0 & 1 \\
+0 & 1 & 0 & 0
+\end{pmatrix}
+$$
+
+That of a simple graph is symmetric, and each row adds up to the degree. In that of a digraph, rows add up to the
+out-degrees and columns to the in-degrees. If there are weights, they are stored instead of the ones.
+
+</Explica>
+
+<Explica concepto="lista-de-adyacencia">
+
+The **adjacency list** stores the neighbours of each vertex:
+
+```
+A: B, C
+B: A, C, D
+C: A, B, E
+D: B, E
+E: C, D, F
+F: E
+```
+
+Which one is better? It depends on how many edges there are:
+
+| | Matrix | List |
+|---|---|---|
+| Space | $O(n^2)$ | $O(n + m)$ |
+| Is there an edge between $u$ and $v$? | $O(1)$ | $O(g(u))$ |
+| Going through the neighbours of $u$ | $O(n)$ | $O(g(u))$ |
+
+In a social network with a million people and a few hundred contacts each, the matrix would have a million million cells,
+almost all of them zero. When the graph has few edges (it is **sparse**) lists are used, and when it has many (it is
+**dense**), the matrix.
+
+</Explica>
+
+## For practice
+
+1. A graph has $10$ edges, two vertices of degree $4$ and the rest of degree $3$. What is its order?
+2. Is the sequence $5, 5, 3, 2, 2, 1$ graphical? And $3, 3, 2, 2, 2$?
+3. How many edges does the complement of $C_8$ have? And the join $C_4 + N_3$?
+4. For which values of $n$ is $K_n$ bipartite?
+5. Write the adjacency matrix of $C_4$ with the vertices numbered around the cycle.

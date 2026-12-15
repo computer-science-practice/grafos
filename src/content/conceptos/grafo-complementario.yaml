@@ -1,0 +1,11 @@
+nombre: { es: "Grafo complementario", en: "Complement of a graph" }
+tipo: definicion
+definicion:
+  es: 'El complementario de $G$, $G^c$, tiene los mismos vértices y justo las aristas que a $G$ le faltan.'
+  en: 'The complement of $G$, $G^c$, has the same vertices and exactly the edges that $G$ lacks.'
+formula: '$m(G) + m(G^c) = \dfrac{n(n-1)}{2}, \qquad g_{G^c}(v) = n - 1 - g_G(v)$'
+ejemplo:
+  es: 'El complementario de $K_n$ es $N_n$.'
+  en: 'The complement of $K_n$ is $N_n$.'
+alias: { es: ["complementario", "complemento"], en: ["complement", "complementary graph"] }
+relacionados: [grafo, operaciones-con-grafos]

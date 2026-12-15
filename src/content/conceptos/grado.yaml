@@ -1,0 +1,10 @@
+nombre: { es: "Grado de un vértice", en: "Degree of a vertex" }
+tipo: definicion
+definicion:
+  es: 'El grado de un vértice $v$, $g(v)$, es el número de aristas que llegan a él, que en un grafo simple es su número de vecinos.'
+  en: 'The degree of a vertex $v$, $g(v)$, is the number of edges that meet at it, which in a simple graph is its number of neighbours.'
+ejemplo:
+  es: 'En una red social, el grado de una persona es su número de contactos.'
+  en: 'In a social network, the degree of a person is their number of contacts.'
+alias: { es: ["vértice aislado", "grado máximo", "grado mínimo", "valencia"], en: ["isolated vertex", "maximum degree", "minimum degree", "valency"] }
+relacionados: [grafo, lema-del-apreton-de-manos, grafo-regular]

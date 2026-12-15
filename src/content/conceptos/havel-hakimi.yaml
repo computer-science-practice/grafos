@@ -1,0 +1,13 @@
+nombre: { es: "Algoritmo de Havel-Hakimi", en: "Havel-Hakimi algorithm" }
+tipo: metodo
+definicion:
+  es: 'Decide si una secuencia es gráfica: se ordena de mayor a menor, se quita el primer número $d$ y se resta $1$ a los $d$ siguientes. Se repite hasta llegar a todo ceros (es gráfica) o hasta que falten números o aparezca uno negativo (no lo es).'
+  en: 'It decides whether a sequence is graphical: sort it from largest to smallest, remove the first number $d$ and subtract $1$ from the next $d$. Repeat until all are zeros (it is graphical) or until there are not enough numbers or a negative one appears (it is not).'
+ejemplo:
+  es: '$3,3,2,2,2 \to 2,1,1,2 \to 2,2,1,1 \to 1,0,1 \to 1,1,0 \to 0,0$: es gráfica.'
+  en: '$3,3,2,2,2 \to 2,1,1,2 \to 2,2,1,1 \to 1,0,1 \to 1,1,0 \to 0,0$: it is graphical.'
+alias: { es: ["Havel", "Hakimi"], en: ["Havel", "Hakimi"] }
+relacionados: [secuencia-grafica]
+errores:
+  - es: 'No volver a ordenar la secuencia antes de cada paso.'
+    en: 'Not sorting the sequence again before each step.'

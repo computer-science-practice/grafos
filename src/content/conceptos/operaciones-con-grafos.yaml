@@ -1,0 +1,13 @@
+nombre: { es: "Operaciones con grafos", en: "Graph operations" }
+tipo: definicion
+definicion:
+  es: 'La unión $G_1 \cup G_2$ pone los dos grafos uno junto al otro. La suma $G_1 + G_2$ añade, además, todas las aristas entre uno y otro. El producto $G_1 \times G_2$ pone una copia de $G_1$ por cada vértice de $G_2$ y une las copias según las aristas de $G_2$.'
+  en: 'The union $G_1 \cup G_2$ puts the two graphs side by side. The join $G_1 + G_2$ also adds every edge between them. The product $G_1 \times G_2$ places a copy of $G_1$ for each vertex of $G_2$ and joins the copies according to the edges of $G_2$.'
+ejemplo:
+  es: 'Medidas: $m_1 + m_2$ la unión, $m_1 + m_2 + n_1 n_2$ la suma y $n_1 m_2 + n_2 m_1$ el producto.'
+  en: 'Sizes: $m_1 + m_2$ for the union, $m_1 + m_2 + n_1 n_2$ for the join and $n_1 m_2 + n_2 m_1$ for the product.'
+alias: { es: ["unión de grafos", "suma de grafos", "producto de grafos", "contraer una arista", "eliminar un vértice"], en: ["union of graphs", "join of graphs", "product of graphs", "contracting an edge", "deleting a vertex"] }
+relacionados: [subgrafo, grafo-complementario, producto-cartesiano]
+errores:
+  - es: 'Confundir la suma con la unión: en la suma todos los vértices de un grafo quedan unidos a todos los del otro.'
+    en: 'Confusing the join with the union: in the join, every vertex of one graph is joined to every vertex of the other.'

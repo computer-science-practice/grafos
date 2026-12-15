@@ -15,7 +15,7 @@ A full explanation of each topic of the course. Topics are published block by bl
 
 ## Graph theory
 
-3. Graphs
+3. [Graphs](tema-3/)
 4. Traversals
 5. Connectivity
 6. Shortest paths

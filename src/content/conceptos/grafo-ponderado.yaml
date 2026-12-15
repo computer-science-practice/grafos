@@ -1,0 +1,10 @@
+nombre: { es: "Grafo ponderado", en: "Weighted graph" }
+tipo: definicion
+definicion:
+  es: 'Un grafo ponderado asigna a cada arista un número, su peso: una distancia, un tiempo, un precio…'
+  en: 'A weighted graph assigns a number to each edge, its weight: a distance, a time, a price…'
+ejemplo:
+  es: 'Un mapa de carreteras con los kilómetros de cada tramo.'
+  en: 'A road map with the kilometres of each stretch.'
+alias: { es: ["peso de una arista", "pesos", "grafo con pesos"], en: ["edge weight", "weights"] }
+relacionados: [grafo, grafo-dirigido]

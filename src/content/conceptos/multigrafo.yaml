@@ -1,0 +1,10 @@
+nombre: { es: "Multigrafo y pseudografo", en: "Multigraph and pseudograph" }
+tipo: definicion
+definicion:
+  es: 'En un multigrafo puede haber varias aristas entre los mismos dos vértices. En un pseudografo puede haber, además, lazos: aristas de un vértice a sí mismo. Un lazo suma $2$ al grado.'
+  en: 'A multigraph may have several edges between the same two vertices. A pseudograph may also have loops: edges from a vertex to itself. A loop adds $2$ to the degree.'
+ejemplo:
+  es: 'Dos líneas de autobús distintas entre las mismas dos paradas son dos aristas de un multigrafo.'
+  en: 'Two different bus lines between the same two stops are two edges of a multigraph.'
+alias: { es: ["lazo", "aristas múltiples", "bucle"], en: ["loop", "multiple edges", "parallel edges"] }
+relacionados: [grafo, grafo-dirigido]

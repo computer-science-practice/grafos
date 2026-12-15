@@ -30,7 +30,7 @@ Once temas en tres bloques:
 
 **Teoría de grafos**
 
-3. Grafos
+3. [Grafos](https://computer-science-practice.github.io/grafos/temario/tema-3/)
 4. Recorridos
 5. Conectividad
 6. Caminos mínimos

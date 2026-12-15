@@ -15,7 +15,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## Teoría de grafos
 
-3. Grafos
+3. [Grafos](tema-3/)
 4. Recorridos
 5. Conectividad
 6. Caminos mínimos

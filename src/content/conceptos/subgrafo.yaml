@@ -1,0 +1,13 @@
+nombre: { es: "Subgrafo", en: "Subgraph" }
+tipo: definicion
+definicion:
+  es: 'Un subgrafo se obtiene quedándose con algunos vértices y algunas de las aristas que hay entre ellos. Es inducido si conserva todas las aristas entre los vértices elegidos, y generador si conserva todos los vértices.'
+  en: 'A subgraph is obtained by keeping some vertices and some of the edges between them. It is induced if it keeps every edge between the chosen vertices, and spanning if it keeps all the vertices.'
+ejemplo:
+  es: '$C_5$ es un subgrafo generador de $K_5$, pero no es inducido: le faltan aristas.'
+  en: '$C_5$ is a spanning subgraph of $K_5$, but it is not induced: some edges are missing.'
+alias: { es: ["subgrafo inducido", "subgrafo generador"], en: ["induced subgraph", "spanning subgraph"] }
+relacionados: [grafo, operaciones-con-grafos]
+errores:
+  - es: 'Quitar un vértice y dejar sus aristas: una arista sin uno de sus extremos no existe.'
+    en: 'Removing a vertex and leaving its edges: an edge without one of its ends does not exist.'

@@ -1,0 +1,13 @@
+nombre: { es: "Grafos elementales", en: "Basic graphs" }
+tipo: definicion
+definicion:
+  es: 'Familias con nombre propio: el nulo $N_n$, sin aristas; el trayecto $T_n$, con los vértices en fila; el ciclo $C_n$, un trayecto cerrado; y el completo $K_n$, con todas las aristas posibles.'
+  en: 'Families with their own name: the null graph $N_n$, with no edges; the path $T_n$, with its vertices in a row; the cycle $C_n$, a closed path; and the complete graph $K_n$, with every possible edge.'
+ejemplo:
+  es: 'Medidas: $N_n$ tiene $0$ aristas; $T_n$, $n - 1$; $C_n$, $n$; y $K_n$, $\frac{n(n-1)}{2}$.'
+  en: 'Sizes: $N_n$ has $0$ edges; $T_n$, $n - 1$; $C_n$, $n$; and $K_n$, $\frac{n(n-1)}{2}$.'
+alias: { es: ["grafo completo", "grafo ciclo", "grafo trayecto", "grafo nulo", "estrella", "rueda"], en: ["complete graph", "cycle graph", "path graph", "null graph", "star", "wheel"] }
+relacionados: [grafo, grafo-regular, grafo-bipartito]
+errores:
+  - es: 'Pensar que $T_n$ tiene $n$ aristas: el número es el de vértices, y aristas hay una menos.'
+    en: 'Thinking $T_n$ has $n$ edges: the number counts vertices, and there is one edge fewer.'

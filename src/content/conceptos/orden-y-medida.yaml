@@ -1,0 +1,11 @@
+nombre: { es: "Orden y medida", en: "Order and size" }
+tipo: definicion
+definicion:
+  es: 'El orden de un grafo, $n = |V|$, es su número de vértices. La medida, $m = |A|$, es su número de aristas.'
+  en: 'The order of a graph, $n = |V|$, is its number of vertices. The size, $m = |A|$, is its number of edges.'
+formula: '$0 \le m \le \dfrac{n(n-1)}{2}$'
+ejemplo:
+  es: 'Con $6$ vértices puede haber como mucho $\frac{6 \cdot 5}{2} = 15$ aristas.'
+  en: 'With $6$ vertices there can be at most $\frac{6 \cdot 5}{2} = 15$ edges.'
+alias: { es: ["número de vértices", "número de aristas", "tamaño de un grafo"], en: ["number of vertices", "number of edges"] }
+relacionados: [grafo, grado]

@@ -1,0 +1,355 @@
+---
+title: 'Tema 3. Grafos'
+description: Vértices, aristas y grados; lema del apretón de manos, grafos elementales, regulares y bipartitos, subgrafos, secuencias gráficas, operaciones, isomorfismo, grafos dirigidos y ponderados, matriz y lista de adyacencia.
+sidebar:
+  label: '3. Grafos'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafo from '../../../components/Grafo.astro';
+
+Una red social, un mapa de metro, las páginas web y sus enlaces, las tareas de un proyecto y cuáles van
+antes. Son cosas muy distintas con algo en común: hay **objetos** y **conexiones** entre ellos. Un
+grafo se queda solo con eso, y lo que se aprende sobre grafos vale para todas.
+
+## Vértices y aristas
+
+<Explica concepto="grafo">
+
+Un **grafo** $G = (V, A)$ tiene un conjunto finito y no vacío $V$ de **vértices** y un conjunto $A$ de
+**aristas**, que unen dos vértices distintos. En un grafo **simple**, el de esta definición, las aristas no
+tienen sentido y entre dos vértices hay como mucho una. Si no se dice otra cosa, "grafo" significará
+grafo simple.
+
+Este representa qué personas de una oficina trabajan juntas en algún proyecto:
+
+<Grafo de="oficina" />
+
+Aquí $V = \{A, B, C, D, E, F\}$, y la arista que une $A$ con $B$ se escribe $AB$ o $BA$, es la misma.
+Dos vértices unidos por una arista son **vecinos** o **adyacentes**, y la arista es **incidente** en los
+dos.
+
+El dibujo es solo una ayuda. Se pueden mover los vértices, curvar las aristas o dejar que se crucen: mientras
+una los mismos vértices, es el mismo grafo.
+
+</Explica>
+
+<Explica concepto="orden-y-medida">
+
+El **orden** es el número de vértices, $n = |V|$, y la **medida**, el número de aristas, $m = |A|$. El de la
+oficina tiene orden $6$ y medida $7$.
+
+¿Cuántas aristas caben? Una por cada pareja de vértices: $\binom{n}{2} = \frac{n(n-1)}{2}$. Con $6$ vértices
+son $15$. Y como cada una de esas aristas puede estar o no estar, con $n$ vértices con nombre hay
+$2^{n(n-1)/2}$ grafos distintos: solo con $6$ vértices ya son $2^{15} = 32\,768$.
+
+</Explica>
+
+## Grados
+
+<Explica concepto="grado">
+
+El **grado** de un vértice, $g(v)$, es el número de aristas que llegan a él. En la oficina, $g(A) = 2$,
+$g(B) = g(C) = g(E) = 3$, $g(D) = 2$ y $g(F) = 1$. Un vértice de grado $0$ se llama **aislado**. En un grafo
+simple de orden $n$, el grado máximo posible es $n - 1$: estar unido a todos los demás.
+
+</Explica>
+
+<Explica concepto="lema-del-apreton-de-manos">
+
+Si en una reunión se suman las manos que ha estrechado cada persona, cada apretón se cuenta dos veces, una por
+persona. Con las aristas pasa lo mismo, y de ahí sale el **lema del apretón de manos**:
+
+$$
+\sum_{v \in V} g(v) = 2m.
+$$
+
+En la oficina, $2 + 3 + 3 + 2 + 3 + 1 = 14 = 2 \cdot 7$.
+
+Tiene una consecuencia muy útil: **el número de vértices de grado impar es par**. Si fuera impar, la suma
+sería impar y no podría valer $2m$. Por eso no hay una red de $7$ ordenadores en la que cada uno esté
+conectado exactamente a otros $3$.
+
+</Explica>
+
+También es siempre cierto que, con dos o más vértices, **hay dos con el mismo grado**. Los grados posibles
+van de $0$ a $n - 1$, que son $n$ valores, pero $0$ y $n - 1$ no pueden darse a la vez: si alguien está
+unido a todos, nadie está aislado. Quedan $n - 1$ valores para $n$ vértices, y el
+[[principio-del-palomar|principio del palomar]] hace el resto.
+
+## Familias de grafos
+
+<Explica concepto="grafos-elementales">
+
+Algunos grafos salen tanto que tienen nombre:
+
+| Grafo | Cómo es | Medida |
+|---|---|---|
+| **Nulo** $N_n$ | $n$ vértices sin aristas | $0$ |
+| **Trayecto** $T_n$ | los vértices en fila, cada uno unido al siguiente | $n - 1$ |
+| **Ciclo** $C_n$ ($n \ge 3$) | como un trayecto, pero el último se une al primero | $n$ |
+| **Completo** $K_n$ | todas las aristas posibles | $\frac{n(n-1)}{2}$ |
+
+<Grafo de="trayecto-4 ciclo-5 completo-5" />
+
+El trayecto aparece en muchos libros como $P_n$, del inglés *path*. Otros dos con nombre son la **estrella**,
+un vértice central unido a todos los demás y sin más aristas, y la **rueda**, un ciclo con un vértice más en
+el centro, unido a todos.
+
+</Explica>
+
+<Explica concepto="grafo-regular">
+
+Un grafo es **$r$-regular** si todos sus vértices tienen el mismo grado $r$. Los ciclos son $2$-regulares y
+$K_n$ es $(n-1)$-regular. Por el lema anterior, $n \cdot r = 2m$, así que
+
+$$
+m = \frac{n \cdot r}{2}.
+$$
+
+Un grafo $3$-regular de orden $8$ tiene $12$ aristas. Si $n$ y $r$ son impares, no existe ninguno.
+
+</Explica>
+
+<Explica concepto="grafo-bipartito">
+
+Un grafo es **bipartito** si sus vértices se pueden separar en dos grupos de modo que toda arista vaya de un grupo
+al otro: dentro de un grupo no hay ninguna. Es lo natural cuando hay dos clases de objetos: personas y
+tareas, o estudiantes y cursos.
+
+Si además están **todas** las aristas entre los dos grupos, es el **bipartito completo** $K_{r,s}$, con $r + s$
+vértices y $r \cdot s$ aristas:
+
+<Grafo de="bipartito-2-3" />
+
+Para comprobar si un grafo es bipartito se intenta repartir: se pone un vértice en el grupo 1, sus vecinos en el
+2, los vecinos de estos en el 1… Si en algún momento una arista queda dentro de un grupo, no lo es. $C_4$ es
+bipartito; $C_5$, no, porque al dar la vuelta el último vértice choca con el primero.
+
+</Explica>
+
+## Subgrafos
+
+<Explica concepto="subgrafo">
+
+Un **subgrafo** de $G$ se forma con algunos de sus vértices y algunas de las aristas que los unen. Hay dos
+clases importantes:
+
+- **Inducido** por un conjunto de vértices: se eligen los vértices y se conservan **todas** las aristas que hay
+  entre ellos.
+- **Generador**: se conservan **todos** los vértices, aunque se quiten aristas.
+
+Del grafo de la oficina salen, por ejemplo, estos dos:
+
+<Grafo de="subgrafo-inducido subgrafo-generador" />
+
+El primero es un ciclo $C_4$. El segundo volverá en el tema 8: mantiene unidos a todos con las mínimas
+aristas.
+
+</Explica>
+
+## ¿Existe un grafo con estos grados?
+
+<Explica concepto="secuencia-grafica">
+
+La **secuencia de grados** de un grafo es la lista de sus grados, de mayor a menor. La de la oficina es
+$3, 3, 3, 2, 2, 1$. Al revés, dada una lista de números, puede que no haya ningún grafo que la tenga. Si lo
+hay, la lista se llama **gráfica**.
+
+Dos comprobaciones rápidas descartan muchas:
+
+- la suma tiene que ser par;
+- ningún grado puede pasar de $n - 1$.
+
+No bastan: $4, 4, 4, 1, 1$ suma $14$ y su máximo es $4 = n - 1$, pero no es gráfica. Tres vértices tendrían
+que estar unidos a todos, y entonces nadie tendría grado $1$.
+
+</Explica>
+
+<Explica concepto="havel-hakimi">
+
+El **algoritmo de Havel-Hakimi** lo decide siempre. La idea es unir el vértice de mayor grado a los
+siguientes más grandes, y quitarlo:
+
+1. Ordenar la secuencia de mayor a menor.
+2. Quitar el primer número, $d$, y restar $1$ a los $d$ siguientes.
+3. Repetir. Si se llega a todo ceros, **es gráfica**. Si faltan números a los que restar o sale uno negativo,
+   **no lo es**.
+
+Con $4, 3, 3, 2, 2, 2$:
+
+| Secuencia ordenada | Se quita | Queda |
+|---|---|---|
+| $4, 3, 3, 2, 2, 2$ | $4$ | $2, 2, 1, 1, 2$ |
+| $2, 2, 2, 1, 1$ | $2$ | $1, 1, 1, 1$ |
+| $1, 1, 1, 1$ | $1$ | $0, 1, 1$ |
+| $1, 1, 0$ | $1$ | $0, 0$ |
+
+Es gráfica, y el grafo tiene $\frac{16}{2} = 8$ aristas. Con $4, 4, 4, 1, 1$ se pasa a $3, 3, 0, 0$. Al quitar el
+$3$ hay que restar a tres números y sale $2, -1, -1$: no es gráfica.
+
+Para **construir** el grafo se hace el camino de vuelta: se empieza con los vértices aislados del final y se va
+añadiendo cada vértice quitado, unido a aquellos a los que se restó.
+
+</Explica>
+
+## Operaciones con grafos
+
+<Explica concepto="grafo-complementario">
+
+El **complementario** $G^c$ tiene los mismos vértices que $G$ y exactamente las aristas que a $G$ le faltan.
+Entre los dos completan $K_n$, así que sus medidas suman $\frac{n(n-1)}{2}$, y un vértice de grado $g$ en $G$ tiene
+grado $n - 1 - g$ en $G^c$.
+
+<Grafo de="ciclo-5 complementario-5" />
+
+</Explica>
+
+<Explica concepto="operaciones-con-grafos">
+
+A un grafo se le puede **quitar una arista** o **quitar un vértice**, y en este caso se van también todas sus
+aristas. **Contraer** una arista es juntar sus dos extremos en uno solo, que hereda los vecinos de ambos.
+
+Con dos grafos sin vértices en común, de órdenes $n_1$ y $n_2$ y medidas $m_1$ y $m_2$:
+
+| Operación | Qué hace | Orden | Medida |
+|---|---|---|---|
+| **Unión** $G_1 \cup G_2$ | los pone juntos, sin añadir nada | $n_1 + n_2$ | $m_1 + m_2$ |
+| **Suma** $G_1 + G_2$ | une cada vértice de uno con todos los del otro | $n_1 + n_2$ | $m_1 + m_2 + n_1 n_2$ |
+| **Producto** $G_1 \times G_2$ | una copia de $G_1$ por cada vértice de $G_2$, unidas según $G_2$ | $n_1 n_2$ | $n_1 m_2 + n_2 m_1$ |
+
+La rueda es la suma de un ciclo y un vértice, y $K_{r,s} = N_r + N_s$. El producto de dos trayectos es una
+cuadrícula:
+
+<Grafo de="producto" />
+
+Tiene $3 \cdot 2 = 6$ vértices y $3 \cdot 1 + 2 \cdot 2 = 7$ aristas. Sus vértices son pares, como en el
+[[producto-cartesiano]] de conjuntos, y dos son vecinos si coinciden en una parte y son vecinos en la otra.
+
+</Explica>
+
+## Cuándo dos grafos son el mismo
+
+<Explica concepto="isomorfismo">
+
+Estos dos grafos parecen distintos:
+
+<Grafo de="cuadrado lazo-cruzado" />
+
+Pero si se cambia $A$ por $1$, $B$ por $3$, $C$ por $2$ y $D$ por $4$, las aristas $AB, BC, CD, DA$ pasan a ser
+$13, 32, 24, 41$: justo las de $H$. Son **isomorfos**, $G \cong H$: hay una
+[[tipos-de-funcion|biyección]] entre sus vértices que convierte aristas en aristas y no aristas en no
+aristas.
+
+Para ver que dos grafos **no** son isomorfos se busca algo que los distinga y que no dependa de los nombres:
+el orden, la medida, la secuencia de grados, el número de triángulos… Si algo falla, no lo son. Si todo
+coincide, **todavía no está demostrado**. Estos dos tienen orden $6$, medida $9$ y todos los grados iguales a
+$3$, y sin embargo no son isomorfos: el primero es $K_{3,3}$, sin triángulos, y el segundo tiene dos.
+
+<Grafo de="bipartito-3-3 prisma" />
+
+Para demostrar que sí lo son hay que dar la biyección. Conviene empezar por los vértices de grado poco
+frecuente, que solo pueden ir a otros del mismo grado.
+
+</Explica>
+
+## Más que grafos simples
+
+<Explica concepto="multigrafo">
+
+A veces hace falta relajar la definición. En un **multigrafo** puede haber varias aristas entre los mismos dos
+vértices, como dos carreteras entre dos pueblos. En un **pseudografo** también se admiten **lazos**, aristas de un
+vértice a sí mismo. Un lazo toca dos veces a su vértice, así que suma $2$ al grado, y la suma de los grados
+sigue siendo $2m$.
+
+<Grafo de="pseudografo" />
+
+Aquí los grados son $2$, $3$ y $3$: suman $8$, el doble de $4$ aristas.
+
+</Explica>
+
+<Explica concepto="grafo-dirigido">
+
+Cuando la conexión tiene sentido (seguir a alguien en una red, una calle de dirección única) se usa un **grafo
+dirigido** o **digrafo**. Sus aristas se llaman **arcos** y son pares ordenados: $(u, v)$ va de $u$ a $v$. Cada
+vértice tiene un **grado de salida** $g^+$ y un **grado de entrada** $g^-$. Cada arco sale de un sitio y llega a
+otro, así que las dos sumas valen $m$.
+
+</Explica>
+
+<Explica concepto="grafo-ponderado">
+
+En un **grafo ponderado** cada arista lleva un número, su **peso**: kilómetros, minutos, precio, capacidad… Con
+ellos se plantearán los problemas de los temas 6 y 8.
+
+</Explica>
+
+<Grafo de="digrafo ponderado" />
+
+En el dirigido, $g^+(A) = 2$ y $g^-(A) = 0$, mientras que $g^+(B) = 1$ y $g^-(B) = 2$.
+
+## Guardar un grafo en el ordenador
+
+<Explica concepto="matriz-de-adyacencia">
+
+La **matriz de adyacencia** tiene una fila y una columna por vértice, con un $1$ donde hay arista y un $0$ donde
+no. Las del grafo de la oficina y del dirigido anterior, con los vértices en orden alfabético, son:
+
+$$
+\begin{pmatrix}
+0 & 1 & 1 & 0 & 0 & 0 \\
+1 & 0 & 1 & 1 & 0 & 0 \\
+1 & 1 & 0 & 0 & 1 & 0 \\
+0 & 1 & 0 & 0 & 1 & 0 \\
+0 & 0 & 1 & 1 & 0 & 1 \\
+0 & 0 & 0 & 0 & 1 & 0
+\end{pmatrix}
+\qquad
+\begin{pmatrix}
+0 & 1 & 1 & 0 \\
+0 & 0 & 1 & 0 \\
+0 & 0 & 0 & 1 \\
+0 & 1 & 0 & 0
+\end{pmatrix}
+$$
+
+La de un grafo simple es simétrica y la suma de cada fila es el grado. En la de un digrafo, las filas suman los
+grados de salida, y las columnas, los de entrada. Si hay pesos, se guardan en lugar de los unos.
+
+</Explica>
+
+<Explica concepto="lista-de-adyacencia">
+
+La **lista de adyacencia** guarda, para cada vértice, sus vecinos:
+
+```
+A: B, C
+B: A, C, D
+C: A, B, E
+D: B, E
+E: C, D, F
+F: E
+```
+
+¿Cuál conviene? Depende de cuántas aristas haya:
+
+| | Matriz | Lista |
+|---|---|---|
+| Espacio | $O(n^2)$ | $O(n + m)$ |
+| ¿Hay arista entre $u$ y $v$? | $O(1)$ | $O(g(u))$ |
+| Recorrer los vecinos de $u$ | $O(n)$ | $O(g(u))$ |
+
+En una red social con un millón de personas y unos cientos de contactos cada una, la matriz tendría un billón de
+casillas, casi todas a cero. Cuando el grafo tiene pocas aristas (es **disperso**) se usan listas, y cuando tiene
+muchas (es **denso**), la matriz.
+
+</Explica>
+
+## Para practicar
+
+1. Un grafo tiene $10$ aristas, dos vértices de grado $4$ y los demás de grado $3$. ¿Cuál es su orden?
+2. ¿Es gráfica la secuencia $5, 5, 3, 2, 2, 1$? ¿Y $3, 3, 2, 2, 2$?
+3. ¿Cuántas aristas tiene el complementario de $C_8$? ¿Y la suma $C_4 + N_3$?
+4. ¿Para qué valores de $n$ es bipartito $K_n$?
+5. Escribe la matriz de adyacencia de $C_4$ con los vértices numerados siguiendo el ciclo.

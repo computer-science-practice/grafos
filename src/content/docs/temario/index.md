@@ -15,7 +15,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican por b
 
 ## Teoría de grafos
 
-3. Grafos
+3. [Grafos](tema-3/)
 4. Recorridos
 5. Conectividad
 6. Caminos mínimos

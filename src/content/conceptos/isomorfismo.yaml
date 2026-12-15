@@ -1,0 +1,14 @@
+nombre: { es: "Grafos isomorfos", en: "Isomorphic graphs" }
+tipo: definicion
+definicion:
+  es: 'Dos grafos son isomorfos si hay una biyección entre sus vértices que conserva las aristas: dos vértices son vecinos en uno si y solo si sus imágenes lo son en el otro. Son el mismo grafo con otros nombres.'
+  en: 'Two graphs are isomorphic if there is a bijection between their vertices that preserves edges: two vertices are neighbours in one if and only if their images are in the other. They are the same graph with other names.'
+formula: '$G \cong H$'
+ejemplo:
+  es: '$C_5$ y su complementario son isomorfos.'
+  en: '$C_5$ and its complement are isomorphic.'
+alias: { es: ["isomorfismo", "isomorfos", "mismo grafo"], en: ["isomorphism", "isomorphic", "same graph"] }
+relacionados: [grafo, secuencia-grafica, tipos-de-funcion]
+errores:
+  - es: 'Concluir que dos grafos son isomorfos porque tienen la misma secuencia de grados: hay grafos distintos con la misma.'
+    en: 'Concluding that two graphs are isomorphic because they have the same degree sequence: different graphs can share it.'

@@ -1,0 +1,14 @@
+nombre: { es: "Grafo dirigido", en: "Directed graph" }
+tipo: definicion
+definicion:
+  es: 'En un grafo dirigido o digrafo cada arista, llamada arco, tiene un sentido: el par $(u, v)$ va de $u$ a $v$. Cada vértice tiene un grado de salida, $g^+(v)$, y uno de entrada, $g^-(v)$.'
+  en: 'In a directed graph or digraph each edge, called an arc, has a direction: the pair $(u, v)$ goes from $u$ to $v$. Each vertex has an out-degree, $g^+(v)$, and an in-degree, $g^-(v)$.'
+formula: '$\displaystyle\sum_{v} g^+(v) = \sum_{v} g^-(v) = m$'
+ejemplo:
+  es: 'Páginas web y enlaces, o calles de sentido único.'
+  en: 'Web pages and links, or one-way streets.'
+alias: { es: ["digrafo", "arco", "grado de entrada", "grado de salida", "grafo orientado"], en: ["digraph", "arc", "in-degree", "out-degree", "oriented graph"] }
+relacionados: [grafo, grado, grafo-ponderado]
+errores:
+  - es: 'Aplicar $2m$ a un grafo dirigido: cada arco cuenta una vez en las salidas y una en las entradas.'
+    en: 'Applying $2m$ to a directed graph: each arc counts once in the out-degrees and once in the in-degrees.'

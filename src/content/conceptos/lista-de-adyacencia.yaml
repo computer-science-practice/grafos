@@ -1,0 +1,10 @@
+nombre: { es: "Lista de adyacencia", en: "Adjacency list" }
+tipo: definicion
+definicion:
+  es: 'Guarda, para cada vértice, la lista de sus vecinos (en un grafo dirigido, los vértices a los que se sale desde él). Ocupa $O(n + m)$, mientras que la matriz ocupa $O(n^2)$.'
+  en: 'It stores, for each vertex, the list of its neighbours (in a directed graph, the vertices that can be reached directly from it). It takes $O(n + m)$ space, whereas the matrix takes $O(n^2)$.'
+ejemplo:
+  es: 'Una red con $1000$ vértices y $3000$ aristas ocupa $6000$ datos en listas y $1\,000\,000$ en la matriz.'
+  en: 'A network with $1000$ vertices and $3000$ edges takes $6000$ entries in lists and $1\,000\,000$ in the matrix.'
+alias: { es: ["listas de vecinos", "representación con listas", "grafo disperso", "grafo denso"], en: ["neighbour lists", "list representation", "sparse graph", "dense graph"] }
+relacionados: [matriz-de-adyacencia, grafo]

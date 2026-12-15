@@ -1,0 +1,14 @@
+nombre: { es: "Grafo regular", en: "Regular graph" }
+tipo: definicion
+definicion:
+  es: 'Un grafo es $r$-regular si todos sus vértices tienen grado $r$.'
+  en: 'A graph is $r$-regular if all its vertices have degree $r$.'
+formula: '$m = \dfrac{n \cdot r}{2}$'
+ejemplo:
+  es: '$C_n$ es $2$-regular y $K_n$ es $(n-1)$-regular. Un grafo $3$-regular de orden $8$ tiene $\frac{8 \cdot 3}{2} = 12$ aristas.'
+  en: '$C_n$ is $2$-regular and $K_n$ is $(n-1)$-regular. A $3$-regular graph of order $8$ has $\frac{8 \cdot 3}{2} = 12$ edges.'
+alias: { es: ["regular", "r-regular", "grafo cúbico"], en: ["regular", "r-regular", "cubic graph"] }
+relacionados: [grado, grafos-elementales]
+errores:
+  - es: 'Buscar un grafo $r$-regular con $n$ y $r$ impares: $n \cdot r$ sería impar y no puede ser $2m$.'
+    en: 'Looking for an $r$-regular graph with both $n$ and $r$ odd: $n \cdot r$ would be odd and cannot equal $2m$.'

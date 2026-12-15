@@ -1,0 +1,13 @@
+nombre: { es: "Matriz de adyacencia", en: "Adjacency matrix" }
+tipo: definicion
+definicion:
+  es: 'Con los vértices numerados, es la matriz de $n$ filas y $n$ columnas con un $1$ en la posición $(i, j)$ si hay una arista de $v_i$ a $v_j$ y un $0$ si no.'
+  en: 'With the vertices numbered, it is the matrix with $n$ rows and $n$ columns that has a $1$ at position $(i, j)$ if there is an edge from $v_i$ to $v_j$ and a $0$ otherwise.'
+ejemplo:
+  es: 'En un grafo simple es simétrica, con ceros en la diagonal, y cada fila suma el grado de su vértice.'
+  en: 'For a simple graph it is symmetric, with zeros on the diagonal, and each row adds up to the degree of its vertex.'
+alias: { es: ["matriz de adyacencias", "representación con matriz"], en: ["matrix representation"] }
+relacionados: [lista-de-adyacencia, grafo]
+errores:
+  - es: 'Dar por hecho que siempre es simétrica: en un grafo dirigido no tiene por qué serlo.'
+    en: 'Assuming it is always symmetric: for a directed graph it need not be.'
