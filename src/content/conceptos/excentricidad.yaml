@@ -1,0 +1,13 @@
+nombre: { es: "Excentricidad, radio y diámetro", en: "Eccentricity, radius and diameter" }
+tipo: definicion
+definicion:
+  es: 'La excentricidad de un vértice es la distancia a su vértice más lejano. El radio de un grafo conexo es la menor de las excentricidades y el diámetro, la mayor. El centro lo forman los vértices de excentricidad mínima.'
+  en: 'The eccentricity of a vertex is the distance to its farthest vertex. The radius of a connected graph is the smallest eccentricity and the diameter is the largest. The centre is formed by the vertices of minimum eccentricity.'
+ejemplo:
+  es: 'En el trayecto $T_5$ el radio es $2$, el diámetro es $4$ y el centro es el vértice del medio.'
+  en: 'In the path $T_5$ the radius is $2$, the diameter is $4$ and the centre is the middle vertex.'
+alias: { es: ["radio", "diámetro", "centro de un grafo"], en: ["radius", "diameter", "centre of a graph"] }
+relacionados: [distancia, grafo-conexo]
+errores:
+  - es: 'Suponer que el diámetro es siempre el doble del radio: en $C_5$ los dos valen $2$.'
+    en: 'Assuming the diameter is always twice the radius: in $C_5$ both are $2$.'

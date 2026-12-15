@@ -1,0 +1,213 @@
+---
+title: 'Tema 6. Caminos mínimos'
+description: Distancia, excentricidad, radio y diámetro; caminos mínimos sin pesos con la búsqueda en anchura, algoritmo de Dijkstra y algoritmo de Floyd, con sus costes y límites.
+sidebar:
+  label: '6. Caminos mínimos'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafo from '../../../components/Grafo.astro';
+
+Saber que se puede llegar no basta: casi siempre se quiere llegar por el camino más corto, el más barato o el más
+rápido. Este tema empieza midiendo distancias en grafos sin pesos y explica después los dos algoritmos clásicos
+para cuando cada arista tiene un coste.
+
+## Distancias en un grafo
+
+<Explica concepto="distancia">
+
+La **distancia** $d(u, v)$ es la longitud del camino más corto de $u$ a $v$. En un grafo sin pesos es un número de
+aristas. La distancia de un vértice a sí mismo es $0$, y si no hay ningún camino se escribe $\infty$.
+
+Cumple la **desigualdad triangular**: $d(u, v) \le d(u, w) + d(w, v)$. Ir de $u$ a $v$ parando en $w$ nunca es más
+corto que ir por el mejor camino.
+
+</Explica>
+
+<Explica concepto="excentricidad">
+
+En un grafo conexo, la **excentricidad** de un vértice es la distancia al vértice que le queda más lejos. Con ella se
+miden dos cosas del grafo entero:
+
+- el **radio**, la excentricidad más pequeña;
+- el **diámetro**, la más grande, que es la mayor distancia entre dos vértices cualesquiera.
+
+Los vértices con excentricidad igual al radio forman el **centro**: son un buen sitio para poner un servidor o un
+parque de bomberos, porque nadie queda demasiado lejos.
+
+<Grafo de="excentricidades" />
+
+Esta red tiene radio $2$ y diámetro $3$, y su centro es $\{C, F\}$. El diámetro nunca pasa del doble del radio: entre
+dos vértices siempre se puede ir pasando por uno del centro.
+
+</Explica>
+
+## Sin pesos: la búsqueda en anchura
+
+<Explica concepto="camino-minimo-sin-pesos">
+
+La [[busqueda-en-anchura|búsqueda en anchura]] visita los vértices por capas, y la capa de un vértice es justo su
+distancia al inicio. Basta con añadirle dos anotaciones: la distancia $d$ y el **anterior**, es decir, el vértice
+desde el que se descubre cada uno.
+
+```
+función distancias(G, s)
+    para cada vértice v: d[v] ← ∞;  anterior[v] ← ninguno
+    d[s] ← 0;  Q ← cola con s
+    mientras Q no esté vacía
+        w ← sacar el primero de Q
+        para cada vecino u de w con d[u] = ∞
+            d[u] ← d[w] + 1;  anterior[u] ← w
+            meter u en Q
+    devolver d, anterior
+```
+
+Para sacar el camino se tira del hilo desde el final. En la red de arriba, desde $A$, el anterior de $H$ es $F$, el de
+$F$ es $C$ y el de $C$ es $A$: el camino es $A, C, F, H$, de longitud $3$. El coste es $O(n + m)$.
+
+La búsqueda en profundidad no sirve para esto. En el tema 4 llegaba a $F$ por $A, B, E, C, F$, cuatro aristas en lugar
+de dos.
+
+</Explica>
+
+## Con pesos
+
+<Explica concepto="camino-minimo">
+
+En un [[grafo-ponderado|grafo ponderado]], el **peso de un camino** es la suma de los pesos de sus aristas, y la
+distancia, el menor peso posible. Un camino que la consigue es un **camino mínimo**. Puede haber varios.
+
+<Grafo de="reparto" />
+
+Los pesos son minutos entre puntos de reparto. De $A$ a $B$ se puede ir directamente en $7$ minutos, pero por $C$ son
+$3 + 2 = 5$. Tener menos aristas ya no significa ser más corto, así que la búsqueda en anchura falla.
+
+Hay una propiedad que usan todos los algoritmos: **cada trozo de un camino mínimo es también un camino mínimo**. Si el
+trozo de $x$ a $y$ se pudiera acortar, el camino entero también.
+
+</Explica>
+
+<Explica concepto="dijkstra">
+
+El **algoritmo de Dijkstra** halla las distancias desde un vértice $s$ a todos los demás, siempre que **ningún peso sea
+negativo**. Guarda una distancia provisional de cada vértice, la mejor conocida hasta el momento, y repite:
+
+1. Entre los vértices pendientes, elegir el de **menor distancia provisional**, $u$. Esa distancia ya es
+   definitiva.
+2. Para cada vecino pendiente $v$ de $u$, ver si pasar por $u$ es mejor: si $d[u] + p(u, v) < d[v]$, actualizar $d[v]$
+   y anotar que su anterior es $u$. Aquí, $p(u, v)$ es el peso de la arista.
+
+```
+función Dijkstra(G, s)
+    para cada vértice v: d[v] ← ∞;  anterior[v] ← ninguno
+    d[s] ← 0;  U ← todos los vértices
+    mientras U no esté vacío
+        u ← el vértice de U con menor d[u]
+        quitar u de U
+        para cada vecino v de u que esté en U
+            si d[u] + p(u, v) < d[v] entonces
+                d[v] ← d[u] + p(u, v);  anterior[v] ← u
+    devolver d, anterior
+```
+
+En la red de reparto, desde $A$. Cada casilla lleva la distancia provisional y, como subíndice, el anterior. El
+asterisco marca el vértice que se fija en ese paso:
+
+| Paso | $A$ | $B$ | $C$ | $D$ | $E$ | $F$ |
+|---:|---|---|---|---|---|---|
+| 1 | $0^*$ | $\infty$ | $\infty$ | $\infty$ | $\infty$ | $\infty$ |
+| 2 | | $7_A$ | $3_A^*$ | $\infty$ | $\infty$ | $\infty$ |
+| 3 | | $5_C^*$ | | $11_C$ | $12_C$ | $\infty$ |
+| 4 | | | | $9_B^*$ | $12_C$ | $\infty$ |
+| 5 | | | | | $10_D^*$ | $16_D$ |
+| 6 | | | | | | $15_E^*$ |
+
+La distancia de $A$ a $F$ es $15$. El camino se lee hacia atrás por los anteriores:
+$F \leftarrow E \leftarrow D \leftarrow B \leftarrow C \leftarrow A$, es decir, $A, C, B, D, E, F$.
+
+<Grafo de="reparto-dijkstra" />
+
+**Por qué funciona.** Al elegir $u$, cualquier otro camino hasta él tendría que pasar antes por algún pendiente,
+que está al menos igual de lejos. Como los pesos no son negativos, seguir desde allí no puede restar nada.
+
+**Por qué falla con pesos negativos.** En este grafo, desde $A$, se fija primero $B$ con distancia $2$. Pero por $C$
+se llega con $5 - 4 = 1$:
+
+<Grafo de="negativo" />
+
+**Coste.** Buscar el mínimo recorriendo los pendientes cuesta $O(n)$ y se hace $n$ veces; las aristas se miran una vez
+desde cada extremo. En total, $O(n^2)$. Si los pendientes se guardan en una cola de prioridad, una estructura que da el
+menor en tiempo logarítmico, son $O((n + m) \log n)$, mejor cuando hay pocas aristas.
+
+</Explica>
+
+## Entre todas las parejas
+
+<Explica concepto="floyd">
+
+Si se quiere la tabla completa de distancias, el **algoritmo de Floyd** la calcula con muy poco código. Parte de una
+matriz $d$ con los pesos: $0$ en la diagonal y $\infty$ donde no hay arista. Después va permitiendo pasar por el vértice
+$1$, luego también por el $2$, y así hasta el $n$:
+
+```
+función Floyd(d)
+    para k ← 1 hasta n
+        para i ← 1 hasta n
+            para j ← 1 hasta n
+                si d[i, k] + d[k, j] < d[i, j] entonces
+                    d[i, j] ← d[i, k] + d[k, j]
+    devolver d
+```
+
+Tras la vuelta $k$, $d[i, j]$ es la distancia usando como puntos intermedios solo vértices del $1$ al $k$. Al terminar
+se han permitido todos.
+
+<Grafo de="floyd" />
+
+En este grafo, la matriz inicial y las de las vueltas $k = 1$ y $k = 2$ son:
+
+$$
+\begin{pmatrix} 0 & 4 & 9 & \infty \\ \infty & 0 & 3 & \infty \\ \infty & \infty & 0 & 2 \\ 5 & 7 & \infty & 0 \end{pmatrix}
+\quad
+\begin{pmatrix} 0 & 4 & 9 & \infty \\ \infty & 0 & 3 & \infty \\ \infty & \infty & 0 & 2 \\ 5 & 7 & \mathbf{14} & 0 \end{pmatrix}
+\quad
+\begin{pmatrix} 0 & 4 & \mathbf{7} & \infty \\ \infty & 0 & 3 & \infty \\ \infty & \infty & 0 & 2 \\ 5 & 7 & \mathbf{10} & 0 \end{pmatrix}
+$$
+
+Pasando por $1$, de $4$ a $3$ se puede ir con $5 + 9 = 14$. Al permitir también el $2$, baja a $7 + 3 = 10$, y de $1$ a
+$3$ se pasa de $9$ a $4 + 3 = 7$. Con $k = 3$ y $k = 4$ se completa:
+
+$$
+\begin{pmatrix} 0 & 4 & 7 & \mathbf{9} \\ \infty & 0 & 3 & \mathbf{5} \\ \infty & \infty & 0 & 2 \\ 5 & 7 & 10 & 0 \end{pmatrix}
+\quad
+\begin{pmatrix} 0 & 4 & 7 & 9 \\ \mathbf{10} & 0 & 3 & 5 \\ \mathbf{7} & \mathbf{9} & 0 & 2 \\ 5 & 7 & 10 & 0 \end{pmatrix}
+$$
+
+Son tres bucles de $n$ vueltas: $O(n^3)$. Funciona también con pesos negativos, mientras no haya un **ciclo de peso
+negativo**. Con un ciclo así no existe distancia mínima, porque cada vuelta la bajaría más. Floyd lo delata: aparece un
+número negativo en la diagonal.
+
+</Explica>
+
+## Qué algoritmo usar
+
+| Situación | Algoritmo | Coste |
+|---|---|---|
+| Desde un vértice, sin pesos | Búsqueda en anchura | $O(n + m)$ |
+| Desde un vértice, pesos no negativos | Dijkstra | $O(n^2)$ |
+| Entre todas las parejas | Floyd | $O(n^3)$ |
+| Entre todas las parejas, sin pesos | Una búsqueda en anchura por vértice | $O(n(n + m))$ |
+
+Repetir Dijkstra desde cada vértice cuesta también $n \cdot O(n^2) = O(n^3)$, pero Floyd es más sencillo y admite pesos
+negativos. Los dos sirven para grafos dirigidos y no dirigidos. Eso sí, en uno no dirigido una arista negativa ya forma un
+ciclo negativo: basta con ir y volver por ella.
+
+## Para practicar
+
+1. Calcula el radio, el diámetro y el centro de $C_6$, de $K_5$ y de $T_6$.
+2. Aplica Dijkstra a la red de reparto empezando en $F$.
+3. En la red de reparto, la arista $AB$ baja de $7$ a $4$ minutos. ¿Qué distancias desde $A$ cambian?
+4. Escribe la matriz inicial de Floyd para el grafo del ejemplo negativo y haz la vuelta de $C$.
+5. Una red tiene $500$ vértices y se quieren las distancias desde uno solo. ¿Cuántas veces más trabajo, más o menos,
+   cuesta usar Floyd que Dijkstra?

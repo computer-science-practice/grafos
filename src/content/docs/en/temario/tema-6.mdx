@@ -1,0 +1,210 @@
+---
+title: 'Topic 6. Shortest paths'
+description: Distance, eccentricity, radius and diameter; shortest paths without weights using breadth-first search, Dijkstra's algorithm and Floyd's algorithm, with their costs and limits.
+sidebar:
+  label: '6. Shortest paths'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafo from '../../../../components/Grafo.astro';
+
+Knowing that you can get there is not enough: you nearly always want the shortest, cheapest or fastest way. This topic starts
+by measuring distances in graphs without weights and then explains the two classic algorithms for when each edge has a cost.
+
+## Distances in a graph
+
+<Explica concepto="distancia">
+
+The **distance** $d(u, v)$ is the length of the shortest path from $u$ to $v$. In a graph without weights it is a number of
+edges. The distance from a vertex to itself is $0$, and if there is no path we write $\infty$.
+
+It satisfies the **triangle inequality**: $d(u, v) \le d(u, w) + d(w, v)$. Going from $u$ to $v$ with a stop at $w$ is never
+shorter than taking the best path.
+
+</Explica>
+
+<Explica concepto="excentricidad">
+
+In a connected graph, the **eccentricity** of a vertex is the distance to the vertex farthest from it. It is used to measure
+two things about the whole graph:
+
+- the **radius**, the smallest eccentricity;
+- the **diameter**, the largest, which is the greatest distance between any two vertices.
+
+The vertices whose eccentricity equals the radius form the **centre**: they are a good place for a server or a fire station,
+because nobody is too far away.
+
+<Grafo de="excentricidades" />
+
+This network has radius $2$ and diameter $3$, and its centre is $\{C, F\}$. The diameter is never more than twice the radius:
+between two vertices you can always go through one in the centre.
+
+</Explica>
+
+## Without weights: breadth-first search
+
+<Explica concepto="camino-minimo-sin-pesos">
+
+[[busqueda-en-anchura|Breadth-first search]] visits the vertices in layers, and the layer of a vertex is exactly its distance
+from the start. We only need to add two notes: the distance $d$ and the **previous** vertex, that is, the one from which each
+vertex is discovered.
+
+```
+function distances(G, s)
+    for each vertex v: d[v] ← ∞;  previous[v] ← none
+    d[s] ← 0;  Q ← queue with s
+    while Q is not empty
+        w ← take the first one out of Q
+        for each neighbour u of w with d[u] = ∞
+            d[u] ← d[w] + 1;  previous[u] ← w
+            put u into Q
+    return d, previous
+```
+
+To get the path, follow the thread from the end. In the network above, from $A$, the vertex previous to $H$ is $F$, that of $F$
+is $C$ and that of $C$ is $A$: the path is $A, C, F, H$, of length $3$. The cost is $O(n + m)$.
+
+Depth-first search is no use for this. In topic 4 it reached $F$ along $A, B, E, C, F$, four edges instead of two.
+
+</Explica>
+
+## With weights
+
+<Explica concepto="camino-minimo">
+
+In a [[grafo-ponderado|weighted graph]], the **weight of a path** is the sum of the weights of its edges, and the distance is
+the smallest possible weight. A path that achieves it is a **shortest path**. There may be several.
+
+<Grafo de="reparto" />
+
+The weights are minutes between delivery points. From $A$ to $B$ you can go directly in $7$ minutes, but through $C$ it takes
+$3 + 2 = 5$. Having fewer edges no longer means being shorter, so breadth-first search fails.
+
+There is a property that all the algorithms use: **every piece of a shortest path is also a shortest path**. If the piece from
+$x$ to $y$ could be shortened, so could the whole path.
+
+</Explica>
+
+<Explica concepto="dijkstra">
+
+**Dijkstra's algorithm** finds the distances from a vertex $s$ to all the others, provided that **no weight is negative**. It
+keeps a provisional distance for each vertex, the best known so far, and repeats:
+
+1. Among the pending vertices, choose the one with the **smallest provisional distance**, $u$. That distance is now final.
+2. For each pending neighbour $v$ of $u$, see whether going through $u$ is better: if $d[u] + p(u, v) < d[v]$, update $d[v]$ and
+   note that its previous vertex is $u$. Here $p(u, v)$ is the weight of the edge.
+
+```
+function Dijkstra(G, s)
+    for each vertex v: d[v] ← ∞;  previous[v] ← none
+    d[s] ← 0;  U ← all the vertices
+    while U is not empty
+        u ← the vertex in U with smallest d[u]
+        remove u from U
+        for each neighbour v of u that is in U
+            if d[u] + p(u, v) < d[v] then
+                d[v] ← d[u] + p(u, v);  previous[v] ← u
+    return d, previous
+```
+
+In the delivery network, from $A$. Each cell shows the provisional distance and, as a subscript, the previous vertex. The
+asterisk marks the vertex that is settled at that step:
+
+| Step | $A$ | $B$ | $C$ | $D$ | $E$ | $F$ |
+|---:|---|---|---|---|---|---|
+| 1 | $0^*$ | $\infty$ | $\infty$ | $\infty$ | $\infty$ | $\infty$ |
+| 2 | | $7_A$ | $3_A^*$ | $\infty$ | $\infty$ | $\infty$ |
+| 3 | | $5_C^*$ | | $11_C$ | $12_C$ | $\infty$ |
+| 4 | | | | $9_B^*$ | $12_C$ | $\infty$ |
+| 5 | | | | | $10_D^*$ | $16_D$ |
+| 6 | | | | | | $15_E^*$ |
+
+The distance from $A$ to $F$ is $15$. The path is read backwards through the previous vertices:
+$F \leftarrow E \leftarrow D \leftarrow B \leftarrow C \leftarrow A$, that is, $A, C, B, D, E, F$.
+
+<Grafo de="reparto-dijkstra" />
+
+**Why it works.** When $u$ is chosen, any other path to it would first have to go through some pending vertex, which is at least
+as far away. Since weights are not negative, going on from there cannot subtract anything.
+
+**Why it fails with negative weights.** In this graph, from $A$, vertex $B$ is settled first with distance $2$. But through $C$
+it can be reached with $5 - 4 = 1$:
+
+<Grafo de="negativo" />
+
+**Cost.** Finding the minimum by going through the pending vertices costs $O(n)$ and is done $n$ times; edges are looked at once
+from each end. In total, $O(n^2)$. If the pending vertices are kept in a priority queue, a structure that gives the smallest in
+logarithmic time, it is $O((n + m) \log n)$, which is better when there are few edges.
+
+</Explica>
+
+## Between all pairs
+
+<Explica concepto="floyd">
+
+If we want the full table of distances, **Floyd's algorithm** computes it with very little code. It starts from a matrix $d$ with
+the weights: $0$ on the diagonal and $\infty$ where there is no edge. Then it allows paths to go through vertex $1$, then also
+through $2$, and so on up to $n$:
+
+```
+function Floyd(d)
+    for k ← 1 to n
+        for i ← 1 to n
+            for j ← 1 to n
+                if d[i, k] + d[k, j] < d[i, j] then
+                    d[i, j] ← d[i, k] + d[k, j]
+    return d
+```
+
+After pass $k$, $d[i, j]$ is the distance using only vertices from $1$ to $k$ as intermediate points. At the end all of them have
+been allowed.
+
+<Grafo de="floyd" />
+
+In this graph, the initial matrix and those of passes $k = 1$ and $k = 2$ are:
+
+$$
+\begin{pmatrix} 0 & 4 & 9 & \infty \\ \infty & 0 & 3 & \infty \\ \infty & \infty & 0 & 2 \\ 5 & 7 & \infty & 0 \end{pmatrix}
+\quad
+\begin{pmatrix} 0 & 4 & 9 & \infty \\ \infty & 0 & 3 & \infty \\ \infty & \infty & 0 & 2 \\ 5 & 7 & \mathbf{14} & 0 \end{pmatrix}
+\quad
+\begin{pmatrix} 0 & 4 & \mathbf{7} & \infty \\ \infty & 0 & 3 & \infty \\ \infty & \infty & 0 & 2 \\ 5 & 7 & \mathbf{10} & 0 \end{pmatrix}
+$$
+
+Through $1$, you can go from $4$ to $3$ with $5 + 9 = 14$. Once $2$ is allowed too, it goes down to $7 + 3 = 10$, and from $1$ to
+$3$ it goes from $9$ to $4 + 3 = 7$. With $k = 3$ and $k = 4$ it is completed:
+
+$$
+\begin{pmatrix} 0 & 4 & 7 & \mathbf{9} \\ \infty & 0 & 3 & \mathbf{5} \\ \infty & \infty & 0 & 2 \\ 5 & 7 & 10 & 0 \end{pmatrix}
+\quad
+\begin{pmatrix} 0 & 4 & 7 & 9 \\ \mathbf{10} & 0 & 3 & 5 \\ \mathbf{7} & \mathbf{9} & 0 & 2 \\ 5 & 7 & 10 & 0 \end{pmatrix}
+$$
+
+That is three loops of $n$ passes: $O(n^3)$. It also works with negative weights, as long as there is no **cycle of negative
+weight**. With such a cycle there is no minimum distance, because each lap would lower it further. Floyd gives it away: a negative
+number appears on the diagonal.
+
+</Explica>
+
+## Which algorithm to use
+
+| Situation | Algorithm | Cost |
+|---|---|---|
+| From one vertex, no weights | Breadth-first search | $O(n + m)$ |
+| From one vertex, non-negative weights | Dijkstra | $O(n^2)$ |
+| Between all pairs | Floyd | $O(n^3)$ |
+| Between all pairs, no weights | One breadth-first search per vertex | $O(n(n + m))$ |
+
+Repeating Dijkstra from each vertex also costs $n \cdot O(n^2) = O(n^3)$, but Floyd is simpler and allows negative weights. Both
+work for directed and undirected graphs. Note, however, that in an undirected graph a single negative edge already forms a negative
+cycle: just go back and forth along it.
+
+## For practice
+
+1. Find the radius, the diameter and the centre of $C_6$, of $K_5$ and of $T_6$.
+2. Apply Dijkstra to the delivery network starting at $F$.
+3. In the delivery network, edge $AB$ goes down from $7$ to $4$ minutes. Which distances from $A$ change?
+4. Write Floyd's initial matrix for the graph of the negative example and carry out the pass for $C$.
+5. A network has $500$ vertices and we want the distances from just one of them. Roughly how many times more work is it to use Floyd
+   than Dijkstra?

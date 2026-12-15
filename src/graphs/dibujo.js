@@ -24,7 +24,7 @@ const TEXTOS = {
 
 const escapar = (/** @type {string} */ t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const n = (/** @type {number} */ x) => String(Math.round(x * 100) / 100);
-const coma = (/** @type {number} */ x) => String(x).replace('.', ',');
+const coma = (/** @type {number} */ x) => String(x).replace('.', ',').replace('-', '−');
 let contador = 0;
 
 /**

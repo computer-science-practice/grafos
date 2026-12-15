@@ -1,0 +1,13 @@
+nombre: { es: "Distancia entre dos vértices", en: "Distance between two vertices" }
+tipo: definicion
+definicion:
+  es: 'La distancia $d(u, v)$ es la longitud del camino más corto de $u$ a $v$. Sin pesos, es un número de aristas; con pesos, una suma de pesos. Si no hay camino, se escribe $d(u, v) = \infty$.'
+  en: 'The distance $d(u, v)$ is the length of the shortest path from $u$ to $v$. Without weights it is a number of edges; with weights, a sum of weights. If there is no path, we write $d(u, v) = \infty$.'
+ejemplo:
+  es: 'En $C_6$, la distancia entre dos vértices opuestos es $3$.'
+  en: 'In $C_6$, the distance between two opposite vertices is $3$.'
+alias: { es: ["distancia en un grafo", "desigualdad triangular"], en: ["distance in a graph", "triangle inequality"] }
+relacionados: [tipos-de-recorrido, excentricidad, camino-minimo]
+errores:
+  - es: 'Contar los vértices del camino: se cuentan las aristas, una menos.'
+    en: 'Counting the vertices of the path: edges are counted, one fewer.'

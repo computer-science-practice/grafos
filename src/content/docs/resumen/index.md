@@ -18,7 +18,7 @@ Versión condensada de cada tema, pensada para repasar.
 3. [Grafos](tema-3/)
 4. [Recorridos](tema-4/)
 5. [Conectividad](tema-5/)
-6. Caminos mínimos
+6. [Caminos mínimos](tema-6/)
 7. Árboles
 8. Árboles generadores mínimos
 9. Grafos eulerianos y hamiltonianos

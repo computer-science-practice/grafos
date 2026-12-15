@@ -1,0 +1,13 @@
+nombre: { es: "Camino mínimo", en: "Shortest path" }
+tipo: definicion
+definicion:
+  es: 'En un grafo ponderado, el peso de un camino es la suma de los pesos de sus aristas. Un camino mínimo de $u$ a $v$ es uno de peso mínimo entre todos los que van de $u$ a $v$.'
+  en: 'In a weighted graph, the weight of a path is the sum of the weights of its edges. A shortest path from $u$ to $v$ is one of minimum weight among all those from $u$ to $v$.'
+ejemplo:
+  es: 'Con $AB = 7$, $AC = 3$ y $CB = 2$, el camino mínimo de $A$ a $B$ es $A, C, B$, de peso $5$.'
+  en: 'With $AB = 7$, $AC = 3$ and $CB = 2$, the shortest path from $A$ to $B$ is $A, C, B$, with weight $5$.'
+alias: { es: ["camino más corto", "ruta más corta", "peso de un camino"], en: ["minimum path", "shortest route", "weight of a path"] }
+relacionados: [distancia, grafo-ponderado, dijkstra, floyd]
+errores:
+  - es: 'Elegir el camino con menos aristas: con pesos, un rodeo puede salir mejor.'
+    en: 'Choosing the path with fewest edges: with weights, a detour may be better.'

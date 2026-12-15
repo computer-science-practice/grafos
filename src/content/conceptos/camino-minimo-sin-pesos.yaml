@@ -1,0 +1,13 @@
+nombre: { es: "Caminos mínimos sin pesos", en: "Shortest paths without weights" }
+tipo: metodo
+definicion:
+  es: 'Una búsqueda en anchura desde $s$ da la distancia de $s$ a todos los vértices: al descubrir $u$ desde $w$, $d(u) = d(w) + 1$. Cuesta $O(n + m)$.'
+  en: 'A breadth-first search from $s$ gives the distance from $s$ to every vertex: when $u$ is discovered from $w$, $d(u) = d(w) + 1$. It costs $O(n + m)$.'
+ejemplo:
+  es: 'El menor número de transbordos o de contactos intermedios entre dos puntos.'
+  en: 'The smallest number of changes or of intermediate contacts between two points.'
+alias: { es: ["distancias con BFS", "camino con menos aristas"], en: ["distances with BFS", "path with fewest edges"] }
+relacionados: [busqueda-en-anchura, distancia]
+errores:
+  - es: 'Usar la búsqueda en profundidad: encuentra un camino, pero no tiene por qué ser el más corto.'
+    en: 'Using depth-first search: it finds a path, but not necessarily the shortest.'

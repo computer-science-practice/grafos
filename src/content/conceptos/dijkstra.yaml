@@ -1,0 +1,14 @@
+nombre: { es: "Algoritmo de Dijkstra", en: "Dijkstra's algorithm" }
+tipo: metodo
+definicion:
+  es: 'Calcula los caminos mínimos desde un vértice a todos los demás cuando ningún peso es negativo. En cada paso fija el vértice pendiente con menor distancia provisional y mira si, pasando por él, mejoran las de sus vecinos.'
+  en: 'It computes the shortest paths from one vertex to all the others when no weight is negative. At each step it settles the pending vertex with the smallest provisional distance and checks whether going through it improves those of its neighbours.'
+formula: '$d(v) \leftarrow \min\big(d(v),\ d(u) + p(u, v)\big)$'
+ejemplo:
+  es: 'Es la base de los navegadores que buscan la ruta más rápida.'
+  en: 'It is the basis of navigation systems that look for the fastest route.'
+alias: { es: ["Dijkstra", "distancias desde un vértice", "relajar una arista"], en: ["Dijkstra", "single-source shortest paths", "relaxing an edge"] }
+relacionados: [camino-minimo, grafo-ponderado, floyd]
+errores:
+  - es: 'Usarlo con pesos negativos: da por definitiva una distancia que después podría mejorar.'
+    en: 'Using it with negative weights: it settles a distance that could still improve later.'

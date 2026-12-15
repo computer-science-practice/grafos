@@ -32,7 +32,7 @@ Los temas se publican uno a uno, por bloques.
 3. [Grafos](temario/tema-3/) · [resumen](resumen/tema-3/)
 4. [Recorridos](temario/tema-4/) · [resumen](resumen/tema-4/)
 5. [Conectividad](temario/tema-5/) · [resumen](resumen/tema-5/)
-6. Caminos mínimos
+6. [Caminos mínimos](temario/tema-6/) · [resumen](resumen/tema-6/)
 7. Árboles
 8. Árboles generadores mínimos
 9. Grafos eulerianos y hamiltonianos

@@ -33,7 +33,7 @@ Once temas en tres bloques:
 3. [Grafos](https://computer-science-practice.github.io/grafos/temario/tema-3/)
 4. [Recorridos](https://computer-science-practice.github.io/grafos/temario/tema-4/)
 5. [Conectividad](https://computer-science-practice.github.io/grafos/temario/tema-5/)
-6. Caminos mínimos
+6. [Caminos mínimos](https://computer-science-practice.github.io/grafos/temario/tema-6/)
 7. Árboles
 8. Árboles generadores mínimos
 9. Grafos eulerianos y hamiltonianos

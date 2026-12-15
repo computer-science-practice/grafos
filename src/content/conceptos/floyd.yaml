@@ -1,0 +1,14 @@
+nombre: { es: "Algoritmo de Floyd", en: "Floyd's algorithm" }
+tipo: metodo
+definicion:
+  es: 'Calcula la distancia entre todas las parejas de vértices. Parte de la matriz de pesos y, para cada vértice $k$, comprueba si el camino de $i$ a $j$ mejora pasando por $k$. Cuesta $O(n^3)$.'
+  en: 'It computes the distance between all pairs of vertices. It starts from the weight matrix and, for each vertex $k$, checks whether the path from $i$ to $j$ improves by going through $k$. It costs $O(n^3)$.'
+formula: '$d_{ij} \leftarrow \min(d_{ij},\ d_{ik} + d_{kj})$'
+ejemplo:
+  es: 'Sirve para rellenar la tabla de distancias entre todas las ciudades de un mapa.'
+  en: 'It can fill in the table of distances between all the cities of a map.'
+alias: { es: ["Floyd-Warshall", "Floyd", "distancias entre todos los pares"], en: ["Floyd-Warshall", "Floyd", "all-pairs shortest paths"] }
+relacionados: [camino-minimo, dijkstra, matriz-de-adyacencia]
+errores:
+  - es: 'Poner el bucle de $k$ por dentro: el vértice intermedio tiene que ser el bucle de fuera.'
+    en: 'Putting the loop over $k$ inside: the intermediate vertex must be the outermost loop.'

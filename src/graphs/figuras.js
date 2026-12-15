@@ -89,5 +89,24 @@ const tema5 = {
 	'dos-colores': { ...tema3.producto, marcar: 'A1 C1 B2', pie: undefined },
 };
 
+// Tema 6. Caminos mínimos
+const reparto = {
+	vertices: { A: [0, 1], B: [1.2, 0], C: [1.2, 2], D: [2.7, 0], E: [2.7, 2], F: [3.9, 1] },
+	aristas: 'A-B:7 A-C:3 B-C:2 B-D:4 C-D:8 C-E:9 D-E:1 D-F:7 E-F:5',
+};
+const tema6 = {
+	'excentricidades': {
+		...red, marcar: 'C F', etiquetas: { A: '3', B: '3', C: '2', D: '3', E: '3', F: '2', G: '3', H: '3' },
+		pie: { es: 'Excentricidad de cada vértice. El centro, relleno', en: 'Eccentricity of each vertex. The centre is filled' },
+	},
+	'reparto': reparto,
+	'reparto-dijkstra': {
+		...reparto, resaltar: 'A-C C-B B-D D-E E-F', etiquetas: { A: '0', B: '5', C: '3', D: '9', E: '10', F: '15' },
+		pie: { es: 'Distancias desde $A$ y caminos mínimos', en: 'Distances from $A$ and shortest paths' },
+	},
+	'negativo': { vertices: { A: [0, 0.6], B: [1.8, 0], C: [1.8, 1.2] }, aristas: 'A-B:2 A-C:5 C-B:-4', dirigido: true },
+	'floyd': { vertices: { 1: [0, 0], 2: [1.8, 0], 3: [1.8, 1.6], 4: [0, 1.6] }, aristas: '1-2:4 1-3:9 2-3:3 3-4:2 4-1:5 4-2:7', dirigido: true, pesosEn: { '1-3': 0.3, '4-2': 0.3 } },
+};
+
 /** @type {Record<string, any>} */
-export const figuras = { ...tema3, ...tema4, ...tema5 };
+export const figuras = { ...tema3, ...tema4, ...tema5, ...tema6 };
