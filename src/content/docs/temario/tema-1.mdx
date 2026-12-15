@@ -1,0 +1,300 @@
+---
+title: 'Tema 1. Funciones y conteo'
+description: Producto cartesiano, relaciones y funciones; funciones inyectivas, sobreyectivas y biyectivas; conjuntos infinitos y numerables; reglas de la suma y del producto, principio del palomar, variaciones, permutaciones y combinaciones.
+sidebar:
+  label: '1. Funciones y conteo'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+¿Cuántas contraseñas tiene que probar un atacante? ¿De cuántas formas se pueden repartir seis
+tareas entre cuatro servidores? Casi todo en esta asignatura acaba en una pregunta así: cuántos
+casos hay. Este tema repasa las funciones, que son el lenguaje con el que se dice "a cada cosa le
+toca otra", y las técnicas para contar sin hacer la lista entera.
+
+## Pares y relaciones
+
+<Explica concepto="producto-cartesiano">
+
+El **producto cartesiano** de dos conjuntos, $A \times B$, es el conjunto de todos los **pares
+ordenados** $(a, b)$ con el primer elemento en $A$ y el segundo en $B$. Si una tienda vende
+camisetas en las tallas $A = \{S, M, L\}$ y en los colores $B = \lbrace \text{gris}, \text{azul} \rbrace$, los
+artículos del catálogo son los pares de $A \times B$:
+
+$$
+(S, \text{gris}),\ (S, \text{azul}),\ (M, \text{gris}),\ (M, \text{azul}),\ (L, \text{gris}),\ (L, \text{azul}).
+$$
+
+Con conjuntos finitos, $|A \times B| = |A| \cdot |B|$: aquí, $3 \cdot 2 = 6$. El orden importa:
+$(a, b)$ y $(b, a)$ son pares distintos, y $A \times B$ no es lo mismo que $B \times A$.
+
+</Explica>
+
+<Explica concepto="relacion-binaria">
+
+Una **relación binaria** entre $A$ y $B$ es cualquier subconjunto de $A \times B$: se eligen los
+pares que cumplen algo. Entre los estudiantes y los cursos, "está matriculado en" es una relación.
+Un estudiante puede aparecer en varios pares, en uno o en ninguno. Cuando $A = B$ se habla de una
+relación **en** $A$, como "es amigo de" en un grupo de personas. En el tema 3 se verá que un grafo no
+es más que el dibujo de una relación de este tipo.
+
+</Explica>
+
+## Funciones
+
+<Explica concepto="funcion">
+
+Una **función** $f: A \to B$ es una [[relacion-binaria|relación]] en la que a **cada** elemento de $A$
+le corresponde **exactamente uno** de $B$. El conjunto $A$ es el **dominio** y $B$, el **codominio**.
+Si $f(a) = b$, se dice que $b$ es la **imagen** de $a$ y que $a$ es una **antiimagen** de $b$. La
+imagen de la función es el conjunto de los elementos de $B$ que tienen alguna antiimagen.
+
+Para que una relación sea función hay que comprobar dos cosas:
+
+- **Nadie se queda sin imagen.** Si una persona no tiene teléfono, "a cada persona, su teléfono" no
+  es una función.
+- **Nadie tiene dos.** Si alguien tiene dos teléfonos, tampoco.
+
+En cambio, sí está permitido que dos elementos de $A$ compartan imagen, o que a un elemento de $B$ no
+llegue nadie.
+
+</Explica>
+
+<Explica concepto="tipos-de-funcion">
+
+Según cómo se repartan las imágenes, una función es:
+
+| Tipo | Cada elemento del codominio tiene… | Dicho de otra forma |
+|---|---|---|
+| **Inyectiva** | como mucho una antiimagen | elementos distintos tienen imágenes distintas |
+| **Sobreyectiva** o exhaustiva | al menos una antiimagen | la imagen es todo el codominio |
+| **Biyectiva** | exactamente una antiimagen | inyectiva y sobreyectiva a la vez |
+
+Por ejemplo, de los empleados de una empresa en los números de DNI, la función "su DNI" es inyectiva
+(no hay dos iguales) pero no sobreyectiva (la mayoría de los números no son de ningún empleado).
+
+Las biyectivas son las únicas que se pueden **deshacer**: si $f$ es biyectiva, existe la **función
+inversa** $f^{-1}: B \to A$, que devuelve cada imagen a su origen.
+
+**El dominio y el codominio forman parte de la función.** La misma fórmula puede ser biyectiva o no
+según dónde se defina. Para conseguir una biyección a partir de una fórmula se toma como dominio un
+conjunto donde esté definida y no repita valores, y como codominio, justo su imagen:
+
+- $f(x) = \sqrt{3x - 6}$ está definida cuando $3x - 6 \ge 0$. No repite valores y puede dar cualquier
+  número no negativo, así que $f: [2, +\infty) \to [0, +\infty)$ es biyectiva.
+- $g(x) = \dfrac{x + 1}{x - 3}$ no está definida en $x = 3$. Para saber qué valores toma se despeja
+  $x$ de $y = \frac{x + 1}{x - 3}$:
+
+$$
+y(x - 3) = x + 1 \;\Rightarrow\; x(y - 1) = 3y + 1 \;\Rightarrow\; x = \frac{3y + 1}{y - 1}.
+$$
+
+Cada $y$ distinto de $1$ viene de un único $x$, así que
+$g: \mathbb{R} \setminus \{3\} \to \mathbb{R} \setminus \{1\}$ es biyectiva, y de paso se ha encontrado su inversa.
+
+</Explica>
+
+## Tamaño de un conjunto
+
+<Explica concepto="cardinal">
+
+El **cardinal** de un conjunto finito, $|A|$, es su número de elementos. Las funciones permiten
+comparar tamaños sin contar. Si $A$ y $B$ son finitos y hay una función $f: A \to B$…
+
+- **inyectiva**, entonces $|A| \le |B|$: cada elemento de $A$ ocupa uno distinto de $B$;
+- **sobreyectiva**, entonces $|A| \ge |B|$;
+- **biyectiva**, entonces $|A| = |B|$.
+
+Además, si $|A| = |B|$ y son finitos, basta con comprobar una de las dos propiedades: inyectiva y
+sobreyectiva son entonces lo mismo.
+
+Esta idea da una forma de contar: buscar una biyección con algo fácil de contar. Un subconjunto de
+$\{1, \dots, n\}$ se puede describir con $n$ bits, un $1$ si el elemento está y un $0$ si no. Hay
+tantos subconjuntos como cadenas de $n$ bits: $2^n$.
+
+</Explica>
+
+<Explica concepto="conjunto-numerable">
+
+Con los conjuntos infinitos se usa la misma definición: dos conjuntos tienen el mismo cardinal si hay
+una biyección entre ellos. Un conjunto infinito es **numerable** si se puede hacer con él una **lista**
+en la que cada elemento aparezca en algún puesto, es decir, si hay una biyección con $\mathbb{N}$.
+
+El resultado es a veces sorprendente. Los enteros parecen el doble que los naturales, pero se pueden
+poner en fila alternando signos:
+
+$$
+0,\ 1,\ -1,\ 2,\ -2,\ 3,\ -3,\ \dots
+$$
+
+Cada entero tiene su puesto, así que $\mathbb{Z}$ es numerable. También lo es $\mathbb{Q}$. En cambio,
+$\mathbb{R}$ **no es numerable**. El argumento es de Cantor: si hubiera una lista con todos los números
+entre $0$ y $1$, se podría construir otro que se diferencie del primero en la primera cifra decimal, del
+segundo en la segunda, y así siempre. Ese número no está en la lista, por larga que sea. (Para
+evitar casos dobles como $0{,}4999\dots = 0{,}5$, basta con no usar ni ceros ni nueves al construirlo.)
+
+Esto tiene una consecuencia en informática. Los programas son textos finitos, y los textos finitos se
+pueden ordenar por longitud y alfabéticamente: son numerables. Pero las funciones que asignan a cada
+número natural un $0$ o un $1$ no lo son, por el mismo argumento de la diagonal. Hay más funciones que
+programas, así que **hay funciones que ningún programa calcula**.
+
+</Explica>
+
+## Sumar y multiplicar casos
+
+<Explica concepto="regla-de-la-suma">
+
+**Regla de la suma.** Si lo que se cuenta se divide en casos que **no se solapan**, se suman. Para
+numerar las páginas de un cuaderno de $250$ hacen falta $9$ cifras para las páginas de una,
+$90 \cdot 2 = 180$ para las de dos y $151 \cdot 3 = 453$ para las de tres: en total, $9 + 180 + 453 = 642$ cifras.
+
+Si los casos se solapan, lo común se cuenta dos veces y hay que restarlo:
+
+$$
+|A \cup B| = |A| + |B| - |A \cap B|.
+$$
+
+Del $1$ al $100$ hay $50$ números pares, $20$ múltiplos de $5$ y $10$ que son las dos cosas. Pares o
+múltiplos de $5$ son, por tanto, $50 + 20 - 10 = 60$.
+
+A veces lo fácil es **contar lo contrario**: el total menos los casos que no valen. Sirve sobre todo
+cuando se pide "al menos uno".
+
+</Explica>
+
+<Explica concepto="regla-del-producto">
+
+**Regla del producto.** Si se elige **por pasos** y el número de opciones de cada paso es siempre el mismo,
+se haya elegido lo que se haya elegido antes, se multiplican. Un código de tres letras, de un alfabeto de
+$26$, seguidas de dos cifras tiene $26^3 \cdot 10^2 = 1\,757\,600$ posibilidades.
+
+¿Se suma o se multiplica? Si se hace una cosa **y** después otra, se multiplica. Si se hace una cosa **o**
+la otra, se suma. Muchos problemas mezclan las dos: contraseñas de $4$ **o** de $5$ cifras hay
+$10^4 + 10^5 = 110\,000$.
+
+</Explica>
+
+<Explica concepto="principio-del-palomar">
+
+**Principio del palomar.** Si hay más palomas que nidos, en algún nido hay al menos dos palomas. Dicho con
+funciones: si $|A| > |B|$, ninguna $f: A \to B$ es [[tipos-de-funcion|inyectiva]]. Entre $13$ personas hay
+dos nacidas en el mismo mes, sean quienes sean.
+
+La versión general dice cuánto se acumula como mínimo: al repartir $n$ objetos en $m$ cajas, alguna
+recibe al menos $\lceil n/m \rceil$ (el cociente redondeado hacia arriba). Si llegan $50$ peticiones a
+$8$ servidores, alguno atiende al menos $\lceil 50/8 \rceil = 7$. Si todos atendieran $6$ o menos, habría
+como mucho $48$.
+
+</Explica>
+
+## Cuando importa el orden
+
+<Explica concepto="variaciones">
+
+Se eligen $k$ elementos de un conjunto de $n$ y se colocan **en orden**. Por la
+[[regla-del-producto|regla del producto]]:
+
+- **Con repetición**, en cada puesto hay $n$ opciones: $n^k$. Un PIN de $4$ cifras tiene $10^4$.
+- **Sin repetición**, en cada puesto hay una opción menos:
+
+$$
+n \cdot (n-1) \cdots (n-k+1) = \frac{n!}{(n-k)!} \qquad (k \text{ factores}).
+$$
+
+Un PIN con las cuatro cifras distintas: $10 \cdot 9 \cdot 8 \cdot 7 = 5040$. Así que hay
+$10\,000 - 5040 = 4960$ que repiten alguna.
+
+Si se colocan **todos** los elementos, $k = n$, se tiene una **permutación**, y hay $n!$ (con $0! = 1$).
+Las formas de poner en cola $5$ trabajos de impresión son $5! = 120$.
+
+</Explica>
+
+<Explica concepto="permutaciones-con-repeticion">
+
+Si algunos de los objetos que se ordenan son **iguales**, cambiarlos entre sí no da nada nuevo. Se divide
+entre las formas de ordenar cada grupo de iguales. La palabra PANTALLA tiene $8$ letras, con tres A y dos L:
+
+$$
+\frac{8!}{3! \cdot 2!} = \frac{40\,320}{12} = 3360 \text{ ordenaciones distintas}.
+$$
+
+</Explica>
+
+## Cuando no importa el orden
+
+<Explica concepto="combinaciones">
+
+Elegir un equipo de $3$ personas entre $12$ no es lo mismo que repartir oro, plata y bronce: aquí el orden
+da igual. Las [[variaciones]] cuentan cada equipo $3!$ veces, una por cada orden, así que se divide:
+
+$$
+\binom{12}{3} = \frac{12 \cdot 11 \cdot 10}{3!} = 220, \qquad
+\binom{n}{k} = \frac{n!}{k! \, (n-k)!}.
+$$
+
+$\binom{n}{k}$ es el **número combinatorio**, y dice cuántos subconjuntos de $k$ elementos tiene un conjunto
+de $n$. Es simétrico, $\binom{n}{k} = \binom{n}{n-k}$: elegir a quienes van es elegir a quienes se quedan.
+
+**Con condiciones.** Si $5$ de las $12$ personas son veteranas, ¿cuántos equipos de $3$ tienen al menos una?
+Los que no tienen ninguna salen de las otras $7$: $\binom{7}{3} = 35$. Quedan $220 - 35 = 185$.
+
+**Sin vecinos.** ¿De cuántas formas se sientan $3$ personas en una fila de $8$ butacas sin que haya dos
+seguidas, si solo importa qué butacas se ocupan? Se colocan primero las $5$ butacas vacías, que dejan $6$
+huecos contando los extremos, y en $3$ de ellos va una ocupada: $\binom{6}{3} = 20$.
+
+</Explica>
+
+<Explica concepto="combinaciones-con-repeticion">
+
+Queda un caso: elegir $k$ elementos entre $n$ **tipos**, con repetición y sin orden. Equivale a repartir
+$k$ objetos iguales en $n$ cajas. Para repartir $6$ tareas idénticas entre $4$ servidores se dibujan las
+tareas como puntos y se separan los servidores con $3$ barras:
+
+$$
+\bullet\,\bullet \mid \bullet \mid \; \mid \bullet\,\bullet\,\bullet \qquad (2, 1, 0 \text{ y } 3 \text{ tareas}).
+$$
+
+Cada reparto es una fila de $9$ símbolos en la que se elige el sitio de los $6$ puntos. Hay
+$\binom{9}{6} = 84$, y en general
+
+$$
+\binom{n + k - 1}{k}.
+$$
+
+Si cada servidor debe tener al menos una, se les da una a cada uno y se reparten las $2$ restantes:
+$\binom{4 + 2 - 1}{2} = 10$.
+
+</Explica>
+
+**Qué fórmula usar.** Dos preguntas bastan: ¿importa el orden? ¿se puede repetir?
+
+| Elegir $k$ de $n$ | Sin repetir | Repitiendo |
+|---|---|---|
+| **Importa el orden** | $\dfrac{n!}{(n-k)!}$ | $n^k$ |
+| **No importa** | $\dbinom{n}{k}$ | $\dbinom{n+k-1}{k}$ |
+
+## Contar funciones
+
+<Explica concepto="numero-de-funciones">
+
+Una función de un conjunto de $n$ elementos en uno de $m$ se construye eligiendo, para cada elemento del
+dominio, su imagen. Son $n$ pasos con $m$ opciones: hay $m^n$ funciones. Asignar $4$ tareas distintas a $3$
+servidores se puede hacer de $3^4 = 81$ formas.
+
+- **Inyectivas:** no se puede repetir imagen, así que son $\frac{m!}{(m-n)!}$ si $n \le m$. Si $n > m$ no hay
+  ninguna, por el [[principio-del-palomar|principio del palomar]].
+- **Biyectivas:** si $n = m$, hay $n!$; si no, ninguna.
+- **Sobreyectivas:** con pocos elementos, se restan las que se dejan a alguien fuera. De $4$ tareas en $2$
+  servidores hay $2^4 = 16$ funciones, y solo $2$ dejan a un servidor sin nada (todo a uno o todo al otro):
+  $14$ son sobreyectivas.
+
+</Explica>
+
+## Para practicar
+
+1. De los $30$ días de un mes, ¿cuántos números son múltiplos de $3$ o de $4$?
+2. Encuentra un dominio y un codominio para que $f(x) = \dfrac{2x}{x + 5}$ sea biyectiva.
+3. ¿Cuántas contraseñas de $5$ letras minúsculas (de $26$) tienen al menos una vocal?
+4. ¿De cuántas formas se pueden ordenar las letras de MATEMATICA?
+5. Se compran $8$ bollos de $3$ tipos. ¿Cuántas compras distintas hay? ¿Y si se quiere al menos uno de cada tipo?

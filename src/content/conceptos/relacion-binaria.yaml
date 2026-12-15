@@ -1,0 +1,10 @@
+nombre: { es: "Relación binaria", en: "Binary relation" }
+tipo: definicion
+definicion:
+  es: 'Una relación entre $A$ y $B$ es un subconjunto de $A \times B$: dice qué elementos de $A$ están relacionados con qué elementos de $B$.'
+  en: 'A relation between $A$ and $B$ is a subset of $A \times B$: it says which elements of $A$ are related to which elements of $B$.'
+ejemplo:
+  es: 'Entre personas y cursos, "está matriculada en": cada persona puede aparecer en ningún par, en uno o en varios.'
+  en: 'Between people and courses, "is enrolled in": each person may appear in no pair, in one or in several.'
+alias: { es: ["relación", "relación entre conjuntos"], en: ["relation", "relation between sets"] }
+relacionados: [producto-cartesiano, funcion]

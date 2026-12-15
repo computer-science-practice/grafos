@@ -1,0 +1,295 @@
+---
+title: 'Topic 1. Functions and counting'
+description: Cartesian product, relations and functions; injective, surjective and bijective functions; infinite and countable sets; sum and product rules, pigeonhole principle, arrangements, permutations and combinations.
+sidebar:
+  label: '1. Functions and counting'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+How many passwords does an attacker have to try? In how many ways can six tasks be shared among four
+servers? Almost everything in this subject ends in a question like these: how many cases there are. This
+topic reviews functions, which are the language for saying "each thing gets another one", and the
+techniques for counting without writing the whole list.
+
+## Pairs and relations
+
+<Explica concepto="producto-cartesiano">
+
+The **Cartesian product** of two sets, $A \times B$, is the set of all **ordered pairs** $(a, b)$ with the
+first element in $A$ and the second in $B$. If a shop sells T-shirts in the sizes $A = \{S, M, L\}$ and in
+the colours $B = \lbrace \text{grey}, \text{blue} \rbrace$, the items in the catalogue are the pairs of $A \times B$:
+
+$$
+(S, \text{grey}),\ (S, \text{blue}),\ (M, \text{grey}),\ (M, \text{blue}),\ (L, \text{grey}),\ (L, \text{blue}).
+$$
+
+With finite sets, $|A \times B| = |A| \cdot |B|$: here, $3 \cdot 2 = 6$. Order matters: $(a, b)$ and
+$(b, a)$ are different pairs, and $A \times B$ is not the same as $B \times A$.
+
+</Explica>
+
+<Explica concepto="relacion-binaria">
+
+A **binary relation** between $A$ and $B$ is any subset of $A \times B$: we choose the pairs that satisfy
+something. Between students and courses, "is enrolled in" is a relation. A student may appear in several
+pairs, in one or in none. When $A = B$ we speak of a relation **on** $A$, such as "is a friend of" in a group
+of people. Topic 3 will show that a graph is just the drawing of a relation of this kind.
+
+</Explica>
+
+## Functions
+
+<Explica concepto="funcion">
+
+A **function** $f: A \to B$ is a [[relacion-binaria|relation]] in which **each** element of $A$ corresponds to
+**exactly one** element of $B$. The set $A$ is the **domain** and $B$ is the **codomain**. If $f(a) = b$, we say
+that $b$ is the **image** of $a$ and that $a$ is a **preimage** of $b$. The image of the function is the set of
+elements of $B$ that have some preimage.
+
+For a relation to be a function, two things must be checked:
+
+- **Nobody is left without an image.** If a person has no phone, "each person's phone" is not a function.
+- **Nobody has two.** If someone has two phones, it is not one either.
+
+On the other hand, two elements of $A$ may share an image, and there may be elements of $B$ that nothing
+reaches.
+
+</Explica>
+
+<Explica concepto="tipos-de-funcion">
+
+Depending on how the images are spread, a function is:
+
+| Type | Each element of the codomain has… | In other words |
+|---|---|---|
+| **Injective** | at most one preimage | different elements have different images |
+| **Surjective** or onto | at least one preimage | the image is the whole codomain |
+| **Bijective** | exactly one preimage | both injective and surjective |
+
+For example, from a company's employees to identity card numbers, the function "their card number" is injective
+(no two are the same) but not surjective (most numbers belong to no employee).
+
+Bijective functions are the only ones that can be **undone**: if $f$ is bijective, there is an **inverse
+function** $f^{-1}: B \to A$, which sends each image back to where it came from.
+
+**The domain and the codomain are part of the function.** The same formula may or may not be bijective,
+depending on where it is defined. To get a bijection from a formula, take as domain a set where it is defined
+and does not repeat values, and as codomain exactly its image:
+
+- $f(x) = \sqrt{3x - 6}$ is defined when $3x - 6 \ge 0$. It does not repeat values and can give any
+  non-negative number, so $f: [2, +\infty) \to [0, +\infty)$ is bijective.
+- $g(x) = \dfrac{x + 1}{x - 3}$ is not defined at $x = 3$. To find which values it takes, solve
+  $y = \frac{x + 1}{x - 3}$ for $x$:
+
+$$
+y(x - 3) = x + 1 \;\Rightarrow\; x(y - 1) = 3y + 1 \;\Rightarrow\; x = \frac{3y + 1}{y - 1}.
+$$
+
+Every $y$ other than $1$ comes from a single $x$, so
+$g: \mathbb{R} \setminus \{3\} \to \mathbb{R} \setminus \{1\}$ is bijective, and we have found its inverse along the way.
+
+</Explica>
+
+## The size of a set
+
+<Explica concepto="cardinal">
+
+The **cardinality** of a finite set, $|A|$, is its number of elements. Functions let us compare sizes without
+counting. If $A$ and $B$ are finite and there is a function $f: A \to B$ that is…
+
+- **injective**, then $|A| \le |B|$: each element of $A$ takes up a different one of $B$;
+- **surjective**, then $|A| \ge |B|$;
+- **bijective**, then $|A| = |B|$.
+
+Moreover, if $|A| = |B|$ and they are finite, checking one of the two properties is enough: injective and
+surjective are then the same thing.
+
+This idea gives a way of counting: look for a bijection with something easy to count. A subset of
+$\{1, \dots, n\}$ can be described with $n$ bits, a $1$ if the element is in it and a $0$ if not. There are as
+many subsets as strings of $n$ bits: $2^n$.
+
+</Explica>
+
+<Explica concepto="conjunto-numerable">
+
+The same definition is used for infinite sets: two sets have the same cardinality if there is a bijection
+between them. An infinite set is **countable** if it can be written as a **list** in which every element
+appears at some position, that is, if there is a bijection with $\mathbb{N}$.
+
+The result is sometimes surprising. There seem to be twice as many integers as natural numbers, but they can be
+lined up by alternating signs:
+
+$$
+0,\ 1,\ -1,\ 2,\ -2,\ 3,\ -3,\ \dots
+$$
+
+Every integer has its position, so $\mathbb{Z}$ is countable. So is $\mathbb{Q}$. In contrast, $\mathbb{R}$ **is
+not countable**. The argument is Cantor's: if there were a list of all the numbers between $0$ and $1$, we could
+build another one that differs from the first in the first decimal digit, from the second in the second, and so
+on forever. That number is not on the list, however long it is. (To avoid double cases such as
+$0{,}4999\dots = 0{,}5$, it is enough not to use zeros or nines when building it.)
+
+This has a consequence in computing. Programs are finite texts, and finite texts can be ordered by length and
+alphabetically: they are countable. But the functions that assign a $0$ or a $1$ to each natural number are not,
+by the same diagonal argument. There are more functions than programs, so **there are functions that no program
+computes**.
+
+</Explica>
+
+## Adding and multiplying cases
+
+<Explica concepto="regla-de-la-suma">
+
+**Sum rule.** If what is being counted splits into cases that **do not overlap**, they are added. Numbering the
+pages of a $250$-page notebook takes $9$ digits for the one-digit pages, $90 \cdot 2 = 180$ for the two-digit
+ones and $151 \cdot 3 = 453$ for the three-digit ones: $9 + 180 + 453 = 642$ digits in total.
+
+If the cases overlap, what they share is counted twice and must be subtracted:
+
+$$
+|A \cup B| = |A| + |B| - |A \cap B|.
+$$
+
+From $1$ to $100$ there are $50$ even numbers, $20$ multiples of $5$ and $10$ that are both. So
+$50 + 20 - 10 = 60$ are even or multiples of $5$.
+
+Sometimes the easy way is to **count the opposite**: the total minus the cases that do not qualify. It is
+especially useful when the question says "at least one".
+
+</Explica>
+
+<Explica concepto="regla-del-producto">
+
+**Product rule.** If the choice is made **in steps** and the number of options at each step is always the same,
+whatever was chosen before, they are multiplied. A code with three letters, from an alphabet of $26$, followed by
+two digits has $26^3 \cdot 10^2 = 1\,757\,600$ possibilities.
+
+Add or multiply? If you do one thing **and** then another, multiply. If you do one thing **or** the other, add.
+Many problems mix both: there are $10^4 + 10^5 = 110\,000$ passwords with $4$ **or** $5$ digits.
+
+</Explica>
+
+<Explica concepto="principio-del-palomar">
+
+**Pigeonhole principle.** If there are more pigeons than nests, some nest has at least two pigeons. In terms of
+functions: if $|A| > |B|$, no $f: A \to B$ is [[tipos-de-funcion|injective]]. Among $13$ people, two were born in
+the same month, whoever they are.
+
+The general version says how much piles up at least: when $n$ objects are put into $m$ boxes, some box gets at
+least $\lceil n/m \rceil$ (the quotient rounded up). If $50$ requests reach $8$ servers, one of them handles at
+least $\lceil 50/8 \rceil = 7$. If they all handled $6$ or fewer, there would be at most $48$.
+
+</Explica>
+
+## When order matters
+
+<Explica concepto="variaciones">
+
+We choose $k$ elements from a set of $n$ and place them **in order**. By the
+[[regla-del-producto|product rule]]:
+
+- **With repetition**, there are $n$ options at each position: $n^k$. A $4$-digit PIN has $10^4$.
+- **Without repetition**, there is one option fewer at each position:
+
+$$
+n \cdot (n-1) \cdots (n-k+1) = \frac{n!}{(n-k)!} \qquad (k \text{ factors}).
+$$
+
+A PIN with four different digits: $10 \cdot 9 \cdot 8 \cdot 7 = 5040$. So $10\,000 - 5040 = 4960$ repeat some
+digit.
+
+If **all** the elements are placed, $k = n$, we have a **permutation**, and there are $n!$ (with $0! = 1$). There
+are $5! = 120$ ways to queue $5$ print jobs.
+
+</Explica>
+
+<Explica concepto="permutaciones-con-repeticion">
+
+If some of the objects being ordered are **identical**, swapping them gives nothing new. We divide by the number
+of ways to order each group of identical objects. The Spanish word PANTALLA ("screen") has $8$ letters, with three
+As and two Ls:
+
+$$
+\frac{8!}{3! \cdot 2!} = \frac{40\,320}{12} = 3360 \text{ different orderings}.
+$$
+
+</Explica>
+
+## When order does not matter
+
+<Explica concepto="combinaciones">
+
+Choosing a team of $3$ people out of $12$ is not the same as handing out gold, silver and bronze: here order is
+irrelevant. [[variaciones|Arrangements]] count each team $3!$ times, once per ordering, so we divide:
+
+$$
+\binom{12}{3} = \frac{12 \cdot 11 \cdot 10}{3!} = 220, \qquad
+\binom{n}{k} = \frac{n!}{k! \, (n-k)!}.
+$$
+
+$\binom{n}{k}$ is the **binomial coefficient**, and it says how many subsets with $k$ elements a set of $n$ has. It
+is symmetric, $\binom{n}{k} = \binom{n}{n-k}$: choosing who goes is choosing who stays.
+
+**With conditions.** If $5$ of the $12$ people are veterans, how many teams of $3$ have at least one? Those with
+none come from the other $7$: $\binom{7}{3} = 35$. That leaves $220 - 35 = 185$.
+
+**No neighbours.** In how many ways can $3$ people sit in a row of $8$ seats with no two next to each other, if all
+that matters is which seats are taken? First place the $5$ empty seats, which leave $6$ gaps counting both ends,
+and put one taken seat in $3$ of them: $\binom{6}{3} = 20$.
+
+</Explica>
+
+<Explica concepto="combinaciones-con-repeticion">
+
+One case remains: choosing $k$ elements among $n$ **types**, with repetition and without order. It is equivalent to
+sharing $k$ identical objects among $n$ boxes. To share $6$ identical tasks among $4$ servers, draw the tasks as
+dots and separate the servers with $3$ bars:
+
+$$
+\bullet\,\bullet \mid \bullet \mid \; \mid \bullet\,\bullet\,\bullet \qquad (2, 1, 0 \text{ and } 3 \text{ tasks}).
+$$
+
+Each way of sharing is a row of $9$ symbols in which we choose the place of the $6$ dots. There are
+$\binom{9}{6} = 84$, and in general
+
+$$
+\binom{n + k - 1}{k}.
+$$
+
+If every server must have at least one, give one to each and share the remaining $2$: $\binom{4 + 2 - 1}{2} = 10$.
+
+</Explica>
+
+**Which formula to use.** Two questions are enough: does order matter? Can elements be repeated?
+
+| Choosing $k$ out of $n$ | Without repetition | With repetition |
+|---|---|---|
+| **Order matters** | $\dfrac{n!}{(n-k)!}$ | $n^k$ |
+| **It does not** | $\dbinom{n}{k}$ | $\dbinom{n+k-1}{k}$ |
+
+## Counting functions
+
+<Explica concepto="numero-de-funciones">
+
+A function from a set with $n$ elements to one with $m$ is built by choosing, for each element of the domain, its
+image. That is $n$ steps with $m$ options: there are $m^n$ functions. Assigning $4$ different tasks to $3$ servers
+can be done in $3^4 = 81$ ways.
+
+- **Injective:** images cannot be repeated, so there are $\frac{m!}{(m-n)!}$ if $n \le m$. If $n > m$ there are
+  none, by the [[principio-del-palomar|pigeonhole principle]].
+- **Bijective:** if $n = m$, there are $n!$; otherwise, none.
+- **Surjective:** with few elements, subtract those that leave someone out. From $4$ tasks to $2$ servers there are
+  $2^4 = 16$ functions, and only $2$ leave a server with nothing (everything to one or everything to the other):
+  $14$ are surjective.
+
+</Explica>
+
+## For practice
+
+1. Out of the $30$ days of a month, how many numbers are multiples of $3$ or of $4$?
+2. Find a domain and a codomain for which $f(x) = \dfrac{2x}{x + 5}$ is bijective.
+3. How many passwords of $5$ lowercase letters (out of $26$) have at least one vowel?
+4. In how many ways can the letters of MATEMATICA be ordered?
+5. You buy $8$ pastries of $3$ types. How many different purchases are there? And if you want at least one of each type?

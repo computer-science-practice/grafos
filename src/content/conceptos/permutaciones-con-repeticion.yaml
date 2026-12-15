@@ -1,0 +1,11 @@
+nombre: { es: "Permutaciones con repetición", en: "Permutations with repetition" }
+tipo: regla
+definicion:
+  es: 'Formas distintas de ordenar $n$ objetos cuando algunos son iguales: se divide $n!$ entre el factorial de las veces que se repite cada uno.'
+  en: 'Different ways to order $n$ objects when some are identical: $n!$ is divided by the factorial of the number of times each one appears.'
+formula: '$\dfrac{n!}{n_1! \, n_2! \cdots n_r!}, \quad n_1 + \dots + n_r = n$'
+ejemplo:
+  es: 'Con las letras de "CASA" se forman $\frac{4!}{2!} = 12$ palabras.'
+  en: 'The letters of "CASA" form $\frac{4!}{2!} = 12$ words.'
+alias: { es: ["anagramas", "coeficiente multinomial"], en: ["anagrams", "multinomial coefficient"] }
+relacionados: [variaciones, combinaciones]

@@ -1,0 +1,10 @@
+nombre: { es: "Cardinal de un conjunto", en: "Cardinality of a set" }
+tipo: definicion
+definicion:
+  es: 'El cardinal de un conjunto finito, $|A|$, es su número de elementos. Dos conjuntos, finitos o infinitos, tienen el mismo cardinal si hay una biyección entre ellos.'
+  en: 'The cardinality of a finite set, $|A|$, is its number of elements. Two sets, finite or infinite, have the same cardinality if there is a bijection between them.'
+ejemplo:
+  es: '$|\{a, b, c\}| = 3$, y un conjunto de $n$ elementos tiene $2^n$ subconjuntos.'
+  en: '$|\{a, b, c\}| = 3$, and a set with $n$ elements has $2^n$ subsets.'
+alias: { es: ["número de elementos", "tamaño de un conjunto", "partes de un conjunto"], en: ["number of elements", "size of a set", "power set"] }
+relacionados: [tipos-de-funcion, conjunto-numerable, principio-del-palomar]

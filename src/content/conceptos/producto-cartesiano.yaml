@@ -1,0 +1,14 @@
+nombre: { es: "Producto cartesiano", en: "Cartesian product" }
+tipo: definicion
+definicion:
+  es: 'El producto cartesiano $A \times B$ es el conjunto de todos los pares ordenados $(a, b)$ con $a \in A$ y $b \in B$.'
+  en: 'The Cartesian product $A \times B$ is the set of all ordered pairs $(a, b)$ with $a \in A$ and $b \in B$.'
+formula: '$|A \times B| = |A| \cdot |B|$'
+ejemplo:
+  es: '$\{1, 2\} \times \{x, y\} = \{(1, x), (1, y), (2, x), (2, y)\}$.'
+  en: '$\{1, 2\} \times \{x, y\} = \{(1, x), (1, y), (2, x), (2, y)\}$.'
+alias: { es: ["par ordenado", "producto de conjuntos"], en: ["ordered pair", "product of sets"] }
+relacionados: [relacion-binaria, funcion, regla-del-producto]
+errores:
+  - es: 'Confundir $(a, b)$ con $\{a, b\}$: en un par importa el orden; en un conjunto, no.'
+    en: 'Confusing $(a, b)$ with $\{a, b\}$: order matters in a pair; in a set it does not.'

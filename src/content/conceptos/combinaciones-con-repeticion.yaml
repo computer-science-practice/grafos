@@ -1,0 +1,14 @@
+nombre: { es: "Combinaciones con repetición", en: "Combinations with repetition" }
+tipo: regla
+definicion:
+  es: 'Formas de elegir $k$ elementos entre $n$ tipos, pudiendo repetir y sin que importe el orden. Es lo mismo que repartir $k$ objetos iguales en $n$ cajas.'
+  en: 'Ways to choose $k$ elements among $n$ types, with repeats allowed and order not mattering. It is the same as sharing $k$ identical objects among $n$ boxes.'
+formula: '$\displaystyle \binom{n + k - 1}{k}$'
+ejemplo:
+  es: 'Seis tareas iguales se reparten entre cuatro servidores de $\binom{9}{6} = 84$ maneras.'
+  en: 'Six identical tasks can be shared among four servers in $\binom{9}{6} = 84$ ways.'
+alias: { es: ["reparto de objetos iguales", "barras y estrellas"], en: ["sharing identical objects", "stars and bars"] }
+relacionados: [combinaciones, variaciones]
+errores:
+  - es: 'Usar $n^k$ para repartir objetos iguales: eso cuenta objetos distintos.'
+    en: 'Using $n^k$ to share identical objects: that counts distinct objects.'

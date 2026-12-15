@@ -1,0 +1,13 @@
+nombre: { es: "Principio del palomar", en: "Pigeonhole principle" }
+tipo: teorema
+definicion:
+  es: 'Si se reparten $n$ objetos en $m$ cajas y $n > m$, alguna caja recibe al menos dos. En general, alguna recibe al menos $\lceil n / m \rceil$.'
+  en: 'If $n$ objects are put into $m$ boxes and $n > m$, some box gets at least two. In general, some box gets at least $\lceil n / m \rceil$.'
+ejemplo:
+  es: 'Entre $13$ personas hay al menos dos nacidas en el mismo mes.'
+  en: 'Among $13$ people, at least two were born in the same month.'
+alias: { es: ["principio de Dirichlet", "principio de las cajas"], en: ["Dirichlet's principle", "box principle"] }
+relacionados: [cardinal, tipos-de-funcion]
+errores:
+  - es: 'Pensar que dice qué caja se repite: solo asegura que hay alguna.'
+    en: 'Thinking it tells you which box repeats: it only guarantees that there is one.'

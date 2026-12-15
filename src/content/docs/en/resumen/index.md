@@ -10,7 +10,7 @@ A condensed version of each topic, meant for review.
 
 ## Foundations
 
-1. Functions and counting
+1. [Functions and counting](tema-1/)
 2. Algorithms and their cost
 
 ## Graph theory

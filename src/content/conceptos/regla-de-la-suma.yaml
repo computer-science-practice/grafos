@@ -1,0 +1,14 @@
+nombre: { es: "Regla de la suma", en: "Sum rule" }
+tipo: regla
+definicion:
+  es: 'Si una elección se divide en casos que no se solapan, el total es la suma de los casos. Si se solapan, hay que restar lo contado dos veces.'
+  en: 'If a choice splits into cases that do not overlap, the total is the sum of the cases. If they overlap, whatever was counted twice must be subtracted.'
+formula: '$|A \cup B| = |A| + |B| - |A \cap B|$'
+ejemplo:
+  es: 'Del $1$ al $100$ hay $50$ pares y $20$ múltiplos de $5$, con $10$ en común: $50 + 20 - 10 = 60$ números son pares o múltiplos de $5$.'
+  en: 'From $1$ to $100$ there are $50$ even numbers and $20$ multiples of $5$, with $10$ in common: $50 + 20 - 10 = 60$ numbers are even or multiples of $5$.'
+alias: { es: ["principio de la suma", "inclusión-exclusión", "contar el complementario"], en: ["sum principle", "inclusion-exclusion", "counting the complement"] }
+relacionados: [regla-del-producto, cardinal]
+errores:
+  - es: 'Sumar casos que se solapan sin restar lo común.'
+    en: 'Adding overlapping cases without subtracting what they share.'

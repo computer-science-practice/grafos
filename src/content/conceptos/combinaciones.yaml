@@ -1,0 +1,14 @@
+nombre: { es: "Combinaciones", en: "Combinations" }
+tipo: regla
+definicion:
+  es: 'Formas de elegir $k$ elementos de $n$ sin repetir y sin que importe el orden, es decir, los subconjuntos de $k$ elementos. Se cuentan con el número combinatorio.'
+  en: 'Ways to choose $k$ elements out of $n$ without repeats when order does not matter, that is, the subsets with $k$ elements. They are counted by the binomial coefficient.'
+formula: '$\displaystyle \binom{n}{k} = \frac{n!}{k! \, (n-k)!}$'
+ejemplo:
+  es: 'De $12$ personas se puede elegir un equipo de $3$ de $\binom{12}{3} = 220$ maneras.'
+  en: 'From $12$ people, a team of $3$ can be chosen in $\binom{12}{3} = 220$ ways.'
+alias: { es: ["número combinatorio", "coeficiente binomial", "subconjuntos de k elementos"], en: ["binomial coefficient", "n choose k", "k-element subsets"] }
+relacionados: [variaciones, combinaciones-con-repeticion, cardinal]
+errores:
+  - es: 'Contar como distintos dos grupos con las mismas personas en otro orden: eso son variaciones.'
+    en: 'Counting two groups with the same people in a different order as different: those are arrangements.'

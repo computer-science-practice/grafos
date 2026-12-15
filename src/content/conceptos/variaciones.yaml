@@ -1,0 +1,14 @@
+nombre: { es: "Variaciones y permutaciones", en: "Arrangements and permutations" }
+tipo: regla
+definicion:
+  es: 'Formas de elegir $k$ elementos de $n$ cuando importa el orden: $n^k$ si se pueden repetir y $\frac{n!}{(n-k)!}$ si no. Ordenar los $n$ elementos es una permutación, y hay $n!$.'
+  en: 'Ways to choose $k$ elements out of $n$ when order matters: $n^k$ if repeats are allowed and $\frac{n!}{(n-k)!}$ if not. Ordering all $n$ elements is a permutation, and there are $n!$.'
+formula: '$VR(n, k) = n^k, \qquad V(n, k) = \dfrac{n!}{(n-k)!}, \qquad P(n) = n!$'
+ejemplo:
+  es: 'Con $10$ participantes, el podio de tres puestos se puede repartir de $10 \cdot 9 \cdot 8 = 720$ maneras.'
+  en: 'With $10$ participants, a three-place podium can be filled in $10 \cdot 9 \cdot 8 = 720$ ways.'
+alias: { es: ["variaciones sin repetición", "variaciones con repetición", "permutación", "factorial"], en: ["arrangements without repetition", "arrangements with repetition", "permutation", "factorial", "k-permutations"] }
+relacionados: [regla-del-producto, combinaciones, numero-de-funciones]
+errores:
+  - es: 'Usar el factorial aunque no se ordenen todos los elementos: para elegir $k$ de $n$ solo se multiplican $k$ factores.'
+    en: 'Using the full factorial when not all elements are ordered: to choose $k$ out of $n$ only $k$ factors are multiplied.'

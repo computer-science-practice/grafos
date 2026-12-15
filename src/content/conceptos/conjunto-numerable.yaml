@@ -1,0 +1,13 @@
+nombre: { es: "Conjunto numerable", en: "Countable set" }
+tipo: definicion
+definicion:
+  es: 'Un conjunto infinito es numerable si sus elementos se pueden poner en una lista, primero, segundo, tercero…, sin dejarse ninguno: es decir, si hay una biyección con $\mathbb{N}$.'
+  en: 'An infinite set is countable if its elements can be put in a list, first, second, third…, without leaving any out: that is, if there is a bijection with $\mathbb{N}$.'
+ejemplo:
+  es: '$\mathbb{N}$, $\mathbb{Z}$ y $\mathbb{Q}$ son numerables; $\mathbb{R}$ no lo es.'
+  en: '$\mathbb{N}$, $\mathbb{Z}$ and $\mathbb{Q}$ are countable; $\mathbb{R}$ is not.'
+alias: { es: ["numerable", "infinito numerable", "no numerable", "diagonal de Cantor"], en: ["countable", "countably infinite", "uncountable", "Cantor's diagonal argument"] }
+relacionados: [cardinal, tipos-de-funcion]
+errores:
+  - es: 'Creer que $\mathbb{Z}$ es "más grande" que $\mathbb{N}$ porque lo contiene: con conjuntos infinitos, la parte puede tener tantos elementos como el todo.'
+    en: 'Believing $\mathbb{Z}$ is "bigger" than $\mathbb{N}$ because it contains it: with infinite sets, a part can have as many elements as the whole.'

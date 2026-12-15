@@ -1,0 +1,14 @@
+nombre: { es: "Número de funciones entre conjuntos finitos", en: "Number of functions between finite sets" }
+tipo: regla
+definicion:
+  es: 'De un conjunto de $n$ elementos en uno de $m$ hay $m^n$ funciones. De ellas, $\frac{m!}{(m-n)!}$ son inyectivas si $n \le m$ (y ninguna si $n > m$), y $n!$ son biyectivas si $n = m$.'
+  en: 'From a set with $n$ elements to one with $m$ there are $m^n$ functions. Of these, $\frac{m!}{(m-n)!}$ are injective if $n \le m$ (and none if $n > m$), and $n!$ are bijective if $n = m$.'
+formula: '$m^n$'
+ejemplo:
+  es: 'De un conjunto de $3$ elementos en uno de $5$ hay $5^3 = 125$ funciones, y $5 \cdot 4 \cdot 3 = 60$ son inyectivas.'
+  en: 'From a set with $3$ elements to one with $5$ there are $5^3 = 125$ functions, and $5 \cdot 4 \cdot 3 = 60$ are injective.'
+alias: { es: ["contar funciones", "número de funciones inyectivas", "número de biyecciones"], en: ["counting functions", "number of injective functions", "number of bijections"] }
+relacionados: [funcion, tipos-de-funcion, variaciones]
+errores:
+  - es: 'Cambiar la base por el exponente: en $m^n$, la base es el tamaño del codominio, donde se elige.'
+    en: 'Swapping base and exponent: in $m^n$, the base is the size of the codomain, where the choice is made.'

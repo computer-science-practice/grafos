@@ -1,0 +1,13 @@
+nombre: { es: "Función inyectiva, sobreyectiva y biyectiva", en: "Injective, surjective and bijective function" }
+tipo: definicion
+definicion:
+  es: 'Una función es inyectiva si elementos distintos tienen imágenes distintas; sobreyectiva (o exhaustiva) si todo elemento del codominio es imagen de alguno; y biyectiva si es las dos cosas.'
+  en: 'A function is injective if different elements have different images; surjective (or onto) if every element of the codomain is the image of some element; and bijective if it is both.'
+ejemplo:
+  es: 'De números enteros en números enteros, $f(x) = x + 1$ es biyectiva; $f(x) = 2x$ es inyectiva pero no sobreyectiva, porque a los impares no llega nadie.'
+  en: 'From integers to integers, $f(x) = x + 1$ is bijective; $f(x) = 2x$ is injective but not surjective, because nothing reaches the odd numbers.'
+alias: { es: ["inyectiva", "sobreyectiva", "exhaustiva", "suprayectiva", "biyectiva", "biyección", "función inversa"], en: ["injective", "one-to-one", "surjective", "onto", "bijective", "bijection", "inverse function"] }
+relacionados: [funcion, cardinal, numero-de-funciones]
+errores:
+  - es: 'Decir que una fórmula es o no inyectiva sin mirar el dominio: $x^2$ no lo es en $\mathbb{R}$, pero sí en $[0, +\infty)$.'
+    en: 'Saying a formula is or is not injective without looking at the domain: $x^2$ is not on $\mathbb{R}$, but it is on $[0, +\infty)$.'

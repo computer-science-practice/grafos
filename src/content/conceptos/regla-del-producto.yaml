@@ -1,0 +1,13 @@
+nombre: { es: "Regla del producto", en: "Product rule" }
+tipo: regla
+definicion:
+  es: 'Si una elección se hace en pasos y el número de opciones de cada paso no depende de lo elegido antes, el total es el producto de las opciones de cada paso.'
+  en: 'If a choice is made in steps and the number of options at each step does not depend on earlier choices, the total is the product of the options at each step.'
+ejemplo:
+  es: 'Un código de dos letras, entre $26$, y una cifra: $26 \cdot 26 \cdot 10 = 6760$ códigos.'
+  en: 'A code with two letters, out of $26$, and one digit: $26 \cdot 26 \cdot 10 = 6760$ codes.'
+alias: { es: ["principio de multiplicación", "principio fundamental del conteo"], en: ["multiplication principle", "fundamental counting principle"] }
+relacionados: [regla-de-la-suma, producto-cartesiano, variaciones]
+errores:
+  - es: 'Multiplicar cuando los pasos son alternativas (o uno u otro): entonces se suma.'
+    en: 'Multiplying when the steps are alternatives (one or the other): then you add.'

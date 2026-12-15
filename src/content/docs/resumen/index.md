@@ -10,7 +10,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## Fundamentos
 
-1. Funciones y conteo
+1. [Funciones y conteo](tema-1/)
 2. Algoritmos y su coste
 
 ## Teoría de grafos

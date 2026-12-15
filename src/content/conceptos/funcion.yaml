@@ -1,0 +1,13 @@
+nombre: { es: "Función", en: "Function" }
+tipo: definicion
+definicion:
+  es: 'Una función $f: A \to B$ asigna a cada elemento de $A$ (el dominio) exactamente un elemento de $B$ (el codominio). La imagen es el conjunto de los elementos de $B$ que alguien recibe.'
+  en: 'A function $f: A \to B$ assigns to each element of $A$ (the domain) exactly one element of $B$ (the codomain). The image is the set of elements of $B$ that are actually reached.'
+ejemplo:
+  es: 'Asignar a cada archivo su tamaño es una función. Asignar a cada persona sus teléfonos no lo es si alguien tiene dos o ninguno.'
+  en: 'Assigning its size to each file is a function. Assigning their phone numbers to each person is not, if someone has two or none.'
+alias: { es: ["aplicación", "dominio", "codominio", "imagen", "antiimagen"], en: ["map", "domain", "codomain", "image", "preimage"] }
+relacionados: [relacion-binaria, tipos-de-funcion, numero-de-funciones]
+errores:
+  - es: 'Pensar que la imagen es siempre todo el codominio: puede haber elementos de $B$ que no reciba nadie.'
+    en: 'Thinking the image is always the whole codomain: there may be elements of $B$ that nothing maps to.'
