@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- algoritmo-eficiente
+enunciado:
+  es: ¿Cuál de estos costes NO es el de un algoritmo eficiente?
+  en: Which of these costs is NOT that of an efficient algorithm?
+opciones:
+- texto:
+    es: Un coste de $O(2^n)$
+    en: A cost of $O(2^n)$
+  correcta: true
+  porque:
+    es: 'Es exponencial: cada elemento más duplica el trabajo.'
+    en: 'It is exponential: each extra element doubles the work.'
+- texto:
+    es: Un coste de $O(n^3)$
+    en: A cost of $O(n^3)$
+  porque:
+    es: Es polinómico, con exponente $3$.
+    en: It is polynomial, with exponent $3$.
+- texto:
+    es: Un coste de $O(n \log n)$
+    en: A cost of $O(n \log n)$
+  porque:
+    es: Crece menos que $n^2$.
+    en: It grows more slowly than $n^2$.
+- texto:
+    es: Un coste de $O(\log n)$
+    en: A cost of $O(\log n)$
+  porque:
+    es: Crece aún menos que $n$.
+    en: It grows even more slowly than $n$.
+pistas:
+- es: Busca el que no tiene por tope ninguna potencia fija de $n$.
+  en: Look for the one not bounded by any fixed power of $n$.
+explicacion:
+  es: Es eficiente el que tiene coste polinómico, $O(n^k)$ con $k$ fijo. La exponencial supera a cualquier
+    potencia.
+  en: An algorithm is efficient if its cost is polynomial, $O(n^k)$ with fixed $k$. The exponential overtakes
+    every power.

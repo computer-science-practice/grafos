@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coste-logaritmico
+- coste-de-bucles
+enunciado:
+  es: Una lista desordenada tiene $n$ elementos, y hay que hacer $n$ búsquedas en ella. Ordenarla cuesta
+    $O(n \log n)$. ¿Cuál es el mejor coste total de estas opciones?
+  en: An unsorted list has $n$ elements, and $n$ searches must be made in it. Sorting costs $O(n \log
+    n)$. Which is the best total cost among these options?
+opciones:
+- texto:
+    es: Es $O(n \log n)$, ordenando una vez y con búsquedas binarias
+    en: It is $O(n \log n)$, sorting once and using binary searches
+  correcta: true
+  porque:
+    es: $O(n \log n)$ de ordenar más $n$ búsquedas de $O(\log n)$.
+    en: $O(n \log n)$ for sorting plus $n$ searches of $O(\log n)$.
+- texto:
+    es: Es $O(\log n)$, porque la búsqueda binaria es muy rápida
+    en: It is $O(\log n)$, because binary search is very fast
+  porque:
+    es: Eso es una sola búsqueda, sin contar la ordenación.
+    en: That is a single search, without counting the sorting.
+- texto:
+    es: Es $O(n^2 \log n)$, ordenando antes de cada búsqueda
+    en: It is $O(n^2 \log n)$, sorting before each search
+  porque:
+    es: Basta con ordenar una vez.
+    en: Sorting once is enough.
+- texto:
+    es: Es $O(n^2)$, mirando uno a uno en cada búsqueda
+    en: It is $O(n^2)$, checking one by one in each search
+  porque:
+    es: Se puede hacer mejor ordenando antes.
+    en: Sorting first does better.
+pistas:
+- es: Calcula lo que cuesta preparar la lista y lo que cuestan todas las búsquedas juntas.
+  en: Work out the cost of preparing the list and that of all the searches together.
+explicacion:
+  es: Ordenar cuesta $O(n \log n)$ y las $n$ búsquedas binarias, otro $O(n \log n)$. Seguidos, queda $O(n
+    \log n)$.
+  en: Sorting costs $O(n \log n)$ and the $n$ binary searches another $O(n \log n)$. One after the other,
+    $O(n \log n)$ remains.

@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- coste-logaritmico
+enunciado:
+  es: ¿Cuántos elementos mira como mucho la búsqueda binaria en una lista ordenada de $100$ elementos?
+  en: At most how many elements does binary search look at in a sorted list of $100$ elements?
+respuesta:
+  numero: 7
+pistas:
+- es: En cada paso queda como mucho la mitad.
+  en: At each step, at most half is left.
+explicacion:
+  es: Son $\lfloor \log_2 100 \rfloor + 1$. Como $2^{6} = 64 \le 100 < 2^{7} = 128$, son $7$.
+  en: It is $\lfloor \log_2 100 \rfloor + 1$. Since $2^{6} = 64 \le 100 < 2^{7} = 128$, the answer is
+    $7$.

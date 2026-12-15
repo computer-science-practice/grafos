@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- coste-logaritmico
+enunciado:
+  es: ¿Cuántos elementos mira como mucho la búsqueda binaria en una lista ordenada de $60$ elementos?
+  en: At most how many elements does binary search look at in a sorted list of $60$ elements?
+respuesta:
+  numero: 6
+pistas:
+- es: En cada paso queda como mucho la mitad.
+  en: At each step, at most half is left.
+explicacion:
+  es: Son $\lfloor \log_2 60 \rfloor + 1$. Como $2^{5} = 32 \le 60 < 2^{6} = 64$, son $6$.
+  en: It is $\lfloor \log_2 60 \rfloor + 1$. Since $2^{5} = 32 \le 60 < 2^{6} = 64$, the answer is $6$.

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ordenes-de-crecimiento
+- notacion-o
+enunciado:
+  es: Un algoritmo hace $T(n) = 6n^2 + 40n + 9$ operaciones. ¿Cuál es su orden, con el tope más ajustado?
+  en: An algorithm performs $T(n) = 6n^2 + 40n + 9$ operations. What is its order, with the tightest bound?
+opciones:
+- texto:
+    es: Orden $O(n)$
+    en: Order $O(n)$
+  porque:
+    es: 'Se queda corto: hay un término que crece más.'
+    en: 'Too small: one of the terms grows faster.'
+- texto:
+    es: Orden $O(n \log n)$
+    en: Order $O(n \log n)$
+  porque:
+    es: 'Se queda corto: hay un término que crece más.'
+    en: 'Too small: one of the terms grows faster.'
+- texto:
+    es: Orden $O(n^2)$
+    en: Order $O(n^2)$
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Orden $O(n^3)$
+    en: Order $O(n^3)$
+  porque:
+    es: Es un tope, pero hay uno más ajustado.
+    en: It is a bound, but there is a tighter one.
+pistas:
+- es: Pregúntate qué término es el que más pesa cuando $n$ es enorme.
+  en: Ask which term weighs the most when $n$ is huge.
+explicacion:
+  es: 'El término que más crece es $6n^2$. Las constantes se quitan: es $O(n^2)$.'
+  en: 'The fastest-growing term is $6n^2$. Constants are dropped: it is $O(n^2)$.'

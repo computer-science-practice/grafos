@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- algoritmo
+- coste-logaritmico
+enunciado:
+  es: ¿Qué valor devuelve este algoritmo con $n = 40$?
+  en: What value does this algorithm return for $n = 40$?
+figura:
+  codigo:
+    es: "función f(n)\n    c ← 0\n    mientras n > 1\n        n ← parte entera de n / 2\n        c ← c\
+      \ + 1\n    devolver c"
+    en: "function f(n)\n    c ← 0\n    while n > 1\n        n ← integer part of n / 2\n        c ← c +\
+      \ 1\n    return c"
+respuesta:
+  numero: 5
+pistas:
+- es: Escribe cómo va cambiando $n$ en cada vuelta.
+  en: Write down how $n$ changes in each pass.
+explicacion:
+  es: 'Cuenta cuántas veces se puede partir $n$ por la mitad hasta llegar a $1$: es $\lfloor \log_2 n
+    \rfloor$. Con $n = 40$, devuelve $5$.'
+  en: 'It counts how many times $n$ can be halved until reaching $1$: that is $\lfloor \log_2 n \rfloor$.
+    For $n = 40$, it returns $5$.'

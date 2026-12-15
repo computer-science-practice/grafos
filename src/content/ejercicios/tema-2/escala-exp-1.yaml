@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- ordenes-de-crecimiento
+- algoritmo-eficiente
+enunciado:
+  es: Un algoritmo que hace $2^n$ operaciones tarda $1$ segundo con $n = 30$. ¿Cuántos segundos tardará
+    con $n = 35$?
+  en: An algorithm that performs $2^n$ operations takes $1$ second for $n = 30$. How many seconds will
+    it take for $n = 35$?
+respuesta:
+  numero: 32
+pistas:
+- es: Mira qué le pasa a $2^n$ cuando $n$ crece en uno.
+  en: See what happens to $2^n$ when $n$ grows by one.
+explicacion:
+  es: 'Cada elemento más duplica el tiempo. Se añaden $5$: $1 \cdot 2^5 = 32$ segundos.'
+  en: 'Each extra element doubles the time. $5$ are added: $1 \cdot 2^5 = 32$ seconds.'

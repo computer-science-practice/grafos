@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- coste-logaritmico
+enunciado:
+  es: Se busca el $31$ con la búsqueda binaria en la lista ordenada $3, 8, 12, 19, 25, 31, 44$. ¿Qué elementos
+    de la lista se miran, en orden? (La posición del centro se redondea hacia abajo.)
+  en: Binary search is used to look for $31$ in the sorted list $3, 8, 12, 19, 25, 31, 44$. Which elements
+    of the list are looked at, in order? (The middle position is rounded down.)
+respuesta:
+  lista:
+  - 19
+  - 31
+pistas:
+- es: Hay $7$ elementos. ¿En qué puesto está el del centro?
+  en: There are $7$ elements. Which position is the middle one in?
+explicacion:
+  es: 'Se mira el del centro, $19$, y se sigue por la mitad donde puede estar el $31$: $19, 31$. Ahí se
+    encuentra.'
+  en: 'The middle one, $19$, is looked at first, and the search goes on in the half where $31$ can be:
+    $19, 31$. There it is found.'

@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- algoritmo
+enunciado:
+  es: ¿Qué valor devuelve este algoritmo con $n = 8$?
+  en: What value does this algorithm return for $n = 8$?
+figura:
+  codigo:
+    es: "función f(n)\n    s ← 0\n    para i ← 1 hasta n\n        s ← s + 2 · i\n    devolver s"
+    en: "function f(n)\n    s ← 0\n    for i ← 1 to n\n        s ← s + 2 · i\n    return s"
+respuesta:
+  numero: 72
+pistas:
+- es: Haz una tabla con el valor de $s$ tras cada vuelta.
+  en: Make a table with the value of $s$ after each pass.
+explicacion:
+  es: Se van sumando los pares $2, 4, \dots, 2n$. Con $n = 8$, devuelve $72$.
+  en: It adds up the even numbers $2, 4, \dots, 2n$. For $n = 8$, it returns $72$.

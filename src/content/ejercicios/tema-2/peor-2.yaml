@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- caso-peor
+enunciado:
+  es: ¿Verdadero o falso? Salvo que se diga otra cosa, el coste de un algoritmo es el de su caso mejor.
+  en: True or false? Unless stated otherwise, the cost of an algorithm is that of its best case.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: ¿Qué caso te da una garantía sobre lo que puede tardar?
+  en: Which case gives you a guarantee about how long it may take?
+explicacion:
+  es: 'Se usa el **caso peor**, porque es una garantía: con una entrada de ese tamaño nunca tardará más.'
+  en: 'The **worst case** is used, because it is a guarantee: with an input of that size it will never
+    take longer.'

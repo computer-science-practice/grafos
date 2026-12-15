@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- ordenes-de-crecimiento
+enunciado:
+  es: ¿Verdadero o falso? Si el algoritmo A es $\Theta(n)$ y el B es $\Theta(n^2)$, A hace menos operaciones
+    que B con cualquier tamaño.
+  en: True or false? If algorithm A is $\Theta(n)$ and B is $\Theta(n^2)$, A performs fewer operations
+    than B for every size.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: Prueba con $A = 100n$ y $B = n^2$ en tamaños pequeños.
+  en: Try $A = 100n$ and $B = n^2$ for small sizes.
+explicacion:
+  es: El orden dice qué pasa a partir de cierto tamaño. Con $100n$ y $n^2$, B hace menos operaciones mientras
+    $n < 100$.
+  en: The order tells what happens beyond a certain size. With $100n$ and $n^2$, B performs fewer operations
+    while $n < 100$.

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- ordenes-de-crecimiento
+- notacion-o
+enunciado:
+  es: ¿De qué orden es $T(n) = n! + 5 \cdot 2^n$? Da el tope más ajustado.
+  en: What is the order of $T(n) = n! + 5 \cdot 2^n$? Give the tightest bound.
+opciones:
+- texto:
+    es: Orden $O(n^3)$
+    en: Order $O(n^3)$
+  porque:
+    es: 'Se queda corto: hay un término que crece más.'
+    en: 'Too small: one of the terms grows faster.'
+- texto:
+    es: Orden $O(n^4)$
+    en: Order $O(n^4)$
+  porque:
+    es: 'Se queda corto: hay un término que crece más.'
+    en: 'Too small: one of the terms grows faster.'
+- texto:
+    es: Orden $O(2^n)$
+    en: Order $O(2^n)$
+  porque:
+    es: 'Se queda corto: hay un término que crece más.'
+    en: 'Too small: one of the terms grows faster.'
+- texto:
+    es: Orden $O(n!)$
+    en: Order $O(n!)$
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Quita los paréntesis, si los hay, y mira qué término manda.
+  en: Expand the brackets, if any, and see which term dominates.
+explicacion:
+  es: 'El factorial crece más que la exponencial: cada factor nuevo es $n$, no $2$. Es $O(n!)$.'
+  en: 'The factorial grows faster than the exponential: each new factor is $n$, not $2$. It is $O(n!)$.'

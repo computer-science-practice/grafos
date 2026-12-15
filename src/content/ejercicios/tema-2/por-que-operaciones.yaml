@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coste-de-un-algoritmo
+enunciado:
+  es: ¿Por qué se cuentan operaciones en lugar de medir segundos?
+  en: Why do we count operations instead of measuring seconds?
+opciones:
+- texto:
+    es: Porque todos los algoritmos tardan lo mismo
+    en: Because all algorithms take the same time
+  porque:
+    es: 'Justo al revés: lo que interesa es en qué se diferencian.'
+    en: 'Quite the opposite: what matters is how they differ.'
+- texto:
+    es: Porque los ordenadores no miden bien el tiempo
+    en: Because computers cannot measure time well
+  porque:
+    es: Lo miden bien, pero el resultado solo vale para esa máquina.
+    en: They measure it well, but the result only holds for that machine.
+- texto:
+    es: Porque así no importa el tamaño de la entrada
+    en: Because then the size of the input does not matter
+  porque:
+    es: El coste se da en función de ese tamaño.
+    en: The cost is given in terms of that size.
+- texto:
+    es: Porque los segundos dependen del ordenador y del lenguaje
+    en: Because seconds depend on the computer and the language
+  correcta: true
+  porque:
+    es: El número de operaciones es del algoritmo, no de la máquina.
+    en: The number of operations belongs to the algorithm, not to the machine.
+pistas:
+- es: Imagina que ejecutas el mismo programa en dos ordenadores distintos.
+  en: Imagine running the same program on two different computers.
+explicacion:
+  es: El número de operaciones elementales en función del tamaño $n$ permite comparar algoritmos sin depender
+    de la máquina ni del lenguaje.
+  en: The number of elementary operations as a function of the size $n$ lets us compare algorithms independently
+    of machine and language.

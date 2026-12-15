@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- ordenes-de-crecimiento
+enunciado:
+  es: El algoritmo A hace $100n$ operaciones y el B, $n^2$. ¿Para qué tamaño $n \ge 1$ hacen las mismas?
+  en: Algorithm A performs $100n$ operations and B, $n^2$. For what size $n \ge 1$ do they perform the
+    same number?
+respuesta:
+  numero: 100
+pistas:
+- es: Iguala los dos costes.
+  en: Set the two costs equal.
+explicacion:
+  es: De $n^2 = 100n$ sale $n = 100$. Antes es mejor B, aunque su orden sea peor; a partir de ahí, A gana
+    cada vez por más.
+  en: From $n^2 = 100n$ we get $n = 100$. Below that B is better, although its order is worse; beyond
+    it, A wins by more and more.

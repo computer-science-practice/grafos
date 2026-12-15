@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- algoritmo-eficiente
+enunciado:
+  es: Un programa hace $n^2$ operaciones. Se compra un ordenador $100$ veces más rápido. En el mismo tiempo
+    que antes, ¿por cuánto se multiplica el tamaño máximo $n$ que se puede resolver?
+  en: A program performs $n^2$ operations. You buy a computer $100$ times faster. In the same time as
+    before, by how much is the largest solvable size $n$ multiplied?
+respuesta:
+  numero: 10
+pistas:
+- es: Ahora caben $100$ veces más operaciones. ¿Qué tamaño las gasta?
+  en: Now $100$ times more operations fit. Which size uses them up?
+explicacion:
+  es: 'Se busca $r$ con $(rn)^2 = 100 \cdot n^2$, es decir, $r^2 = 100$: $r = 10$.'
+  en: 'We look for $r$ with $(rn)^2 = 100 \cdot n^2$, that is, $r^2 = 100$: $r = 10$.'

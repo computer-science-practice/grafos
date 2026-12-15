@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- algoritmo
+enunciado:
+  es: ¿Cuál de estas condiciones NO hace falta para que algo sea un algoritmo?
+  en: Which of these conditions is NOT needed for something to be an algorithm?
+opciones:
+- texto:
+    es: Que sus pasos sean precisos
+    en: That its steps are precise
+  porque:
+    es: Quien lo sigue no puede tener que adivinar nada.
+    en: Whoever follows it must not have to guess anything.
+- texto:
+    es: Que dé la respuesta correcta
+    en: That it gives the right answer
+  porque:
+    es: Un método que falla con alguna entrada válida no resuelve el problema.
+    en: A method that fails for some valid input does not solve the problem.
+- texto:
+    es: Que termine para cualquier entrada válida
+    en: That it finishes for any valid input
+  porque:
+    es: Si a veces no termina, no es un algoritmo.
+    en: If it sometimes never finishes, it is not an algorithm.
+- texto:
+    es: Que sea el método más rápido posible
+    en: That it is the fastest possible method
+  correcta: true
+  porque:
+    es: Un algoritmo lento sigue siendo un algoritmo.
+    en: A slow algorithm is still an algorithm.
+pistas:
+- es: Separa lo que es imprescindible de lo que es deseable.
+  en: Separate what is essential from what is desirable.
+explicacion:
+  es: 'Un algoritmo tiene pasos precisos, termina siempre y acierta con cualquier entrada válida. La rapidez
+    se estudia aparte: es su coste.'
+  en: 'An algorithm has precise steps, always finishes and is right for any valid input. Speed is studied
+    separately: it is its cost.'

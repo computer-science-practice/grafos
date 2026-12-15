@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- algoritmo
+enunciado:
+  es: Has probado un algoritmo con $1000$ entradas y siempre ha acertado. ¿Qué puedes asegurar?
+  en: You have tested an algorithm with $1000$ inputs and it was always right. What can you be sure of?
+opciones:
+- texto:
+    es: Que es eficiente con entradas grandes
+    en: That it is efficient for large inputs
+  porque:
+    es: Acertar no dice nada de lo que tarda.
+    en: Being right says nothing about how long it takes.
+- texto:
+    es: Que acierta con esas entradas, pero no con todas
+    en: That it is right for those inputs, but not for all
+  correcta: true
+  porque:
+    es: Una entrada sin probar puede fallar.
+    en: An untested input may fail.
+- texto:
+    es: Que termina siempre, sea cual sea la entrada
+    en: That it always finishes, whatever the input
+  porque:
+    es: Solo ha terminado con las que has probado.
+    en: It has only finished for the ones you tested.
+- texto:
+    es: Que es correcto para cualquier entrada válida
+    en: That it is correct for any valid input
+  porque:
+    es: Para eso hace falta un razonamiento que sirva para todas.
+    en: That needs an argument that covers them all.
+pistas:
+- es: ¿Cuántas entradas posibles quedan sin probar?
+  en: How many possible inputs remain untested?
+explicacion:
+  es: Las pruebas pueden encontrar fallos, pero no demostrar que no los hay. Que es correcto se demuestra
+    con un razonamiento.
+  en: Tests can find mistakes, but they cannot prove there are none. Correctness is shown with an argument.

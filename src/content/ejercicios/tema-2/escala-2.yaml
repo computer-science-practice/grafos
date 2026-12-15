@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- notacion-o
+- ordenes-de-crecimiento
+enunciado:
+  es: Un algoritmo cuyo tiempo crece como $n$ tarda $5$ segundos con $n = 2000$. ¿Cuántos segundos tardará,
+    más o menos, con $n = 14\,000$?
+  en: An algorithm whose time grows as $n$ takes $5$ seconds for $n = 2000$. Roughly how many seconds
+    will it take for $n = 14\,000$?
+respuesta:
+  numero: 35
+pistas:
+- es: ¿Por cuánto se ha multiplicado $n$? ¿Y qué le pasa entonces a $n$?
+  en: By how much has $n$ been multiplied? And what does that do to $n$?
+explicacion:
+  es: '$n$ se multiplica por $7$, así que $n$ se multiplica por $7$: $5 \cdot 7 = 35$ segundos.'
+  en: '$n$ is multiplied by $7$, so $n$ is multiplied by $7$: $5 \cdot 7 = 35$ seconds.'

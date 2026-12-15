@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- notacion-o
+enunciado:
+  es: ¿Verdadero o falso? Un algoritmo que hace $5n$ operaciones es $O(n^2)$.
+  en: True or false? An algorithm that performs $5n$ operations is $O(n^2)$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Recuerda que la notación O pone un techo.
+  en: Remember that O notation sets a ceiling.
+explicacion:
+  es: 'La O es un tope, no una igualdad: $5n \le 5n^2$ para $n \ge 1$. Es cierto, aunque es más útil decir
+    que es $O(n)$.'
+  en: 'O is a bound, not an equality: $5n \le 5n^2$ for $n \ge 1$. It is true, although it is more useful
+    to say it is $O(n)$.'

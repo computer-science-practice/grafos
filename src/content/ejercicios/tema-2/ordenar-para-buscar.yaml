@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coste-logaritmico
+- coste-de-bucles
+enunciado:
+  es: Tienes una lista desordenada de $n$ elementos y solo vas a buscar una cosa. Ordenarla cuesta $O(n
+    \log n)$. ¿Qué conviene?
+  en: You have an unsorted list of $n$ elements and will search for just one thing. Sorting costs $O(n
+    \log n)$. What is best?
+opciones:
+- texto:
+    es: Buscar uno a uno, sin ordenar
+    en: Search one by one, without sorting
+  correcta: true
+  porque:
+    es: Cuesta $O(n)$, menos que solo ordenar.
+    en: It costs $O(n)$, less than sorting alone.
+- texto:
+    es: Ordenar y hacer una búsqueda binaria
+    en: Sort and then do a binary search
+  porque:
+    es: Ordenar ya cuesta $O(n \log n)$, más que mirar todos.
+    en: Sorting alone costs $O(n \log n)$, more than checking them all.
+- texto:
+    es: Da igual, las dos opciones son $O(n)$
+    en: It makes no difference, both are $O(n)$
+  porque:
+    es: Ordenar crece más que $n$.
+    en: Sorting grows faster than $n$.
+- texto:
+    es: Hacer una búsqueda binaria directamente
+    en: Do a binary search directly
+  porque:
+    es: 'La lista no está ordenada: puede descartar la mitad equivocada.'
+    en: 'The list is not sorted: it may discard the wrong half.'
+pistas:
+- es: Suma el coste de todos los pasos de cada opción.
+  en: Add up the cost of all the steps of each option.
+explicacion:
+  es: Ordenar y buscar cuesta $O(n \log n) + O(\log n) = O(n \log n)$; mirar uno a uno, $O(n)$. Ordenar
+    compensa cuando se van a hacer muchas búsquedas.
+  en: Sorting and searching costs $O(n \log n) + O(\log n) = O(n \log n)$; checking one by one, $O(n)$.
+    Sorting pays off when many searches will be made.

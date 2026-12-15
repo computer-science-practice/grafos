@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- ordenes-de-crecimiento
+- notacion-o
+enunciado:
+  es: ¿De qué orden es $T(n) = n^2(\log n + 4) + 10n^2$? Da el tope más ajustado.
+  en: What is the order of $T(n) = n^2(\log n + 4) + 10n^2$? Give the tightest bound.
+opciones:
+- texto:
+    es: Orden $O(n \log n)$
+    en: Order $O(n \log n)$
+  porque:
+    es: 'Se queda corto: hay un término que crece más.'
+    en: 'Too small: one of the terms grows faster.'
+- texto:
+    es: Orden $O(n^2)$
+    en: Order $O(n^2)$
+  porque:
+    es: 'Se queda corto: hay un término que crece más.'
+    en: 'Too small: one of the terms grows faster.'
+- texto:
+    es: Orden $O(n^2 \log n)$
+    en: Order $O(n^2 \log n)$
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Orden $O(n^3)$
+    en: Order $O(n^3)$
+  porque:
+    es: Es un tope, pero hay uno más ajustado.
+    en: It is a bound, but there is a tighter one.
+pistas:
+- es: Quita los paréntesis, si los hay, y mira qué término manda.
+  en: Expand the brackets, if any, and see which term dominates.
+explicacion:
+  es: Al multiplicar aparece $n^2 \log n$, que crece más que los términos con $n^2$. Es $O(n^2 \log n)$.
+  en: Multiplying out gives $n^2 \log n$, which grows faster than the terms with $n^2$. It is $O(n^2 \log
+    n)$.

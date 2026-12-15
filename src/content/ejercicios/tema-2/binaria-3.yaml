@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- coste-logaritmico
+enunciado:
+  es: Se busca el $47$ con la búsqueda binaria en la lista ordenada $2, 6, 11, 17, 20, 26, 34, 39, 47,
+    55, 60, 72$. ¿Qué elementos de la lista se miran, en orden? (La posición del centro se redondea hacia
+    abajo.)
+  en: Binary search is used to look for $47$ in the sorted list $2, 6, 11, 17, 20, 26, 34, 39, 47, 55,
+    60, 72$. Which elements of the list are looked at, in order? (The middle position is rounded down.)
+respuesta:
+  lista:
+  - 26
+  - 47
+pistas:
+- es: Hay $12$ elementos. ¿En qué puesto está el del centro?
+  en: There are $12$ elements. Which position is the middle one in?
+explicacion:
+  es: 'Se mira el del centro, $26$, y se sigue por la mitad donde puede estar el $47$: $26, 47$. Ahí se
+    encuentra.'
+  en: 'The middle one, $26$, is looked at first, and the search goes on in the half where $47$ can be:
+    $26, 47$. There it is found.'

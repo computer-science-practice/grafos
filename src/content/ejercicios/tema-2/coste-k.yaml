@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coste-de-bucles
+enunciado:
+  es: ¿De qué orden es el número de operaciones de este algoritmo? Da el tope más ajustado.
+  en: What is the order of the number of operations of this algorithm? Give the tightest bound.
+figura:
+  codigo:
+    es: "función f(n)\n    c ← 0\n    i ← n\n    mientras i > 0\n        para j ← 1 hasta n\n        \
+      \    c ← c + 1\n        i ← i − 5\n    devolver c"
+    en: "function f(n)\n    c ← 0\n    i ← n\n    while i > 0\n        for j ← 1 to n\n            c ←\
+      \ c + 1\n        i ← i − 5\n    return c"
+opciones:
+- texto:
+    es: Orden $O(n)$
+    en: Order $O(n)$
+  porque:
+    es: 'Se queda corto: crece menos que el algoritmo.'
+    en: 'Too small: it grows more slowly.'
+- texto:
+    es: Orden $O(n \log n)$
+    en: Order $O(n \log n)$
+  porque:
+    es: 'Se queda corto: crece menos que el algoritmo.'
+    en: 'Too small: it grows more slowly.'
+- texto:
+    es: Orden $O(n^2)$
+    en: Order $O(n^2)$
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Orden $O(n^3)$
+    en: Order $O(n^3)$
+  porque:
+    es: Es un tope, pero hay uno más ajustado.
+    en: It is a bound, but there is a tighter one.
+pistas:
+- es: Cuenta las vueltas de cada bucle y fíjate en si van seguidos o uno dentro de otro.
+  en: Count the passes of each loop, and notice whether they run one after the other or nested.
+explicacion:
+  es: '$i$ baja de $5$ en $5$: da unas $n/5$ vueltas, y en cada una el bucle interior da $n$. Son $n^2/5$
+    operaciones: $O(n^2)$.'
+  en: '$i$ goes down in steps of $5$: about $n/5$ passes, and in each one the inner loop runs $n$ times.
+    That is $n^2/5$ operations: $O(n^2)$.'

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- coste-de-bucles
+- coste-logaritmico
+enunciado:
+  es: ¿De qué orden es el número de operaciones de este algoritmo? Da el tope más ajustado.
+  en: What is the order of the number of operations of this algorithm? Give the tightest bound.
+figura:
+  codigo:
+    es: "función f(n)\n    c ← 0\n    para i ← 1 hasta n\n        k ← n\n        mientras k > 1\n    \
+      \        k ← parte entera de k / 2\n            c ← c + 1\n    devolver c"
+    en: "function f(n)\n    c ← 0\n    for i ← 1 to n\n        k ← n\n        while k > 1\n          \
+      \  k ← integer part of k / 2\n            c ← c + 1\n    return c"
+opciones:
+- texto:
+    es: Orden $O(\log n)$
+    en: Order $O(\log n)$
+  porque:
+    es: 'Se queda corto: crece menos que el algoritmo.'
+    en: 'Too small: it grows more slowly.'
+- texto:
+    es: Orden $O(n)$
+    en: Order $O(n)$
+  porque:
+    es: 'Se queda corto: crece menos que el algoritmo.'
+    en: 'Too small: it grows more slowly.'
+- texto:
+    es: Orden $O(n \log n)$
+    en: Order $O(n \log n)$
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Orden $O(n^2)$
+    en: Order $O(n^2)$
+  porque:
+    es: Es un tope, pero hay uno más ajustado.
+    en: It is a bound, but there is a tighter one.
+pistas:
+- es: Cuenta las vueltas de cada bucle y fíjate en si van seguidos o uno dentro de otro.
+  en: Count the passes of each loop, and notice whether they run one after the other or nested.
+explicacion:
+  es: 'El bucle interior da unas $\log_2 n$ vueltas y se repite $n$ veces: $O(n \log n)$.'
+  en: 'The inner loop makes about $\log_2 n$ passes and is repeated $n$ times: $O(n \log n)$.'

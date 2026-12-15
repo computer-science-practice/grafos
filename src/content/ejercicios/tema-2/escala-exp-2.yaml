@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- ordenes-de-crecimiento
+- algoritmo-eficiente
+enunciado:
+  es: Un algoritmo que hace $2^n$ operaciones tarda $5$ segundos con $n = 40$. ¿Cuántos segundos tardará
+    con $n = 46$?
+  en: An algorithm that performs $2^n$ operations takes $5$ seconds for $n = 40$. How many seconds will
+    it take for $n = 46$?
+respuesta:
+  numero: 320
+pistas:
+- es: Mira qué le pasa a $2^n$ cuando $n$ crece en uno.
+  en: See what happens to $2^n$ when $n$ grows by one.
+explicacion:
+  es: 'Cada elemento más duplica el tiempo. Se añaden $6$: $5 \cdot 2^6 = 320$ segundos.'
+  en: 'Each extra element doubles the time. $6$ are added: $5 \cdot 2^6 = 320$ seconds.'

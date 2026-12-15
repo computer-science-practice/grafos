@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- coste-logaritmico
+enunciado:
+  es: Se busca el $9$ con la búsqueda binaria en la lista ordenada $5, 9, 14, 22, 27, 35, 41, 58, 63$.
+    ¿Qué elementos de la lista se miran, en orden? (La posición del centro se redondea hacia abajo.)
+  en: Binary search is used to look for $9$ in the sorted list $5, 9, 14, 22, 27, 35, 41, 58, 63$. Which
+    elements of the list are looked at, in order? (The middle position is rounded down.)
+respuesta:
+  lista:
+  - 27
+  - 9
+pistas:
+- es: Hay $9$ elementos. ¿En qué puesto está el del centro?
+  en: There are $9$ elements. Which position is the middle one in?
+explicacion:
+  es: 'Se mira el del centro, $27$, y se sigue por la mitad donde puede estar el $9$: $27, 9$. Ahí se
+    encuentra.'
+  en: 'The middle one, $27$, is looked at first, and the search goes on in the half where $9$ can be:
+    $27, 9$. There it is found.'

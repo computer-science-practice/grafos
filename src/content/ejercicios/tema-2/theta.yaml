@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- notacion-o
+enunciado:
+  es: ¿Cuál de estas funciones es $\Theta(n^2)$?
+  en: Which of these functions is $\Theta(n^2)$?
+opciones:
+- texto:
+    es: La función $n^3 + n^2$
+    en: The function $n^3 + n^2$
+  porque:
+    es: Manda $n^3$.
+    en: $n^3$ dominates.
+- texto:
+    es: La función $500n$
+    en: The function $500n$
+  porque:
+    es: Es $O(n^2)$, pero $n^2$ no es $O(n)$.
+    en: It is $O(n^2)$, but $n^2$ is not $O(n)$.
+- texto:
+    es: La función $4n^2 + 30n$
+    en: The function $4n^2 + 30n$
+  correcta: true
+  porque:
+    es: Crece igual que $n^2$, salvo constantes.
+    en: It grows like $n^2$, up to constants.
+- texto:
+    es: La función $n^2 \log n$
+    en: The function $n^2 \log n$
+  porque:
+    es: 'Crece más que $n^2$: ninguna constante lo tapa.'
+    en: 'It grows faster than $n^2$: no constant bounds it.'
+pistas:
+- es: 'Tiene que crecer como $n^2$: ni más ni menos.'
+  en: 'It has to grow like $n^2$: no more, no less.'
+explicacion:
+  es: $f$ es $\Theta(g)$ si cada una es O de la otra. $4n^2 + 30n \le 34n^2$ y $n^2 \le 4n^2 + 30n$, así
+    que se cumplen las dos.
+  en: $f$ is $\Theta(g)$ if each is O of the other. $4n^2 + 30n \le 34n^2$ and $n^2 \le 4n^2 + 30n$, so
+    both hold.

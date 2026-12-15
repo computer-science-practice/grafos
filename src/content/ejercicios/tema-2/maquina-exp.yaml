@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- algoritmo-eficiente
+enunciado:
+  es: Un programa hace $2^n$ operaciones y en una hora resuelve casos de hasta $n = 45$. Con un ordenador
+    $64$ veces más rápido, ¿cuál es el mayor $n$ que resuelve en una hora?
+  en: A program performs $2^n$ operations and in one hour it solves cases of up to $n = 45$. With a computer
+    $64$ times faster, what is the largest $n$ it solves in one hour?
+respuesta:
+  numero: 51
+pistas:
+- es: Escribe $64$ de otra forma y júntalo con $2^{45}$.
+  en: Write $64$ in another way and combine it with $2^{45}$.
+explicacion:
+  es: 'En una hora caben $64 \cdot 2^{45} = 2^6 \cdot 2^{45} = 2^{51}$ operaciones: $n = 51$. Un ordenador
+    $64$ veces más rápido solo añade $6$ elementos.'
+  en: 'One hour now fits $64 \cdot 2^{45} = 2^6 \cdot 2^{45} = 2^{51}$ operations: $n = 51$. A computer
+    $64$ times faster adds only $6$ elements.'

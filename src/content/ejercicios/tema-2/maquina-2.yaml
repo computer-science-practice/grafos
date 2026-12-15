@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- algoritmo-eficiente
+enunciado:
+  es: Un programa hace $n^3$ operaciones. Se compra un ordenador $8$ veces más rápido. En el mismo tiempo
+    que antes, ¿por cuánto se multiplica el tamaño máximo $n$ que se puede resolver?
+  en: A program performs $n^3$ operations. You buy a computer $8$ times faster. In the same time as before,
+    by how much is the largest solvable size $n$ multiplied?
+respuesta:
+  numero: 2
+pistas:
+- es: Ahora caben $8$ veces más operaciones. ¿Qué tamaño las gasta?
+  en: Now $8$ times more operations fit. Which size uses them up?
+explicacion:
+  es: 'Se busca $r$ con $(rn)^3 = 8 \cdot n^3$, es decir, $r^3 = 8$: $r = 2$.'
+  en: 'We look for $r$ with $(rn)^3 = 8 \cdot n^3$, that is, $r^3 = 8$: $r = 2$.'

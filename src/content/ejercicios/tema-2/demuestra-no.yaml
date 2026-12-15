@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- notacion-o
+enunciado:
+  es: ¿Por qué $n^2$ no es $O(n)$?
+  en: Why is $n^2$ not $O(n)$?
+opciones:
+- texto:
+    es: Porque con $n = 1$ las dos funciones valen lo mismo
+    en: Because for $n = 1$ both functions have the same value
+  porque:
+    es: Un valor concreto no dice nada del crecimiento.
+    en: A single value says nothing about growth.
+- texto:
+    es: Porque ninguna $c$ cumple $n^2 \le c \cdot n$ con todo $n$ grande
+    en: Because no $c$ satisfies $n^2 \le c \cdot n$ for every large $n$
+  correcta: true
+  porque:
+    es: Haría falta $n \le c$ para todos los $n$ grandes, y es imposible.
+    en: It would need $n \le c$ for every large $n$, which is impossible.
+- texto:
+    es: Porque $n^2$ es mayor que $n$ para cualquier número $n$
+    en: Because $n^2$ is greater than $n$ for every number $n$
+  porque:
+    es: Con $2n$ y $n$ pasa lo mismo, y $2n$ sí es $O(n)$.
+    en: The same happens with $2n$ and $n$, and $2n$ is $O(n)$.
+- texto:
+    es: Porque $n^2$ lleva un exponente y $n$ no lo lleva
+    en: Because $n^2$ has an exponent and $n$ does not
+  porque:
+    es: Lo que cuenta es la definición, no cómo se escriben.
+    en: What counts is the definition, not how they are written.
+pistas:
+- es: Escribe la definición y simplifica la desigualdad.
+  en: Write the definition and simplify the inequality.
+explicacion:
+  es: Si $n^2 \le c \cdot n$, entonces $n \le c$. Por grande que sea $c$, deja de cumplirse en cuanto
+    $n$ la supera.
+  en: If $n^2 \le c \cdot n$, then $n \le c$. However large $c$ is, it fails as soon as $n$ exceeds it.

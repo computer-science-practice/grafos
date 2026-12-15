@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- notacion-o
+enunciado:
+  es: ¿Qué funciones tienen el mismo orden? Marca todas las parejas correctas.
+  en: Which functions have the same order? Select every correct pair.
+opciones:
+- texto:
+    es: Las funciones $2^n$ y $2^{2n}$
+    en: The functions $2^n$ and $2^{2n}$
+  porque:
+    es: $2^{2n} = 4^n$, y $4^n / 2^n = 2^n$ crece sin límite.
+    en: $2^{2n} = 4^n$, and $4^n / 2^n = 2^n$ grows without limit.
+- texto:
+    es: Las funciones $2^n$ y $3^n$
+    en: The functions $2^n$ and $3^n$
+  porque:
+    es: Su cociente, $1{,}5^n$, crece sin límite.
+    en: Their ratio, $1{,}5^n$, grows without limit.
+- texto:
+    es: Las funciones $\log(n^3)$ y $\log n$
+    en: The functions $\log(n^3)$ and $\log n$
+  correcta: true
+  porque:
+    es: $\log(n^3) = 3 \log n$.
+    en: $\log(n^3) = 3 \log n$.
+- texto:
+    es: Las funciones $\log_2 n$ y $\log_{10} n$
+    en: The functions $\log_2 n$ and $\log_{10} n$
+  correcta: true
+  porque:
+    es: 'Se diferencian en una constante: $\log_2 n = \log_2 10 \cdot \log_{10} n$.'
+    en: 'They differ by a constant: $\log_2 n = \log_2 10 \cdot \log_{10} n$.'
+pistas:
+- es: 'Divide una entre otra: ¿queda una constante?'
+  en: 'Divide one by the other: is the result constant?'
+explicacion:
+  es: 'Cambiar la base de un logaritmo multiplica por una constante, y no afecta al orden. Cambiar la
+    base de una exponencial sí: el cociente crece sin límite.'
+  en: 'Changing the base of a logarithm multiplies by a constant and does not affect the order. Changing
+    the base of an exponential does: the ratio grows without limit.'

@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- notacion-o
+- ordenes-de-crecimiento
+enunciado:
+  es: Un algoritmo cuyo tiempo crece como $n^3$ tarda $2$ segundos con $n = 100$. ¿Cuántos segundos tardará,
+    más o menos, con $n = 300$?
+  en: An algorithm whose time grows as $n^3$ takes $2$ seconds for $n = 100$. Roughly how many seconds
+    will it take for $n = 300$?
+respuesta:
+  numero: 54
+pistas:
+- es: ¿Por cuánto se ha multiplicado $n$? ¿Y qué le pasa entonces a $n^3$?
+  en: By how much has $n$ been multiplied? And what does that do to $n^3$?
+explicacion:
+  es: '$n$ se multiplica por $3$, así que $n^3$ se multiplica por $3^3 = 27$: $2 \cdot 27 = 54$ segundos.'
+  en: '$n$ is multiplied by $3$, so $n^3$ is multiplied by $3^3 = 27$: $2 \cdot 27 = 54$ seconds.'

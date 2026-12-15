@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- notacion-o
+enunciado:
+  es: ¿Cuál es la menor constante $c$ con la que $4n + 9 \le c \cdot n$ para todo $n \ge 1$?
+  en: What is the smallest constant $c$ for which $4n + 9 \le c \cdot n$ for every $n \ge 1$?
+respuesta:
+  numero: 13
+pistas:
+- es: El caso más exigente es el del menor $n$ permitido.
+  en: The most demanding case is the smallest $n$ allowed.
+explicacion:
+  es: Si $n \ge 1$, $9 \le 9n$, así que $4n + 9 \le 13n$. Con $n = 1$ se da la igualdad, así que no vale
+    ninguna menor.
+  en: If $n \ge 1$, $9 \le 9n$, so $4n + 9 \le 13n$. For $n = 1$ there is equality, so no smaller one
+    works.

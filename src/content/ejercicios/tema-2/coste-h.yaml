@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coste-de-bucles
+enunciado:
+  es: ¿De qué orden es el número de operaciones de este algoritmo? Da el tope más ajustado.
+  en: What is the order of the number of operations of this algorithm? Give the tightest bound.
+figura:
+  codigo:
+    es: "función f(n)\n    c ← 0\n    i ← 1\n    mientras i ≤ n\n        para j ← 1 hasta i\n        \
+      \    c ← c + 1\n        i ← 2 · i\n    devolver c"
+    en: "function f(n)\n    c ← 0\n    i ← 1\n    while i ≤ n\n        for j ← 1 to i\n            c ←\
+      \ c + 1\n        i ← 2 · i\n    return c"
+opciones:
+- texto:
+    es: Orden $O(\log n)$
+    en: Order $O(\log n)$
+  porque:
+    es: 'Se queda corto: crece menos que el algoritmo.'
+    en: 'Too small: it grows more slowly.'
+- texto:
+    es: Orden $O(n)$
+    en: Order $O(n)$
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Orden $O(n \log n)$
+    en: Order $O(n \log n)$
+  porque:
+    es: Es un tope, pero hay uno más ajustado.
+    en: It is a bound, but there is a tighter one.
+- texto:
+    es: Orden $O(n^2)$
+    en: Order $O(n^2)$
+  porque:
+    es: Es un tope, pero hay uno más ajustado.
+    en: It is a bound, but there is a tighter one.
+pistas:
+- es: Cuenta las vueltas de cada bucle y fíjate en si van seguidos o uno dentro de otro.
+  en: Count the passes of each loop, and notice whether they run one after the other or nested.
+explicacion:
+  es: 'El bucle interior da $1 + 2 + 4 + \dots$ vueltas hasta la mayor potencia de $2$ que no pasa de
+    $n$. Esa suma es menor que $2n$: $O(n)$.'
+  en: 'The inner loop runs $1 + 2 + 4 + \dots$ times up to the largest power of $2$ not above $n$. That
+    sum is less than $2n$: $O(n)$.'

@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coste-de-bucles
+- coste-logaritmico
+enunciado:
+  es: ¿De qué orden es el número de operaciones de este algoritmo? Da el tope más ajustado.
+  en: What is the order of the number of operations of this algorithm? Give the tightest bound.
+figura:
+  codigo:
+    es: "función f(n)\n    c ← 0\n    i ← 1\n    mientras i ≤ n\n        i ← 3 · i\n        c ← c + 1\n\
+      \    devolver c"
+    en: "function f(n)\n    c ← 0\n    i ← 1\n    while i ≤ n\n        i ← 3 · i\n        c ← c + 1\n\
+      \    return c"
+opciones:
+- texto:
+    es: Orden $O(1)$
+    en: Order $O(1)$
+  porque:
+    es: 'Se queda corto: crece menos que el algoritmo.'
+    en: 'Too small: it grows more slowly.'
+- texto:
+    es: Orden $O(\log n)$
+    en: Order $O(\log n)$
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Orden $O(n)$
+    en: Order $O(n)$
+  porque:
+    es: Es un tope, pero hay uno más ajustado.
+    en: It is a bound, but there is a tighter one.
+- texto:
+    es: Orden $O(n \log n)$
+    en: Order $O(n \log n)$
+  porque:
+    es: Es un tope, pero hay uno más ajustado.
+    en: It is a bound, but there is a tighter one.
+pistas:
+- es: Cuenta las vueltas de cada bucle y fíjate en si van seguidos o uno dentro de otro.
+  en: Count the passes of each loop, and notice whether they run one after the other or nested.
+explicacion:
+  es: '$i$ se multiplica por $3$ en cada vuelta, así que da unas $\log_3 n$. Cambiar la base solo cambia
+    una constante: $O(\log n)$.'
+  en: '$i$ is multiplied by $3$ in each pass, so there are about $\log_3 n$ of them. Changing the base
+    only changes a constant: $O(\log n)$.'

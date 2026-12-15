@@ -1,0 +1,48 @@
+tipo: test
+dificultad: media
+conceptos:
+- notacion-o
+enunciado:
+  es: Marca todas las funciones que son $O(n^2)$.
+  en: Select all the functions that are $O(n^2)$.
+opciones:
+- texto:
+    es: La función $7n^2 + 1$
+    en: The function $7n^2 + 1$
+  correcta: true
+  porque:
+    es: $7n^2 + 1 \le 8n^2$ si $n \ge 1$.
+    en: $7n^2 + 1 \le 8n^2$ if $n \ge 1$.
+- texto:
+    es: La función $2^n$
+    en: The function $2^n$
+  porque:
+    es: Crece más que cualquier potencia de $n$.
+    en: It grows faster than any power of $n$.
+- texto:
+    es: La función $100n$
+    en: The function $100n$
+  correcta: true
+  porque:
+    es: 'Crece menos: $100n \le 100n^2$.'
+    en: 'It grows more slowly: $100n \le 100n^2$.'
+- texto:
+    es: La función $n \log n$
+    en: The function $n \log n$
+  correcta: true
+  porque:
+    es: $\log n \le n$, así que $n \log n \le n^2$.
+    en: $\log n \le n$, so $n \log n \le n^2$.
+- texto:
+    es: La función $n^2 \log n$
+    en: The function $n^2 \log n$
+  porque:
+    es: El logaritmo acaba superando a cualquier constante.
+    en: The logarithm eventually exceeds any constant.
+pistas:
+- es: 'La O es un tope: también valen las que crecen menos.'
+  en: 'O is a bound: functions that grow more slowly count too.'
+explicacion:
+  es: Son $O(n^2)$ las que crecen como $n^2$ o menos. Las que crecen más, aunque sea poco, no.
+  en: Functions growing like $n^2$ or more slowly are $O(n^2)$. Those that grow faster, even slightly,
+    are not.

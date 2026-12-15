@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- algoritmo-eficiente
+- coste-de-bucles
+enunciado:
+  es: Un programa busca la mejor ruta probando todos los órdenes posibles de visitar $n$ ciudades. ¿Cuántos
+    órdenes prueba?
+  en: A program looks for the best route by trying every possible order of visiting $n$ cities. How many
+    orders does it try?
+opciones:
+- texto:
+    es: Son $n^2$, y es eficiente
+    en: There are $n^2$, and it is efficient
+  porque:
+    es: $n^2$ es el número de parejas ordenadas de ciudades, repitiendo.
+    en: $n^2$ is the number of ordered pairs of cities, with repetition.
+- texto:
+    es: Son $2^n$, y no es eficiente
+    en: There are $2^n$, and it is not efficient
+  porque:
+    es: $2^n$ es el número de subconjuntos, no de órdenes.
+    en: $2^n$ is the number of subsets, not of orders.
+- texto:
+    es: Son $n$, y es eficiente
+    en: There are $n$, and it is efficient
+  porque:
+    es: Solo contaría por qué ciudad se empieza.
+    en: That would only count which city comes first.
+- texto:
+    es: Son $n!$, y no es eficiente
+    en: There are $n!$, and it is not efficient
+  correcta: true
+  porque:
+    es: Cada orden es una permutación. Con $20$ ciudades ya son más de dos trillones.
+    en: Each order is a permutation. With $20$ cities there are already over two quintillion.
+pistas:
+- es: Cuenta cuántas opciones hay para la primera ciudad, para la segunda…
+  en: Count the options for the first city, for the second…
+explicacion:
+  es: Los órdenes de $n$ elementos son $n!$ ([[variaciones|permutaciones]]), que crece más que cualquier
+    polinomio.
+  en: The orders of $n$ elements are $n!$ ([[variaciones|permutations]]), which grows faster than any
+    polynomial.

@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- coste-logaritmico
+enunciado:
+  es: ¿Cuántos elementos mira como mucho la búsqueda binaria en una lista ordenada de $500$ elementos?
+  en: At most how many elements does binary search look at in a sorted list of $500$ elements?
+respuesta:
+  numero: 9
+pistas:
+- es: En cada paso queda como mucho la mitad.
+  en: At each step, at most half is left.
+explicacion:
+  es: Son $\lfloor \log_2 500 \rfloor + 1$. Como $2^{8} = 256 \le 500 < 2^{9} = 512$, son $9$.
+  en: It is $\lfloor \log_2 500 \rfloor + 1$. Since $2^{8} = 256 \le 500 < 2^{9} = 512$, the answer is
+    $9$.

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coste-de-bucles
+- coste-logaritmico
+enunciado:
+  es: ¿De qué orden es el número de operaciones de este algoritmo? Da el tope más ajustado.
+  en: What is the order of the number of operations of this algorithm? Give the tightest bound.
+figura:
+  codigo:
+    es: "función f(n)\n    c ← 0\n    mientras n > 1\n        n ← parte entera de n / 2\n        c ← c\
+      \ + 1\n    devolver c"
+    en: "function f(n)\n    c ← 0\n    while n > 1\n        n ← integer part of n / 2\n        c ← c +\
+      \ 1\n    return c"
+opciones:
+- texto:
+    es: Orden $O(1)$
+    en: Order $O(1)$
+  porque:
+    es: 'Se queda corto: crece menos que el algoritmo.'
+    en: 'Too small: it grows more slowly.'
+- texto:
+    es: Orden $O(\log n)$
+    en: Order $O(\log n)$
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Orden $O(n)$
+    en: Order $O(n)$
+  porque:
+    es: Es un tope, pero hay uno más ajustado.
+    en: It is a bound, but there is a tighter one.
+- texto:
+    es: Orden $O(n^2)$
+    en: Order $O(n^2)$
+  porque:
+    es: Es un tope, pero hay uno más ajustado.
+    en: It is a bound, but there is a tighter one.
+pistas:
+- es: Cuenta las vueltas de cada bucle y fíjate en si van seguidos o uno dentro de otro.
+  en: Count the passes of each loop, and notice whether they run one after the other or nested.
+explicacion:
+  es: 'Lo que queda se divide por la mitad en cada vuelta: unas $\log_2 n$ vueltas: $O(\log n)$.'
+  en: 'What is left is halved in each pass: about $\log_2 n$ passes: $O(\log n)$.'

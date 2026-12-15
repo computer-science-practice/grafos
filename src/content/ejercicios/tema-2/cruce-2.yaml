@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- ordenes-de-crecimiento
+enunciado:
+  es: ¿A partir de qué número $n \ge 2$ se cumple siempre $n^3 < 2^n$?
+  en: From which number $n \ge 2$ onwards does $n^3 < 2^n$ always hold?
+respuesta:
+  numero: 10
+pistas:
+- es: Haz una tabla con las dos columnas para valores cercanos a $10$.
+  en: Make a table with both columns for values near $10$.
+explicacion:
+  es: 'Con $n = 9$, $n^3 = 729$ y $2^n = 512$: todavía no. Con $n = 10$, $1000 < 1024$, y desde ahí la
+    exponencial se aleja cada vez más.'
+  en: 'For $n = 9$, $n^3 = 729$ and $2^n = 512$: not yet. For $n = 10$, $1000 < 1024$, and from there
+    the exponential pulls further and further away.'

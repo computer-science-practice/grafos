@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- coste-de-bucles
+- coste-logaritmico
+enunciado:
+  es: ¿Qué valor devuelve este algoritmo con $n = 100$?
+  en: What value does this algorithm return for $n = 100$?
+figura:
+  codigo:
+    es: "función f(n)\n    c ← 0\n    i ← 1\n    mientras i ≤ n\n        para j ← 1 hasta i\n        \
+      \    c ← c + 1\n        i ← 2 · i\n    devolver c"
+    en: "function f(n)\n    c ← 0\n    i ← 1\n    while i ≤ n\n        for j ← 1 to i\n            c ←\
+      \ c + 1\n        i ← 2 · i\n    return c"
+respuesta:
+  numero: 127
+pistas:
+- es: Escribe los valores que toma $i$ y cuántas vueltas da el bucle interior con cada uno.
+  en: Write the values that $i$ takes and how many times the inner loop runs for each.
+explicacion:
+  es: '$i$ vale $1, 2, 4, 8, \dots$ hasta la mayor potencia de $2$ que no pasa de $n$, y el bucle interior
+    da $i$ vueltas: el resultado es $1 + 2 + 4 + \dots$ Con $n = 100$, devuelve $1 + 2 + 4 + 8 + 16 +
+    32 + 64 = 127$.'
+  en: '$i$ takes the values $1, 2, 4, 8, \dots$ up to the largest power of $2$ not above $n$, and the
+    inner loop runs $i$ times: the result is $1 + 2 + 4 + \dots$ For $n = 100$, it returns $1 + 2 + 4
+    + 8 + 16 + 32 + 64 = 127$.'

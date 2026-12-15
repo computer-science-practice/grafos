@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- caso-peor
+enunciado:
+  es: Buscas un elemento en una lista desordenada de $n$, mirándolos uno a uno desde el principio. ¿Cuándo
+    se da el caso peor?
+  en: You look for an element in an unsorted list of $n$, checking one by one from the start. When does
+    the worst case happen?
+opciones:
+- texto:
+    es: Cuando es el último o no está
+    en: When it is the last one or not there
+  correcta: true
+  porque:
+    es: Hay que mirar los $n$ elementos.
+    en: All $n$ elements must be checked.
+- texto:
+    es: Cuando es el primero de todos
+    en: When it is the very first one
+  porque:
+    es: 'Ese es el caso mejor: una sola comparación.'
+    en: 'That is the best case: a single comparison.'
+- texto:
+    es: Cuando está justo en el centro
+    en: When it is right in the middle
+  porque:
+    es: Se miran más o menos la mitad, menos que en el caso peor.
+    en: About half are checked, fewer than in the worst case.
+- texto:
+    es: Cuando la lista es muy larga
+    en: When the list is very long
+  porque:
+    es: El caso peor se define para cada tamaño $n$; no es "tener $n$ grande".
+    en: The worst case is defined for each size $n$; it is not "having a large $n$".
+pistas:
+- es: Piensa en qué posición te haría trabajar más.
+  en: Think about which position would make you work the most.
+explicacion:
+  es: 'Si está al final, o si no está, se hacen $n$ comparaciones: no se puede tardar más.'
+  en: 'If it is at the end, or missing, $n$ comparisons are made: it cannot take longer.'

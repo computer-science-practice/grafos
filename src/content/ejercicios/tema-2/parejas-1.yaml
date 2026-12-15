@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- coste-de-bucles
+enunciado:
+  es: Un algoritmo compara cada elemento de una lista con todos los que van detrás. ¿Cuántas comparaciones
+    hace con $20$ elementos?
+  en: An algorithm compares each element of a list with all those after it. How many comparisons does
+    it make with $20$ elements?
+respuesta:
+  numero: 190
+pistas:
+- es: El primero se compara con todos los demás; el segundo, con uno menos…
+  en: The first is compared with all the others; the second, with one fewer…
+explicacion:
+  es: Son $19 + 18 + \dots + 1 = \frac{20 \cdot 19}{2} = 190$, una por cada pareja.
+  en: They are $19 + 18 + \dots + 1 = \frac{20 \cdot 19}{2} = 190$, one per pair.

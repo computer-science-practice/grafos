@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- coste-de-bucles
+- coste-logaritmico
+enunciado:
+  es: Para cada una de las $200$ fichas de una lista se hace una búsqueda binaria en otra lista ordenada
+    de $1000$ elementos. Como mucho, ¿cuántos elementos se miran en total?
+  en: For each of the $200$ records in a list, a binary search is done in another sorted list of $1000$
+    elements. At most, how many elements are looked at in total?
+respuesta:
+  numero: 2000
+pistas:
+- es: Calcula primero cuánto cuesta una sola búsqueda.
+  en: First work out how much a single search costs.
+explicacion:
+  es: 'Cada búsqueda mira como mucho $\lfloor \log_2 1000 \rfloor + 1 = 10$ elementos, y se hace $200$
+    veces: $2000$.'
+  en: 'Each search looks at no more than $\lfloor \log_2 1000 \rfloor + 1 = 10$ elements, and it is done
+    $200$ times: $2000$.'

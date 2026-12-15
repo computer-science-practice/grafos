@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ordenes-de-crecimiento
+- notacion-o
+enunciado:
+  es: Un algoritmo hace $T(n) = 10^6$ operaciones. ¿Cuál es su orden, con el tope más ajustado?
+  en: An algorithm performs $T(n) = 10^6$ operations. What is its order, with the tightest bound?
+opciones:
+- texto:
+    es: Orden $O(1)$
+    en: Order $O(1)$
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Orden $O(\log n)$
+    en: Order $O(\log n)$
+  porque:
+    es: Es un tope, pero hay uno más ajustado.
+    en: It is a bound, but there is a tighter one.
+- texto:
+    es: Orden $O(n)$
+    en: Order $O(n)$
+  porque:
+    es: Es un tope, pero hay uno más ajustado.
+    en: It is a bound, but there is a tighter one.
+- texto:
+    es: Orden $O(2^n)$
+    en: Order $O(2^n)$
+  porque:
+    es: Es un tope, pero hay uno más ajustado.
+    en: It is a bound, but there is a tighter one.
+pistas:
+- es: Pregúntate qué término es el que más pesa cuando $n$ es enorme.
+  en: Ask which term weighs the most when $n$ is huge.
+explicacion:
+  es: 'No depende de $n$: es constante, por grande que sea. Las constantes se quitan: es $O(1)$.'
+  en: 'It does not depend on $n$: it is constant, however large. Constants are dropped: it is $O(1)$.'

@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- coste-logaritmico
+enunciado:
+  es: Se busca el $12$ con la búsqueda binaria en la lista ordenada $4, 10, 13, 21, 30, 36, 42, 53, 59,
+    66$. ¿Qué elementos de la lista se miran, en orden? (La posición del centro se redondea hacia abajo.)
+  en: Binary search is used to look for $12$ in the sorted list $4, 10, 13, 21, 30, 36, 42, 53, 59, 66$.
+    Which elements of the list are looked at, in order? (The middle position is rounded down.)
+respuesta:
+  lista:
+  - 30
+  - 10
+  - 13
+pistas:
+- es: Hay $10$ elementos. ¿En qué puesto está el del centro?
+  en: There are $10$ elements. Which position is the middle one in?
+explicacion:
+  es: 'Se mira el del centro, $30$, y se sigue por la mitad donde puede estar el $12$: $30, 10, 13$. Ya
+    no queda ningún elemento por mirar, así que no está.'
+  en: 'The middle one, $30$, is looked at first, and the search goes on in the half where $12$ can be:
+    $30, 10, 13$. No elements are left, so it is not in the list.'

@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- coste-de-bucles
+enunciado:
+  es: ¿Qué valor devuelve este algoritmo con $n = 25$?
+  en: What value does this algorithm return for $n = 25$?
+figura:
+  codigo:
+    es: "función f(n)\n    c ← 0\n    para i ← 1 hasta n\n        para j ← 1 hasta 3\n            c ←\
+      \ c + 1\n    para k ← 1 hasta n\n        c ← c + 1\n    devolver c"
+    en: "function f(n)\n    c ← 0\n    for i ← 1 to n\n        for j ← 1 to 3\n            c ← c + 1\n\
+      \    for k ← 1 to n\n        c ← c + 1\n    return c"
+respuesta:
+  numero: 100
+pistas:
+- es: Cuenta por separado los dos trozos, que van uno detrás de otro.
+  en: 'Count the two parts separately: they run one after the other.'
+explicacion:
+  es: 'El primer trozo suma $3n$ y el segundo, $n$: en total, $4n$. Con $n = 25$, devuelve $100$.'
+  en: 'The first part adds $3n$ and the second, $n$: $4n$ in total. For $n = 25$, it returns $100$.'

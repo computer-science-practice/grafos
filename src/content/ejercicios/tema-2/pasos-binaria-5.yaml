@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- coste-logaritmico
+enunciado:
+  es: ¿Cuántos elementos mira como mucho la búsqueda binaria en una lista ordenada de $1\,000\,000$ elementos?
+  en: At most how many elements does binary search look at in a sorted list of $1\,000\,000$ elements?
+respuesta:
+  numero: 20
+pistas:
+- es: En cada paso queda como mucho la mitad.
+  en: At each step, at most half is left.
+explicacion:
+  es: Son $\lfloor \log_2 1\,000\,000 \rfloor + 1$. Como $2^{19} = 524\,288 \le 1\,000\,000 < 2^{20} =
+    1\,048\,576$, son $20$.
+  en: It is $\lfloor \log_2 1\,000\,000 \rfloor + 1$. Since $2^{19} = 524\,288 \le 1\,000\,000 < 2^{20}
+    = 1\,048\,576$, the answer is $20$.

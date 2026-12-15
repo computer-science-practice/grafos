@@ -1,0 +1,23 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- coste-de-bucles
+enunciado:
+  es: ¿Qué valor devuelve este algoritmo con $n = 10$?
+  en: What value does this algorithm return for $n = 10$?
+figura:
+  codigo:
+    es: "función f(n)\n    c ← 0\n    para i ← 1 hasta n\n        para j ← i hasta n\n            c ←\
+      \ c + 1\n    devolver c"
+    en: "function f(n)\n    c ← 0\n    for i ← 1 to n\n        for j ← i to n\n            c ← c + 1\n\
+      \    return c"
+respuesta:
+  numero: 55
+pistas:
+- es: El bucle interior no da siempre las mismas vueltas. Apunta cuántas da para cada $i$.
+  en: The inner loop does not always run the same number of times. Note how many for each $i$.
+explicacion:
+  es: 'El bucle interior da $n$ vueltas la primera vez, $n - 1$ la segunda y así hasta $1$: en total,
+    $\frac{n(n+1)}{2}$. Con $n = 10$, devuelve $55$.'
+  en: 'The inner loop runs $n$ times first, then $n - 1$, and so on down to $1$: in total, $\frac{n(n+1)}{2}$.
+    For $n = 10$, it returns $55$.'

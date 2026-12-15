@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- coste-logaritmico
+enunciado:
+  es: ¿Cuántos elementos mira como mucho la búsqueda binaria en una lista ordenada de $4000$ elementos?
+  en: At most how many elements does binary search look at in a sorted list of $4000$ elements?
+respuesta:
+  numero: 12
+pistas:
+- es: En cada paso queda como mucho la mitad.
+  en: At each step, at most half is left.
+explicacion:
+  es: Son $\lfloor \log_2 4000 \rfloor + 1$. Como $2^{11} = 2048 \le 4000 < 2^{12} = 4096$, son $12$.
+  en: It is $\lfloor \log_2 4000 \rfloor + 1$. Since $2^{11} = 2048 \le 4000 < 2^{12} = 4096$, the answer
+    is $12$.

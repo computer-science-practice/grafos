@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- ordenes-de-crecimiento
+- notacion-o
+enunciado:
+  es: ¿De qué orden es $T(n) = 7 \cdot 2^n + n^{30}$? Da el tope más ajustado.
+  en: What is the order of $T(n) = 7 \cdot 2^n + n^{30}$? Give the tightest bound.
+opciones:
+- texto:
+    es: Orden $O(n^3)$
+    en: Order $O(n^3)$
+  porque:
+    es: 'Se queda corto: hay un término que crece más.'
+    en: 'Too small: one of the terms grows faster.'
+- texto:
+    es: Orden $O(n^4)$
+    en: Order $O(n^4)$
+  porque:
+    es: 'Se queda corto: hay un término que crece más.'
+    en: 'Too small: one of the terms grows faster.'
+- texto:
+    es: Orden $O(2^n)$
+    en: Order $O(2^n)$
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Orden $O(n!)$
+    en: Order $O(n!)$
+  porque:
+    es: Es un tope, pero hay uno más ajustado.
+    en: It is a bound, but there is a tighter one.
+pistas:
+- es: Quita los paréntesis, si los hay, y mira qué término manda.
+  en: Expand the brackets, if any, and see which term dominates.
+explicacion:
+  es: Una exponencial acaba superando a cualquier potencia de $n$, también a $n^{30}$. Es $O(2^n)$.
+  en: An exponential eventually overtakes any power of $n$, even $n^{30}$. It is $O(2^n)$.

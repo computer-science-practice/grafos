@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- notacion-o
+- ordenes-de-crecimiento
+enunciado:
+  es: Un algoritmo cuyo tiempo crece como $n^2$ tarda $4$ segundos con $n = 500$. ¿Cuántos segundos tardará,
+    más o menos, con $n = 2500$?
+  en: An algorithm whose time grows as $n^2$ takes $4$ seconds for $n = 500$. Roughly how many seconds
+    will it take for $n = 2500$?
+respuesta:
+  numero: 100
+pistas:
+- es: ¿Por cuánto se ha multiplicado $n$? ¿Y qué le pasa entonces a $n^2$?
+  en: By how much has $n$ been multiplied? And what does that do to $n^2$?
+explicacion:
+  es: '$n$ se multiplica por $5$, así que $n^2$ se multiplica por $5^2 = 25$: $4 \cdot 25 = 100$ segundos.'
+  en: '$n$ is multiplied by $5$, so $n^2$ is multiplied by $5^2 = 25$: $4 \cdot 25 = 100$ seconds.'

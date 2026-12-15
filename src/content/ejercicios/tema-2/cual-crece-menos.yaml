@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ordenes-de-crecimiento
+enunciado:
+  es: ¿Qué coste crece más despacio cuando $n$ es grande?
+  en: Which cost grows most slowly when $n$ is large?
+opciones:
+- texto:
+    es: El coste $1000 \log n$
+    en: The cost $1000 \log n$
+  correcta: true
+  porque:
+    es: El logaritmo crece tan despacio que la constante no importa a la larga.
+    en: The logarithm grows so slowly that the constant does not matter in the long run.
+- texto:
+    es: El coste $0{,}01 \cdot n^2$
+    en: The cost $0{,}01 \cdot n^2$
+  porque:
+    es: La constante es pequeña, pero $n^2$ acaba ganando a $n$ y a $\log n$.
+    en: The constant is small, but $n^2$ eventually beats $n$ and $\log n$.
+- texto:
+    es: El coste $n \log n$
+    en: The cost $n \log n$
+  porque:
+    es: Crece más que $n$.
+    en: It grows faster than $n$.
+- texto:
+    es: El coste $n$
+    en: The cost $n$
+  porque:
+    es: Acaba superando a $1000 \log n$.
+    en: It eventually overtakes $1000 \log n$.
+pistas:
+- es: Olvida las constantes y coloca cada uno en la escala.
+  en: Forget the constants and place each one on the scale.
+explicacion:
+  es: La escala es $\log n < n < n \log n < n^2$. Las constantes solo mueven el punto en el que se cruzan.
+  en: The scale is $\log n < n < n \log n < n^2$. Constants only move the point where they cross.

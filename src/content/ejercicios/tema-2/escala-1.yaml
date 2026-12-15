@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- notacion-o
+- ordenes-de-crecimiento
+enunciado:
+  es: Un algoritmo cuyo tiempo crece como $n^2$ tarda $3$ segundos con $n = 1000$. ¿Cuántos segundos tardará,
+    más o menos, con $n = 4000$?
+  en: An algorithm whose time grows as $n^2$ takes $3$ seconds for $n = 1000$. Roughly how many seconds
+    will it take for $n = 4000$?
+respuesta:
+  numero: 48
+pistas:
+- es: ¿Por cuánto se ha multiplicado $n$? ¿Y qué le pasa entonces a $n^2$?
+  en: By how much has $n$ been multiplied? And what does that do to $n^2$?
+explicacion:
+  es: '$n$ se multiplica por $4$, así que $n^2$ se multiplica por $4^2 = 16$: $3 \cdot 16 = 48$ segundos.'
+  en: '$n$ is multiplied by $4$, so $n^2$ is multiplied by $4^2 = 16$: $3 \cdot 16 = 48$ seconds.'

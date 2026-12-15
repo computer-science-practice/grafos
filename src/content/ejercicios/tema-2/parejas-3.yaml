@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- coste-de-bucles
+enunciado:
+  es: Un algoritmo compara cada elemento de una lista con todos los que van detrás. ¿Cuántas comparaciones
+    hace con $200$ elementos?
+  en: An algorithm compares each element of a list with all those after it. How many comparisons does
+    it make with $200$ elements?
+respuesta:
+  numero: 19900
+pistas:
+- es: El primero se compara con todos los demás; el segundo, con uno menos…
+  en: The first is compared with all the others; the second, with one fewer…
+explicacion:
+  es: Son $199 + 198 + \dots + 1 = \frac{200 \cdot 199}{2} = 19\,900$, una por cada pareja.
+  en: They are $199 + 198 + \dots + 1 = \frac{200 \cdot 199}{2} = 19\,900$, one per pair.

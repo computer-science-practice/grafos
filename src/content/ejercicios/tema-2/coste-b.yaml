@@ -1,0 +1,45 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coste-de-bucles
+enunciado:
+  es: ¿De qué orden es el número de operaciones de este algoritmo? Da el tope más ajustado.
+  en: What is the order of the number of operations of this algorithm? Give the tightest bound.
+figura:
+  codigo:
+    es: "función f(n)\n    c ← 0\n    para i ← 1 hasta n\n        para j ← 1 hasta n\n            c ←\
+      \ c + 1\n    devolver c"
+    en: "function f(n)\n    c ← 0\n    for i ← 1 to n\n        for j ← 1 to n\n            c ← c + 1\n\
+      \    return c"
+opciones:
+- texto:
+    es: Orden $O(n)$
+    en: Order $O(n)$
+  porque:
+    es: 'Se queda corto: crece menos que el algoritmo.'
+    en: 'Too small: it grows more slowly.'
+- texto:
+    es: Orden $O(n \log n)$
+    en: Order $O(n \log n)$
+  porque:
+    es: 'Se queda corto: crece menos que el algoritmo.'
+    en: 'Too small: it grows more slowly.'
+- texto:
+    es: Orden $O(n^2)$
+    en: Order $O(n^2)$
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Orden $O(n^3)$
+    en: Order $O(n^3)$
+  porque:
+    es: Es un tope, pero hay uno más ajustado.
+    en: It is a bound, but there is a tighter one.
+pistas:
+- es: Cuenta las vueltas de cada bucle y fíjate en si van seguidos o uno dentro de otro.
+  en: Count the passes of each loop, and notice whether they run one after the other or nested.
+explicacion:
+  es: 'El bucle interior da $n$ vueltas por cada una de las $n$ del exterior: $n \cdot n$: $O(n^2)$.'
+  en: 'The inner loop runs $n$ times for each of the $n$ passes of the outer one: $n \cdot n$: $O(n^2)$.'

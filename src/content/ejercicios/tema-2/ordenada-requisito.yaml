@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- coste-logaritmico
+enunciado:
+  es: ¿Qué tiene que cumplir una lista para usar la búsqueda binaria?
+  en: What must a list satisfy for binary search to work?
+opciones:
+- texto:
+    es: Tiene que tener un número par de elementos
+    en: It must have an even number of elements
+  porque:
+    es: Si el centro no es exacto, se redondea.
+    en: If the middle is not exact, it is rounded.
+- texto:
+    es: No puede tener más de mil elementos
+    en: It cannot have more than a thousand elements
+  porque:
+    es: Es justo con listas largas donde más se nota.
+    en: Long lists are exactly where it helps most.
+- texto:
+    es: Tiene que estar ordenada
+    en: It must be sorted
+  correcta: true
+  porque:
+    es: Solo así se sabe en qué mitad puede estar lo que se busca.
+    en: Only then do we know which half may contain the target.
+- texto:
+    es: Solo puede contener números
+    en: It can only contain numbers
+  porque:
+    es: Vale con cualquier cosa que se pueda ordenar, como palabras.
+    en: It works with anything that can be ordered, such as words.
+pistas:
+- es: ¿Por qué se puede descartar una mitad sin mirarla?
+  en: Why can one half be discarded without looking at it?
+explicacion:
+  es: 'Se descarta media lista porque está ordenada: si el del centro es menor que el buscado, todos los
+    anteriores también lo son.'
+  en: 'Half the list is discarded because it is sorted: if the middle one is smaller than the target,
+    so are all those before it.'
