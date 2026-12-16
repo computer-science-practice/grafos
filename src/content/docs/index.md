@@ -22,6 +22,8 @@ ordenador en un tiempo razonable y cuáles, hasta donde se sabe, no.
   Eliges los temas y el nivel, y lo dejas cuando quieras.
 - **[Examen final](examen-final/)**: diez preguntas de nivel medio y difícil de los temas que
   elijas, sin saber de cuál es cada una.
+- **[Recursos](recursos/)**: vídeos, libros abiertos y herramientas para dibujar grafos y ver los
+  algoritmos paso a paso.
 - **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
 
 ## Los temas

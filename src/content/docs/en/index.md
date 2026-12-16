@@ -22,6 +22,8 @@ solve in a reasonable time and which, as far as anyone knows, it cannot.
   moment. You choose the topics and the level, and stop whenever you want.
 - **[Final exam](examen-final/)**: ten intermediate and hard questions from the topics you
   choose, without knowing which topic each one comes from.
+- **[Resources](recursos/)**: videos, open books and tools to draw graphs and watch the algorithms
+  step by step.
 - **[References](referencias/)**: where the material comes from, with the subject's bibliography.
 
 ## The topics
