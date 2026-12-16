@@ -14,7 +14,8 @@ Web: https://computer-science-practice.github.io/grafos/
 | Temario | Explicación completa de cada tema, con ejemplos propios. |
 | Conceptos | Una ficha por concepto: definiciones, propiedades, algoritmos… |
 | Resumen | Versión condensada de cada tema, para repasar. |
-| Ejercicios | Unos 800, de tres niveles, con pistas, corrección al momento y explicación. Unos son de tipo test; en otros se escribe el resultado: un número, un orden de vértices, un conjunto o unas aristas. Cada tema tiene además un examen. |
+| Ejercicios | Más de 850, de tres niveles, con pistas, corrección al momento y explicación. Unos son de tipo test; en otros se escribe el resultado: un número, un orden de vértices, un conjunto o unas aristas. Cada tema tiene además un examen. |
+| Examen final | Diez preguntas al azar de los temas que elijas. |
 | Referencias | De dónde sale el material, con la bibliografía de la asignatura. |
 
 Todo está en español y en inglés. El español es la versión de referencia.

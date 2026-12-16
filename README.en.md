@@ -13,7 +13,8 @@ Website: https://computer-science-practice.github.io/grafos/en/
 | Lessons | A full explanation of each topic, with original examples. |
 | Concepts | One card per concept: definitions, properties, algorithms… |
 | Summary | A condensed version of each topic, for revision. |
-| Exercises | About 800 at three levels, with hints, instant checking and an explanation. Some are multiple choice; in others you write the result: a number, an order of vertices, a set or some edges. Each topic also has an exam. |
+| Exercises | Over 850 at three levels, with hints, instant checking and an explanation. Some are multiple choice; in others you write the result: a number, an order of vertices, a set or some edges. Each topic also has an exam. |
+| Final exam | Ten random questions from the topics you choose. |
 | References | Where the material comes from, with the course bibliography. |
 
 Everything is in Spanish and English. Spanish is the reference version.
