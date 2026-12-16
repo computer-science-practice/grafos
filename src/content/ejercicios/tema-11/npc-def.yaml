@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- np-completo
+- clase-np
+enunciado:
+  es: ¿Qué dos cosas cumple un problema NP-completo?
+  en: What two things are true of an NP-complete problem?
+opciones:
+- texto:
+    es: Está en NP y él se reduce a todos los de NP
+    en: It is in NP and it reduces to every problem in NP
+  porque:
+    es: El sentido está al revés.
+    en: The direction is reversed.
+- texto:
+    es: Está en EXP y no está en NP
+    en: It is in EXP and it is not in NP
+  porque:
+    es: Tiene que estar en NP.
+    en: It must be in NP.
+- texto:
+    es: Está en NP y no está en P
+    en: It is in NP and it is not in P
+  porque:
+    es: Lo segundo no se ha demostrado de ninguno.
+    en: The second has not been proven for any.
+- texto:
+    es: Está en NP y todos los de NP se reducen a él
+    en: It is in NP and every problem in NP reduces to it
+  correcta: true
+  porque:
+    es: Es de los más difíciles de NP.
+    en: It is one of the hardest in NP.
+pistas:
+- es: Una condición habla del propio problema y la otra, de todos los demás.
+  en: One condition is about the problem itself and the other about all the rest.
+explicacion:
+  es: NP-completo es estar en NP y, además, ser NP-difícil.
+  en: NP-complete means being in NP and also being NP-hard.

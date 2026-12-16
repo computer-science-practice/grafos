@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reduccion-polinomica
+enunciado:
+  es: ¿Qué tiene que cumplir una reducción polinómica de $A$ a $B$?
+  en: What must a polynomial reduction from $A$ to $B$ do?
+opciones:
+- texto:
+    es: Convertir cada ejemplar de $B$ en uno de $A$ con la misma respuesta
+    en: Turn each instance of $B$ into one of $A$ with the same answer
+  porque:
+    es: Eso sería una reducción de $B$ a $A$.
+    en: That would be a reduction from $B$ to $A$.
+- texto:
+    es: Resolver el problema $A$ en tiempo polinómico
+    en: Solve the problem $A$ in polynomial time
+  porque:
+    es: 'No resuelve nada: solo traduce.'
+    en: 'It solves nothing: it only translates.'
+- texto:
+    es: Convertir cada ejemplar de $A$ en uno de $B$ con la misma respuesta
+    en: Turn each instance of $A$ into one of $B$ with the same answer
+  correcta: true
+  porque:
+    es: Y hacerlo en tiempo polinómico.
+    en: And do so in polynomial time.
+- texto:
+    es: Conservar la respuesta solo cuando es sí
+    en: Keep the answer only when it is yes
+  porque:
+    es: El no también tiene que seguir siendo no.
+    en: A no must stay a no as well.
+pistas:
+- es: ¿En qué sentido va la traducción y qué tiene que conservar?
+  en: Which way does the translation go and what must it preserve?
+explicacion:
+  es: Traduce de $A$ a $B$, en tiempo polinómico, y conserva el sí y el no.
+  en: It translates from $A$ to $B$, in polynomial time, and preserves both yes and no.

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- conjunto-dominante
+- recubrimiento-de-vertices
+enunciado:
+  es: ¿Verdadero o falso? En un grafo sin vértices aislados, todo recubrimiento de vértices es también
+    un conjunto dominante.
+  en: True or false? In a graph with no isolated vertices, every vertex cover is also a dominating set.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Toma un vértice de fuera y una de sus aristas.
+  en: Take a vertex outside the set and one of its edges.
+explicacion:
+  es: 'Un vértice de fuera tiene alguna arista, y esa arista necesita un extremo en el recubrimiento:
+    es su vecino. Al revés no es cierto.'
+  en: 'A vertex outside has some edge, and that edge needs an end in the cover: its neighbour. The converse
+    is not true.'

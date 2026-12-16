@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- demostrar-np-completitud
+- clique-e-independiente
+enunciado:
+  es: Ya se sabe que conjunto independiente es NP-completo. ¿Cómo se demuestra que clique es NP-difícil?
+  en: Independent set is already known to be NP-complete. How do you prove that clique is NP-hard?
+opciones:
+- texto:
+    es: Dado $G$ y $k$, se pregunta si $G$ tiene un clique de $k$ vértices
+    en: Given $G$ and $k$, ask whether $G$ has a clique with $k$ vertices
+  porque:
+    es: 'Las respuestas pueden ser distintas: un grafo sin aristas no tiene cliques de $2$.'
+    en: 'The answers may differ: a graph with no edges has no clique with $2$ vertices.'
+- texto:
+    es: Dado $G$ y $k$, se pregunta si $G^c$ tiene un clique de $k$ vértices
+    en: Given $G$ and $k$, ask whether $G^c$ has a clique with $k$ vertices
+  correcta: true
+  porque:
+    es: Traduce del conocido al nuevo, con la misma respuesta.
+    en: It translates from the known one to the new one, with the same answer.
+- texto:
+    es: Dado $G$ y $k$, se prueban todos los grupos de $k$ vértices
+    en: Given $G$ and $k$, try every group of $k$ vertices
+  porque:
+    es: Eso es resolverlo por fuerza bruta, no traducirlo.
+    en: That is solving it by brute force, not translating it.
+- texto:
+    es: Dado $G$ y $k$, se pregunta si $G$ tiene un clique de $n - k$ vértices
+    en: Given $G$ and $k$, ask whether $G$ has a clique with $n - k$ vertices
+  porque:
+    es: $n - k$ es para los recubrimientos.
+    en: $n - k$ is for vertex covers.
+pistas:
+- es: Busca un grafo en el que "no unidos" pase a ser "unidos".
+  en: Look for a graph in which "not joined" becomes "joined".
+explicacion:
+  es: En $G^c$ están unidas justo las parejas que no lo están en $G$. Construirlo cuesta $O(n^2)$.
+  en: In $G^c$ the joined pairs are exactly those not joined in $G$. Building it costs $O(n^2)$.

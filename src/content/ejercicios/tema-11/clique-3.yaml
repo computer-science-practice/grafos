@@ -1,0 +1,48 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- clique-e-independiente
+enunciado:
+  es: Escribe un clique de $4$ vértices del grafo de la figura.
+  en: Write a clique with $4$ vertices in the graph in the figure.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.35
+      - 0.0
+      B:
+      - 2.41
+      - 0.51
+      C:
+      - 2.67
+      - 1.65
+      D:
+      - 1.94
+      - 2.57
+      E:
+      - 0.76
+      - 2.57
+      F:
+      - 0.03
+      - 1.65
+      G:
+      - 0.29
+      - 0.51
+    aristas: A-B A-C A-E A-F B-C B-D B-E B-F C-D C-E C-F D-G E-G F-G
+respuesta:
+  construir:
+    que: clique
+    grafo: A-B A-C A-E A-F B-C B-D B-E B-F C-D C-E C-F D-G E-G F-G
+    ejemplo:
+    - A
+    - B
+    - C
+    - E
+    tamano: 4
+pistas:
+- es: Cada uno de sus vértices tiene que tener al menos $3$ vecinos.
+  en: Each of its vertices must have at least $3$ neighbours.
+explicacion:
+  es: 'Por ejemplo, $\{A, B, C, E\}$: todas sus parejas están unidas.'
+  en: 'For example, $\{A, B, C, E\}$: all its pairs are joined.'

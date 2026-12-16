@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clique-e-independiente
+enunciado:
+  es: En un grafo completo $K_n$ con $n \ge 2$, ¿cuántos vértices tiene el mayor conjunto independiente?
+  en: In a complete graph $K_n$ with $n \ge 2$, how many vertices does the largest independent set have?
+opciones:
+- texto:
+    es: Tiene un solo vértice
+    en: It has a single vertex
+  correcta: true
+  porque:
+    es: En cuanto tomas dos, están unidos.
+    en: As soon as you take two, they are joined.
+- texto:
+    es: Tiene los $n$ vértices
+    en: It has all $n$ vertices
+  porque:
+    es: Ese es el mayor clique.
+    en: That is the largest clique.
+- texto:
+    es: Tiene $n - 1$ vértices
+    en: It has $n - 1$ vertices
+  porque:
+    es: Ese es el tamaño del menor recubrimiento.
+    en: That is the size of the smallest vertex cover.
+- texto:
+    es: Tiene la mitad de los vértices
+    en: It has half of the vertices
+  porque:
+    es: Dos vértices cualesquiera ya están unidos.
+    en: Any two vertices are already joined.
+pistas:
+- es: Elige dos vértices cualesquiera. ¿Están unidos?
+  en: Choose any two vertices. Are they joined?
+explicacion:
+  es: 'En $K_n$ todas las parejas están unidas: el mayor clique tiene $n$ vértices y el mayor conjunto
+    independiente, $1$.'
+  en: 'In $K_n$ every pair is joined: the largest clique has $n$ vertices and the largest independent
+    set has $1$.'

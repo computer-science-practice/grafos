@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- mochila
+- tamano-de-la-entrada
+enunciado:
+  es: El algoritmo exacto de la mochila cuesta $O(n \cdot W)$. Con los mismos objetos, ¿por cuánto se
+    multiplica, más o menos, su tiempo si la capacidad $W$ pasa de tener $3$ cifras a tener $8$?
+  en: The exact knapsack algorithm costs $O(n \cdot W)$. With the same items, roughly by how much is its
+    time multiplied if the capacity $W$ goes from $3$ digits to $8$?
+respuesta:
+  numero: 100000
+pistas:
+- es: El coste depende del valor de $W$, no de sus cifras.
+  en: The cost depends on the value of $W$, not on its digits.
+explicacion:
+  es: 'Cada cifra más multiplica $W$ por unas $10$: $10^5 = 100\,000$. Por eso es pseudopolinómico.'
+  en: 'Each extra digit multiplies $W$ by about $10$: $10^5 = 100\,000$. That is why it is pseudopolynomial.'

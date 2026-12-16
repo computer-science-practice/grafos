@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- suma-de-subconjuntos
+- reduccion-polinomica
+enunciado:
+  es: Para reducir partición a suma de subconjuntos con los números $4, 7, 9, 12, 16$, ¿qué ejemplar se
+    construye?
+  en: To reduce partition to subset sum with the numbers $4, 7, 9, 12, 16$, which instance is built?
+opciones:
+- texto:
+    es: Los mismos números, con el objetivo $16$
+    en: The same numbers, with target $16$
+  porque:
+    es: $16$ es el mayor, no la mitad del total.
+    en: $16$ is the largest, not half of the total.
+- texto:
+    es: Los mismos números, con el objetivo $24$
+    en: The same numbers, with target $24$
+  correcta: true
+  porque:
+    es: Es la mitad del total, $48$.
+    en: It is half of the total, $48$.
+- texto:
+    es: Los mismos números, con el objetivo $48$
+    en: The same numbers, with target $48$
+  porque:
+    es: 'Siempre se llega a $48$: basta con tomarlos todos.'
+    en: '$48$ is always reached: just take them all.'
+- texto:
+    es: La mitad de cada número, con el objetivo $48$
+    en: Half of each number, with target $48$
+  porque:
+    es: No hay que tocar los números.
+    en: The numbers must not be touched.
+pistas:
+- es: Si un grupo suma la mitad, ¿cuánto suma el otro?
+  en: If one group adds up to half, how much does the other add up to?
+explicacion:
+  es: Si algunos suman $24$, los demás también. La respuesta es la misma en los dos problemas.
+  en: If some add up to $24$, so do the others. The answer is the same in both problems.

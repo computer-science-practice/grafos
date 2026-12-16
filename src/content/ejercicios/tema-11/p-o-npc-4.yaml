@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clique-e-independiente
+enunciado:
+  es: Dado un grafo, con un número $k$, ¿tiene un clique de $k$ vértices? ¿Qué se sabe de este problema?
+  en: Given a graph, with a number $k$, does it have a clique with $k$ vertices? What is known about this
+    problem?
+opciones:
+- texto:
+    es: Se sabe que está en P
+    en: It is known to be in P
+  porque:
+    es: No se conoce ningún algoritmo polinómico para él.
+    en: No polynomial algorithm is known for it.
+- texto:
+    es: Es NP-completo
+    en: It is NP-complete
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Has visto un algoritmo que lo resuelva siempre sin probar un número exponencial de casos?
+  en: Have you seen an algorithm that always solves it without trying an exponential number of cases?
+explicacion:
+  es: Aquí $k$ es parte de la entrada y puede crecer con el grafo.
+  en: Here $k$ is part of the input and may grow with the graph.

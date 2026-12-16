@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- coloracion
+- grafos-elementales
+enunciado:
+  es: ¿Cuál es el número cromático de $K_{4,5}$?
+  en: What is the chromatic number of $K_{4,5}$?
+respuesta:
+  numero: 2
+pistas:
+- es: ¿Qué vértices pueden compartir color?
+  en: Which vertices can share a colour?
+explicacion:
+  es: 'Es bipartito: un color para cada grupo. Son $2$.'
+  en: 'It is bipartite: one colour for each group. The answer is $2$.'

@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- suma-de-subconjuntos
+enunciado:
+  es: ¿Se pueden repartir los números $5, 6, 11, 14, 15, 20$ en dos grupos que sumen lo mismo?
+  en: Can the numbers $5, 6, 11, 14, 15, 20$ be split into two groups with the same sum?
+opciones:
+- texto:
+    es: Sí, se puede
+    en: Yes, it can be done
+  porque:
+    es: Ningún reparto da dos sumas iguales.
+    en: No split gives two equal sums.
+- texto:
+    es: No, porque el total es impar
+    en: No, because the total is odd
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: No, aunque el total sea par
+    en: No, even though the total is even
+  porque:
+    es: O el total es impar, o hay un reparto que sirve.
+    en: Either the total is odd, or some split works.
+pistas:
+- es: Empieza por el total.
+  en: Start with the total.
+explicacion:
+  es: 'El total es $71$, impar: no hay dos enteros iguales que sumen eso.'
+  en: 'The total is $71$, odd: no two equal integers add up to it.'

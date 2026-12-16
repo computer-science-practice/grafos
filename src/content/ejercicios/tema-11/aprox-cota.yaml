@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- afrontar-un-problema-np-completo
+- recubrimiento-de-vertices
+enunciado:
+  es: El método aproximado da un recubrimiento de $26$ vértices. ¿Cuántos tiene, como mínimo, el mejor
+    recubrimiento posible?
+  en: The approximate method gives a cover with $26$ vertices. At least how many does the best possible
+    cover have?
+respuesta:
+  numero: 13
+pistas:
+- es: ¿Cuántas aristas se han elegido? ¿Comparten algún vértice?
+  en: How many edges were chosen? Do they share any vertex?
+explicacion:
+  es: 'Se eligieron $13$ aristas sin vértices en común, y cada una necesita al menos uno: $13$ o más.'
+  en: '$13$ edges with no shared vertices were chosen, and each needs at least one: $13$ or more.'

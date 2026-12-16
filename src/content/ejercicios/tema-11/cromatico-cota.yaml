@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- coloracion
+- clique-e-independiente
+enunciado:
+  es: Un grafo tiene un clique de $5$ vértices. ¿Qué se sabe de su número cromático?
+  en: A graph has a clique with $5$ vertices. What is known about its chromatic number?
+opciones:
+- texto:
+    es: Que es $5$ o menos
+    en: That it is $5$ or less
+  porque:
+    es: El clique da un mínimo, no un máximo.
+    en: The clique gives a minimum, not a maximum.
+- texto:
+    es: Que es $5$ o más
+    en: That it is $5$ or more
+  correcta: true
+  porque:
+    es: Los cinco necesitan colores distintos.
+    en: The five need different colours.
+- texto:
+    es: Que es exactamente $5$
+    en: That it is exactly $5$
+  porque:
+    es: El resto del grafo puede obligar a usar más.
+    en: The rest of the graph may force more.
+- texto:
+    es: Que es $4$ o más, y puede ser $4$
+    en: That it is $4$ or more, and may be $4$
+  porque:
+    es: Con $4$ colores, dos del clique repetirían.
+    en: With $4$ colours, two in the clique would repeat.
+pistas:
+- es: Colorea primero el clique.
+  en: Colour the clique first.
+explicacion:
+  es: 'Un clique de $k$ vértices obliga a usar al menos $k$ colores. Puede hacer falta alguno más: $C_5$
+    no tiene triángulos y necesita $3$.'
+  en: 'A clique with $k$ vertices forces at least $k$ colours. More may be needed: $C_5$ has no triangles
+    and needs $3$.'

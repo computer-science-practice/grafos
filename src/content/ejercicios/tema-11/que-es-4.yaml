@@ -1,0 +1,61 @@
+tipo: test
+dificultad: media
+conceptos:
+- clique-e-independiente
+- recubrimiento-de-vertices
+- conjunto-dominante
+enunciado:
+  es: En el grafo de la figura, ¿qué es el conjunto $\{A, C, F\}$? Marca todo lo que sea cierto.
+  en: In the graph in the figure, what is the set $\{A, C, F\}$? Select everything that is true.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.5
+      - 0
+      B:
+      - 1.5
+      - 2
+      C:
+      - 3.2
+      - 0
+      D:
+      - 3.2
+      - 2
+      E:
+      - 2.35
+      - 1
+      F:
+      - 4.7
+      - 1
+      G:
+      - 0
+      - 1
+    aristas: A-B A-G B-D B-E B-G C-D D-E D-F
+opciones:
+- texto:
+    es: Un conjunto dominante
+    en: A dominating set
+  porque:
+    es: E no está en el conjunto ni tiene ahí ningún vecino.
+    en: E is not in the set and has no neighbour in it.
+- texto:
+    es: Un conjunto independiente
+    en: An independent set
+  correcta: true
+  porque:
+    es: No hay ninguna arista entre ellos.
+    en: There is no edge between them.
+- texto:
+    es: Un recubrimiento de vértices
+    en: A vertex cover
+  porque:
+    es: La arista BD no tiene ningún extremo en el conjunto.
+    en: Edge BD has no end in the set.
+pistas:
+- es: 'Comprueba las tres definiciones una a una: dos hablan de aristas y una, de vértices.'
+  en: 'Check the three definitions one by one: two are about edges and one is about vertices.'
+explicacion:
+  es: 'Independiente: sin aristas dentro. Recubrimiento: toca todas las aristas. Dominante: alcanza todos
+    los vértices.'
+  en: 'Independent: no edges inside. Cover: touches all the edges. Dominating: reaches all the vertices.'

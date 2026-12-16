@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- suma-de-subconjuntos
+enunciado:
+  es: ¿Qué números de la lista $4, 5, 7, 12, 15$ suman exactamente $21$? Solo hay una forma.
+  en: Which numbers in the list $4, 5, 7, 12, 15$ add up to exactly $21$? There is only one way.
+respuesta:
+  conjunto:
+  - 4
+  - 5
+  - 12
+pistas:
+- es: Supón que el mayor está en la suma y mira cuánto falta. Si no sale, quítalo.
+  en: Suppose the largest is in the sum and see how much is missing. If it fails, drop it.
+explicacion:
+  es: $4 + 5 + 12 = 21$.
+  en: $4 + 5 + 12 = 21$.

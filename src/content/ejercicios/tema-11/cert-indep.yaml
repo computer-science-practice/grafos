@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- demostrar-np-completitud
+- clique-e-independiente
+enunciado:
+  es: Para demostrar que "¿tiene $G$ un conjunto independiente de $k$ vértices?" está en NP, ¿qué comprueba
+    el verificador al recibir un conjunto $S$?
+  en: To prove that "does $G$ have an independent set with $k$ vertices?" is in NP, what does the verifier
+    check when given a set $S$?
+opciones:
+- texto:
+    es: Que $S$ es el mayor conjunto independiente de $G$
+    en: That $S$ is the largest independent set in $G$
+  porque:
+    es: No se pregunta por el mayor, y comprobarlo no es fácil.
+    en: The largest is not asked for, and checking that is not easy.
+- texto:
+    es: Que toda arista de $G$ tiene un extremo en $S$
+    en: That every edge of $G$ has an end in $S$
+  porque:
+    es: Eso es un recubrimiento.
+    en: That is a vertex cover.
+- texto:
+    es: Que ningún otro conjunto de $k$ vértices sirve
+    en: That no other set with $k$ vertices works
+  porque:
+    es: 'Puede haber varios: basta con uno.'
+    en: 'There may be several: one is enough.'
+- texto:
+    es: Que $S$ tiene $k$ vértices y que no hay dos unidos
+    en: That $S$ has $k$ vertices and that no two are joined
+  correcta: true
+  porque:
+    es: 'Son como mucho $\binom{k}{2}$ parejas: tiempo polinómico.'
+    en: 'At most $\binom{k}{2}$ pairs: polynomial time.'
+pistas:
+- es: Comprueba solo lo que pide la pregunta.
+  en: Check only what the question asks.
+explicacion:
+  es: Se cuenta $S$ y se miran sus parejas. El certificado tiene tamaño polinómico y la comprobación también
+    lo es.
+  en: Count $S$ and look at its pairs. The certificate has polynomial size and the check is polynomial
+    too.

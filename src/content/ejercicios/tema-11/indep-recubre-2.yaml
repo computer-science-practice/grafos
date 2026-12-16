@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- recubrimiento-de-vertices
+- clique-e-independiente
+enunciado:
+  es: El recubrimiento de vértices más pequeño de un grafo de orden $40$ tiene $23$ vértices. ¿Cuántos
+    tiene su mayor conjunto independiente?
+  en: The smallest vertex cover of a graph of order $40$ has $23$ vertices. How many are in its largest
+    independent set?
+respuesta:
+  numero: 17
+pistas:
+- es: Mira qué queda fuera del conjunto.
+  en: Look at what is left outside the set.
+explicacion:
+  es: 'Un conjunto es independiente justo cuando los demás vértices tocan todas las aristas: $40 - 23
+    = 17$.'
+  en: 'A set is independent exactly when the other vertices touch every edge: $40 - 23 = 17$.'

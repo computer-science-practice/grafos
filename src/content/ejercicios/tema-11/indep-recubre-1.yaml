@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- recubrimiento-de-vertices
+- clique-e-independiente
+enunciado:
+  es: Un grafo de orden $15$ tiene un conjunto independiente de $6$ vértices. ¿Cuántos vértices tiene
+    el recubrimiento que forman los demás?
+  en: A graph of order $15$ has an independent set with $6$ vertices. How many vertices are in the vertex
+    cover formed by the others?
+respuesta:
+  numero: 9
+pistas:
+- es: Mira qué queda fuera del conjunto.
+  en: Look at what is left outside the set.
+explicacion:
+  es: 'Un conjunto es independiente justo cuando los demás vértices tocan todas las aristas: $15 - 6 =
+    9$.'
+  en: 'A set is independent exactly when the other vertices touch every edge: $15 - 6 = 9$.'

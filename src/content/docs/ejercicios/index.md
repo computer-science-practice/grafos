@@ -28,3 +28,4 @@ momento.
 ## Complejidad computacional
 
 10. [Clases de complejidad](tema-10/) · [examen](tema-10/examen/)
+11. [Reducciones y NP-completitud](tema-11/) · [examen](tema-11/examen/)

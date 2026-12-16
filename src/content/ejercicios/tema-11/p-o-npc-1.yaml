@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coloracion
+enunciado:
+  es: Dado un grafo, ¿se puede colorear con $2$ colores? ¿Qué se sabe de este problema?
+  en: Given a graph, can it be coloured with $2$ colours? What is known about this problem?
+opciones:
+- texto:
+    es: Se sabe que está en P
+    en: It is known to be in P
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Es NP-completo
+    en: It is NP-complete
+  porque:
+    es: Tiene un algoritmo polinómico conocido.
+    en: It has a known polynomial algorithm.
+pistas:
+- es: ¿Has visto un algoritmo que lo resuelva siempre sin probar un número exponencial de casos?
+  en: Have you seen an algorithm that always solves it without trying an exponential number of cases?
+explicacion:
+  es: Es lo mismo que preguntar si es bipartito, y una búsqueda lo decide.
+  en: It is the same as asking whether it is bipartite, and a search decides it.

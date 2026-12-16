@@ -1,0 +1,46 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- afrontar-un-problema-np-completo
+- recubrimiento-de-vertices
+enunciado:
+  es: Aplica al grafo de la figura el método aproximado del recubrimiento de vértices, tomando siempre
+    la primera arista que quede en orden alfabético. ¿Qué recubrimiento sale?
+  en: Apply the approximate vertex cover method to the graph in the figure, always taking the first remaining
+    edge in alphabetical order. Which cover do you get?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 3
+      - 2
+      B:
+      - 1.3
+      - 0
+      C:
+      - 0
+      - 1
+      D:
+      - 1.3
+      - 2
+      E:
+      - 3
+      - 0
+      F:
+      - 4.3
+      - 1
+    aristas: A-B A-D A-E A-F B-C B-D E-F
+respuesta:
+  conjunto:
+  - A
+  - B
+  - E
+  - F
+pistas:
+- es: De cada arista elegida entran los dos extremos, y se borran todas las aristas que tocan.
+  en: Both ends of each chosen edge go in, and all the edges they touch are deleted.
+explicacion:
+  es: Se eligen las aristas AB y EF, y sale $\{A, B, E, F\}$, con $4$ vértices. El mejor tiene $3$, por
+    ejemplo $\{A, B, E\}$.
+  en: The edges chosen are AB and EF, giving $\{A, B, E, F\}$, with $4$ vertices. The best has $3$, for
+    example $\{A, B, E\}$.

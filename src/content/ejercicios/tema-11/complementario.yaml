@@ -1,0 +1,41 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- clique-e-independiente
+- grafo-complementario
+enunciado:
+  es: ¿Cuántos vértices tiene el mayor clique del **complementario** del grafo de la figura?
+  en: How many vertices does the largest clique of the **complement** of the graph in the figure have?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 0
+      - 1
+      B:
+      - 3.2
+      - 2
+      C:
+      - 1.5
+      - 0
+      D:
+      - 4.7
+      - 1
+      E:
+      - 3.2
+      - 0
+      F:
+      - 1.5
+      - 2
+      G:
+      - 2.35
+      - 1
+    aristas: A-C A-F B-E B-G C-E C-G D-E E-G F-G
+respuesta:
+  numero: 4
+pistas:
+- es: No hace falta dibujar el complementario. ¿Qué pasa allí con los vértices que aquí no están unidos?
+  en: There is no need to draw the complement. What happens there to vertices that are not joined here?
+explicacion:
+  es: 'Es el tamaño del mayor conjunto independiente de este grafo, por ejemplo $\{B, C, D, F\}$: $4$.'
+  en: 'It is the size of the largest independent set in this graph, for example $\{B, C, D, F\}$: $4$.'

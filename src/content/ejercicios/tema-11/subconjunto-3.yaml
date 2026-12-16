@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- suma-de-subconjuntos
+enunciado:
+  es: ¿Qué números de la lista $11, 16, 19, 22, 23, 25, 28$ suman exactamente $82$? Solo hay una forma.
+  en: Which numbers in the list $11, 16, 19, 22, 23, 25, 28$ add up to exactly $82$? There is only one
+    way.
+respuesta:
+  conjunto:
+  - 16
+  - 19
+  - 22
+  - 25
+pistas:
+- es: Supón que el mayor está en la suma y mira cuánto falta. Si no sale, quítalo.
+  en: Suppose the largest is in the sum and see how much is missing. If it fails, drop it.
+explicacion:
+  es: $16 + 19 + 22 + 25 = 82$.
+  en: $16 + 19 + 22 + 25 = 82$.

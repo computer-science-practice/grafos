@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- demostrar-np-completitud
+enunciado:
+  es: Se ha dado una reducción polinómica correcta de 3SAT a un problema $X$. ¿Qué falta para asegurar
+    que $X$ es NP-completo?
+  en: A correct polynomial reduction from 3SAT to a problem $X$ has been given. What is missing to be
+    sure that $X$ is NP-complete?
+opciones:
+- texto:
+    es: Dar también una reducción de $X$ a 3SAT
+    en: Also giving a reduction from $X$ to 3SAT
+  porque:
+    es: Existe si $X$ está en NP, pero no hay que construirla.
+    en: It exists if $X$ is in NP, but there is no need to build it.
+- texto:
+    es: Nada, ya está demostrado
+    en: Nothing, it is already proven
+  porque:
+    es: Falta uno de los dos pasos.
+    en: One of the two steps is missing.
+- texto:
+    es: Demostrar que $X$ está en NP
+    en: Proving that $X$ is in NP
+  correcta: true
+  porque:
+    es: Sin eso, solo se sabe que es NP-difícil.
+    en: Without that, we only know it is NP-hard.
+- texto:
+    es: Demostrar que $X$ no está en P
+    en: Proving that $X$ is not in P
+  porque:
+    es: Eso resolvería la pregunta $P$ frente a $NP$.
+    en: That would settle the $P$ versus $NP$ question.
+pistas:
+- es: La demostración tiene dos pasos. ¿Cuál se ha hecho?
+  en: The proof has two steps. Which one has been done?
+explicacion:
+  es: La reducción demuestra que es NP-difícil. Falta dar un certificado y decir cómo se comprueba.
+  en: The reduction proves it is NP-hard. What remains is to give a certificate and say how it is checked.

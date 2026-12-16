@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- np-completo
+- problema-computacional
+enunciado:
+  es: ¿Por qué "da el ciclo de menor peso" es NP-difícil, pero no NP-completo?
+  en: Why is "give the cycle of least weight" NP-hard, but not NP-complete?
+opciones:
+- texto:
+    es: Porque no es un problema de decisión
+    en: Because it is not a decision problem
+  correcta: true
+  porque:
+    es: NP solo contiene preguntas de sí o no.
+    en: NP only contains yes-or-no questions.
+- texto:
+    es: Porque tiene un algoritmo polinómico
+    en: Because it has a polynomial algorithm
+  porque:
+    es: No se conoce ninguno.
+    en: None is known.
+- texto:
+    es: Porque es más fácil que la versión de decisión
+    en: Because it is easier than the decision version
+  porque:
+    es: Con el mejor ciclo se responde enseguida la de decisión.
+    en: With the best cycle, the decision version is answered at once.
+- texto:
+    es: Porque no se puede resolver
+    en: Because it cannot be solved
+  porque:
+    es: Se resuelve probando todos los ciclos.
+    en: It is solved by trying every cycle.
+pistas:
+- es: ¿Qué clase de respuesta pide?
+  en: What kind of answer does it ask for?
+explicacion:
+  es: Para ser NP-completo hay que estar en NP, que solo tiene problemas de decisión.
+  en: To be NP-complete a problem must be in NP, which only has decision problems.

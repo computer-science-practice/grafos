@@ -1,0 +1,31 @@
+tipo: test
+dificultad: alta
+conceptos:
+- np-completo
+enunciado:
+  es: Dado un grafo, con dos vértices y un número $k$, ¿hay un camino entre ellos de longitud $k$ **o
+    más**? ¿Qué se sabe de este problema?
+  en: Given a graph, with two vertices and a number $k$, is there a path between them of length $k$ **or
+    more**? What is known about this problem?
+opciones:
+- texto:
+    es: Se sabe que está en P
+    en: It is known to be in P
+  porque:
+    es: No se conoce ningún algoritmo polinómico para él.
+    en: No polynomial algorithm is known for it.
+- texto:
+    es: Es NP-completo
+    en: It is NP-complete
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Has visto un algoritmo que lo resuelva siempre sin probar un número exponencial de casos?
+  en: Have you seen an algorithm that always solves it without trying an exponential number of cases?
+explicacion:
+  es: Con $k = n - 1$ pregunta si hay un camino hamiltoniano entre los dos. El camino corto es fácil;
+    el largo, no.
+  en: With $k = n - 1$ it asks whether there is a Hamiltonian path between the two. The short path is
+    easy; the long one is not.

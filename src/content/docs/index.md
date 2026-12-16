@@ -40,4 +40,4 @@ La teoría está completa; los ejercicios se publicarán por bloques.
 ### Complejidad computacional
 
 10. [Clases de complejidad](temario/tema-10/) · [resumen](resumen/tema-10/) · [ejercicios](ejercicios/tema-10/) · [examen](ejercicios/tema-10/examen/)
-11. [Reducciones y NP-completitud](temario/tema-11/) · [resumen](resumen/tema-11/)
+11. [Reducciones y NP-completitud](temario/tema-11/) · [resumen](resumen/tema-11/) · [ejercicios](ejercicios/tema-11/) · [examen](ejercicios/tema-11/examen/)

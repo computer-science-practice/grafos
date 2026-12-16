@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- clique-e-independiente
+- satisfacibilidad
+enunciado:
+  es: En la reducción de 3SAT a conjunto independiente, ¿para qué se unen los literales contrarios de
+    cláusulas distintas?
+  en: In the reduction from 3SAT to independent set, why are opposite literals in different clauses joined?
+opciones:
+- texto:
+    es: Para que todas las variables tengan algún valor
+    en: So that every variable has some value
+  porque:
+    es: 'Alguna puede quedar libre: vale cualquier valor.'
+    en: 'Some may be left free: any value will do.'
+- texto:
+    es: Para que el grafo resultante sea siempre conexo
+    en: So that the resulting graph is always connected
+  porque:
+    es: No hace falta que lo sea.
+    en: It does not need to be.
+- texto:
+    es: Para que se elija como mucho un literal de cada cláusula
+    en: So that at most one literal is chosen from each clause
+  porque:
+    es: De eso se encargan los triángulos.
+    en: The triangles take care of that.
+- texto:
+    es: Para que no se elijan a la vez una variable y su negación
+    en: So that a variable and its negation are not chosen at once
+  correcta: true
+  porque:
+    es: Si no, el conjunto no daría un reparto de valores.
+    en: Otherwise the set would not give an assignment.
+pistas:
+- es: ¿Qué problema habría si se eligieran $x$ en una cláusula y $\lnot x$ en otra?
+  en: What would go wrong if $x$ were chosen in one clause and $\lnot x$ in another?
+explicacion:
+  es: Los vértices elegidos son literales verdaderos. $x$ y $\lnot x$ no pueden serlo a la vez.
+  en: The chosen vertices are true literals. $x$ and $\lnot x$ cannot both be true.

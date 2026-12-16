@@ -1,0 +1,53 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- recubrimiento-de-vertices
+enunciado:
+  es: Escribe un recubrimiento de vértices de $4$ vértices del grafo de la figura.
+  en: Write a vertex cover with $4$ vertices of the graph in the figure.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 3
+      - 0
+      B:
+      - 1.5
+      - 1.5
+      C:
+      - 4.5
+      - 0
+      D:
+      - 4.5
+      - 1.5
+      E:
+      - 3
+      - 1.5
+      F:
+      - 0
+      - 1.5
+      G:
+      - 1.5
+      - 0
+      H:
+      - 0
+      - 0
+    aristas: A-C A-E A-G B-E B-F B-G B-H C-D D-E F-H G-H
+respuesta:
+  construir:
+    que: recubrimiento
+    grafo: A-C A-E A-G B-E B-F B-G B-H C-D D-E F-H G-H
+    ejemplo:
+    - A
+    - B
+    - D
+    - H
+    tamano: 4
+pistas:
+- es: Los que dejes fuera no pueden estar unidos entre sí.
+  en: Those you leave out cannot be joined to each other.
+explicacion:
+  es: 'Por ejemplo, $\{A, B, D, H\}$: toda arista tiene ahí un extremo. Los demás, $\{C, E, F, G\}$, forman
+    un conjunto independiente.'
+  en: 'For example, $\{A, B, D, H\}$: every edge has an end there. The others, $\{C, E, F, G\}$, form
+    an independent set.'

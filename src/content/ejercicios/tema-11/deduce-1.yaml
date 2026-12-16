@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reduccion-polinomica
+enunciado:
+  es: Se sabe que $A \le_p B$ y que $B$ está en P. ¿Qué se deduce?
+  en: It is known that $A \le_p B$ and that $B$ is in P. What follows?
+opciones:
+- texto:
+    es: Que $A$ está en P
+    en: That $A$ is in P
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Que $B$ está en P
+    en: That $B$ is in P
+  porque:
+    es: Saber resolver $A$ no ayuda con $B$, que puede ser más difícil.
+    en: Being able to solve $A$ does not help with $B$, which may be harder.
+- texto:
+    es: Que $B$ es NP-difícil
+    en: That $B$ is NP-hard
+  porque:
+    es: Para eso, $A$ tendría que ser NP-difícil.
+    en: For that, $A$ would have to be NP-hard.
+- texto:
+    es: Ninguna de las tres cosas
+    en: None of those three things
+  porque:
+    es: La reducción sí permite deducir una de ellas.
+    en: The reduction does let you deduce one of them.
+pistas:
+- es: $A \le_p B$ quiere decir que $B$ es al menos tan difícil como $A$.
+  en: $A \le_p B$ means that $B$ is at least as hard as $A$.
+explicacion:
+  es: 'Se traduce $A$ a $B$ y se resuelve: todo en tiempo polinómico.'
+  en: 'Translate $A$ into $B$ and solve it: all in polynomial time.'

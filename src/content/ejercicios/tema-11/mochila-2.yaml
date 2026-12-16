@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- mochila
+enunciado:
+  es: 'En una mochila caben $12$ kg. Hay estos objetos: objeto $1$ ($8$ kg, $34$ €), objeto $2$ ($3$ kg,
+    $8$ €), objeto $3$ ($9$ kg, $37$ €), objeto $4$ ($7$ kg, $16$ €). ¿Cuál es el mayor valor que se puede
+    llevar, en euros?'
+  en: 'A knapsack holds $12$ kg. These items are available: item $1$ ($8$ kg, €$34$), item $2$ ($3$ kg,
+    €$8$), item $3$ ($9$ kg, €$37$), item $4$ ($7$ kg, €$16$). What is the greatest value that can be
+    carried, in euros?'
+respuesta:
+  numero: 45
+pistas:
+- es: Lo que más vale por kilo no siempre entra en la mejor solución. Prueba combinaciones que llenen
+    bien la mochila.
+  en: The best value per kilo is not always in the best solution. Try combinations that fill the knapsack
+    well.
+explicacion:
+  es: 'Con los objetos $2$ y $3$: pesan $3 + 9 = 12$ kg y valen $8 + 37 = 45$ €.'
+  en: 'With items $2$ and $3$: they weigh $3 + 9 = 12$ kg and are worth €$8 + 37 = 45$.'

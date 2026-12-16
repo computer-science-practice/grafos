@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- suma-de-subconjuntos
+enunciado:
+  es: Reparte los números $6, 8, 10, 12, 15, 19$ en dos grupos que sumen lo mismo. ¿Qué números van en
+    el grupo del $19$, contando el $19$?
+  en: Split the numbers $6, 8, 10, 12, 15, 19$ into two groups with the same sum. Which numbers go in
+    the group with $19$, including $19$?
+respuesta:
+  conjunto:
+  - 6
+  - 10
+  - 19
+pistas:
+- es: ¿Cuánto tiene que sumar cada grupo?
+  en: How much must each group add up to?
+explicacion:
+  es: 'El total es $70$, así que cada grupo suma $35$: $6 + 10 + 19$ y $8 + 12 + 15$.'
+  en: 'The total is $70$, so each group adds up to $35$: $6 + 10 + 19$ and $8 + 12 + 15$.'

@@ -1,0 +1,40 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- coloracion
+enunciado:
+  es: ¿Cuál es el número cromático del grafo de la figura?
+  en: What is the chromatic number of the graph in the figure?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.35
+      - 0.0
+      B:
+      - 2.41
+      - 0.51
+      C:
+      - 2.67
+      - 1.65
+      D:
+      - 1.94
+      - 2.57
+      E:
+      - 0.76
+      - 2.57
+      F:
+      - 0.03
+      - 1.65
+      G:
+      - 0.29
+      - 0.51
+    aristas: A-B B-C C-D D-E E-F F-G G-A
+respuesta:
+  numero: 3
+pistas:
+- es: 'Busca qué vértices obligan a usar más colores: ciclos impares o grupos unidos todos entre sí.'
+  en: 'Look for vertices that force more colours: odd cycles or groups all joined to each other.'
+explicacion:
+  es: Es $3$. Con $2$ habría que alternar, y al cerrar un ciclo impar se juntan dos iguales.
+  en: It is $3$. With $2$ you would have to alternate, and closing an odd cycle puts two equal ones together.

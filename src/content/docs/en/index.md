@@ -40,4 +40,4 @@ The theory is complete; the exercises will be published block by block.
 ### Computational complexity
 
 10. [Complexity classes](temario/tema-10/) · [summary](resumen/tema-10/) · [exercises](ejercicios/tema-10/) · [exam](ejercicios/tema-10/examen/)
-11. [Reductions and NP-completeness](temario/tema-11/) · [summary](resumen/tema-11/)
+11. [Reductions and NP-completeness](temario/tema-11/) · [summary](resumen/tema-11/) · [exercises](ejercicios/tema-11/) · [exam](ejercicios/tema-11/examen/)

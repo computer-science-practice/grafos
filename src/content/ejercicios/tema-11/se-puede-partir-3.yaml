@@ -1,0 +1,33 @@
+tipo: test
+dificultad: media
+conceptos:
+- suma-de-subconjuntos
+enunciado:
+  es: ¿Se pueden repartir los números $3, 5, 10, 11, 13$ en dos grupos que sumen lo mismo?
+  en: Can the numbers $3, 5, 10, 11, 13$ be split into two groups with the same sum?
+opciones:
+- texto:
+    es: Sí, se puede
+    en: Yes, it can be done
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: No, porque el total es impar
+    en: No, because the total is odd
+  porque:
+    es: El total es par.
+    en: The total is even.
+- texto:
+    es: No, aunque el total sea par
+    en: No, even though the total is even
+  porque:
+    es: O el total es impar, o hay un reparto que sirve.
+    en: Either the total is odd, or some split works.
+pistas:
+- es: Empieza por el total.
+  en: Start with the total.
+explicacion:
+  es: Cada grupo suma $21$. Uno es $10 + 11$.
+  en: Each group adds up to $21$. One is $10 + 11$.

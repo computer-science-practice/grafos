@@ -1,0 +1,27 @@
+tipo: test
+dificultad: media
+conceptos:
+- clique-e-independiente
+enunciado:
+  es: Dado un grafo, ¿tiene algún triángulo? ¿Qué se sabe de este problema?
+  en: Given a graph, does it have a triangle? What is known about this problem?
+opciones:
+- texto:
+    es: Se sabe que está en P
+    en: It is known to be in P
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Es NP-completo
+    en: It is NP-complete
+  porque:
+    es: Tiene un algoritmo polinómico conocido.
+    en: It has a known polynomial algorithm.
+pistas:
+- es: ¿Has visto un algoritmo que lo resuelva siempre sin probar un número exponencial de casos?
+  en: Have you seen an algorithm that always solves it without trying an exponential number of cases?
+explicacion:
+  es: 'Es un clique con $k = 3$ fijo: se prueban los $\binom{n}{3}$ tríos, que son un número polinómico.'
+  en: 'It is a clique with fixed $k = 3$: try the $\binom{n}{3}$ triples, a polynomial number.'

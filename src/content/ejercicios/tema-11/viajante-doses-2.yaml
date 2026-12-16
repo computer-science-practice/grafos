@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- demostrar-np-completitud
+enunciado:
+  es: 'Se reduce el ciclo hamiltoniano al viajante a partir de un grafo de orden $7$ con $10$ aristas:
+    en el grafo completo pesan $1$ las aristas que ya estaban y $2$ las demás. ¿Cuántas aristas pesan
+    $2$?'
+  en: 'The Hamiltonian cycle problem is reduced to the travelling salesman problem from a graph of order
+    $7$ with $10$ edges: in the complete graph, the edges that were already there weigh $1$ and the others
+    $2$. How many edges weigh $2$?'
+respuesta:
+  numero: 11
+pistas:
+- es: ¿Cuántas aristas tiene el grafo completo?
+  en: How many edges does the complete graph have?
+explicacion:
+  es: $\frac{7 \cdot 6}{2} - 10 = 11$.
+  en: $\frac{7 \cdot 6}{2} - 10 = 11$.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- afrontar-un-problema-np-completo
+enunciado:
+  es: Hay que hallar la ruta óptima de un repartidor que visita solo $7$ casas. ¿Qué camino es?
+  en: The optimal route must be found for a courier who visits only $7$ houses. Which approach is this?
+opciones:
+- texto:
+    es: Fuerza bruta
+    en: Brute force
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Aprovechar que los datos son especiales
+    en: Use the fact that the data are special
+  porque:
+    es: No se dice nada de la forma de los datos.
+    en: Nothing is said about the form of the data.
+- texto:
+    es: Una aproximación con garantía
+    en: An approximation with a guarantee
+  porque:
+    es: No se habla de ningún límite asegurado al error.
+    en: No guaranteed limit on the error is mentioned.
+- texto:
+    es: Una heurística
+    en: A heuristic
+  porque:
+    es: Aquí hay algo asegurado.
+    en: Here something is guaranteed.
+pistas:
+- es: Fíjate en el tamaño, en la forma de los datos y en si se asegura algo.
+  en: Look at the size, the form of the data and whether anything is guaranteed.
+explicacion:
+  es: 'Son $\frac{6!}{2} = 360$ rutas contando desde una de las casas: se prueban todas.'
+  en: 'There are $\frac{6!}{2} = 360$ routes counting from one of the houses: try them all.'

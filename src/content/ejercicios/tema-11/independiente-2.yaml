@@ -1,0 +1,47 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- clique-e-independiente
+enunciado:
+  es: Escribe un conjunto independiente de $3$ vértices del grafo de la figura.
+  en: Write an independent set with $3$ vertices in the graph in the figure.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 2.35
+      - 1
+      B:
+      - 3.2
+      - 2
+      C:
+      - 0
+      - 1
+      D:
+      - 1.5
+      - 2
+      E:
+      - 4.7
+      - 1
+      F:
+      - 3.2
+      - 0
+      G:
+      - 1.5
+      - 0
+    aristas: A-B A-F A-G B-E B-F C-D C-G D-G E-F
+respuesta:
+  construir:
+    que: independiente
+    grafo: A-B A-F A-G B-E B-F C-D C-G D-G E-F
+    ejemplo:
+    - A
+    - C
+    - E
+    tamano: 3
+pistas:
+- es: 'Al elegir un vértice descartas a todos sus vecinos: empieza por los que tienen pocos.'
+  en: 'Choosing a vertex rules out all its neighbours: start with those that have few.'
+explicacion:
+  es: 'Por ejemplo, $\{A, C, E\}$: no hay dos unidos.'
+  en: 'For example, $\{A, C, E\}$: no two are joined.'

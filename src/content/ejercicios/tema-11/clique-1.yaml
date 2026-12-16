@@ -1,0 +1,44 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- clique-e-independiente
+enunciado:
+  es: Escribe un clique de $3$ vértices del grafo de la figura.
+  en: Write a clique with $3$ vertices in the graph in the figure.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.35
+      - 0.0
+      B:
+      - 2.52
+      - 0.67
+      C:
+      - 2.52
+      - 2.02
+      D:
+      - 1.35
+      - 2.7
+      E:
+      - 0.18
+      - 2.03
+      F:
+      - 0.18
+      - 0.67
+    aristas: A-B A-C A-F B-D B-E B-F C-D C-E C-F
+respuesta:
+  construir:
+    que: clique
+    grafo: A-B A-C A-F B-D B-E B-F C-D C-E C-F
+    ejemplo:
+    - A
+    - B
+    - F
+    tamano: 3
+pistas:
+- es: Cada uno de sus vértices tiene que tener al menos $2$ vecinos.
+  en: Each of its vertices must have at least $2$ neighbours.
+explicacion:
+  es: 'Por ejemplo, $\{A, B, F\}$: todas sus parejas están unidas.'
+  en: 'For example, $\{A, B, F\}$: all its pairs are joined.'

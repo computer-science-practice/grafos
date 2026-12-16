@@ -1,0 +1,57 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- conjunto-dominante
+enunciado:
+  es: Se quieren poner antenas en $3$ vértices de la red de la figura, de modo que cada vértice tenga
+    una o sea vecino de uno que la tiene. ¿Dónde?
+  en: Antennas are to be placed at $3$ vertices of the network in the figure, so that each vertex has
+    one or is a neighbour of one that does. Where?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.4
+      - 2.6
+      B:
+      - 0
+      - 0
+      C:
+      - 2.8
+      - 0
+      D:
+      - 1.4
+      - 1.3
+      E:
+      - 2.8
+      - 2.6
+      F:
+      - 0
+      - 2.6
+      G:
+      - 1.4
+      - 0
+      H:
+      - 2.8
+      - 1.3
+      I:
+      - 0
+      - 1.3
+    aristas: A-D A-E A-F B-G B-I C-G D-F D-G D-H E-H F-I
+respuesta:
+  construir:
+    que: dominante
+    grafo: A-D A-E A-F B-G B-I C-G D-F D-G D-H E-H F-I
+    ejemplo:
+    - E
+    - F
+    - G
+    tamano: 3
+pistas:
+- es: Un vértice con muchos vecinos llega a muchos. Mira también quién puede llegar a los de grado bajo.
+  en: A vertex with many neighbours reaches many. Also look at who can reach those of low degree.
+explicacion:
+  es: 'Es un conjunto dominante. Por ejemplo, $\{E, F, G\}$. Cada uno llega a estos vértices: E: E, A,
+    H; F: F, A, D, I; G: G, B, C, D.'
+  en: 'It is a dominating set. For example, $\{E, F, G\}$. Each one reaches these vertices: E: E, A, H;
+    F: F, A, D, I; G: G, B, C, D.'

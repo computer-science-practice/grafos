@@ -1,0 +1,40 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- coloracion
+enunciado:
+  es: ¿Cuál es el número cromático del grafo de la figura?
+  en: What is the chromatic number of the graph in the figure?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 4.7
+      - 1
+      B:
+      - 2.35
+      - 1
+      C:
+      - 3.2
+      - 2
+      D:
+      - 1.5
+      - 0
+      E:
+      - 1.5
+      - 2
+      F:
+      - 0
+      - 1
+      G:
+      - 3.2
+      - 0
+    aristas: A-G B-C B-D C-E C-G D-E D-F D-G
+respuesta:
+  numero: 2
+pistas:
+- es: 'Busca qué vértices obligan a usar más colores: ciclos impares o grupos unidos todos entre sí.'
+  en: 'Look for vertices that force more colours: odd cycles or groups all joined to each other.'
+explicacion:
+  es: 'Es $2$. No tiene ciclos de longitud impar: es bipartito.'
+  en: 'It is $2$. It has no cycles of odd length: it is bipartite.'

@@ -1,0 +1,28 @@
+tipo: test
+dificultad: media
+conceptos:
+- np-completo
+- reduccion-polinomica
+enunciado:
+  es: ¿Verdadero o falso? Cualquier problema NP-completo se puede reducir a cualquier otro NP-completo.
+  en: True or false? Any NP-complete problem can be reduced to any other NP-complete problem.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: El primero está en NP. ¿Qué cumple el segundo?
+  en: The first is in NP. What is true of the second?
+explicacion:
+  es: El primero está en NP, y todo lo de NP se reduce al segundo. Por eso son igual de difíciles.
+  en: The first is in NP, and everything in NP reduces to the second. That is why they are equally hard.

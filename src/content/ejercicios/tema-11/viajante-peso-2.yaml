@@ -1,0 +1,45 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- demostrar-np-completitud
+- ciclo-hamiltoniano
+enunciado:
+  es: 'Se completa el grafo de la figura: sus aristas pesan $1$ y las que se añaden, $2$. ¿Cuánto pesa
+    el ciclo hamiltoniano de menor peso del grafo completo?'
+  en: 'The graph in the figure is made complete: its edges weigh $1$ and the added ones $2$. What is the
+    weight of the lightest Hamiltonian cycle in the complete graph?'
+figura:
+  grafo:
+    vertices:
+      A:
+      - 3.2
+      - 2
+      B:
+      - 2.35
+      - 1
+      C:
+      - 1.5
+      - 2
+      D:
+      - 3.2
+      - 0
+      E:
+      - 4.7
+      - 1
+      F:
+      - 1.5
+      - 0
+      G:
+      - 0
+      - 1
+    aristas: A-B A-C A-D B-C B-D B-F C-F C-G D-E F-G
+respuesta:
+  numero: 8
+pistas:
+- es: ¿Se puede dar la vuelta usando solo las aristas de la figura?
+  en: Can you go all the way round using only the edges in the figure?
+explicacion:
+  es: 'El grafo no es hamiltoniano, así que hace falta alguna arista de peso $2$. Con una basta, porque
+    hay un camino hamiltoniano (A, C, G, F, B, D, E): $6 + 2 = 8$.'
+  en: 'The graph is not Hamiltonian, so some edge of weight $2$ is needed. One is enough, because there
+    is a Hamiltonian path (A, C, G, F, B, D, E): $6 + 2 = 8$.'

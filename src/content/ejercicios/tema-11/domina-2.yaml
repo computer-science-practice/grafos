@@ -1,0 +1,50 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- conjunto-dominante
+enunciado:
+  es: Se quieren poner antenas en $2$ vértices de la red de la figura, de modo que cada vértice tenga
+    una o sea vecino de uno que la tiene. ¿Dónde?
+  en: Antennas are to be placed at $2$ vertices of the network in the figure, so that each vertex has
+    one or is a neighbour of one that does. Where?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.5
+      - 0
+      B:
+      - 3.2
+      - 2
+      C:
+      - 4.7
+      - 1
+      D:
+      - 2.35
+      - 1
+      E:
+      - 1.5
+      - 2
+      F:
+      - 3.2
+      - 0
+      G:
+      - 0
+      - 1
+    aristas: A-E A-G B-C B-D B-F D-E D-F E-G
+respuesta:
+  construir:
+    que: dominante
+    grafo: A-E A-G B-C B-D B-F D-E D-F E-G
+    ejemplo:
+    - A
+    - B
+    tamano: 2
+pistas:
+- es: Un vértice con muchos vecinos llega a muchos. Mira también quién puede llegar a los de grado bajo.
+  en: A vertex with many neighbours reaches many. Also look at who can reach those of low degree.
+explicacion:
+  es: 'Es un conjunto dominante. Por ejemplo, $\{A, B\}$. Cada uno llega a estos vértices: A: A, E, G;
+    B: B, C, D, F.'
+  en: 'It is a dominating set. For example, $\{A, B\}$. Each one reaches these vertices: A: A, E, G; B:
+    B, C, D, F.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- mochila
+- p-frente-a-np
+enunciado:
+  es: La mochila tiene un algoritmo exacto de coste $O(n \cdot W)$ y es NP-completa en su versión de decisión.
+    ¿Demuestra eso que $P = NP$?
+  en: The knapsack problem has an exact algorithm of cost $O(n \cdot W)$ and its decision version is NP-complete.
+    Does that prove $P = NP$?
+opciones:
+- texto:
+    es: No, porque ese coste es exponencial en el número de cifras de $W$
+    en: No, because that cost is exponential in the number of digits of $W$
+  correcta: true
+  porque:
+    es: Es pseudopolinómico.
+    en: It is pseudopolynomial.
+- texto:
+    es: Sí, pero solo para las mochilas pequeñas
+    en: Yes, but only for small knapsacks
+  porque:
+    es: $P = NP$ no puede ser cierto solo a veces.
+    en: $P = NP$ cannot be true only sometimes.
+- texto:
+    es: Sí, porque $n \cdot W$ es un polinomio
+    en: Yes, because $n \cdot W$ is a polynomial
+  porque:
+    es: Lo es en el valor de $W$, no en lo que ocupa escrito.
+    en: It is in the value of $W$, not in the space it takes to write.
+- texto:
+    es: No, porque el algoritmo no siempre da la mejor solución
+    en: No, because the algorithm does not always give the best solution
+  porque:
+    es: 'Es exacto: sí la da.'
+    en: 'It is exact: it does.'
+pistas:
+- es: ¿Cuánto ocupa escribir $W$?
+  en: How much space does writing $W$ take?
+explicacion:
+  es: El tamaño de la entrada cuenta las cifras de $W$, y $W$ es exponencial en ellas.
+  en: The input size counts the digits of $W$, and $W$ is exponential in them.

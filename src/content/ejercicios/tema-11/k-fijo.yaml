@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- clique-e-independiente
+enunciado:
+  es: ¿Por qué buscar un clique de $4$ vértices es polinómico y buscar uno de $k$ es NP-completo?
+  en: Why is looking for a clique with $4$ vertices polynomial while looking for one with $k$ is NP-complete?
+opciones:
+- texto:
+    es: Porque con $4$ vértices siempre se encuentra alguno
+    en: Because with $4$ vertices one is always found
+  porque:
+    es: Hay grafos sin ninguno.
+    en: Some graphs have none.
+- texto:
+    es: Porque con $k$ fijo el número de grupos es un polinomio en $n$
+    en: Because with fixed $k$ the number of groups is a polynomial in $n$
+  correcta: true
+  porque:
+    es: Son $\binom{n}{4}$, del orden de $n^4$.
+    en: There are $\binom{n}{4}$, of the order of $n^4$.
+- texto:
+    es: Porque los cliques de $4$ se ven en los grados
+    en: Because cliques of $4$ can be seen in the degrees
+  porque:
+    es: Los grados no bastan para saberlo.
+    en: The degrees are not enough to tell.
+- texto:
+    es: Porque comprobar un clique grande es exponencial
+    en: Because checking a large clique is exponential
+  porque:
+    es: 'Comprobarlo es mirar parejas: es polinómico.'
+    en: 'Checking it means looking at pairs: it is polynomial.'
+pistas:
+- es: ¿Cuántos grupos de $4$ vértices hay? ¿Y de $\frac{n}{2}$?
+  en: How many groups of $4$ vertices are there? And of $\frac{n}{2}$?
+explicacion:
+  es: Probar todos los grupos cuesta un polinomio si $k$ no cambia. Si $k$ crece con $n$, el número de
+    grupos puede ser exponencial.
+  en: Trying every group costs a polynomial if $k$ does not change. If $k$ grows with $n$, the number
+    of groups can be exponential.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- teorema-de-cook
+enunciado:
+  es: ¿Qué demostraron Cook y Levin?
+  en: What did Cook and Levin prove?
+opciones:
+- texto:
+    es: Que SAT es indecidible
+    en: That SAT is undecidable
+  porque:
+    es: Se resuelve probando todos los repartos.
+    en: It is solved by trying every assignment.
+- texto:
+    es: Que 2SAT es NP-completo
+    en: That 2SAT is NP-complete
+  porque:
+    es: 2SAT está en P.
+    en: 2SAT is in P.
+- texto:
+    es: Que SAT no está en P
+    en: That SAT is not in P
+  porque:
+    es: Eso demostraría que $P \ne NP$, y sigue abierto.
+    en: That would prove $P \ne NP$, which is still open.
+- texto:
+    es: Que SAT es NP-completo
+    en: That SAT is NP-complete
+  correcta: true
+  porque:
+    es: Fue el primero, y desde él se llega a los demás.
+    en: It was the first, and the others are reached from it.
+pistas:
+- es: Hizo falta para tener un primer problema del que partir.
+  en: It was needed to have a first problem to start from.
+explicacion:
+  es: Todo problema de NP se reduce a SAT, porque un verificador se puede describir con una fórmula.
+  en: Every problem in NP reduces to SAT, because a verifier can be described by a formula.

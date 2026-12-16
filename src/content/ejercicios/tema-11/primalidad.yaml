@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- primalidad-y-factorizacion
+enunciado:
+  es: ¿Qué se sabe sobre decidir si un número es primo?
+  en: What is known about deciding whether a number is prime?
+opciones:
+- texto:
+    es: Que es NP-completo
+    en: That it is NP-complete
+  porque:
+    es: Tiene un algoritmo polinómico.
+    en: It has a polynomial algorithm.
+- texto:
+    es: Que no está en NP
+    en: That it is not in NP
+  porque:
+    es: Todo lo de P está en NP.
+    en: Everything in P is in NP.
+- texto:
+    es: Que es indecidible
+    en: That it is undecidable
+  porque:
+    es: Basta con probar divisores, aunque sea lento.
+    en: Trying divisors is enough, even if slow.
+- texto:
+    es: Que está en P
+    en: That it is in P
+  correcta: true
+  porque:
+    es: El algoritmo se encontró en 2002.
+    en: The algorithm was found in 2002.
+pistas:
+- es: Distingue saber **si** hay divisores de **encontrarlos**.
+  en: Distinguish knowing **whether** there are divisors from **finding** them.
+explicacion:
+  es: La primalidad está en P. Para la factorización no se conoce ningún algoritmo polinómico.
+  en: Primality is in P. No polynomial algorithm is known for factorisation.

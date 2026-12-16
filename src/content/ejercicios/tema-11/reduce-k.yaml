@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- clique-e-independiente
+- reduccion-polinomica
+enunciado:
+  es: Una fórmula de 3SAT tiene $5$ variables y $12$ cláusulas. En la reducción a conjunto independiente,
+    ¿de cuántos vértices tiene que ser el conjunto que se busca?
+  en: A 3SAT formula has $5$ variables and $12$ clauses. In the reduction to independent set, how many
+    vertices must the set sought have?
+respuesta:
+  numero: 12
+pistas:
+- es: ¿Cuántos vértices se pueden tomar de cada triángulo? ¿Y cuántos hacen falta?
+  en: How many vertices can be taken from each triangle? And how many are needed?
+explicacion:
+  es: 'Uno por cláusula, el literal que la hace verdadera: $12$.'
+  en: 'One per clause, the literal that makes it true: $12$.'

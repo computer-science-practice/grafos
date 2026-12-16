@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- afrontar-un-problema-np-completo
+enunciado:
+  es: Para una red enorme basta un recubrimiento que seguro que no pase del doble del mejor. ¿Qué camino
+    es?
+  en: For a huge network, a cover certain to be no more than twice the best is enough. Which approach
+    is this?
+opciones:
+- texto:
+    es: Fuerza bruta
+    en: Brute force
+  porque:
+    es: El número de casos crece demasiado, o no es lo que se describe.
+    en: The number of cases grows too much, or it is not what is described.
+- texto:
+    es: Aprovechar que los datos son especiales
+    en: Use the fact that the data are special
+  porque:
+    es: No se dice nada de la forma de los datos.
+    en: Nothing is said about the form of the data.
+- texto:
+    es: Una aproximación con garantía
+    en: An approximation with a guarantee
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Una heurística
+    en: A heuristic
+  porque:
+    es: Aquí hay algo asegurado.
+    en: Here something is guaranteed.
+pistas:
+- es: Fíjate en el tamaño, en la forma de los datos y en si se asegura algo.
+  en: Look at the size, the form of the data and whether anything is guaranteed.
+explicacion:
+  es: Elegir aristas y añadir sus dos extremos asegura como mucho el doble.
+  en: Choosing edges and adding both ends guarantees at most double.

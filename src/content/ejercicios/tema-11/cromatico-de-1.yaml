@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- coloracion
+- grafos-elementales
+enunciado:
+  es: ¿Cuál es el número cromático de $K_9$?
+  en: What is the chromatic number of $K_9$?
+respuesta:
+  numero: 9
+pistas:
+- es: ¿Qué vértices pueden compartir color?
+  en: Which vertices can share a colour?
+explicacion:
+  es: 'Todos están unidos entre sí: cada uno necesita el suyo. Son $9$.'
+  en: 'They are all joined to each other: each needs its own. The answer is $9$.'

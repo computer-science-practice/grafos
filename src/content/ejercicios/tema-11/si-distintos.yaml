@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- np-completo
+- p-frente-a-np
+enunciado:
+  es: Si $P \ne NP$, ¿cuál de estas frases es cierta?
+  en: If $P \ne NP$, which of these statements is true?
+opciones:
+- texto:
+    es: Los problemas NP-completos son indecidibles
+    en: NP-complete problems are undecidable
+  porque:
+    es: Se resuelven, aunque sea en tiempo exponencial.
+    en: They can be solved, even if in exponential time.
+- texto:
+    es: Ningún problema de NP está en P
+    en: No problem in NP is in P
+  porque:
+    es: Todos los de P están en NP.
+    en: Every problem in P is in NP.
+- texto:
+    es: Ningún problema NP-completo está en P
+    en: No NP-complete problem is in P
+  correcta: true
+  porque:
+    es: Si uno lo estuviera, sería $P = NP$.
+    en: If one were, then $P = NP$.
+- texto:
+    es: Todos los problemas de NP son NP-completos
+    en: Every problem in NP is NP-complete
+  porque:
+    es: Los de P no lo serían.
+    en: Those in P would not be.
+pistas:
+- es: Piensa qué pasaría si uno solo de los más difíciles fuera fácil.
+  en: Think what would happen if just one of the hardest were easy.
+explicacion:
+  es: Un solo NP-completo en P bastaría para que $P = NP$. Si son distintas, no hay ninguno.
+  en: A single NP-complete problem in P would be enough for $P = NP$. If they differ, there is none.

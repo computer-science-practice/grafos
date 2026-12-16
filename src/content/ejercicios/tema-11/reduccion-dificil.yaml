@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reduccion-polinomica
+enunciado:
+  es: Si $A \le_p B$, ¿cuál de los dos es al menos tan difícil como el otro?
+  en: If $A \le_p B$, which of the two is at least as hard as the other?
+opciones:
+- texto:
+    es: Son igual de difíciles
+    en: They are equally hard
+  porque:
+    es: Para eso haría falta también $B \le_p A$.
+    en: That would also need $B \le_p A$.
+- texto:
+    es: No se pueden comparar
+    en: They cannot be compared
+  porque:
+    es: La reducción sirve justo para compararlos.
+    en: Comparing them is exactly what the reduction is for.
+- texto:
+    es: El problema $B$
+    en: Problem $B$
+  correcta: true
+  porque:
+    es: Resolver $B$ sirve para resolver $A$.
+    en: Solving $B$ lets you solve $A$.
+- texto:
+    es: El problema $A$
+    en: Problem $A$
+  porque:
+    es: 'Es al revés: con $B$ resuelto, $A$ también lo está.'
+    en: 'It is the other way round: with $B$ solved, so is $A$.'
+pistas:
+- es: Si tienes un programa para uno, ¿puedes resolver el otro?
+  en: If you have a program for one, can you solve the other?
+explicacion:
+  es: El símbolo $\le_p$ se lee como "no es más difícil que".
+  en: The symbol $\le_p$ can be read as "is no harder than".

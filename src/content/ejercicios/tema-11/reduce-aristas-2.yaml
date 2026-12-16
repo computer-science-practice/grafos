@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- clique-e-independiente
+- reduccion-polinomica
+enunciado:
+  es: Se aplica la reducción de 3SAT a conjunto independiente a $(\lnot x \lor \lnot y \lor \lnot z) \land
+    (x \lor \lnot y \lor \lnot z) \land (\lnot x \lor \lnot y \lor z)$. ¿Cuántas aristas tiene el grafo?
+  en: The reduction from 3SAT to independent set is applied to $(\lnot x \lor \lnot y \lor \lnot z) \land
+    (x \lor \lnot y \lor \lnot z) \land (\lnot x \lor \lnot y \lor z)$. How many edges does the graph
+    have?
+respuesta:
+  numero: 13
+pistas:
+- es: Hay dos clases de aristas.
+  en: There are two kinds of edges.
+- es: Cuenta las de los triángulos y las que unen un literal con su contrario en otra cláusula.
+  en: Count those of the triangles and those joining a literal to its opposite in another clause.
+explicacion:
+  es: 'Los $3$ triángulos suman $9$ aristas, y entre literales contrarios hay $4$: $9 + 4 = 13$.'
+  en: 'The $3$ triangles add up to $9$ edges, and there are $4$ between opposite literals: $9 + 4 = 13$.'

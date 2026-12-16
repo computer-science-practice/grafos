@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- primalidad-y-factorizacion
+enunciado:
+  es: 'La versión de decisión de la factorización pregunta: ¿tiene $N$ un divisor entre $2$ y $k$? Con
+    $N = 221$, ¿cuál es el menor $k$ para el que la respuesta es sí?'
+  en: 'The decision version of factorisation asks: does $N$ have a divisor between $2$ and $k$? With $N
+    = 221$, what is the smallest $k$ for which the answer is yes?'
+respuesta:
+  numero: 13
+pistas:
+- es: Es el primer divisor que aparece al probar desde el $2$.
+  en: It is the first divisor found when trying from $2$ upwards.
+explicacion:
+  es: $221 = 13 \cdot 17$, y ningún número entre $2$ y $12$ lo divide.
+  en: $221 = 13 \cdot 17$, and no number between $2$ and $12$ divides it.

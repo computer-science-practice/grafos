@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reduccion-polinomica
+- np-completo
+enunciado:
+  es: Se sabe que $A \le_p B$, que $B \le_p C$, que $A$ es NP-completo y que $C$ está en NP. ¿Cuáles son
+    NP-completos con seguridad? Marca todos.
+  en: It is known that $A \le_p B$, that $B \le_p C$, that $A$ is NP-complete and that $C$ is in NP. Which
+    are certainly NP-complete? Select all.
+opciones:
+- texto:
+    es: Ninguno de los tres
+    en: None of the three
+  porque:
+    es: $A$ ya lo es por el enunciado.
+    en: $A$ already is, according to the question.
+- texto:
+    es: El problema $A$
+    en: Problem $A$
+  correcta: true
+  porque:
+    es: Lo dice el enunciado.
+    en: The question says so.
+- texto:
+    es: El problema $B$
+    en: Problem $B$
+  correcta: true
+  porque:
+    es: 'Es NP-difícil por $A$, y está en NP porque se reduce a $C$: el certificado se comprueba tras
+      traducir.'
+    en: 'It is NP-hard because of $A$, and in NP because it reduces to $C$: the certificate is checked
+      after translating.'
+- texto:
+    es: El problema $C$
+    en: Problem $C$
+  correcta: true
+  porque:
+    es: Es NP-difícil, porque las reducciones se encadenan, y está en NP.
+    en: It is NP-hard, because reductions can be chained, and it is in NP.
+pistas:
+- es: ¿Cuáles son NP-difíciles? ¿Y cuáles están en NP? Para $B$, piensa en traducirlo a $C$.
+  en: Which are NP-hard? And which are in NP? For $B$, think about translating it into $C$.
+explicacion:
+  es: Los tres son NP-difíciles por la cadena. $C$ está en NP, y $B$ también, porque se traduce a $C$
+    y se usa el verificador de $C$.
+  en: All three are NP-hard because of the chain. $C$ is in NP, and so is $B$, because it is translated
+    into $C$ and the verifier of $C$ is used.

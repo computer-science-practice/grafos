@@ -1,0 +1,51 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- clique-e-independiente
+enunciado:
+  es: Escribe un conjunto independiente de $4$ vértices del grafo de la figura.
+  en: Write an independent set with $4$ vertices in the graph in the figure.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 3
+      - 1.5
+      B:
+      - 4.5
+      - 1.5
+      C:
+      - 1.5
+      - 1.5
+      D:
+      - 0
+      - 0
+      E:
+      - 4.5
+      - 0
+      F:
+      - 3
+      - 0
+      G:
+      - 1.5
+      - 0
+      H:
+      - 0
+      - 1.5
+    aristas: A-B A-C A-F B-E C-D C-H D-G D-H E-F F-G
+respuesta:
+  construir:
+    que: independiente
+    grafo: A-B A-C A-F B-E C-D C-H D-G D-H E-F F-G
+    ejemplo:
+    - A
+    - E
+    - G
+    - H
+    tamano: 4
+pistas:
+- es: 'Al elegir un vértice descartas a todos sus vecinos: empieza por los que tienen pocos.'
+  en: 'Choosing a vertex rules out all its neighbours: start with those that have few.'
+explicacion:
+  es: 'Por ejemplo, $\{A, E, G, H\}$: no hay dos unidos.'
+  en: 'For example, $\{A, E, G, H\}$: no two are joined.'

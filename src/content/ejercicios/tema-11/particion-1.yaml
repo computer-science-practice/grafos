@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- suma-de-subconjuntos
+enunciado:
+  es: Reparte los números $3, 5, 8, 10, 16$ en dos grupos que sumen lo mismo. ¿Qué números van en el grupo
+    del $16$, contando el $16$?
+  en: Split the numbers $3, 5, 8, 10, 16$ into two groups with the same sum. Which numbers go in the group
+    with $16$, including $16$?
+respuesta:
+  conjunto:
+  - 5
+  - 16
+pistas:
+- es: ¿Cuánto tiene que sumar cada grupo?
+  en: How much must each group add up to?
+explicacion:
+  es: 'El total es $42$, así que cada grupo suma $21$: $5 + 16$ y $3 + 8 + 10$.'
+  en: 'The total is $42$, so each group adds up to $21$: $5 + 16$ and $3 + 8 + 10$.'

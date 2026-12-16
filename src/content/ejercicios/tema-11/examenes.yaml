@@ -1,0 +1,42 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- coloracion
+enunciado:
+  es: Los vértices de la figura son exámenes, y una arista une dos que comparten algún estudiante, así
+    que no pueden ser a la vez. ¿Cuántos turnos hacen falta, como mínimo?
+  en: The vertices in the figure are exams, and an edge joins two that share a student, so they cannot
+    be held at once. What is the minimum number of time slots needed?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 0
+      - 1
+      B:
+      - 4.7
+      - 1
+      C:
+      - 3.2
+      - 2
+      D:
+      - 1.5
+      - 2
+      E:
+      - 1.5
+      - 0
+      F:
+      - 3.2
+      - 0
+      G:
+      - 2.35
+      - 1
+    aristas: A-D A-E B-C B-F C-D C-F C-G D-G E-F F-G
+respuesta:
+  numero: 3
+pistas:
+- es: Cada turno es un grupo de exámenes sin conflictos entre sí.
+  en: Each slot is a group of exams with no conflicts between them.
+explicacion:
+  es: Los turnos son colores. Hay un ciclo impar, así que con $2$ no basta, y con $3$ se puede.
+  en: The slots are colours. There is an odd cycle, so $2$ are not enough, and $3$ will do.

@@ -1,0 +1,46 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- recubrimiento-de-vertices
+enunciado:
+  es: Escribe un recubrimiento de vértices de $3$ vértices del grafo de la figura.
+  en: Write a vertex cover with $3$ vertices of the graph in the figure.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 0
+      - 1
+      B:
+      - 3
+      - 0
+      C:
+      - 1.3
+      - 0
+      D:
+      - 3
+      - 2
+      E:
+      - 4.3
+      - 1
+      F:
+      - 1.3
+      - 2
+    aristas: A-C A-F B-C B-D B-E D-E D-F
+respuesta:
+  construir:
+    que: recubrimiento
+    grafo: A-C A-F B-C B-D B-E D-E D-F
+    ejemplo:
+    - A
+    - B
+    - D
+    tamano: 3
+pistas:
+- es: Los que dejes fuera no pueden estar unidos entre sí.
+  en: Those you leave out cannot be joined to each other.
+explicacion:
+  es: 'Por ejemplo, $\{A, B, D\}$: toda arista tiene ahí un extremo. Los demás, $\{C, E, F\}$, forman
+    un conjunto independiente.'
+  en: 'For example, $\{A, B, D\}$: every edge has an end there. The others, $\{C, E, F\}$, form an independent
+    set.'

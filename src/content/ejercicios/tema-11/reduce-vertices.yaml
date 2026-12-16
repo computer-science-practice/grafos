@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- clique-e-independiente
+- reduccion-polinomica
+enunciado:
+  es: Una fórmula de 3SAT tiene $8$ cláusulas de tres literales. ¿Cuántos vértices tiene el grafo de la
+    reducción a conjunto independiente?
+  en: A 3SAT formula has $8$ clauses with three literals each. How many vertices does the graph of the
+    reduction to independent set have?
+respuesta:
+  numero: 24
+pistas:
+- es: Hay un vértice por cada literal de cada cláusula.
+  en: There is one vertex for each literal of each clause.
+explicacion:
+  es: '$8 \cdot 3 = 24$: un triángulo por cláusula.'
+  en: '$8 \cdot 3 = 24$: one triangle per clause.'

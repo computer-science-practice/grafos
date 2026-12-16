@@ -27,3 +27,4 @@ you write the result: a number, an order of vertices, a set or some edges. They 
 ## Computational complexity
 
 10. [Complexity classes](tema-10/) · [exam](tema-10/examen/)
+11. [Reductions and NP-completeness](tema-11/) · [exam](tema-11/examen/)

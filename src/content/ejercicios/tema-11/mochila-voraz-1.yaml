@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- mochila
+enunciado:
+  es: 'En una mochila caben $12$ kg. Hay estos objetos: objeto $1$ ($8$ kg, $34$ €), objeto $2$ ($3$ kg,
+    $8$ €), objeto $3$ ($9$ kg, $37$ €), objeto $4$ ($7$ kg, $16$ €). Se meten por orden de valor por
+    kilo, de mayor a menor, saltando los que ya no caben. ¿Qué valor se consigue, en euros?'
+  en: 'A knapsack holds $12$ kg. These items are available: item $1$ ($8$ kg, €$34$), item $2$ ($3$ kg,
+    €$8$), item $3$ ($9$ kg, €$37$), item $4$ ($7$ kg, €$16$). They are put in by value per kilo, from
+    highest to lowest, skipping those that no longer fit. What value is obtained, in euros?'
+respuesta:
+  numero: 42
+pistas:
+- es: Divide cada valor entre su peso y ordena.
+  en: Divide each value by its weight and sort.
+explicacion:
+  es: 'Entran, por este orden, los objetos $1$ y $2$: $42$ €. Lo mejor posible es $45$ €: la estrategia
+    voraz no siempre acierta.'
+  en: 'These items go in, in this order: $1$ and $2$, worth €$42$. The best possible is €$45$: the greedy
+    strategy is not always right.'

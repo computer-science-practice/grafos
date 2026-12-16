@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- afrontar-un-problema-np-completo
+enunciado:
+  es: Se busca el mayor conjunto independiente de una red enorme, pero la red es un árbol. ¿Qué camino
+    es?
+  en: The largest independent set of a huge network is sought, but the network is a tree. Which approach
+    is this?
+opciones:
+- texto:
+    es: Fuerza bruta
+    en: Brute force
+  porque:
+    es: El número de casos crece demasiado, o no es lo que se describe.
+    en: The number of cases grows too much, or it is not what is described.
+- texto:
+    es: Aprovechar que los datos son especiales
+    en: Use the fact that the data are special
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Una aproximación con garantía
+    en: An approximation with a guarantee
+  porque:
+    es: No se habla de ningún límite asegurado al error.
+    en: No guaranteed limit on the error is mentioned.
+- texto:
+    es: Una heurística
+    en: A heuristic
+  porque:
+    es: Aquí hay algo asegurado.
+    en: Here something is guaranteed.
+pistas:
+- es: Fíjate en el tamaño, en la forma de los datos y en si se asegura algo.
+  en: Look at the size, the form of the data and whether anything is guaranteed.
+explicacion:
+  es: El problema es difícil en general, pero en los árboles es fácil.
+  en: The problem is hard in general, but on trees it is easy.

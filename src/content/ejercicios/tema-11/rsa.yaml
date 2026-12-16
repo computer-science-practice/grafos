@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- primalidad-y-factorizacion
+enunciado:
+  es: ¿En qué se apoya la seguridad del cifrado RSA?
+  en: What does the security of RSA encryption rely on?
+opciones:
+- texto:
+    es: En que es muy difícil saber si un número es primo
+    en: On it being very hard to tell whether a number is prime
+  porque:
+    es: Eso está en P.
+    en: That is in P.
+- texto:
+    es: En que la factorización es un problema indecidible
+    en: On factorisation being an undecidable problem
+  porque:
+    es: Se puede resolver probando divisores.
+    en: It can be solved by trying divisors.
+- texto:
+    es: En que nadie sabe factorizar deprisa números enormes
+    en: On nobody knowing how to factorise huge numbers quickly
+  correcta: true
+  porque:
+    es: Multiplicar es fácil; deshacerlo, que se sepa, no.
+    en: Multiplying is easy; undoing it, as far as we know, is not.
+- texto:
+    es: En que se ha demostrado que no hay un método rápido
+    en: On a proof that there is no fast method
+  porque:
+    es: 'No hay ninguna demostración: solo no se conoce.'
+    en: 'There is no such proof: none is known, that is all.'
+pistas:
+- es: Una operación es fácil y su contraria no.
+  en: One operation is easy and its opposite is not.
+explicacion:
+  es: Encontrar primos y multiplicarlos es rápido. Recuperarlos a partir del producto no se sabe hacer
+    en un tiempo razonable.
+  en: Finding primes and multiplying them is fast. Nobody knows how to recover them from the product in
+    a reasonable time.

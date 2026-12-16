@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coloracion
+enunciado:
+  es: Dado un grafo, ¿se puede colorear con $3$ colores? ¿Qué se sabe de este problema?
+  en: Given a graph, can it be coloured with $3$ colours? What is known about this problem?
+opciones:
+- texto:
+    es: Se sabe que está en P
+    en: It is known to be in P
+  porque:
+    es: No se conoce ningún algoritmo polinómico para él.
+    en: No polynomial algorithm is known for it.
+- texto:
+    es: Es NP-completo
+    en: It is NP-complete
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Has visto un algoritmo que lo resuelva siempre sin probar un número exponencial de casos?
+  en: Have you seen an algorithm that always solves it without trying an exponential number of cases?
+explicacion:
+  es: Con $2$ colores está en P, pero con $3$ ya es NP-completo.
+  en: With $2$ colours it is in P, but with $3$ it is already NP-complete.

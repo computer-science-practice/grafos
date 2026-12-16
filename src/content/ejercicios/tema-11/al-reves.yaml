@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- demostrar-np-completitud
+- reduccion-polinomica
+enunciado:
+  es: Alguien reduce su problema $X$ a SAT en tiempo polinómico y concluye que $X$ es NP-completo. ¿Qué
+    falla?
+  en: Someone reduces their problem $X$ to SAT in polynomial time and concludes that $X$ is NP-complete.
+    What is wrong?
+opciones:
+- texto:
+    es: Que hay que usar 3SAT en lugar de SAT para demostrarlo
+    en: That 3SAT must be used instead of SAT to prove it
+  porque:
+    es: Sirve cualquier problema NP-completo, si se usa en el sentido correcto.
+    en: Any NP-complete problem will do, if used in the right direction.
+- texto:
+    es: Que la reducción tendría que tardar un tiempo exponencial
+    en: That the reduction should take exponential time
+  porque:
+    es: Tiene que ser polinómica.
+    en: It must be polynomial.
+- texto:
+    es: La reducción va en el sentido contrario al que hace falta
+    en: The reduction goes in the opposite direction to the one needed
+  correcta: true
+  porque:
+    es: Hay que reducir SAT a $X$.
+    en: SAT must be reduced to $X$.
+- texto:
+    es: Nada, la demostración es correcta tal como está
+    en: Nothing, the proof is correct as it stands
+  porque:
+    es: También un problema fácil se reduce a SAT.
+    en: Easy problems reduce to SAT too.
+pistas:
+- es: ¿Se podría reducir también a SAT un problema fácil?
+  en: Could an easy problem be reduced to SAT too?
+explicacion:
+  es: Todo problema de NP se reduce a SAT, incluidos los fáciles. La reducción tiene que ir del conocido
+    al nuevo.
+  en: Every problem in NP reduces to SAT, including the easy ones. The reduction must go from the known
+    one to the new one.

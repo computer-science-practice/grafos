@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- np-completo
+- p-frente-a-np
+enunciado:
+  es: ¿Verdadero o falso? Si alguien encuentra un algoritmo polinómico para un problema NP-completo, entonces
+    $P = NP$.
+  en: True or false? If someone finds a polynomial algorithm for an NP-complete problem, then $P = NP$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: ¿Qué problemas se reducen a ese?
+  en: Which problems reduce to that one?
+explicacion:
+  es: Todos los de NP se reducen a él en tiempo polinómico, así que todos tendrían un algoritmo polinómico.
+  en: Every problem in NP reduces to it in polynomial time, so they would all have a polynomial algorithm.

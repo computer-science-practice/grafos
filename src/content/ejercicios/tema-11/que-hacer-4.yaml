@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- afrontar-un-problema-np-completo
+enunciado:
+  es: Un programa parte de una ruta cualquiera y la va mejorando con cambios pequeños. Suele ir bien,
+    pero no se sabe cuánto se aleja de la mejor. ¿Qué camino es?
+  en: A program starts from any route and improves it with small changes. It usually works well, but how
+    far it is from the best is unknown. Which approach is this?
+opciones:
+- texto:
+    es: Fuerza bruta
+    en: Brute force
+  porque:
+    es: El número de casos crece demasiado, o no es lo que se describe.
+    en: The number of cases grows too much, or it is not what is described.
+- texto:
+    es: Aprovechar que los datos son especiales
+    en: Use the fact that the data are special
+  porque:
+    es: No se dice nada de la forma de los datos.
+    en: Nothing is said about the form of the data.
+- texto:
+    es: Una aproximación con garantía
+    en: An approximation with a guarantee
+  porque:
+    es: No se habla de ningún límite asegurado al error.
+    en: No guaranteed limit on the error is mentioned.
+- texto:
+    es: Una heurística
+    en: A heuristic
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Fíjate en el tamaño, en la forma de los datos y en si se asegura algo.
+  en: Look at the size, the form of the data and whether anything is guaranteed.
+explicacion:
+  es: Suele funcionar, pero nada lo garantiza.
+  en: It usually works, but nothing guarantees it.
