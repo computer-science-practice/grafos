@@ -1,0 +1,73 @@
+tipo: test
+dificultad: media
+conceptos:
+- condiciones-necesarias-hamiltoniano
+- ciclo-hamiltoniano
+enunciado:
+  es: ¿Qué se cumple en el grafo de la figura? Marca **todo** lo que sea cierto.
+  en: What is true of the graph in the figure? Select **everything** that is true.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.5
+      - 0
+      B:
+      - 3
+      - 0
+      C:
+      - 4.5
+      - 0
+      D:
+      - 4.5
+      - 1.5
+      E:
+      - 3
+      - 1.5
+      F:
+      - 0
+      - 0
+      G:
+      - 1.5
+      - 1.5
+      H:
+      - 0
+      - 1.5
+    aristas: A-B A-G B-C B-G C-D D-E E-G F-G F-H G-H
+opciones:
+- texto:
+    es: Es bipartito con dos grupos de distinto tamaño
+    en: It is bipartite with two groups of different sizes
+  porque:
+    es: 'Tiene algún ciclo de longitud impar: no es bipartito.'
+    en: 'It has some cycle of odd length: it is not bipartite.'
+- texto:
+    es: Tiene algún vértice de corte
+    en: It has a cut vertex
+  correcta: true
+  porque:
+    es: Al quitar G se parte.
+    en: Removing G splits it.
+- texto:
+    es: Al quitar $k$ vértices pueden quedar más de $k$ componentes
+    en: Removing $k$ vertices may leave more than $k$ components
+  correcta: true
+  porque:
+    es: Al quitar G quedan $2$.
+    en: Removing G leaves $2$.
+- texto:
+    es: Es hamiltoniano
+    en: It is Hamiltonian
+  porque:
+    es: No cumple alguna condición necesaria, así que no puede serlo.
+    en: It fails some necessary condition, so it cannot be.
+pistas:
+- es: Puede fallar más de una condición a la vez. Un vértice de corte es el caso $k = 1$.
+  en: More than one condition may fail at once. A cut vertex is the case $k = 1$.
+explicacion:
+  es: Basta con que falle una condición para que no sea hamiltoniano, pero pueden fallar varias. Si hay
+    un vértice de corte, al quitar $1$ vértice quedan $2$ componentes o más, así que también falla la
+    de las componentes.
+  en: One failed condition is enough for it not to be Hamiltonian, but several may fail. If there is a
+    cut vertex, removing $1$ vertex leaves $2$ components or more, so the condition on components fails
+    too.

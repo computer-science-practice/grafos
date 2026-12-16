@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- teorema-de-euler
+- ciclo-hamiltoniano
+enunciado:
+  es: ¿Qué afirmaciones son ciertas? Marca todas.
+  en: Which statements are true? Select all.
+opciones:
+- texto:
+    es: Si todos los grados de un grafo son pares, es euleriano
+    en: If all the degrees of a graph are even, it is Eulerian
+  porque:
+    es: 'Falta que sea conexo: dos triángulos sueltos no lo son.'
+    en: 'It must also be connected: two separate triangles are not.'
+- texto:
+    es: El completo $K_{10}$ es euleriano
+    en: The complete graph $K_{10}$ is Eulerian
+  porque:
+    es: Todos los grados son $9$, impares.
+    en: All the degrees are $9$, odd.
+- texto:
+    es: El bipartito completo $K_{4,6}$ es euleriano
+    en: The complete bipartite graph $K_{4,6}$ is Eulerian
+  correcta: true
+  porque:
+    es: Los grados son $6$ y $4$, pares, y es conexo.
+    en: The degrees are $6$ and $4$, even, and it is connected.
+- texto:
+    es: Todo ciclo $C_n$ es euleriano y hamiltoniano
+    en: Every cycle $C_n$ is Eulerian and Hamiltonian
+  correcta: true
+  porque:
+    es: La misma vuelta usa todas las aristas y pasa por todos los vértices.
+    en: The same loop uses every edge and visits every vertex.
+pistas:
+- es: El teorema de Euler pide dos cosas.
+  en: Euler's theorem asks for two things.
+explicacion:
+  es: Un grafo conexo es euleriano si y solo si todos sus grados son pares.
+  en: A connected graph is Eulerian if and only if all its degrees are even.

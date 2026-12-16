@@ -1,0 +1,68 @@
+tipo: test
+dificultad: media
+conceptos:
+- condiciones-necesarias-hamiltoniano
+- ciclo-hamiltoniano
+enunciado:
+  es: ¿Qué se cumple en el grafo de la figura? Marca **todo** lo que sea cierto.
+  en: What is true of the graph in the figure? Select **everything** that is true.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.5
+      - 0
+      B:
+      - 4.5
+      - 1.5
+      C:
+      - 4.5
+      - 0
+      D:
+      - 1.5
+      - 1.5
+      E:
+      - 3
+      - 0
+      F:
+      - 0
+      - 1.5
+      G:
+      - 3
+      - 1.5
+      H:
+      - 0
+      - 0
+    aristas: A-D A-E A-H B-C B-G C-E D-E D-F D-G D-H E-G F-H
+opciones:
+- texto:
+    es: Es bipartito con dos grupos de distinto tamaño
+    en: It is bipartite with two groups of different sizes
+  porque:
+    es: 'Tiene algún ciclo de longitud impar: no es bipartito.'
+    en: 'It has some cycle of odd length: it is not bipartite.'
+- texto:
+    es: Al quitar $k$ vértices pueden quedar más de $k$ componentes
+    en: Removing $k$ vertices may leave more than $k$ components
+  porque:
+    es: Un ciclo hamiltoniano lo impide.
+    en: A Hamiltonian cycle prevents it.
+- texto:
+    es: Es hamiltoniano
+    en: It is Hamiltonian
+  correcta: true
+  porque:
+    es: Por ejemplo, A, E, C, B, G, D, F, H, A.
+    en: For example, A, E, C, B, G, D, F, H, A.
+- texto:
+    es: Tiene algún vértice de corte
+    en: It has a cut vertex
+  porque:
+    es: Al quitar cualquier vértice sigue siendo conexo.
+    en: Removing any vertex leaves it connected.
+pistas:
+- es: Puede fallar más de una condición a la vez. Un vértice de corte es el caso $k = 1$.
+  en: More than one condition may fail at once. A cut vertex is the case $k = 1$.
+explicacion:
+  es: 'Es hamiltoniano: A, E, C, B, G, D, F, H, A. Por eso no falla ninguna condición necesaria.'
+  en: 'It is Hamiltonian: A, E, C, B, G, D, F, H, A. That is why no necessary condition fails.'

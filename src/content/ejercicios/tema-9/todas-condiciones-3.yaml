@@ -1,0 +1,77 @@
+tipo: test
+dificultad: alta
+conceptos:
+- condiciones-necesarias-hamiltoniano
+- ciclo-hamiltoniano
+enunciado:
+  es: ¿Qué se cumple en el grafo de la figura? Marca **todo** lo que sea cierto.
+  en: What is true of the graph in the figure? Select **everything** that is true.
+figura:
+  grafo:
+    vertices:
+      A:
+      - 0
+      - 2.6
+      B:
+      - 2.8
+      - 1.3
+      C:
+      - 0
+      - 0
+      D:
+      - 2.8
+      - 0
+      E:
+      - 1.4
+      - 2.6
+      F:
+      - 2.8
+      - 2.6
+      G:
+      - 0
+      - 1.3
+      H:
+      - 1.4
+      - 0
+      I:
+      - 1.4
+      - 1.3
+    aristas: A-E A-I B-D B-F C-G C-H D-I E-F F-I G-I H-I
+opciones:
+- texto:
+    es: Es hamiltoniano
+    en: It is Hamiltonian
+  porque:
+    es: No cumple alguna condición necesaria, así que no puede serlo.
+    en: It fails some necessary condition, so it cannot be.
+- texto:
+    es: Es bipartito con dos grupos de distinto tamaño
+    en: It is bipartite with two groups of different sizes
+  correcta: true
+  porque:
+    es: Los grupos son de $5$ y $4$ vértices.
+    en: The groups have $5$ and $4$ vertices.
+- texto:
+    es: Al quitar $k$ vértices pueden quedar más de $k$ componentes
+    en: Removing $k$ vertices may leave more than $k$ components
+  correcta: true
+  porque:
+    es: Al quitar I quedan $2$.
+    en: Removing I leaves $2$.
+- texto:
+    es: Tiene algún vértice de corte
+    en: It has a cut vertex
+  correcta: true
+  porque:
+    es: Al quitar I se parte.
+    en: Removing I splits it.
+pistas:
+- es: Puede fallar más de una condición a la vez. Un vértice de corte es el caso $k = 1$.
+  en: More than one condition may fail at once. A cut vertex is the case $k = 1$.
+explicacion:
+  es: Basta con que falle una condición para que no sea hamiltoniano, pero pueden fallar varias. Si hay
+    un vértice de corte, al quitar $1$ vértice quedan $2$ componentes o más, así que también falla la
+    de las componentes.
+  en: One failed condition is enough for it not to be Hamiltonian, but several may fail. If there is a
+    cut vertex, removing $1$ vertex leaves $2$ components or more, so the condition on components fails
+    too.

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- teorema-de-euler
+- grafo-complementario
+enunciado:
+  es: Un grafo simple de orden impar es euleriano. ¿Qué se puede asegurar de su complementario? Marca
+    todo.
+  en: A simple graph of odd order is Eulerian. What can be said for certain about its complement? Select
+    all.
+opciones:
+- texto:
+    es: Es euleriano siempre
+    en: It is always Eulerian
+  porque:
+    es: El complementario de $K_5$ no tiene aristas, y no es conexo.
+    en: The complement of $K_5$ has no edges and is not connected.
+- texto:
+    es: Tiene exactamente dos vértices de grado impar
+    en: It has exactly two vertices of odd degree
+  porque:
+    es: No tiene ninguno.
+    en: It has none.
+- texto:
+    es: Todos sus vértices tienen grado par
+    en: All its vertices have even degree
+  correcta: true
+  porque:
+    es: Cada grado es $(n - 1) - g(v)$, un par menos un par.
+    en: Each degree is $(n - 1) - g(v)$, an even number minus an even number.
+- texto:
+    es: Si es conexo, es euleriano
+    en: If it is connected, it is Eulerian
+  correcta: true
+  porque:
+    es: Los grados ya son pares, y solo faltaba eso.
+    en: The degrees are already even, and only that was missing.
+pistas:
+- es: ¿Cuánto suman el grado de un vértice en un grafo y en su complementario?
+  en: What do the degrees of a vertex in a graph and in its complement add up to?
+explicacion:
+  es: Los dos grados suman $n - 1$, que es par si $n$ es impar. Que sea conexo hay que comprobarlo aparte.
+  en: The two degrees add up to $n - 1$, which is even if $n$ is odd. Whether it is connected has to be
+    checked separately.

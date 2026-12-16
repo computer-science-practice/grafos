@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- teorema-de-euler
+- ciclo-hamiltoniano
+enunciado:
+  es: En un grafo simple se añade o se quita una arista, sin tocar los vértices. ¿Qué afirmaciones son
+    ciertas siempre? Marca todas.
+  en: In a simple graph an edge is added or removed, without touching the vertices. Which statements are
+    always true? Select all.
+opciones:
+- texto:
+    es: Si era hamiltoniano y se añade una arista, lo sigue siendo
+    en: If it was Hamiltonian and an edge is added, it still is
+  correcta: true
+  porque:
+    es: El ciclo de antes sigue ahí.
+    en: The earlier cycle is still there.
+- texto:
+    es: Si era euleriano y se añade una arista, lo sigue siendo
+    en: If it was Eulerian and an edge is added, it still is
+  porque:
+    es: Dos grados pasan de par a impar.
+    en: Two degrees go from even to odd.
+- texto:
+    es: Si no era hamiltoniano y se añade una arista, pasa a serlo
+    en: If it was not Hamiltonian and an edge is added, it becomes so
+  porque:
+    es: Puede hacer falta más de una.
+    en: More than one may be needed.
+- texto:
+    es: Si era euleriano y se quita una arista, deja de serlo
+    en: If it was Eulerian and an edge is removed, it no longer is
+  correcta: true
+  porque:
+    es: Dos vértices pasan a tener grado impar.
+    en: Two vertices end up with odd degree.
+pistas:
+- es: Una arista cambia el grado de dos vértices, pero no borra los ciclos que había.
+  en: An edge changes the degree of two vertices, but does not erase the existing cycles.
+explicacion:
+  es: Ser hamiltoniano no se pierde al añadir aristas. Ser euleriano se pierde con cualquier cambio de
+    una sola.
+  en: Being Hamiltonian is not lost by adding edges. Being Eulerian is lost with any change of a single
+    one.

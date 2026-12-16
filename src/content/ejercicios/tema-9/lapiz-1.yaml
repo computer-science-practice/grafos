@@ -1,0 +1,48 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- itinerario-euleriano
+- teorema-de-euler
+enunciado:
+  es: Se dibujan las aristas de la figura sin repasar ninguna. ¿Cuántas veces hay que **levantar** el
+    lápiz del papel, como mínimo?
+  en: The edges in the figure are drawn without going over any of them twice. What is the minimum number
+    of times the pencil must be **lifted** from the paper?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 1.5
+      - 2
+      B:
+      - 3.2
+      - 0
+      C:
+      - 0
+      - 1
+      D:
+      - 2.35
+      - 1
+      E:
+      - 3.2
+      - 2
+      F:
+      - 1.5
+      - 0
+      G:
+      - 4.7
+      - 1
+    aristas: A-C A-E B-D B-E B-F B-G D-E D-F E-G
+respuesta:
+  numero: 0
+pistas:
+- es: Cada trazo empieza en un vértice y acaba en otro. ¿Qué vértices tienen que ser extremos de algún
+    trazo?
+  en: Each stroke starts at one vertex and ends at another. Which vertices must be an end of some stroke?
+- es: 'Cuenta los vértices de grado impar: cada trazo se ocupa de dos.'
+  en: 'Count the odd-degree vertices: each stroke takes care of two.'
+explicacion:
+  es: 'Tienen grado impar C y D. Cada uno es extremo de algún trazo, y cada trazo tiene dos extremos:
+    basta un trazo, así que se levanta $0$ veces.'
+  en: 'C and D have odd degree. Each is an end of some stroke, and each stroke has two ends: one stroke
+    is enough, so the pencil is lifted $0$ times.'

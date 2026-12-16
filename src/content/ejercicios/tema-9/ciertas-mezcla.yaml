@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ciclo-hamiltoniano
+- circuito-euleriano
+- condiciones-necesarias-hamiltoniano
+enunciado:
+  es: ¿Qué afirmaciones son ciertas? Marca todas.
+  en: Which statements are true? Select all.
+opciones:
+- texto:
+    es: Un grafo sin vértices de corte es hamiltoniano
+    en: A graph with no cut vertices is Hamiltonian
+  porque:
+    es: $K_{2,3}$ no tiene ninguno y no es hamiltoniano.
+    en: $K_{2,3}$ has none and is not Hamiltonian.
+- texto:
+    es: Todo grafo euleriano es hamiltoniano
+    en: Every Eulerian graph is Hamiltonian
+  porque:
+    es: Dos triángulos con un vértice común son un grafo euleriano con un vértice de corte.
+    en: Two triangles sharing a vertex form an Eulerian graph with a cut vertex.
+- texto:
+    es: Un grafo bipartito con un número impar de vértices no es hamiltoniano
+    en: A bipartite graph with an odd number of vertices is not Hamiltonian
+  correcta: true
+  porque:
+    es: Sus dos grupos no pueden ser iguales.
+    en: Its two groups cannot be equal.
+- texto:
+    es: Un grafo puede ser hamiltoniano sin ser euleriano
+    en: A graph can be Hamiltonian without being Eulerian
+  correcta: true
+  porque:
+    es: '$K_4$: tiene un ciclo por todos los vértices, y sus grados son $3$.'
+    en: '$K_4$: it has a cycle through all its vertices, and its degrees are $3$.'
+pistas:
+- es: Busca un ejemplo pequeño que desmienta cada frase.
+  en: Look for a small example that disproves each statement.
+explicacion:
+  es: 'Ser euleriano depende de las aristas y ser hamiltoniano, de los vértices: ninguna de las dos cosas
+    implica la otra.'
+  en: 'Being Eulerian depends on the edges and being Hamiltonian on the vertices: neither implies the
+    other.'
