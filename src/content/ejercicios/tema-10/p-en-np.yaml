@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clase-p
+- clase-np
+enunciado:
+  es: ¿Verdadero o falso? Todo problema de P está también en NP.
+  en: True or false? Every problem in P is also in NP.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+pistas:
+- es: Si sabes resolverlo deprisa, ¿necesitas ayuda para comprobarlo?
+  en: If you can solve it quickly, do you need help to check it?
+explicacion:
+  es: El verificador puede ignorar el certificado y resolver el problema él mismo, en tiempo polinómico.
+  en: The verifier can ignore the certificate and solve the problem itself, in polynomial time.

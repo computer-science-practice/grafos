@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- p-frente-a-np
+enunciado:
+  es: No se ha encontrado ningún algoritmo polinómico para el problema del viajante. ¿Qué se puede afirmar?
+  en: No polynomial algorithm has been found for the travelling salesman problem. What can be stated?
+opciones:
+- texto:
+    es: Que no se conoce ninguno
+    en: That none is known
+  correcta: true
+  porque:
+    es: 'Es lo que se sabe: no hay demostración de que no exista.'
+    en: 'That is what we know: there is no proof that none exists.'
+- texto:
+    es: Que el problema es indecidible
+    en: That the problem is undecidable
+  porque:
+    es: Se resuelve probando todas las rutas.
+    en: It is solved by trying every route.
+- texto:
+    es: Que no existe ninguno
+    en: That none exists
+  porque:
+    es: Eso demostraría que $P \ne NP$, y nadie lo ha hecho.
+    en: That would prove $P \ne NP$, and nobody has.
+- texto:
+    es: Que el problema no está en NP
+    en: That the problem is not in NP
+  porque:
+    es: 'Su versión de decisión sí está: la ruta es el certificado.'
+    en: 'Its decision version is: the route is the certificate.'
+pistas:
+- es: Separa lo que está demostrado de lo que se cree.
+  en: Separate what is proven from what is believed.
+explicacion:
+  es: No encontrar algo no demuestra que no exista.
+  en: Not finding something does not prove it does not exist.

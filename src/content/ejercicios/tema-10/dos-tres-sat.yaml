@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- satisfacibilidad
+enunciado:
+  es: ¿En qué se diferencian 2SAT y 3SAT?
+  en: How do 2SAT and 3SAT differ?
+opciones:
+- texto:
+    es: 2SAT está en P y para 3SAT no se conoce ningún algoritmo polinómico
+    en: 2SAT is in P and no polynomial algorithm is known for 3SAT
+  correcta: true
+  porque:
+    es: Con dos literales por cláusula basta mirar un grafo.
+    en: With two literals per clause, looking at a graph is enough.
+- texto:
+    es: 'En nada: son dos nombres del mismo problema'
+    en: 'They do not: they are two names for one problem'
+  porque:
+    es: El número de literales por cláusula lo cambia todo.
+    en: The number of literals per clause changes everything.
+- texto:
+    es: 2SAT tiene siempre solución y 3SAT no
+    en: 2SAT always has a solution and 3SAT does not
+  porque:
+    es: Hay fórmulas de 2SAT insatisfacibles.
+    en: Some 2SAT formulas are unsatisfiable.
+- texto:
+    es: 2SAT está en NP y 3SAT no
+    en: 2SAT is in NP and 3SAT is not
+  porque:
+    es: 'Los dos están en NP: el certificado es el reparto.'
+    en: 'Both are in NP: the certificate is the assignment.'
+pistas:
+- es: ¿Qué se puede hacer cuando una cláusula solo tiene dos literales?
+  en: What can you do when a clause has only two literals?
+explicacion:
+  es: Cada cláusula de dos literales da flechas entre ellos, y la respuesta se ve en las componentes fuertemente
+    conexas. Con tres no funciona.
+  en: Each two-literal clause gives arrows between them, and the answer can be read from the strongly
+    connected components. With three this does not work.

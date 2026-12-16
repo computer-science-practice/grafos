@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- clase-np
+enunciado:
+  es: ¿Por qué no se sabe si está en NP el problema "¿es cierto que este grafo **no** tiene ningún ciclo
+    hamiltoniano?"?
+  en: Why is it not known whether the problem "is it true that this graph has **no** Hamiltonian cycle?"
+    is in NP?
+opciones:
+- texto:
+    es: Porque no es un problema de decisión
+    en: Because it is not a decision problem
+  porque:
+    es: Se responde sí o no.
+    en: Its answer is yes or no.
+- texto:
+    es: Porque es indecidible
+    en: Because it is undecidable
+  porque:
+    es: Se resuelve probando todas las ordenaciones.
+    en: It is solved by trying every ordering.
+- texto:
+    es: Porque no se conoce una prueba corta de que no hay ninguno
+    en: Because no short proof that there is none is known
+  correcta: true
+  porque:
+    es: Ahora el sí quiere decir "no hay ciclo", y eso es lo que habría que certificar.
+    en: Now "yes" means "there is no cycle", and that is what would need certifying.
+- texto:
+    es: Porque el ciclo no se puede comprobar en tiempo polinómico
+    en: Because the cycle cannot be checked in polynomial time
+  porque:
+    es: Sí se puede, pero aquí un ciclo demostraría el no.
+    en: It can, but here a cycle would prove the "no".
+pistas:
+- es: ¿Qué habría que enseñar cuando la respuesta es sí?
+  en: What would have to be shown when the answer is yes?
+explicacion:
+  es: NP solo pide prueba corta para el sí. Al cambiar la pregunta por la contraria, el sí es "no hay
+    ciclo", y para eso no se conoce ninguna en general.
+  en: NP only asks for a short proof of "yes". When the question is reversed, "yes" is "there is no cycle",
+    and in general no short proof of that is known.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clase-np
+enunciado:
+  es: ¿Cuál es el certificado de que un grafo tiene un ciclo hamiltoniano?
+  en: What is the certificate that a graph has a Hamiltonian cycle?
+opciones:
+- texto:
+    es: El número de aristas del grafo
+    en: The number of edges in the graph
+  porque:
+    es: No demuestra que haya un ciclo así.
+    en: It does not prove that such a cycle exists.
+- texto:
+    es: La lista de los grados de los vértices
+    en: The list of the degrees of the vertices
+  porque:
+    es: Los grados no bastan para asegurarlo.
+    en: Degrees are not enough to guarantee it.
+- texto:
+    es: El propio ciclo, como lista de vértices
+    en: The cycle itself, as a list of vertices
+  correcta: true
+  porque:
+    es: Se comprueba que pasa por todos una vez y que sus aristas existen.
+    en: Check that it visits each vertex once and that its edges exist.
+- texto:
+    es: La lista de todos los ciclos del grafo
+    en: The list of all the cycles in the graph
+  porque:
+    es: Puede ser exponencial. Basta con uno.
+    en: It may be exponentially long. One is enough.
+pistas:
+- es: ¿Qué le enseñarías a alguien para convencerle?
+  en: What would you show someone to convince them?
+explicacion:
+  es: 'El certificado es una solución: un ciclo concreto, que se comprueba en tiempo polinómico.'
+  en: 'The certificate is a solution: a specific cycle, checked in polynomial time.'

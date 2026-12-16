@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- satisfacibilidad
+enunciado:
+  es: ¿Cuántos de los $4$ repartos de valores hacen verdadera la fórmula $(\lnot x \lor \lnot y) \land
+    (\lnot x \lor y)$, con las variables $x, y$?
+  en: How many of the $4$ assignments make the formula $(\lnot x \lor \lnot y) \land (\lnot x \lor y)$
+    true, with variables $x, y$?
+respuesta:
+  numero: 2
+pistas:
+- es: Haz una tabla, o cuenta los repartos en los que falla alguna cláusula.
+  en: Make a table, or count the assignments in which some clause fails.
+explicacion:
+  es: 'Son $2$: $y$ verdadera y $x$ falsa; $x$ e $y$ falsas.'
+  en: 'There are $2$: $y$ true and $x$ false; $x$ and $y$ false.'

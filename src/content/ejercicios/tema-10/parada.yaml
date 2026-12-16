@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- problema-indecidible
+enunciado:
+  es: ¿Qué demostró Turing sobre el problema de la parada?
+  en: What did Turing prove about the halting problem?
+opciones:
+- texto:
+    es: Que ningún algoritmo lo resuelve en todos los casos
+    en: That no algorithm solves it in every case
+  correcta: true
+  porque:
+    es: Es indecidible.
+    en: It is undecidable.
+- texto:
+    es: Que está en NP, pero no en P
+    en: That it is in NP but not in P
+  porque:
+    es: Los problemas de NP se pueden resolver con tiempo suficiente.
+    en: Problems in NP can be solved given enough time.
+- texto:
+    es: Que nadie ha encontrado todavía el algoritmo
+    en: That nobody has found the algorithm yet
+  porque:
+    es: Demostró que no puede existir.
+    en: He proved that it cannot exist.
+- texto:
+    es: Que hace falta un tiempo exponencial
+    en: That it needs exponential time
+  porque:
+    es: 'No es lento: no hay algoritmo, tarde lo que tarde.'
+    en: 'It is not slow: there is no algorithm, however long it takes.'
+pistas:
+- es: ¿Se trata de tardar mucho o de no poder?
+  en: Is it about taking long or about being impossible?
+explicacion:
+  es: Suponer que existe un programa así lleva a una contradicción. No puede existir.
+  en: Assuming such a program exists leads to a contradiction. It cannot exist.

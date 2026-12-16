@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- problema-computacional
+enunciado:
+  es: Dado un grafo con pesos, da un camino de A a B que pese $20$ o menos. ¿Qué tipo de problema es?
+  en: Given a weighted graph, give a path from A to B weighing $20$ or less. What type of problem is it?
+opciones:
+- texto:
+    es: De decisión
+    en: Decision
+  porque:
+    es: La respuesta no es un sí o un no.
+    en: The answer is not a yes or a no.
+- texto:
+    es: De cálculo
+    en: Search
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: De optimización
+    en: Optimisation
+  porque:
+    es: No se pide la mejor.
+    en: It does not ask for the best.
+pistas:
+- es: 'Mira qué forma tiene la respuesta: ¿sí o no, algo que cumpla, o lo mejor?'
+  en: 'Look at the form of the answer: yes or no, something that qualifies, or the best?'
+explicacion:
+  es: 'Se pide una solución que cumpla la condición: es de cálculo.'
+  en: 'A solution meeting the condition is asked for: it is a search problem.'

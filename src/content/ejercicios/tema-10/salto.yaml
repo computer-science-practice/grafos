@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coste-espacial
+- clase-exp
+enunciado:
+  es: Se sabe que $P \subseteq NP \subseteq PSPACE \subseteq EXP$ y que $P \ne EXP$. ¿Qué se deduce?
+  en: We know that $P \subseteq NP \subseteq PSPACE \subseteq EXP$ and that $P \ne EXP$. What follows?
+opciones:
+- texto:
+    es: Que las tres inclusiones son estrictas
+    en: That all three inclusions are strict
+  porque:
+    es: Basta con que lo sea una.
+    en: It is enough for one of them to be.
+- texto:
+    es: Que $NP = PSPACE$
+    en: That $NP = PSPACE$
+  porque:
+    es: No se sabe.
+    en: That is not known.
+- texto:
+    es: Que al menos una de las tres inclusiones es estricta
+    en: That at least one of the three inclusions is strict
+  correcta: true
+  porque:
+    es: Si las tres fueran igualdades, $P$ sería igual a $EXP$.
+    en: If all three were equalities, $P$ would equal $EXP$.
+- texto:
+    es: Que $P \ne NP$
+    en: That $P \ne NP$
+  porque:
+    es: El salto podría estar en otro paso.
+    en: The gap might be at another step.
+pistas:
+- es: Supón que las cuatro clases fueran iguales.
+  en: Suppose all four classes were equal.
+explicacion:
+  es: Los extremos son distintos, así que en algún paso hay un salto. No se sabe en cuál.
+  en: The ends are different, so there is a gap at some step. Which one is not known.

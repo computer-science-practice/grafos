@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clase-np
+enunciado:
+  es: ¿Qué significa que un problema de decisión esté en NP?
+  en: What does it mean for a decision problem to be in NP?
+opciones:
+- texto:
+    es: Que solo se puede resolver por fuerza bruta
+    en: That it can only be solved by brute force
+  porque:
+    es: Muchos problemas de NP tienen algoritmos rápidos.
+    en: Many problems in NP have fast algorithms.
+- texto:
+    es: Que un sí se puede comprobar en tiempo polinómico con una prueba corta
+    en: That a yes can be checked in polynomial time with a short proof
+  correcta: true
+  porque:
+    es: Esa prueba es el certificado.
+    en: That proof is the certificate.
+- texto:
+    es: Que no tiene solución
+    en: That it has no solution
+  porque:
+    es: Eso sería otra cosa; los de NP siempre se pueden resolver, aunque sea despacio.
+    en: That would be something else; those in NP can always be solved, even if slowly.
+- texto:
+    es: Que no se puede resolver en tiempo polinómico
+    en: That it cannot be solved in polynomial time
+  porque:
+    es: 'NP no significa "no polinómico": los de P también están en NP.'
+    en: 'NP does not mean "not polynomial": those in P are in NP too.'
+pistas:
+- es: 'Piensa en el sudoku: ¿qué es lo rápido, resolverlo o comprobarlo?'
+  en: 'Think of sudoku: which is fast, solving it or checking it?'
+explicacion:
+  es: Está en NP si, cuando la respuesta es sí, hay un certificado corto que se comprueba en tiempo polinómico.
+  en: It is in NP if, when the answer is yes, there is a short certificate that can be checked in polynomial
+    time.

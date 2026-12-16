@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- tamano-de-la-entrada
+enunciado:
+  es: Un algoritmo recibe un número $N$ y da $N$ pasos. ¿Cómo es su coste según el tamaño de la entrada?
+  en: An algorithm receives a number $N$ and takes $N$ steps. What is its cost in terms of the input size?
+opciones:
+- texto:
+    es: Es logarítmico
+    en: It is logarithmic
+  porque:
+    es: Lo que es logarítmico es el tamaño de la entrada.
+    en: What is logarithmic is the size of the input.
+- texto:
+    es: Es lineal
+    en: It is linear
+  porque:
+    es: Es lineal en el valor de $N$, no en lo que ocupa.
+    en: It is linear in the value of $N$, not in the space it takes.
+- texto:
+    es: Es constante
+    en: It is constant
+  porque:
+    es: Los pasos crecen con $N$.
+    en: The steps grow with $N$.
+- texto:
+    es: Es exponencial
+    en: It is exponential
+  correcta: true
+  porque:
+    es: $N$ ocupa unas $\log N$ cifras, y $N$ es exponencial en ese número.
+    en: $N$ takes up about $\log N$ digits, and $N$ is exponential in that number.
+pistas:
+- es: ¿Cuántas cifras se escriben para dar el número?
+  en: How many digits are written to give the number?
+explicacion:
+  es: La entrada tiene $c \approx \log N$ cifras, y $N \approx 10^c$. Se llama pseudopolinómico.
+  en: The input has $c \approx \log N$ digits, and $N \approx 10^c$. It is called pseudopolynomial.

@@ -24,3 +24,7 @@ momento.
 7. [Árboles](tema-7/) · [examen](tema-7/examen/)
 8. [Árboles generadores mínimos](tema-8/) · [examen](tema-8/examen/)
 9. [Grafos eulerianos y hamiltonianos](tema-9/) · [examen](tema-9/examen/)
+
+## Complejidad computacional
+
+10. [Clases de complejidad](tema-10/) · [examen](tema-10/examen/)

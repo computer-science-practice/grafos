@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clase-p
+enunciado:
+  es: ¿Cuál de estos problemas se sabe que está en P?
+  en: Which of these problems is known to be in P?
+opciones:
+- texto:
+    es: ¿Es conexo este grafo?
+    en: Is this graph connected?
+  correcta: true
+  porque:
+    es: Una búsqueda lo decide en $O(n + m)$.
+    en: A search decides it in $O(n + m)$.
+- texto:
+    es: ¿Termina este programa con esta entrada?
+    en: Does this program halt on this input?
+  porque:
+    es: 'Es el problema de la parada: no tiene ningún algoritmo.'
+    en: 'That is the halting problem: it has no algorithm at all.'
+- texto:
+    es: ¿Es satisfacible esta fórmula con tres literales por cláusula?
+    en: Is this formula with three literals per clause satisfiable?
+  porque:
+    es: '3SAT: no se conoce ningún algoritmo polinómico.'
+    en: '3SAT: no polynomial algorithm is known.'
+- texto:
+    es: ¿Tiene este grafo un ciclo hamiltoniano?
+    en: Does this graph have a Hamiltonian cycle?
+  porque:
+    es: No se conoce ningún algoritmo polinómico.
+    en: No polynomial algorithm is known.
+pistas:
+- es: Busca el que ya has resuelto con una búsqueda.
+  en: Look for the one you have already solved with a search.
+explicacion:
+  es: 'Está en P lo que tiene algún algoritmo polinómico: la conexión se comprueba con una búsqueda.'
+  en: 'A problem is in P if it has some polynomial algorithm: connectivity is checked with a search.'

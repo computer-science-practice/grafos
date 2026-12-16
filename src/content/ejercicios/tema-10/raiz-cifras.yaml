@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- tamano-de-la-entrada
+enunciado:
+  es: Para ver si $N$ es primo basta con probar divisores hasta $\sqrt{N}$. ¿Por cuánto se multiplica,
+    más o menos, el número de pruebas cuando $N$ pasa de $10$ a $16$ cifras?
+  en: To check whether $N$ is prime it is enough to try divisors up to $\sqrt{N}$. Roughly by how much
+    is the number of tries multiplied when $N$ goes from $10$ to $16$ digits?
+respuesta:
+  numero: 1000
+pistas:
+- es: ¿Cuántas veces mayor es $N$? ¿Y su raíz?
+  en: How many times larger is $N$? And its root?
+explicacion:
+  es: $N$ es unas $10^6$ veces mayor, y su raíz, $\sqrt{10^6} = 1000$ veces. Es mejor, pero sigue siendo
+    exponencial en el número de cifras.
+  en: $N$ is about $10^6$ times larger, and its root, $\sqrt{10^6} = 1000$ times. It is better, but still
+    exponential in the number of digits.

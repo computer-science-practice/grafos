@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- clase-np
+enunciado:
+  es: ¿Qué certificado demuestra que $N = 8633$ es compuesto?
+  en: Which certificate proves that $N = 8633$ is composite?
+opciones:
+- texto:
+    es: El divisor $89$
+    en: The divisor $89$
+  correcta: true
+  porque:
+    es: '$8633 = 89 \cdot 97$: basta con dividir.'
+    en: '$8633 = 89 \cdot 97$: one division is enough.'
+- texto:
+    es: El propio número $8633$
+    en: The number $8633$ itself
+  porque:
+    es: Todo número se divide a sí mismo.
+    en: Every number divides itself.
+- texto:
+    es: El divisor $1$
+    en: The divisor $1$
+  porque:
+    es: 'Divide a todos los números: no demuestra nada.'
+    en: 'It divides every number: it proves nothing.'
+- texto:
+    es: La lista de los números que no lo dividen
+    en: The list of numbers that do not divide it
+  porque:
+    es: No demuestra que haya un divisor.
+    en: It does not prove that there is a divisor.
+pistas:
+- es: Busca algo que se compruebe con una sola división.
+  en: Look for something you can check with a single division.
+explicacion:
+  es: Un divisor $d$ con $1 < d < N$. Comprobarlo es dividir una vez.
+  en: A divisor $d$ with $1 < d < N$. Checking it takes one division.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- problema-indecidible
+enunciado:
+  es: En la demostración de Turing, $Q$ hace lo contrario de lo que $D$ predice sobre él. ¿Qué se contradice?
+  en: In Turing's proof, $Q$ does the opposite of what $D$ predicts about it. What is contradicted?
+opciones:
+- texto:
+    es: Que $Q$ sea un programa correcto
+    en: That $Q$ is a valid program
+  porque:
+    es: Si $D$ existiera, $Q$ se escribiría en dos líneas.
+    en: If $D$ existed, $Q$ would be two lines long.
+- texto:
+    es: La suposición de que $D$ siempre acierta
+    en: The assumption that $D$ is always right
+  correcta: true
+  porque:
+    es: Al preguntarle por $Q$ con él mismo, diga lo que diga, se equivoca.
+    en: When asked about $Q$ run on itself, whatever it says is wrong.
+- texto:
+    es: La existencia de programas que no terminan
+    en: The existence of programs that do not halt
+  porque:
+    es: 'Esos existen: un bucle infinito es uno.'
+    en: 'Those exist: an infinite loop is one.'
+- texto:
+    es: Que un programa pueda recibir otro como entrada
+    en: That a program can receive another as input
+  porque:
+    es: Un programa es un texto, y se puede dar como dato.
+    en: A program is a text, and can be given as data.
+pistas:
+- es: ¿Cuál es la única pieza de la construcción que no se sabe si existe?
+  en: Which is the only piece of the construction we do not know exists?
+explicacion:
+  es: Todo lo demás se puede construir. Lo único supuesto es que hay un $D$ que siempre acierta, y lleva
+    a un imposible.
+  en: Everything else can be built. The only assumption is that there is a $D$ that is always right, and
+    it leads to an impossibility.

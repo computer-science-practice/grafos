@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- satisfacibilidad
+enunciado:
+  es: ¿Es satisfacible la fórmula $(x \lor \lnot z) \land (x \lor \lnot w) \land (\lnot x \lor w) \land
+    (\lnot x \lor \lnot y) \land (y \lor w) \land (x \lor z) \land (y \lor \lnot z)$?
+  en: Is the formula $(x \lor \lnot z) \land (x \lor \lnot w) \land (\lnot x \lor w) \land (\lnot x \lor
+    \lnot y) \land (y \lor w) \land (x \lor z) \land (y \lor \lnot z)$ satisfiable?
+opciones:
+- texto:
+    es: Sí, es satisfacible
+    en: Yes, it is satisfiable
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: No, es insatisfacible
+    en: No, it is unsatisfiable
+  porque:
+    es: Hay un reparto que cumple todas las cláusulas.
+    en: Some assignment satisfies every clause.
+pistas:
+- es: Da un valor a una variable y mira qué te obligan a hacer las cláusulas.
+  en: Give a value to one variable and see what the clauses force you to do.
+explicacion:
+  es: 'Basta con un reparto que cumpla todas las cláusulas: $x$ y $w$ verdaderas e $y$ y $z$ falsas.'
+  en: 'One assignment satisfying every clause is enough: $x$ and $w$ true and $y$ and $z$ false.'

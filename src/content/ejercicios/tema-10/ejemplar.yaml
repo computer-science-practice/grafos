@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- problema-computacional
+enunciado:
+  es: '"¿Es bipartito el grafo $K_{3,3}$?" ¿Qué es esta pregunta?'
+  en: '"Is the graph $K_{3,3}$ bipartite?" What is this question?'
+opciones:
+- texto:
+    es: Un algoritmo
+    en: An algorithm
+  porque:
+    es: Un algoritmo es el método para responder.
+    en: An algorithm is the method for answering.
+- texto:
+    es: Un ejemplar de un problema
+    en: An instance of a problem
+  correcta: true
+  porque:
+    es: El problema es "dado un grafo, ¿es bipartito?"; aquí los datos son concretos.
+    en: The problem is "given a graph, is it bipartite?"; here the data are specific.
+- texto:
+    es: Un certificado
+    en: A certificate
+  porque:
+    es: Un certificado sería el reparto en dos grupos.
+    en: A certificate would be the split into two groups.
+- texto:
+    es: Un problema computacional
+    en: A computational problem
+  porque:
+    es: Un problema es la pregunta general, para cualquier grafo.
+    en: A problem is the general question, for any graph.
+pistas:
+- es: ¿Habla de cualquier grafo o de uno concreto?
+  en: Is it about any graph or a specific one?
+explicacion:
+  es: Un problema es general. Con datos concretos se tiene un ejemplar.
+  en: A problem is general. With specific data you have an instance.

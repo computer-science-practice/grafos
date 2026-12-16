@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- satisfacibilidad
+enunciado:
+  es: ¿Qué dos flechas da la cláusula $(x \lor \lnot y)$ en el grafo de 2SAT?
+  en: Which two arrows does the clause $(x \lor \lnot y)$ give in the 2SAT graph?
+opciones:
+- texto:
+    es: Las flechas $x \to y$ y $\lnot y \to \lnot x$
+    en: The arrows $x \to y$ and $\lnot y \to \lnot x$
+  porque:
+    es: Los dos pueden ser verdaderos a la vez.
+    en: Both may be true at once.
+- texto:
+    es: Las flechas $x \to \lnot y$ y $\lnot y \to x$
+    en: The arrows $x \to \lnot y$ and $\lnot y \to x$
+  porque:
+    es: Que uno sea verdadero no obliga al otro.
+    en: One being true does not force the other.
+- texto:
+    es: Las flechas $\lnot x \to y$ e $y \to \lnot x$
+    en: The arrows $\lnot x \to y$ and $y \to \lnot x$
+  porque:
+    es: Si los dos fueran falsos, la cláusula fallaría.
+    en: If both were false, the clause would fail.
+- texto:
+    es: Las flechas $\lnot x \to \lnot y$ e $y \to x$
+    en: The arrows $\lnot x \to \lnot y$ and $y \to x$
+  correcta: true
+  porque:
+    es: Si un literal es falso, el otro tiene que ser verdadero.
+    en: If one literal is false, the other must be true.
+pistas:
+- es: Supón que el primer literal es falso. ¿Qué tiene que pasar?
+  en: Suppose the first literal is false. What has to happen?
+explicacion:
+  es: 'La cláusula solo falla si los dos literales son falsos. Si uno lo es, el otro tiene que ser verdadero:
+    $\lnot x \to \lnot y$ e $y \to x$.'
+  en: 'The clause only fails if both literals are false. If one is, the other must be true: $\lnot x \to
+    \lnot y$ and $y \to x$.'

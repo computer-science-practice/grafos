@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- clase-np
+enunciado:
+  es: Alguien propone como certificado de un problema la lista de los $2^n$ subconjuntos de vértices,
+    marcando cuál sirve. ¿Vale para demostrar que está en NP?
+  en: Someone proposes, as a certificate for a problem, the list of all $2^n$ subsets of vertices, marking
+    the one that works. Does it show the problem is in NP?
+opciones:
+- texto:
+    es: No, porque un certificado no puede ser una lista
+    en: No, because a certificate cannot be a list
+  porque:
+    es: 'Puede serlo: un ciclo es una lista de vértices.'
+    en: 'It can: a cycle is a list of vertices.'
+- texto:
+    es: No, porque el certificado es demasiado largo
+    en: No, because the certificate is too long
+  correcta: true
+  porque:
+    es: Su tamaño tiene que ser polinómico. Bastaría con el subconjunto que sirve.
+    en: Its size must be polynomial. The subset that works would be enough.
+- texto:
+    es: Sí, si el verificador es rápido
+    en: Yes, if the verifier is fast
+  porque:
+    es: No puede ser polinómico en el tamaño del grafo si tiene que leer $2^n$ cosas.
+    en: It cannot be polynomial in the size of the graph if it has to read $2^n$ things.
+- texto:
+    es: Sí, porque la respuesta está en la lista
+    en: Yes, because the answer is in the list
+  porque:
+    es: Solo leerla ya cuesta un tiempo exponencial.
+    en: Just reading it already takes exponential time.
+pistas:
+- es: Repasa las tres cosas que hay que decir de un certificado.
+  en: Go over the three things that must be said about a certificate.
+explicacion:
+  es: Hay que dar un certificado de tamaño polinómico y comprobarlo en tiempo polinómico.
+  en: You must give a certificate of polynomial size and check it in polynomial time.

@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- satisfacibilidad
+enunciado:
+  es: ¿Cuántos de los $8$ repartos de valores hacen verdadera la fórmula $(x \lor \lnot y) \land (\lnot
+    x \lor y) \land (x \lor z)$, con las variables $x, y, z$?
+  en: How many of the $8$ assignments make the formula $(x \lor \lnot y) \land (\lnot x \lor y) \land
+    (x \lor z)$ true, with variables $x, y, z$?
+respuesta:
+  numero: 3
+pistas:
+- es: Haz una tabla, o cuenta los repartos en los que falla alguna cláusula.
+  en: Make a table, or count the assignments in which some clause fails.
+explicacion:
+  es: 'Son $3$: $x$, $y$ y $z$ verdaderas; $x$ e $y$ verdaderas y $z$ falsa; $z$ verdadera y $x$ e $y$
+    falsas.'
+  en: 'There are $3$: $x$, $y$ and $z$ true; $x$ and $y$ true and $z$ false; $z$ true and $x$ and $y$
+    false.'

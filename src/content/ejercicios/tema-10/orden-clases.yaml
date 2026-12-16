@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clase-exp
+- clase-p
+- clase-np
+- coste-espacial
+enunciado:
+  es: ¿Cuál es el orden correcto de las clases, de la más pequeña a la más grande?
+  en: What is the correct order of the classes, from smallest to largest?
+opciones:
+- texto:
+    es: P, NP, EXP, PSPACE
+    en: P, NP, EXP, PSPACE
+  porque:
+    es: 'Con memoria polinómica basta tiempo exponencial: PSPACE está en EXP.'
+    en: 'With polynomial memory, exponential time is enough: PSPACE is in EXP.'
+- texto:
+    es: NP, P, PSPACE, EXP
+    en: NP, P, PSPACE, EXP
+  porque:
+    es: Todo lo de P está en NP.
+    en: Everything in P is in NP.
+- texto:
+    es: P, EXP, NP, PSPACE
+    en: P, EXP, NP, PSPACE
+  porque:
+    es: NP está dentro de EXP.
+    en: NP is inside EXP.
+- texto:
+    es: P, NP, PSPACE, EXP
+    en: P, NP, PSPACE, EXP
+  correcta: true
+  porque:
+    es: Cada una está contenida en la siguiente.
+    en: Each is contained in the next.
+pistas:
+- es: Empieza por la que exige un algoritmo rápido.
+  en: Start with the one that requires a fast algorithm.
+explicacion:
+  es: $P \subseteq NP \subseteq PSPACE \subseteq EXP$.
+  en: $P \subseteq NP \subseteq PSPACE \subseteq EXP$.

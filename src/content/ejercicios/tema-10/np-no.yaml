@@ -1,0 +1,30 @@
+tipo: test
+dificultad: media
+conceptos:
+- p-frente-a-np
+- clase-np
+enunciado:
+  es: ¿Verdadero o falso? Un problema está en NP. Entonces no tiene ningún algoritmo polinómico.
+  en: True or false? A problem is in NP. Then it has no polynomial algorithm.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'Lee la explicación: es al revés.'
+    en: 'Read the explanation: it is the other way round.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: Así es.
+    en: That is right.
+pistas:
+- es: ¿Dónde están los problemas de P?
+  en: Where are the problems in P?
+explicacion:
+  es: Los problemas de P están en NP y sí lo tienen. De otros no se **conoce** ninguno, que no es lo mismo
+    que no existir.
+  en: The problems in P are in NP and do have one. For others none is **known**, which is not the same
+    as none existing.

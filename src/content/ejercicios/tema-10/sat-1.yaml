@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- satisfacibilidad
+enunciado:
+  es: ¿Es satisfacible la fórmula $(x \lor y) \land (\lnot x \lor y) \land (\lnot x \lor \lnot y)$?
+  en: Is the formula $(x \lor y) \land (\lnot x \lor y) \land (\lnot x \lor \lnot y)$ satisfiable?
+opciones:
+- texto:
+    es: Sí, es satisfacible
+    en: Yes, it is satisfiable
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: No, es insatisfacible
+    en: No, it is unsatisfiable
+  porque:
+    es: Hay un reparto que cumple todas las cláusulas.
+    en: Some assignment satisfies every clause.
+pistas:
+- es: Da un valor a una variable y mira qué te obligan a hacer las cláusulas.
+  en: Give a value to one variable and see what the clauses force you to do.
+explicacion:
+  es: 'Basta con un reparto que cumpla todas las cláusulas: $y$ verdadera y $x$ falsa.'
+  en: 'One assignment satisfying every clause is enough: $y$ true and $x$ false.'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- p-frente-a-np
+enunciado:
+  es: ¿Qué pasaría si $P = NP$?
+  en: What would happen if $P = NP$?
+opciones:
+- texto:
+    es: Que el problema de la parada se podría resolver
+    en: The halting problem could be solved
+  porque:
+    es: Es indecidible en cualquier caso.
+    en: It is undecidable in any case.
+- texto:
+    es: Que todos los problemas tendrían un algoritmo polinómico
+    en: Every problem would have a polynomial algorithm
+  porque:
+    es: Hay problemas de EXP que seguro que no, y otros indecidibles.
+    en: Some problems in EXP certainly would not, and others are undecidable.
+- texto:
+    es: Que todo lo fácil de comprobar sería también fácil de resolver
+    en: Everything easy to check would also be easy to solve
+  correcta: true
+  porque:
+    es: '"Fácil" quiere decir en tiempo polinómico.'
+    en: '"Easy" means in polynomial time.'
+- texto:
+    es: Que los problemas de P pasarían a ser difíciles
+    en: The problems in P would become hard
+  porque:
+    es: Seguirían teniendo su algoritmo.
+    en: They would keep their algorithm.
+pistas:
+- es: 'Traduce cada clase a palabras: resolver y comprobar.'
+  en: 'Put each class into words: solving and checking.'
+explicacion:
+  es: Todos los problemas de NP tendrían algoritmo polinómico. Los que están fuera de NP no cambian.
+  en: Every problem in NP would have a polynomial algorithm. Those outside NP are unaffected.

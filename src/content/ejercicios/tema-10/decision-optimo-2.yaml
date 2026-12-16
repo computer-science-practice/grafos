@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- problema-de-decision
+enunciado:
+  es: El peso mínimo de una ruta es un número entero entre $1$ y $64$. Solo puedes preguntar "¿hay una
+    ruta de peso $k$ o menos?". ¿Cuántas preguntas bastan, como mucho, para saber el mínimo, partiendo
+    siempre por la mitad?
+  en: The minimum weight of a route is a whole number from $1$ to $64$. You can only ask "is there a route
+    of weight $k$ or less?". At most how many questions are enough to find the minimum, always splitting
+    in half?
+respuesta:
+  numero: 6
+pistas:
+- es: Cada respuesta descarta la mitad de los valores.
+  en: Each answer rules out half of the values.
+explicacion:
+  es: 'Hay $64$ valores posibles y $2^{6} = 64 \ge 64$: bastan $6$. Así, saber decidir deprisa permite
+    optimizar deprisa.'
+  en: 'There are $64$ possible values and $2^{6} = 64 \ge 64$: $6$ are enough. So being able to decide
+    quickly lets you optimise quickly.'

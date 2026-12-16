@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- satisfacibilidad
+enunciado:
+  es: ¿Es satisfacible la fórmula $(\lnot x \lor \lnot y) \land (x \lor \lnot y) \land (\lnot x \lor z)
+    \land (y \lor \lnot z) \land (x \lor y)$?
+  en: Is the formula $(\lnot x \lor \lnot y) \land (x \lor \lnot y) \land (\lnot x \lor z) \land (y \lor
+    \lnot z) \land (x \lor y)$ satisfiable?
+opciones:
+- texto:
+    es: Sí, es satisfacible
+    en: Yes, it is satisfiable
+  porque:
+    es: 'Prueba todos los repartos: ninguno cumple todas las cláusulas.'
+    en: 'Try all the assignments: none satisfies every clause.'
+- texto:
+    es: No, es insatisfacible
+    en: No, it is unsatisfiable
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Da un valor a una variable y mira qué te obligan a hacer las cláusulas.
+  en: Give a value to one variable and see what the clauses force you to do.
+explicacion:
+  es: Si $x$ es verdadera, eso obliga a $y$ falsa y $z$ verdadera, y falla $(y \lor \lnot z)$. Si $x$
+    es falsa, eso obliga a $y$ falsa y $z$ falsa, y falla $(x \lor y)$. No queda ninguna opción.
+  en: If $x$ is true, that forces $y$ false and $z$ true, and $(y \lor \lnot z)$ fails. If $x$ is false,
+    that forces $y$ false and $z$ false, and $(x \lor y)$ fails. No option is left.

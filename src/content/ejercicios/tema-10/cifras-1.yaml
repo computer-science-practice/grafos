@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- tamano-de-la-entrada
+enunciado:
+  es: Un programa prueba todos los divisores posibles de $N$, del $2$ al $N - 1$. ¿Por cuánto se multiplica,
+    más o menos, el tiempo en el caso peor al pasar de números de $6$ cifras a números de $9$?
+  en: A program tries every possible divisor of $N$, from $2$ to $N - 1$. Roughly by how much is the worst-case
+    time multiplied when going from $6$-digit numbers to $9$-digit ones?
+respuesta:
+  numero: 1000
+pistas:
+- es: Cada cifra más hace el número unas diez veces mayor.
+  en: Each extra digit makes the number about ten times larger.
+explicacion:
+  es: 'El número es unas $10^{3}$ veces mayor, y el tiempo también: $1000$.'
+  en: 'The number is about $10^{3}$ times larger, and so is the time: $1000$.'

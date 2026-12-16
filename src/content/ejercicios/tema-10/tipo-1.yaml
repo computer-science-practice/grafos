@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- problema-computacional
+enunciado:
+  es: Dado un grafo, di si tiene un ciclo hamiltoniano. ¿Qué tipo de problema es?
+  en: Given a graph, say whether it has a Hamiltonian cycle. What type of problem is it?
+opciones:
+- texto:
+    es: De decisión
+    en: Decision
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: De cálculo
+    en: Search
+  porque:
+    es: No se pide una solución cualquiera que cumpla algo.
+    en: It does not ask for just any solution meeting a condition.
+- texto:
+    es: De optimización
+    en: Optimisation
+  porque:
+    es: No se pide la mejor.
+    en: It does not ask for the best.
+pistas:
+- es: 'Mira qué forma tiene la respuesta: ¿sí o no, algo que cumpla, o lo mejor?'
+  en: 'Look at the form of the answer: yes or no, something that qualifies, or the best?'
+explicacion:
+  es: 'Se responde sí o no: es de decisión.'
+  en: 'The answer is yes or no: it is a decision problem.'

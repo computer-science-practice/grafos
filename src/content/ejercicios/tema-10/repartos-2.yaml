@@ -1,0 +1,17 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- satisfacibilidad
+- clase-exp
+enunciado:
+  es: ¿Cuántos repartos de valores tiene que probar la fuerza bruta, como mucho, en una fórmula con $10$
+    variables?
+  en: At most how many assignments must brute force try for a formula with $10$ variables?
+respuesta:
+  numero: 1024
+pistas:
+- es: Cada variable tiene dos opciones.
+  en: Each variable has two options.
+explicacion:
+  es: $2^{10} = 1024$.
+  en: $2^{10} = 1024$.

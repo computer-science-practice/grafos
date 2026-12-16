@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- coste-espacial
+enunciado:
+  es: ¿Cuánta memoria necesita resolver SAT por fuerza bruta?
+  en: How much memory does solving SAT by brute force need?
+opciones:
+- texto:
+    es: Ninguna, porque solo se leen datos
+    en: None, because data are only read
+  porque:
+    es: Hay que guardar el reparto que se está probando.
+    en: The assignment being tried must be stored.
+- texto:
+    es: Logarítmica en el número de variables
+    en: Logarithmic in the number of variables
+  porque:
+    es: Solo para escribir un reparto hacen falta $n$ bits.
+    en: Just writing one assignment takes $n$ bits.
+- texto:
+    es: Exponencial, como el tiempo
+    en: Exponential, like the time
+  porque:
+    es: La memoria se puede reutilizar.
+    en: Memory can be reused.
+- texto:
+    es: 'Poca: se borra cada reparto antes de probar el siguiente'
+    en: 'Little: each assignment is erased before trying the next'
+  correcta: true
+  porque:
+    es: El tiempo es exponencial, pero la memoria, lineal.
+    en: The time is exponential, but the memory is linear.
+pistas:
+- es: ¿Hace falta guardar los repartos que ya han fallado?
+  en: Is there any need to keep the assignments that have already failed?
+explicacion:
+  es: Se guarda un solo reparto, $n$ bits. Por eso SAT está en PSPACE.
+  en: Only one assignment is stored, $n$ bits. That is why SAT is in PSPACE.

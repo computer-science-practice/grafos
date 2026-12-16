@@ -1,0 +1,33 @@
+tipo: test
+dificultad: baja
+conceptos:
+- problema-computacional
+enunciado:
+  es: Dado un grafo con pesos, halla el camino de menor peso entre A y B. ¿Qué tipo de problema es?
+  en: Given a weighted graph, find the path of least weight between A and B. What type of problem is it?
+opciones:
+- texto:
+    es: De decisión
+    en: Decision
+  porque:
+    es: La respuesta no es un sí o un no.
+    en: The answer is not a yes or a no.
+- texto:
+    es: De cálculo
+    en: Search
+  porque:
+    es: No se pide una solución cualquiera que cumpla algo.
+    en: It does not ask for just any solution meeting a condition.
+- texto:
+    es: De optimización
+    en: Optimisation
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: 'Mira qué forma tiene la respuesta: ¿sí o no, algo que cumpla, o lo mejor?'
+  en: 'Look at the form of the answer: yes or no, something that qualifies, or the best?'
+explicacion:
+  es: 'Se pide la mejor solución: es de optimización.'
+  en: 'The best solution is asked for: it is an optimisation problem.'

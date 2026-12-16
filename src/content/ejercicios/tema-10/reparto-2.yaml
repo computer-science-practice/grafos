@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- satisfacibilidad
+enunciado:
+  es: Solo un reparto de valores hace verdadera la fórmula $(y \lor z) \land (\lnot x \lor y) \land (\lnot
+    y \lor \lnot z) \land (x \lor \lnot z) \land (x \lor \lnot y)$. ¿Qué variables son verdaderas en él?
+  en: Only one assignment makes the formula $(y \lor z) \land (\lnot x \lor y) \land (\lnot y \lor \lnot
+    z) \land (x \lor \lnot z) \land (x \lor \lnot y)$ true. Which variables are true in it?
+respuesta:
+  conjunto:
+  - X
+  - Y
+pistas:
+- es: Supón que una variable es verdadera y sigue lo que obliga. Si hay choque, es falsa.
+  en: Suppose a variable is true and follow what it forces. If there is a clash, it is false.
+explicacion:
+  es: El reparto es $x$ e $y$ verdaderas y $z$ falsa.
+  en: The assignment is $x$ and $y$ true and $z$ false.
