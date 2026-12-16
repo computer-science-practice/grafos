@@ -1,0 +1,19 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- satisfacibilidad
+enunciado:
+  es: En la fórmula $(\lnot x \lor \lnot z) \land (y \lor z) \land (\lnot y \lor w)$ se decide que $x$
+    es verdadera. ¿Qué otras variables tienen que ser verdaderas a la fuerza?
+  en: In the formula $(\lnot x \lor \lnot z) \land (y \lor z) \land (\lnot y \lor w)$, $x$ is set to true.
+    Which other variables are then forced to be true?
+respuesta:
+  conjunto:
+  - Y
+  - W
+pistas:
+- es: Escribe las flechas de cada cláusula y sigue las que salen de $x$.
+  en: Write the arrows of each clause and follow those leaving $x$.
+explicacion:
+  es: 'Las flechas dan $x \to \lnot z \to y \to w$: $z$ es falsa, y tienen que ser verdaderas $y$ y $w$.'
+  en: 'The arrows give $x \to \lnot z \to y \to w$: $z$ is false, and $y$ and $w$ must be true.'

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- clase-exp
+- clase-p
+enunciado:
+  es: Para un problema de decisión $A$ se conoce un algoritmo de coste $O(3^n)$, y nada más. ¿Qué afirmaciones
+    son ciertas? Marca todas.
+  en: For a decision problem $A$, an algorithm of cost $O(3^n)$ is known, and nothing else. Which statements
+    are true? Select all.
+opciones:
+- texto:
+    es: $A$ podría estar en P
+    en: $A$ might be in P
+  correcta: true
+  porque:
+    es: Puede haber otro algoritmo mejor.
+    en: There may be another, better algorithm.
+- texto:
+    es: $A$ está en NP con seguridad
+    en: $A$ is certainly in NP
+  porque:
+    es: Haría falta un certificado que se compruebe en tiempo polinómico.
+    en: That would need a certificate that can be checked in polynomial time.
+- texto:
+    es: $A$ no está en P
+    en: $A$ is not in P
+  porque:
+    es: Un algoritmo lento no demuestra que no haya otro rápido.
+    en: A slow algorithm does not prove that no fast one exists.
+- texto:
+    es: $A$ está en EXP
+    en: $A$ is in EXP
+  correcta: true
+  porque:
+    es: 'Ese algoritmo lo demuestra: $3^n \le 2^{2n}$.'
+    en: 'That algorithm proves it: $3^n \le 2^{2n}$.'
+pistas:
+- es: '¿Qué demuestra un algoritmo concreto: un máximo o un mínimo de lo que cuesta el problema?'
+  en: 'What does one particular algorithm prove: an upper or a lower limit on the cost of the problem?'
+explicacion:
+  es: Un algoritmo dice que el problema cuesta **como mucho** eso. Para decir que no está en P habría
+    que descartar todos los algoritmos.
+  en: An algorithm says the problem costs **at most** that. To say it is not in P, every algorithm would
+    have to be ruled out.

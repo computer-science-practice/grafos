@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- clase-np
+- clase-p
+- clase-exp
+enunciado:
+  es: $A$ es un problema de NP y $B$, uno de P. ¿Qué afirmaciones son ciertas con seguridad? Marca todas.
+  en: $A$ is a problem in NP and $B$ is one in P. Which statements are certainly true? Select all.
+opciones:
+- texto:
+    es: $A$ no está en P
+    en: $A$ is not in P
+  porque:
+    es: 'Podría estarlo: P está dentro de NP.'
+    en: 'It might be: P is inside NP.'
+- texto:
+    es: Si la respuesta de $A$ es no, hay una prueba corta de ello
+    en: If the answer to $A$ is no, there is a short proof of it
+  porque:
+    es: NP solo la asegura para el sí.
+    en: NP only guarantees one for yes.
+- texto:
+    es: $B$ también está en NP
+    en: $B$ is also in NP
+  correcta: true
+  porque:
+    es: Todo lo de P está en NP.
+    en: Everything in P is in NP.
+- texto:
+    es: Los dos están en EXP
+    en: Both are in EXP
+  correcta: true
+  porque:
+    es: P y NP están dentro de EXP.
+    en: P and NP are inside EXP.
+pistas:
+- es: Dibuja las clases unas dentro de otras y coloca $A$ y $B$ en todos los sitios posibles.
+  en: Draw the classes one inside another and put $A$ and $B$ in every possible place.
+explicacion:
+  es: $P \subseteq NP \subseteq EXP$. Que un problema esté en una clase no impide que esté en otra más
+    pequeña.
+  en: $P \subseteq NP \subseteq EXP$. Being in one class does not stop a problem from being in a smaller
+    one.

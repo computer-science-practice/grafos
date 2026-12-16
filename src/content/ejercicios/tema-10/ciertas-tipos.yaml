@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- problema-computacional
+- clase-p
+enunciado:
+  es: ¿Qué afirmaciones son ciertas? Marca todas.
+  en: Which statements are true? Select all.
+opciones:
+- texto:
+    es: Todos los problemas de optimización son difíciles de resolver
+    en: All optimisation problems are hard to solve
+  porque:
+    es: El camino mínimo se halla en tiempo polinómico.
+    en: The shortest path is found in polynomial time.
+- texto:
+    es: Un problema de decisión que se resuelve en $O(n^{50})$ no está en P
+    en: A decision problem solved in $O(n^{50})$ is not in P
+  porque:
+    es: $n^{50}$ es un polinomio, aunque en la práctica sea lentísimo.
+    en: $n^{50}$ is a polynomial, even if extremely slow in practice.
+- texto:
+    es: Hallar el árbol generador de menor peso es un problema de optimización
+    en: Finding the spanning tree of least weight is an optimisation problem
+  correcta: true
+  porque:
+    es: Pide la mejor solución, aunque se halle deprisa.
+    en: It asks for the best solution, even though it is found quickly.
+- texto:
+    es: Decir si un grafo es bipartito es un problema de decisión que está en P
+    en: Saying whether a graph is bipartite is a decision problem in P
+  correcta: true
+  porque:
+    es: Se responde sí o no, y basta una búsqueda.
+    en: The answer is yes or no, and one search is enough.
+pistas:
+- es: El tipo depende de qué se pide, no de lo que cuesta.
+  en: The type depends on what is asked, not on what it costs.
+explicacion:
+  es: El tipo de problema y su coste son cosas distintas, y P admite cualquier exponente fijo.
+  en: The type of problem and its cost are different things, and P allows any fixed exponent.

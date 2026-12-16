@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- satisfacibilidad
+enunciado:
+  es: ¿Qué afirmaciones son ciertas sobre la fórmula $(x \lor z) \land (\lnot x \lor \lnot z) \land (y
+    \lor z)$? Marca todas.
+  en: Which statements about the formula $(x \lor z) \land (\lnot x \lor \lnot z) \land (y \lor z)$ are
+    true? Select all.
+opciones:
+- texto:
+    es: Si se cumple, $y$ es siempre verdadera
+    en: If it holds, $y$ is always true
+  porque:
+    es: Con $x$ falsa y $z$ verdadera, $y$ puede ser falsa.
+    en: With $x$ false and $z$ true, $y$ can be false.
+- texto:
+    es: Si se cumple, $x$ y $z$ tienen valores distintos
+    en: If it holds, $x$ and $z$ have different values
+  correcta: true
+  porque:
+    es: Lo obligan las dos primeras cláusulas.
+    en: The first two clauses force it.
+- texto:
+    es: Si se cumple y $z$ es falsa, entonces $y$ es verdadera
+    en: If it holds and $z$ is false, then $y$ is true
+  correcta: true
+  porque:
+    es: Lo obliga la tercera cláusula.
+    en: The third clause forces it.
+- texto:
+    es: Solo la cumple un reparto de valores
+    en: Only one assignment satisfies it
+  porque:
+    es: La cumplen tres.
+    en: Three do.
+pistas:
+- es: 'Separa los casos: $z$ verdadera y $z$ falsa.'
+  en: 'Split into cases: $z$ true and $z$ false.'
+explicacion:
+  es: 'Con $z$ verdadera, $x$ es falsa e $y$ queda libre: dos repartos. Con $z$ falsa, $x$ e $y$ son verdaderas:
+    uno más.'
+  en: 'With $z$ true, $x$ is false and $y$ is free: two assignments. With $z$ false, $x$ and $y$ are true:
+    one more.'

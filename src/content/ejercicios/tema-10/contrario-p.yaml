@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- clase-p
+enunciado:
+  es: Un problema de decisión está en P. Se cambia la pregunta por la contraria, de modo que cada sí pasa
+    a ser un no. ¿Qué se sabe del problema nuevo?
+  en: A decision problem is in P. The question is replaced by its opposite, so that each yes becomes a
+    no. What is known about the new problem?
+opciones:
+- texto:
+    es: Que está en NP, pero no se sabe si está en P
+    en: That it is in NP, but whether it is in P is unknown
+  porque:
+    es: 'Sí se sabe: hay un algoritmo polinómico.'
+    en: 'It is known: there is a polynomial algorithm.'
+- texto:
+    es: Nada, porque son dos problemas sin relación
+    en: Nothing, because the two problems are unrelated
+  porque:
+    es: La respuesta de uno da la del otro.
+    en: The answer to one gives the answer to the other.
+- texto:
+    es: Que no está en P, porque comprobar un no es más difícil
+    en: That it is not in P, because checking a no is harder
+  porque:
+    es: El algoritmo responde tanto el sí como el no.
+    en: The algorithm answers both yes and no.
+- texto:
+    es: Que está en P, porque basta con cambiar la respuesta final
+    en: That it is in P, because changing the final answer is enough
+  correcta: true
+  porque:
+    es: El mismo algoritmo, con la respuesta al revés, tarda lo mismo.
+    en: The same algorithm, with its answer reversed, takes the same time.
+pistas:
+- es: Tienes un programa rápido para el primero. ¿Qué le cambiarías?
+  en: You have a fast program for the first. What would you change in it?
+explicacion:
+  es: 'Un algoritmo de P acierta siempre, en el sí y en el no, así que basta con invertir lo que devuelve.
+    En NP no vale: allí solo el sí tiene prueba corta.'
+  en: 'An algorithm in P is always right, for yes and for no, so it is enough to reverse what it returns.
+    This does not work in NP: there only yes has a short proof.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- satisfacibilidad
+enunciado:
+  es: ¿Qué fórmulas están en forma normal conjuntiva **y además** son satisfacibles? Marca todas.
+  en: Which formulas are in conjunctive normal form **and also** satisfiable? Select all.
+opciones:
+- texto:
+    es: La fórmula $\lnot x \lor y \lor \lnot z$
+    en: The formula $\lnot x \lor y \lor \lnot z$
+  correcta: true
+  porque:
+    es: Es una sola cláusula, y basta un literal verdadero.
+    en: It is a single clause, and one true literal is enough.
+- texto:
+    es: La fórmula $\lnot (x \lor y) \land z$
+    en: The formula $\lnot (x \lor y) \land z$
+  porque:
+    es: Es satisfacible, pero niega un paréntesis entero, no una variable.
+    en: It is satisfiable, but it negates a whole bracket, not a variable.
+- texto:
+    es: La fórmula $x \land (\lnot x \lor y) \land \lnot y$
+    en: The formula $x \land (\lnot x \lor y) \land \lnot y$
+  porque:
+    es: Está en forma normal, pero $x$ obliga a $y$, y la última cláusula lo impide.
+    en: It is in normal form, but $x$ forces $y$, and the last clause forbids it.
+- texto:
+    es: La fórmula $(x \lor \lnot y) \land z$
+    en: The formula $(x \lor \lnot y) \land z$
+  correcta: true
+  porque:
+    es: Son dos cláusulas, una con un solo literal. Basta con que $x$ y $z$ sean verdaderas.
+    en: It has two clauses, one with a single literal. It is enough for $x$ and $z$ to be true.
+pistas:
+- es: Son dos condiciones. Una cláusula puede tener un solo literal.
+  en: There are two conditions. A clause may have a single literal.
+explicacion:
+  es: En forma normal conjuntiva hay cláusulas unidas por "y"; dentro, literales unidos por "o"; y el
+    "no" solo va delante de una variable.
+  en: In conjunctive normal form there are clauses joined by "and"; inside, literals joined by "or"; and
+    "not" only goes before a variable.

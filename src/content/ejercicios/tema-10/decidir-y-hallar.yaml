@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- problema-de-decision
+- ciclo-hamiltoniano
+enunciado:
+  es: 'Un programa solo responde si un grafo tiene o no un ciclo hamiltoniano. Se parte de un grafo hamiltoniano
+    de orden $10$ con $24$ aristas. Se prueba a quitar cada arista, una a una: si el programa dice que
+    sigue habiendo ciclo, se deja quitada; si no, se devuelve. ¿Cuántas aristas quedan al final?'
+  en: 'A program only answers whether or not a graph has a Hamiltonian cycle. You start from a Hamiltonian
+    graph of order $10$ with $24$ edges. You try removing each edge, one by one: if the program says there
+    is still a cycle, it stays removed; if not, it is put back. How many edges are left at the end?'
+respuesta:
+  numero: 10
+pistas:
+- es: ¿Puede sobrevivir una arista que no haga falta para el ciclo?
+  en: Can an edge that the cycle does not need survive?
+explicacion:
+  es: 'Al final no sobra ninguna: quedan justo las $10$ aristas de un ciclo hamiltoniano. Con $24$ preguntas
+    de sí o no se ha **hallado** el ciclo, así que decidir deprisa permite hallar deprisa.'
+  en: 'In the end none is spare: exactly the $10$ edges of a Hamiltonian cycle are left. With $24$ yes-or-no
+    questions the cycle has been **found**, so deciding quickly lets you find quickly.'

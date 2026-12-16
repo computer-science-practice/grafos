@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- clase-np
+- viajante
+enunciado:
+  es: 'Se pregunta: "¿pesa **exactamente** $k$ el ciclo del viajante de **menor** peso?". Alguien da como
+    certificado un ciclo de peso $k$. ¿Es suficiente?'
+  en: 'The question is: "is the weight of the **lightest** travelling salesman cycle **exactly** $k$?".
+    Someone gives a cycle of weight $k$ as the certificate. Is it enough?'
+opciones:
+- texto:
+    es: Sí, porque el certificado tiene un tamaño polinómico
+    en: Yes, because the certificate has polynomial size
+  porque:
+    es: Además tiene que demostrar lo que se pregunta.
+    en: It must also prove what is being asked.
+- texto:
+    es: No, porque el peso de un ciclo no se puede comprobar deprisa
+    en: No, because the weight of a cycle cannot be checked quickly
+  porque:
+    es: Se comprueba con una suma.
+    en: It is checked with a sum.
+- texto:
+    es: No, porque no demuestra que no haya otro de menor peso
+    en: No, because it does not prove that there is no lighter one
+  correcta: true
+  porque:
+    es: Solo demuestra que el menor pesa $k$ o menos.
+    en: It only proves that the lightest weighs $k$ or less.
+- texto:
+    es: Sí, porque el ciclo tiene justo el peso que se pide
+    en: Yes, because the cycle has exactly the weight asked for
+  porque:
+    es: Podría haber otro más ligero, y la respuesta sería no.
+    en: There might be a lighter one, and the answer would be no.
+pistas:
+- es: La pregunta afirma dos cosas. ¿Cuáles demuestra el ciclo?
+  en: The question states two things. Which of them does the cycle prove?
+explicacion:
+  es: Hay que demostrar que existe un ciclo de peso $k$ y que ninguno pesa menos. Para lo segundo no se
+    conoce ninguna prueba corta en general.
+  en: You must prove that a cycle of weight $k$ exists and that none weighs less. In general no short
+    proof of the second is known.

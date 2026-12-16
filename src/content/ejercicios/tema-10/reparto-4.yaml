@@ -1,0 +1,28 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- satisfacibilidad
+enunciado:
+  es: Solo un reparto de valores hace verdadera la fórmula $(\lnot x \lor y \lor z) \land (x \lor y \lor
+    z) \land (\lnot x \lor \lnot y \lor \lnot z) \land (\lnot x \lor \lnot y \lor z) \land (x \lor \lnot
+    y \lor z) \land (\lnot x \lor y \lor \lnot z) \land (x \lor \lnot y \lor \lnot z)$. ¿Qué variables
+    son verdaderas en él?
+  en: Only one assignment makes the formula $(\lnot x \lor y \lor z) \land (x \lor y \lor z) \land (\lnot
+    x \lor \lnot y \lor \lnot z) \land (\lnot x \lor \lnot y \lor z) \land (x \lor \lnot y \lor z) \land
+    (\lnot x \lor y \lor \lnot z) \land (x \lor \lnot y \lor \lnot z)$ true. Which variables are true
+    in it?
+respuesta:
+  conjunto:
+  - Z
+pistas:
+- es: ¿En cuántos repartos falla cada cláusula?
+  en: In how many assignments does each clause fail?
+- es: Busca la única combinación de signos que no aparece como cláusula.
+  en: Look for the only combination of signs that does not appear as a clause.
+explicacion:
+  es: 'Cada cláusula falla en un solo reparto, y hay siete distintas: descartan siete de los ocho. La
+    que falta es $(x \lor y \lor \lnot z)$, que fallaría con $z$ verdadera y $x$ e $y$ falsas. Ese es
+    el reparto que queda.'
+  en: 'Each clause fails in just one assignment, and there are seven different ones: they rule out seven
+    of the eight. The missing one is $(x \lor y \lor \lnot z)$, which would fail with $z$ true and $x$
+    and $y$ false. That is the assignment left.'
