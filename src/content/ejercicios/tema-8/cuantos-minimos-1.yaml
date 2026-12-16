@@ -1,0 +1,36 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- arbol-generador-minimo
+- kruskal
+enunciado:
+  es: ¿Cuántos árboles generadores **mínimos** distintos tiene el grafo de la figura?
+  en: How many different **minimum** spanning trees does the graph in the figure have?
+figura:
+  grafo:
+    vertices:
+      A:
+      - 0
+      - 0.8
+      B:
+      - 1.5
+      - 0
+      C:
+      - 3
+      - 0.8
+      D:
+      - 2.4
+      - 2.2
+      E:
+      - 0.6
+      - 2.2
+    aristas: A-B:7 A-E:7 B-C:2 B-D:1 B-E:2 C-D:4 D-E:5
+respuesta:
+  numero: 2
+pistas:
+- es: Solo puede haber varios si hay pesos repetidos. ¿En qué empates da igual cuál se elija?
+  en: There can only be several if some weights are repeated. In which ties does it not matter which one
+    is chosen?
+explicacion:
+  es: 'Todos pesan $12$. Son $2$: AB, BC, BD, BE; AE, BC, BD, BE.'
+  en: 'They all weigh $12$. There are $2$: AB, BC, BD, BE; AE, BC, BD, BE.'

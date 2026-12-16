@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- arbol-generador-minimo
+- kruskal
+enunciado:
+  es: 'La tabla da los pesos de las aristas de un grafo con vértices A, B, C, D y E, en ese orden, con
+    $\infty$ donde no hay arista: $\begin{pmatrix} 0 & 35 & 32 & \infty & 33 \\ 35 & 0 & 6 & 31 & \infty
+    \\ 32 & 6 & 0 & 15 & 18 \\ \infty & 31 & 15 & 0 & 14 \\ 33 & \infty & 18 & 14 & 0 \end{pmatrix}$.
+    ¿Cuánto pesa su árbol generador mínimo?'
+  en: 'The table gives the weights of the edges of a graph with vertices A, B, C, D and E, in that order,
+    with $\infty$ where there is no edge: $\begin{pmatrix} 0 & 35 & 32 & \infty & 33 \\ 35 & 0 & 6 & 31
+    & \infty \\ 32 & 6 & 0 & 15 & 18 \\ \infty & 31 & 15 & 0 & 14 \\ 33 & \infty & 18 & 14 & 0 \end{pmatrix}$.
+    What is the weight of its minimum spanning tree?'
+respuesta:
+  numero: 67
+pistas:
+- es: 'La tabla es simétrica: mira solo una mitad y ordena las aristas por peso.'
+  en: 'The table is symmetric: look at one half only and sort the edges by weight.'
+explicacion:
+  es: 'Kruskal toma BC ($6$), DE ($14$), CD ($15$), AC ($32$): en total, $67$.'
+  en: 'Kruskal takes BC ($6$), DE ($14$), CD ($15$), AC ($32$): $67$ in total.'

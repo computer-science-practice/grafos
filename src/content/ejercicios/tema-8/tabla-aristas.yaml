@@ -1,0 +1,32 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- arbol-generador-minimo
+- kruskal
+enunciado:
+  es: 'La tabla da los pesos de las aristas de un grafo con vértices A, B, C, D, E, F y G, en ese orden,
+    con $\infty$ donde no hay arista: $\begin{pmatrix} 0 & \infty & \infty & 17 & \infty & \infty & \infty
+    \\ \infty & 0 & 39 & \infty & 10 & 15 & 28 \\ \infty & 39 & 0 & \infty & 14 & 13 & 20 \\ 17 & \infty
+    & \infty & 0 & 38 & 37 & \infty \\ \infty & 10 & 14 & 38 & 0 & 3 & 27 \\ \infty & 15 & 13 & 37 & 3
+    & 0 & 34 \\ \infty & 28 & 20 & \infty & 27 & 34 & 0 \end{pmatrix}$. ¿Qué aristas forman su árbol generador
+    mínimo?'
+  en: 'The table gives the weights of the edges of a graph with vertices A, B, C, D, E, F and G, in that
+    order, with $\infty$ where there is no edge: $\begin{pmatrix} 0 & \infty & \infty & 17 & \infty &
+    \infty & \infty \\ \infty & 0 & 39 & \infty & 10 & 15 & 28 \\ \infty & 39 & 0 & \infty & 14 & 13 &
+    20 \\ 17 & \infty & \infty & 0 & 38 & 37 & \infty \\ \infty & 10 & 14 & 38 & 0 & 3 & 27 \\ \infty
+    & 15 & 13 & 37 & 3 & 0 & 34 \\ \infty & 28 & 20 & \infty & 27 & 34 & 0 \end{pmatrix}$. Which edges
+    form its minimum spanning tree?'
+respuesta:
+  aristas:
+  - E-F
+  - B-E
+  - C-F
+  - A-D
+  - C-G
+  - D-F
+pistas:
+- es: 'La tabla es simétrica: mira solo una mitad y ordena las aristas por peso.'
+  en: 'The table is symmetric: look at one half only and sort the edges by weight.'
+explicacion:
+  es: 'Kruskal toma EF ($3$), BE ($10$), CF ($13$), AD ($17$), CG ($20$), DF ($37$): en total, $100$.'
+  en: 'Kruskal takes EF ($3$), BE ($10$), CF ($13$), AD ($17$), CG ($20$), DF ($37$): $100$ in total.'
