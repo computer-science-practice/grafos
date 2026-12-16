@@ -18,6 +18,8 @@ solve in a reasonable time and which, as far as anyone knows, it cannot.
 - **Summary**: each topic on one page, for revision.
 - **Exercises**: easy, intermediate and hard, with hints and instant checking. Some are multiple
   choice and in others you write the result yourself. Each topic also has an exam.
+- **[Final exam](examen-final/)**: ten intermediate and hard questions from the topics you
+  choose, without knowing which topic each one comes from.
 - **[References](referencias/)**: where the material comes from, with the subject's bibliography.
 
 ## The topics
@@ -41,3 +43,6 @@ solve in a reasonable time and which, as far as anyone knows, it cannot.
 
 10. [Complexity classes](temario/tema-10/) · [summary](resumen/tema-10/) · [exercises](ejercicios/tema-10/) · [exam](ejercicios/tema-10/examen/)
 11. [Reductions and NP-completeness](temario/tema-11/) · [summary](resumen/tema-11/) · [exercises](ejercicios/tema-11/) · [exam](ejercicios/tema-11/examen/)
+
+Once you have finished the topics in your exam, take the [final exam](examen-final/): tick those
+topics and check whether you can recognise what each question asks for.

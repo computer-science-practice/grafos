@@ -18,6 +18,8 @@ ordenador en un tiempo razonable y cuáles, hasta donde se sabe, no.
 - **Resumen**: cada tema en una página, para repasar.
 - **Ejercicios**: de nivel fácil, medio y difícil, con pistas y corrección al momento. Unos son de
   tipo test y en otros escribes tú el resultado. Cada tema tiene además un examen.
+- **[Examen final](examen-final/)**: diez preguntas de nivel medio y difícil de los temas que
+  elijas, sin saber de cuál es cada una.
 - **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
 
 ## Los temas
@@ -41,3 +43,6 @@ ordenador en un tiempo razonable y cuáles, hasta donde se sabe, no.
 
 10. [Clases de complejidad](temario/tema-10/) · [resumen](resumen/tema-10/) · [ejercicios](ejercicios/tema-10/) · [examen](ejercicios/tema-10/examen/)
 11. [Reducciones y NP-completitud](temario/tema-11/) · [resumen](resumen/tema-11/) · [ejercicios](ejercicios/tema-11/) · [examen](ejercicios/tema-11/examen/)
+
+Cuando hayas terminado los temas que entran en tu examen, haz el [examen final](examen-final/):
+marca esos temas y comprueba si sabes reconocer qué pide cada pregunta.
