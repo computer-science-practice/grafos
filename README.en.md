@@ -16,6 +16,7 @@ Website: https://computer-science-practice.github.io/grafos/en/
 | Exercises | Over 850 at three levels, with hints, instant checking and an explanation. Some are multiple choice; in others you write the result: a number, an order of vertices, a set or some edges. Each topic also has an exam. |
 | Quick practice | Random exercises one at a time, from the topics and levels you choose. |
 | Final exam | Ten random questions from the topics you choose. |
+| Resources | Videos, open books and external tools. |
 | References | Where the material comes from, with the course bibliography. |
 
 Everything is in Spanish and English. Spanish is the reference version.
