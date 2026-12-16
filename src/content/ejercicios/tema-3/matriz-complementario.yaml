@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- matriz-de-adyacencia
+- grafo-complementario
+enunciado:
+  es: Con los vértices en orden alfabético (A, B, C, D, E, F, G, H), la matriz de adyacencia de un grafo
+    simple $G$ es $\begin{pmatrix} 0 & 0 & 0 & 1 & 1 & 0 & 1 & 1 \\ 0 & 0 & 1 & 1 & 0 & 0 & 0 & 1 \\ 0
+    & 1 & 0 & 0 & 1 & 0 & 0 & 0 \\ 1 & 1 & 0 & 0 & 0 & 0 & 1 & 0 \\ 1 & 0 & 1 & 0 & 0 & 1 & 0 & 1 \\ 0
+    & 0 & 0 & 0 & 1 & 0 & 0 & 0 \\ 1 & 0 & 0 & 1 & 0 & 0 & 0 & 0 \\ 1 & 1 & 0 & 0 & 1 & 0 & 0 & 0 \end{pmatrix}$.
+    ¿Cuántas aristas tiene su complementario?
+  en: With the vertices in alphabetical order (A, B, C, D, E, F, G, H), the adjacency matrix of a simple
+    graph $G$ is $\begin{pmatrix} 0 & 0 & 0 & 1 & 1 & 0 & 1 & 1 \\ 0 & 0 & 1 & 1 & 0 & 0 & 0 & 1 \\ 0
+    & 1 & 0 & 0 & 1 & 0 & 0 & 0 \\ 1 & 1 & 0 & 0 & 0 & 0 & 1 & 0 \\ 1 & 0 & 1 & 0 & 0 & 1 & 0 & 1 \\ 0
+    & 0 & 0 & 0 & 1 & 0 & 0 & 0 \\ 1 & 0 & 0 & 1 & 0 & 0 & 0 & 0 \\ 1 & 1 & 0 & 0 & 1 & 0 & 0 & 0 \end{pmatrix}$.
+    How many edges does its complement have?
+respuesta:
+  numero: 17
+pistas:
+- es: Cuenta las aristas de $G$ y compara con el completo.
+  en: Count the edges of $G$ and compare with the complete graph.
+explicacion:
+  es: '$G$ tiene $11$ aristas, y $K_8$, $28$: $28 - 11 = 17$.'
+  en: '$G$ has $11$ edges, and $K_8$ has $28$: $28 - 11 = 17$.'

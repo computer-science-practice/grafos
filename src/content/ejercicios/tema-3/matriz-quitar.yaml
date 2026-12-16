@@ -1,0 +1,27 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- operaciones-con-grafos
+- matriz-de-adyacencia
+enunciado:
+  es: Con los vértices en orden alfabético (A, B, C, D, E, F, G), la matriz de adyacencia de un grafo
+    simple $G$ es $\begin{pmatrix} 0 & 0 & 1 & 1 & 1 & 1 & 0 \\ 0 & 0 & 0 & 1 & 0 & 1 & 1 \\ 1 & 0 & 0
+    & 1 & 0 & 0 & 1 \\ 1 & 1 & 1 & 0 & 1 & 0 & 0 \\ 1 & 0 & 0 & 1 & 0 & 1 & 0 \\ 1 & 1 & 0 & 0 & 1 & 0
+    & 1 \\ 0 & 1 & 1 & 0 & 0 & 1 & 0 \end{pmatrix}$. Se quita el vértice D. Escribe el orden y la medida
+    del grafo que queda, en ese orden.
+  en: With the vertices in alphabetical order (A, B, C, D, E, F, G), the adjacency matrix of a simple
+    graph $G$ is $\begin{pmatrix} 0 & 0 & 1 & 1 & 1 & 1 & 0 \\ 0 & 0 & 0 & 1 & 0 & 1 & 1 \\ 1 & 0 & 0
+    & 1 & 0 & 0 & 1 \\ 1 & 1 & 1 & 0 & 1 & 0 & 0 \\ 1 & 0 & 0 & 1 & 0 & 1 & 0 \\ 1 & 1 & 0 & 0 & 1 & 0
+    & 1 \\ 0 & 1 & 1 & 0 & 0 & 1 & 0 \end{pmatrix}$. Vertex D is removed. Write the order and the size
+    of the resulting graph, in that order.
+respuesta:
+  lista:
+  - 6
+  - 8
+pistas:
+- es: Con el vértice se van también sus aristas.
+  en: The vertex takes its edges with it.
+explicacion:
+  es: $G$ tiene orden $7$ y medida $12$, y $g(D) = 4$. Quedan $7 - 1 = 6$ vértices y $12 - 4 = 8$ aristas.
+  en: $G$ has order $7$ and size $12$, and $g(D) = 4$. That leaves $7 - 1 = 6$ vertices and $12 - 4 =
+    8$ edges.

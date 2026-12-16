@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- operaciones-con-grafos
+- matriz-de-adyacencia
+enunciado:
+  es: Con los vértices en orden alfabético (A, B, C, D, E, F), la matriz de adyacencia de un grafo simple
+    $G$ es $\begin{pmatrix} 0 & 0 & 1 & 0 & 0 & 1 \\ 0 & 0 & 0 & 0 & 1 & 1 \\ 1 & 0 & 0 & 0 & 1 & 0 \\
+    0 & 0 & 0 & 0 & 1 & 1 \\ 0 & 1 & 1 & 1 & 0 & 1 \\ 1 & 1 & 0 & 1 & 1 & 0 \end{pmatrix}$. Escribe el
+    orden y la medida de $G + T_4$, en ese orden.
+  en: With the vertices in alphabetical order (A, B, C, D, E, F), the adjacency matrix of a simple graph
+    $G$ is $\begin{pmatrix} 0 & 0 & 1 & 0 & 0 & 1 \\ 0 & 0 & 0 & 0 & 1 & 1 \\ 1 & 0 & 0 & 0 & 1 & 0 \\
+    0 & 0 & 0 & 0 & 1 & 1 \\ 0 & 1 & 1 & 1 & 0 & 1 \\ 1 & 1 & 0 & 1 & 1 & 0 \end{pmatrix}$. Write the
+    order and the size of $G + T_4$, in that order.
+respuesta:
+  lista:
+  - 10
+  - 35
+pistas:
+- es: En la suma, cada vértice de uno se une con todos los del otro.
+  en: In the sum, each vertex of one is joined to all those of the other.
+explicacion:
+  es: '$G$ tiene orden $6$ y medida $8$; $T_4$, orden $4$ y medida $3$. Orden: $6 + 4 = 10$. Medida: $8
+    + 3 + 6 \cdot 4 = 35$.'
+  en: '$G$ has order $6$ and size $8$; $T_4$ has order $4$ and size $3$. Order: $6 + 4 = 10$. Size: $8
+    + 3 + 6 \cdot 4 = 35$.'

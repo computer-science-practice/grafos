@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- matriz-de-adyacencia
+- orden-y-medida
+enunciado:
+  es: Con los vértices en orden alfabético (A, B, C, D, E, F), la matriz de adyacencia de un grafo simple
+    $G$ es $\begin{pmatrix} 0 & 0 & 0 & 0 & 1 & 1 \\ 0 & 0 & 1 & 0 & 1 & 1 \\ 0 & 1 & 0 & 1 & 0 & 1 \\
+    0 & 0 & 1 & 0 & 1 & 0 \\ 1 & 1 & 0 & 1 & 0 & 1 \\ 1 & 1 & 1 & 0 & 1 & 0 \end{pmatrix}$. ¿Cuál es su
+    medida?
+  en: With the vertices in alphabetical order (A, B, C, D, E, F), the adjacency matrix of a simple graph
+    $G$ is $\begin{pmatrix} 0 & 0 & 0 & 0 & 1 & 1 \\ 0 & 0 & 1 & 0 & 1 & 1 \\ 0 & 1 & 0 & 1 & 0 & 1 \\
+    0 & 0 & 1 & 0 & 1 & 0 \\ 1 & 1 & 0 & 1 & 0 & 1 \\ 1 & 1 & 1 & 0 & 1 & 0 \end{pmatrix}$. What is its
+    size?
+respuesta:
+  numero: 9
+pistas:
+- es: ¿Cuántas veces aparece cada arista en la matriz?
+  en: How many times does each edge appear in the matrix?
+explicacion:
+  es: 'Hay $18$ unos, y cada arista aparece dos veces: $9$.'
+  en: 'There are $18$ ones, and each edge appears twice: $9$.'

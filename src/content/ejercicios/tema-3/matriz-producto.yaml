@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- operaciones-con-grafos
+- matriz-de-adyacencia
+enunciado:
+  es: Con los vértices en orden alfabético (A, B, C, D, E, F), la matriz de adyacencia de un grafo simple
+    $G$ es $\begin{pmatrix} 0 & 0 & 1 & 1 & 1 & 1 \\ 0 & 0 & 1 & 1 & 0 & 0 \\ 1 & 1 & 0 & 1 & 0 & 0 \\
+    1 & 1 & 1 & 0 & 1 & 1 \\ 1 & 0 & 0 & 1 & 0 & 1 \\ 1 & 0 & 0 & 1 & 1 & 0 \end{pmatrix}$. Escribe el
+    orden y la medida de $G \times C_5$, en ese orden.
+  en: With the vertices in alphabetical order (A, B, C, D, E, F), the adjacency matrix of a simple graph
+    $G$ is $\begin{pmatrix} 0 & 0 & 1 & 1 & 1 & 1 \\ 0 & 0 & 1 & 1 & 0 & 0 \\ 1 & 1 & 0 & 1 & 0 & 0 \\
+    1 & 1 & 1 & 0 & 1 & 1 \\ 1 & 0 & 0 & 1 & 0 & 1 \\ 1 & 0 & 0 & 1 & 1 & 0 \end{pmatrix}$. Write the
+    order and the size of $G \times C_5$, in that order.
+respuesta:
+  lista:
+  - 30
+  - 80
+pistas:
+- es: Hay una copia de $G$ por cada vértice de $C_5$. ¿Cuántas aristas unen las copias?
+  en: There is one copy of $G$ for each vertex of $C_5$. How many edges join the copies?
+explicacion:
+  es: 'Orden: $6 \cdot 5 = 30$. Medida: $6 \cdot 5 + 5 \cdot 10 = 80$.'
+  en: 'Order: $6 \cdot 5 = 30$. Size: $6 \cdot 5 + 5 \cdot 10 = 80$.'

@@ -1,0 +1,32 @@
+tipo: calculo
+dificultad: baja
+conceptos:
+- matriz-de-adyacencia
+- secuencia-grafica
+- grado
+enunciado:
+  es: Con los vértices en orden alfabético (A, B, C, D, E, F, G), la matriz de adyacencia de un grafo
+    simple $G$ es $\begin{pmatrix} 0 & 1 & 0 & 1 & 0 & 1 & 0 \\ 1 & 0 & 0 & 1 & 0 & 0 & 1 \\ 0 & 0 & 0
+    & 1 & 0 & 1 & 0 \\ 1 & 1 & 1 & 0 & 0 & 1 & 1 \\ 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ 1 & 0 & 1 & 1 & 0 & 0
+    & 0 \\ 0 & 1 & 0 & 1 & 0 & 0 & 0 \end{pmatrix}$. Escribe su secuencia de grados, de mayor a menor.
+  en: With the vertices in alphabetical order (A, B, C, D, E, F, G), the adjacency matrix of a simple
+    graph $G$ is $\begin{pmatrix} 0 & 1 & 0 & 1 & 0 & 1 & 0 \\ 1 & 0 & 0 & 1 & 0 & 0 & 1 \\ 0 & 0 & 0
+    & 1 & 0 & 1 & 0 \\ 1 & 1 & 1 & 0 & 0 & 1 & 1 \\ 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ 1 & 0 & 1 & 1 & 0 & 0
+    & 0 \\ 0 & 1 & 0 & 1 & 0 & 0 & 0 \end{pmatrix}$. Write its degree sequence, from largest to smallest.
+respuesta:
+  lista:
+  - 5
+  - 3
+  - 3
+  - 3
+  - 2
+  - 2
+  - 0
+pistas:
+- es: Suma cada fila.
+  en: Add up each row.
+explicacion:
+  es: 'La suma de cada fila es un grado: $g(A) = 3$, $g(B) = 3$, $g(C) = 2$, $g(D) = 5$, $g(E) = 0$, $g(F)
+    = 3$, $g(G) = 2$. El $0$ también cuenta.'
+  en: 'The sum of each row is a degree: $g(A) = 3$, $g(B) = 3$, $g(C) = 2$, $g(D) = 5$, $g(E) = 0$, $g(F)
+    = 3$, $g(G) = 2$. The $0$ counts too.'

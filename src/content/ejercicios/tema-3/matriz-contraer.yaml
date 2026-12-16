@@ -1,0 +1,30 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- operaciones-con-grafos
+- matriz-de-adyacencia
+enunciado:
+  es: Con los vértices en orden alfabético (A, B, C, D, E, F, G), la matriz de adyacencia de un grafo
+    simple $G$ es $\begin{pmatrix} 0 & 1 & 1 & 0 & 0 & 1 & 1 \\ 1 & 0 & 0 & 1 & 1 & 0 & 1 \\ 1 & 0 & 0
+    & 0 & 1 & 1 & 1 \\ 0 & 1 & 0 & 0 & 0 & 0 & 1 \\ 0 & 1 & 1 & 0 & 0 & 0 & 1 \\ 1 & 0 & 1 & 0 & 0 & 0
+    & 1 \\ 1 & 1 & 1 & 1 & 1 & 1 & 0 \end{pmatrix}$. Se contrae la arista AC y se deja un grafo simple,
+    sin aristas repetidas. Escribe el orden y la medida del grafo que queda, en ese orden.
+  en: With the vertices in alphabetical order (A, B, C, D, E, F, G), the adjacency matrix of a simple
+    graph $G$ is $\begin{pmatrix} 0 & 1 & 1 & 0 & 0 & 1 & 1 \\ 1 & 0 & 0 & 1 & 1 & 0 & 1 \\ 1 & 0 & 0
+    & 0 & 1 & 1 & 1 \\ 0 & 1 & 0 & 0 & 0 & 0 & 1 \\ 0 & 1 & 1 & 0 & 0 & 0 & 1 \\ 1 & 0 & 1 & 0 & 0 & 0
+    & 1 \\ 1 & 1 & 1 & 1 & 1 & 1 & 0 \end{pmatrix}$. Edge AC is contracted and a simple graph is kept,
+    with no repeated edges. Write the order and the size of the resulting graph, in that order.
+respuesta:
+  lista:
+  - 6
+  - 10
+pistas:
+- es: A y C pasan a ser un solo vértice.
+  en: A and C become a single vertex.
+- es: 'Busca los vecinos comunes de A y C: sus dos aristas se juntan en una.'
+  en: 'Look for the common neighbours of A and C: their two edges merge into one.'
+explicacion:
+  es: '$G$ tiene $13$ aristas. Desaparece AC, y por cada vecino común (F y G) se pierde una más: $13 -
+    1 - 2 = 10$. Quedan $6$ vértices.'
+  en: '$G$ has $13$ edges. AC disappears, and one more is lost for each common neighbour (F and G): $13
+    - 1 - 2 = 10$. $6$ vertices are left.'
