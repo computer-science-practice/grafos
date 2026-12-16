@@ -1,0 +1,15 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- combinaciones
+enunciado:
+  es: ¿Cuántas cadenas de $9$ bits tienen exactamente tres unos?
+  en: How many strings of $9$ bits have exactly three ones?
+respuesta:
+  numero: 84
+pistas:
+- es: La cadena queda decidida al saber en qué puestos van los unos.
+  en: The string is settled once you know which positions hold the ones.
+explicacion:
+  es: 'Se eligen $3$ puestos de $9$, sin orden: $\binom{9}{3} = 84$.'
+  en: 'Choose $3$ positions out of $9$, unordered: $\binom{9}{3} = 84$.'

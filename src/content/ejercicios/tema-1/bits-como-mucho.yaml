@@ -1,0 +1,16 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- combinaciones
+- regla-de-la-suma
+enunciado:
+  es: ¿Cuántas cadenas de $10$ bits tienen como mucho dos unos?
+  en: How many strings of $10$ bits have at most two ones?
+respuesta:
+  numero: 56
+pistas:
+- es: Separa los casos según el número de unos.
+  en: Split into cases by the number of ones.
+explicacion:
+  es: Con ningún uno, $1$; con uno, $10$; con dos, $\binom{10}{2} = 45$. En total, $56$.
+  en: With no ones, $1$; with one, $10$; with two, $\binom{10}{2} = 45$. In total, $56$.
