@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- caracterizacion-de-arboles
+- hoja
+enunciado:
+  es: Un árbol de orden $28$ tiene $17$ hojas, $8$ vértices de grado $2$ y otros tres vértices. ¿Cuánto
+    suman los grados de esos tres?
+  en: A tree of order $28$ has $17$ leaves, $8$ vertices of degree $2$ and three other vertices. What
+    do the degrees of those three add up to?
+respuesta:
+  numero: 21
+pistas:
+- es: ¿Cuántas aristas tiene el árbol? ¿Y cuánto suman todos los grados?
+  en: How many edges does the tree have? And what do all the degrees add up to?
+explicacion:
+  es: Los grados suman $2 \cdot 27 = 54$. Quedan $54 - 17 - 8 \cdot 2 = 21$.
+  en: The degrees add up to $2 \cdot 27 = 54$. That leaves $54 - 17 - 8 \cdot 2 = 21$.

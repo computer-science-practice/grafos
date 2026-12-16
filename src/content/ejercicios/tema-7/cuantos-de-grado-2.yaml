@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- caracterizacion-de-arboles
+- hoja
+enunciado:
+  es: En un árbol de orden $37$, unos vértices tienen grado $6$ y todos los demás son hojas. ¿Cuántos
+    vértices tienen grado $6$?
+  en: In a tree of order $37$, some vertices have degree $6$ and all the others are leaves. How many vertices
+    have degree $6$?
+respuesta:
+  numero: 7
+pistas:
+- es: Escribe la suma de los grados de dos formas.
+  en: Write the sum of the degrees in two ways.
+explicacion:
+  es: 'Los grados suman $2 \cdot 36 = 72$. Si $x$ vértices tienen grado $6$: $6x + (37 - x) = 72$, y $x
+    = 7$.'
+  en: 'The degrees add up to $2 \cdot 36 = 72$. If $x$ vertices have degree $6$: $6x + (37 - x) = 72$,
+    so $x = 7$.'

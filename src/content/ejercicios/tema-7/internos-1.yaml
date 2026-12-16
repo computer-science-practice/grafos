@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- arbol-m-ario
+- altura-y-hojas
+enunciado:
+  es: Un árbol $5$-ario completo tiene $45$ hojas. ¿Cuántos vértices internos tiene?
+  en: A complete $5$-ary tree has $45$ leaves. How many internal vertices does it have?
+respuesta:
+  numero: 11
+pistas:
+- es: Empieza con la raíz sola. ¿Cuántas hojas se ganan cada vez que una hoja pasa a tener $5$ hijos?
+  en: Start with just the root. How many leaves are gained each time a leaf gets $5$ children?
+explicacion:
+  es: 'Cada vértice interno quita una hoja y añade $5$: hay $1 + 4i$ hojas. De $1 + 4i = 45$ sale $i =
+    11$.'
+  en: 'Each internal vertex removes one leaf and adds $5$: there are $1 + 4i$ leaves. From $1 + 4i = 45$
+    we get $i = 11$.'

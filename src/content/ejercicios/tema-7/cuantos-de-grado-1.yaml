@@ -1,0 +1,20 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- caracterizacion-de-arboles
+- hoja
+enunciado:
+  es: En un árbol de orden $26$, unos vértices tienen grado $5$ y todos los demás son hojas. ¿Cuántos
+    vértices tienen grado $5$?
+  en: In a tree of order $26$, some vertices have degree $5$ and all the others are leaves. How many vertices
+    have degree $5$?
+respuesta:
+  numero: 6
+pistas:
+- es: Escribe la suma de los grados de dos formas.
+  en: Write the sum of the degrees in two ways.
+explicacion:
+  es: 'Los grados suman $2 \cdot 25 = 50$. Si $x$ vértices tienen grado $5$: $5x + (26 - x) = 50$, y $x
+    = 6$.'
+  en: 'The degrees add up to $2 \cdot 25 = 50$. If $x$ vertices have degree $5$: $5x + (26 - x) = 50$,
+    so $x = 6$.'

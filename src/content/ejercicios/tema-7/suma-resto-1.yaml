@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- caracterizacion-de-arboles
+- hoja
+enunciado:
+  es: Un árbol de orden $30$ tiene $22$ hojas, $6$ vértices de grado $3$ y otros dos vértices. ¿Cuánto
+    suman los grados de esos dos?
+  en: A tree of order $30$ has $22$ leaves, $6$ vertices of degree $3$ and two other vertices. What do
+    the degrees of those two add up to?
+respuesta:
+  numero: 18
+pistas:
+- es: ¿Cuántas aristas tiene el árbol? ¿Y cuánto suman todos los grados?
+  en: How many edges does the tree have? And what do all the degrees add up to?
+explicacion:
+  es: Los grados suman $2 \cdot 29 = 58$. Quedan $58 - 22 - 6 \cdot 3 = 18$.
+  en: The degrees add up to $2 \cdot 29 = 58$. That leaves $58 - 22 - 6 \cdot 3 = 18$.

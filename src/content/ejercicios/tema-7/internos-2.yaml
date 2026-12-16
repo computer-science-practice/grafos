@@ -1,0 +1,18 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- arbol-m-ario
+- altura-y-hojas
+enunciado:
+  es: Un árbol $7$-ario completo tiene $85$ hojas. ¿Cuántos vértices internos tiene?
+  en: A complete $7$-ary tree has $85$ leaves. How many internal vertices does it have?
+respuesta:
+  numero: 14
+pistas:
+- es: Empieza con la raíz sola. ¿Cuántas hojas se ganan cada vez que una hoja pasa a tener $7$ hijos?
+  en: Start with just the root. How many leaves are gained each time a leaf gets $7$ children?
+explicacion:
+  es: 'Cada vértice interno quita una hoja y añade $7$: hay $1 + 6i$ hojas. De $1 + 6i = 85$ sale $i =
+    14$.'
+  en: 'Each internal vertex removes one leaf and adds $7$: there are $1 + 6i$ leaves. From $1 + 6i = 85$
+    we get $i = 14$.'
