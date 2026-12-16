@@ -1,0 +1,29 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- dijkstra
+enunciado:
+  es: 'Un grafo dirigido tiene vértices A, B, C, D, E y F. En la fila de cada vértice está el peso de
+    los arcos que salen de él, y $\infty$ si no hay arco: $\begin{pmatrix} 0 & 29 & \infty & 27 & 8 &
+    \infty \\ 6 & 0 & \infty & 36 & \infty & \infty \\ \infty & 17 & 0 & \infty & \infty & 43 \\ \infty
+    & 7 & 2 & 0 & 42 & 21 \\ \infty & \infty & 23 & 16 & 0 & 14 \\ \infty & \infty & \infty & \infty &
+    39 & 0 \end{pmatrix}$. Se aplica Dijkstra desde A. ¿En qué orden se fijan los vértices?'
+  en: 'A directed graph has vertices A, B, C, D, E and F. The row of each vertex gives the weight of the
+    arcs leaving it, with $\infty$ where there is no arc: $\begin{pmatrix} 0 & 29 & \infty & 27 & 8 &
+    \infty \\ 6 & 0 & \infty & 36 & \infty & \infty \\ \infty & 17 & 0 & \infty & \infty & 43 \\ \infty
+    & 7 & 2 & 0 & 42 & 21 \\ \infty & \infty & 23 & 16 & 0 & 14 \\ \infty & \infty & \infty & \infty &
+    39 & 0 \end{pmatrix}$. Dijkstra is applied from A. In what order are the vertices fixed?'
+respuesta:
+  lista:
+  - A
+  - E
+  - F
+  - D
+  - C
+  - B
+pistas:
+- es: Tras fijar un vértice, mira su **fila** y mejora las distancias.
+  en: After fixing a vertex, look at its **row** and improve the distances.
+explicacion:
+  es: El orden es A, E, F, D, C, B, con distancias $0, 8, 22, 24, 26, 29$.
+  en: The order is A, E, F, D, C, B, with distances $0, 8, 22, 24, 26, 29$.

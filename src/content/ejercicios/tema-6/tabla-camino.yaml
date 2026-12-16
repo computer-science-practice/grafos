@@ -1,0 +1,33 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- dijkstra
+- camino-minimo
+enunciado:
+  es: 'Un grafo dirigido tiene vértices A, B, C, D, E, F y G. En la fila de cada vértice está el peso
+    de los arcos que salen de él, y $\infty$ si no hay arco: $\begin{pmatrix} 0 & \infty & 29 & 35 & \infty
+    & \infty & \infty \\ 37 & 0 & 41 & \infty & \infty & \infty & \infty \\ \infty & 38 & 0 & 2 & 16 &
+    \infty & \infty \\ 47 & \infty & 28 & 0 & 5 & \infty & 32 \\ 44 & 14 & \infty & 25 & 0 & \infty &
+    \infty \\ 31 & \infty & 19 & \infty & \infty & 0 & 30 \\ 20 & \infty & \infty & \infty & 12 & 11 &
+    0 \end{pmatrix}$. ¿Cuál es el camino de menor peso de A a B?'
+  en: 'A directed graph has vertices A, B, C, D, E, F and G. The row of each vertex gives the weight of
+    the arcs leaving it, with $\infty$ where there is no arc: $\begin{pmatrix} 0 & \infty & 29 & 35 &
+    \infty & \infty & \infty \\ 37 & 0 & 41 & \infty & \infty & \infty & \infty \\ \infty & 38 & 0 & 2
+    & 16 & \infty & \infty \\ 47 & \infty & 28 & 0 & 5 & \infty & 32 \\ 44 & 14 & \infty & 25 & 0 & \infty
+    & \infty \\ 31 & \infty & 19 & \infty & \infty & 0 & 30 \\ 20 & \infty & \infty & \infty & 12 & 11
+    & 0 \end{pmatrix}$. What is the path of least weight from A to B?'
+respuesta:
+  lista:
+  - A
+  - C
+  - D
+  - E
+  - B
+pistas:
+- es: Aplica Dijkstra desde A y apunta desde dónde mejora cada distancia.
+  en: Apply Dijkstra from A and note where each distance was improved from.
+- es: Reconstrúyelo hacia atrás desde B.
+  en: Rebuild it backwards from B.
+explicacion:
+  es: El camino es A, C, D, E, B, y pesa $29 + 2 + 5 + 14 = 50$.
+  en: The path is A, C, D, E, B, and it weighs $29 + 2 + 5 + 14 = 50$.

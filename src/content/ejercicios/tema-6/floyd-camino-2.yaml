@@ -1,0 +1,26 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- floyd
+- camino-minimo
+enunciado:
+  es: 'Un grafo dirigido tiene vértices A, B, C y D. En la fila de cada vértice está el peso de los arcos
+    que salen de él, y $\infty$ si no hay arco: $\begin{pmatrix} 0 & \infty & 40 & \infty \\ 34 & 0 &
+    32 & 29 \\ 33 & 46 & 0 & \infty \\ 3 & 43 & 11 & 0 \end{pmatrix}$. ¿Cuál es el camino de menor peso
+    de A a D?'
+  en: 'A directed graph has vertices A, B, C and D. The row of each vertex gives the weight of the arcs
+    leaving it, with $\infty$ where there is no arc: $\begin{pmatrix} 0 & \infty & 40 & \infty \\ 34 &
+    0 & 32 & 29 \\ 33 & 46 & 0 & \infty \\ 3 & 43 & 11 & 0 \end{pmatrix}$. What is the path of least weight
+    from A to D?'
+respuesta:
+  lista:
+  - A
+  - C
+  - B
+  - D
+pistas:
+- es: Con Floyd, apunta qué vértice intermedio mejora cada distancia.
+  en: With Floyd, note which intermediate vertex improves each distance.
+explicacion:
+  es: El camino es A, C, B, D, y pesa $40 + 46 + 29 = 115$.
+  en: The path is A, C, B, D, and it weighs $40 + 46 + 29 = 115$.

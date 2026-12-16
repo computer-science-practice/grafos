@@ -1,0 +1,29 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- dijkstra
+enunciado:
+  es: 'Un grafo dirigido tiene vértices A, B, C, D y E. En la fila de cada vértice está el peso de los
+    arcos que salen de él, y $\infty$ si no hay arco: $\begin{pmatrix} 0 & 41 & 7 & \infty & \infty \\
+    34 & 0 & 37 & 2 & \infty \\ \infty & 5 & 0 & 44 & 35 \\ \infty & \infty & 21 & 0 & \infty \\ \infty
+    & 22 & \infty & 33 & 0 \end{pmatrix}$. Aplica Dijkstra desde A. Escribe las distancias a A, B, C,
+    D y E, en ese orden.'
+  en: 'A directed graph has vertices A, B, C, D and E. The row of each vertex gives the weight of the
+    arcs leaving it, with $\infty$ where there is no arc: $\begin{pmatrix} 0 & 41 & 7 & \infty & \infty
+    \\ 34 & 0 & 37 & 2 & \infty \\ \infty & 5 & 0 & 44 & 35 \\ \infty & \infty & 21 & 0 & \infty \\ \infty
+    & 22 & \infty & 33 & 0 \end{pmatrix}$. Apply Dijkstra from A. Write the distances to A, B, C, D and
+    E, in that order.'
+respuesta:
+  lista:
+  - 0
+  - 12
+  - 7
+  - 14
+  - 42
+pistas:
+- es: Empieza por la fila de A y fija siempre el menor.
+  en: Start with the row of A and always fix the smallest.
+explicacion:
+  es: 'Se fijan en el orden A, C, B, D, E: $d(A) = 0$, $d(B) = 12$, $d(C) = 7$, $d(D) = 14$, $d(E) = 42$.'
+  en: 'They are fixed in the order A, C, B, D, E: $d(A) = 0$, $d(B) = 12$, $d(C) = 7$, $d(D) = 14$, $d(E)
+    = 42$.'
