@@ -16,9 +16,9 @@ ordenador en un tiempo razonable y cuáles, hasta donde se sabe, no.
 - **Conceptos**: una ficha por definición, propiedad o algoritmo. Los términos enlazados del texto
   abren una ventanita con la definición, sin salir de la página.
 - **Resumen**: cada tema en una página, para repasar.
+- **Ejercicios**: de nivel fácil, medio y difícil, con pistas y corrección al momento. Unos son de
+  tipo test y en otros escribes tú el resultado. Cada tema tiene además un examen.
 - **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
-
-La teoría está completa; los ejercicios se publicarán por bloques.
 
 ## Los temas
 

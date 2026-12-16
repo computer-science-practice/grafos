@@ -16,9 +16,9 @@ solve in a reasonable time and which, as far as anyone knows, it cannot.
 - **Concepts**: one card per definition, property or algorithm. Linked terms in the text open a small
   window with the definition, without leaving the page.
 - **Summary**: each topic on one page, for revision.
+- **Exercises**: easy, intermediate and hard, with hints and instant checking. Some are multiple
+  choice and in others you write the result yourself. Each topic also has an exam.
 - **[References](referencias/)**: where the material comes from, with the subject's bibliography.
-
-The theory is complete; the exercises will be published block by block.
 
 ## The topics
 
