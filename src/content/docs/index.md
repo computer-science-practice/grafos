@@ -18,6 +18,8 @@ ordenador en un tiempo razonable y cuáles, hasta donde se sabe, no.
 - **Resumen**: cada tema en una página, para repasar.
 - **Ejercicios**: de nivel fácil, medio y difícil, con pistas y corrección al momento. Unos son de
   tipo test y en otros escribes tú el resultado. Cada tema tiene además un examen.
+- **[Práctica rápida](practica-rapida/)**: ejercicios al azar de uno en uno, para un rato suelto.
+  Eliges los temas y el nivel, y lo dejas cuando quieras.
 - **[Examen final](examen-final/)**: diez preguntas de nivel medio y difícil de los temas que
   elijas, sin saber de cuál es cada una.
 - **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.

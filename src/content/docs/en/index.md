@@ -18,6 +18,8 @@ solve in a reasonable time and which, as far as anyone knows, it cannot.
 - **Summary**: each topic on one page, for revision.
 - **Exercises**: easy, intermediate and hard, with hints and instant checking. Some are multiple
   choice and in others you write the result yourself. Each topic also has an exam.
+- **[Quick practice](practica-rapida/)**: random exercises one at a time, for when you have a
+  moment. You choose the topics and the level, and stop whenever you want.
 - **[Final exam](examen-final/)**: ten intermediate and hard questions from the topics you
   choose, without knowing which topic each one comes from.
 - **[References](referencias/)**: where the material comes from, with the subject's bibliography.
