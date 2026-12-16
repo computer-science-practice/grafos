@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mochila
+- afrontar-un-problema-np-completo
+enunciado:
+  es: Se llena una mochila por orden de valor por kilo, saltando lo que no cabe. ¿En qué casos se consigue
+    **siempre** el mayor valor? Marca todos.
+  en: A knapsack is filled by order of value per kilo, skipping what does not fit. In which cases is the
+    greatest value **always** obtained? Select all.
+opciones:
+- texto:
+    es: Cuando solo hay tres objetos
+    en: When there are only three items
+  porque:
+    es: 'Ya falla con tres: uno que vale más por kilo puede dejar fuera a dos que juntos valen más.'
+    en: 'It already fails with three: one worth more per kilo may leave out two that are worth more together.'
+- texto:
+    es: Cuando el valor de cada objeto es igual a su peso
+    en: When the value of each item equals its weight
+  porque:
+    es: Todos empatan. Con pesos $6$, $5$ y $4$ y capacidad $9$, empezar por el de $6$ impide llegar a
+      $9$.
+    en: They are all tied. With weights $6$, $5$ and $4$ and capacity $9$, starting with the $6$ prevents
+      reaching $9$.
+- texto:
+    es: Cuando todos los objetos pesan lo mismo
+    en: When all the items weigh the same
+  correcta: true
+  porque:
+    es: Cabe un número fijo, y entran los más valiosos.
+    en: A fixed number fit, and the most valuable go in.
+- texto:
+    es: Cuando todos los objetos valen lo mismo
+    en: When all the items have the same value
+  correcta: true
+  porque:
+    es: Entran primero los más ligeros, y así cabe el mayor número posible.
+    en: The lightest go in first, so as many as possible fit.
+pistas:
+- es: En cada caso, piensa qué entra primero y busca un ejemplo en el que salga mal.
+  en: In each case, think about what goes in first and look for an example where it goes wrong.
+explicacion:
+  es: Un problema NP-completo puede ser fácil con datos especiales. Con pesos o valores iguales, la estrategia
+    voraz acierta.
+  en: An NP-complete problem can be easy with special data. With equal weights or equal values, the greedy
+    strategy is right.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reduccion-polinomica
+- clase-exp
+enunciado:
+  es: Está demostrado que $A$ no está en P, y que $A \le_p B$ y $B \le_p C$. ¿Qué afirmaciones son ciertas
+    con seguridad? Marca todas.
+  en: It is proven that $A$ is not in P, and that $A \le_p B$ and $B \le_p C$. Which statements are certainly
+    true? Select all.
+opciones:
+- texto:
+    es: $C$ no está en P
+    en: $C$ is not in P
+  correcta: true
+  porque:
+    es: 'Las reducciones se encadenan: $A \le_p C$.'
+    en: 'Reductions can be chained: $A \le_p C$.'
+- texto:
+    es: $B$ no está en P
+    en: $B$ is not in P
+  correcta: true
+  porque:
+    es: Si lo estuviera, $A$ también, traduciéndolo a $B$.
+    en: If it were, so would $A$ be, by translating it into $B$.
+- texto:
+    es: $C$ se reduce a $A$
+    en: $C$ reduces to $A$
+  porque:
+    es: $C$ puede ser mucho más difícil.
+    en: $C$ may be much harder.
+- texto:
+    es: $B$ es NP-completo
+    en: $B$ is NP-complete
+  porque:
+    es: No se sabe si está en NP ni si los de NP se reducen a él.
+    en: We do not know whether it is in NP, nor whether those in NP reduce to it.
+pistas:
+- es: Supón que $C$ estuviera en P y sigue las flechas hacia atrás.
+  en: Suppose $C$ were in P and follow the arrows backwards.
+explicacion:
+  es: La dificultad pasa de $A$ a $B$ y de $B$ a $C$. La facilidad, en el sentido contrario.
+  en: Hardness passes from $A$ to $B$ and from $B$ to $C$. Easiness passes the other way.

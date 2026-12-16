@@ -1,0 +1,21 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- reduccion-polinomica
+enunciado:
+  es: Una reducción de $A$ a $B$ convierte cada ejemplar de tamaño $n$ en otro de tamaño $n^3$, y tarda
+    $O(n^3)$. Para $B$ hay un algoritmo de coste $O(m^2)$, donde $m$ es el tamaño de su entrada. Al resolver
+    $A$ traduciendo, el coste es $O(n^k)$. ¿Cuánto vale $k$, ajustándolo lo más posible?
+  en: A reduction from $A$ to $B$ turns each instance of size $n$ into one of size $n^3$, and takes $O(n^3)$.
+    There is an algorithm for $B$ of cost $O(m^2)$, where $m$ is the size of its input. Solving $A$ by
+    translating costs $O(n^k)$. What is $k$, as tight as possible?
+respuesta:
+  numero: 6
+pistas:
+- es: ¿Qué tamaño tiene la entrada que recibe el algoritmo de $B$?
+  en: What is the size of the input received by the algorithm for $B$?
+explicacion:
+  es: El algoritmo de $B$ recibe $m = n^3$ y cuesta $(n^3)^2 = n^6$. La traducción, $n^3$, no cambia el
+    orden. Sigue siendo un polinomio, y por eso $A$ está en P si $B$ lo está.
+  en: The algorithm for $B$ receives $m = n^3$ and costs $(n^3)^2 = n^6$. The translation, $n^3$, does
+    not change the order. It is still a polynomial, which is why $A$ is in P if $B$ is.

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reduccion-polinomica
+- demostrar-np-completitud
+- p-frente-a-np
+enunciado:
+  es: Alguien dice que tiene una reducción polinómica del ciclo hamiltoniano al circuito euleriano. Si
+    fuera correcta, ¿qué se deduciría? Marca todo.
+  en: Someone claims to have a polynomial reduction from the Hamiltonian cycle to the Eulerian circuit.
+    If it were correct, what would follow? Select all.
+opciones:
+- texto:
+    es: Que hay un algoritmo polinómico para el ciclo hamiltoniano
+    en: That there is a polynomial algorithm for the Hamiltonian cycle
+  correcta: true
+  porque:
+    es: Traducir y mirar los grados.
+    en: Translate and check the degrees.
+- texto:
+    es: Que $P = NP$
+    en: That $P = NP$
+  correcta: true
+  porque:
+    es: El ciclo hamiltoniano es NP-completo.
+    en: The Hamiltonian cycle problem is NP-complete.
+- texto:
+    es: Que un grafo es hamiltoniano cuando es euleriano
+    en: That a graph is Hamiltonian when it is Eulerian
+  porque:
+    es: 'La reducción transforma el grafo: no compara las dos propiedades en el mismo.'
+    en: 'The reduction transforms the graph: it does not compare the two properties in the same one.'
+- texto:
+    es: Que el circuito euleriano no está en P
+    en: That the Eulerian circuit is not in P
+  porque:
+    es: 'Sí está: basta con mirar los grados y la conexión.'
+    en: 'It is: checking the degrees and connection is enough.'
+pistas:
+- es: Uno es NP-completo y el otro está en P. ¿Qué pasa con la facilidad del segundo?
+  en: One is NP-complete and the other is in P. What happens to the easiness of the second?
+explicacion:
+  es: Si un NP-completo se reduce a un problema de P, todo NP está en P. Por eso casi nadie cree que exista
+    esa reducción.
+  en: If an NP-complete problem reduces to one in P, all of NP is in P. That is why hardly anyone believes
+    such a reduction exists.

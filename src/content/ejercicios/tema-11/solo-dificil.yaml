@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- np-completo
+enunciado:
+  es: De un problema $A$ solo se sabe que es NP-difícil. ¿Qué afirmaciones son ciertas con seguridad?
+    Marca todas.
+  en: All that is known about a problem $A$ is that it is NP-hard. Which statements are certainly true?
+    Select all.
+opciones:
+- texto:
+    es: Si $A$ estuviera en P, sería $P = NP$
+    en: If $A$ were in P, then $P = NP$
+  correcta: true
+  porque:
+    es: Todos los de NP se resolverían traduciéndolos a $A$.
+    en: Every problem in NP would be solved by translating it into $A$.
+- texto:
+    es: $A$ se reduce a todos los problemas de NP
+    en: $A$ reduces to every problem in NP
+  porque:
+    es: 'Es al revés: ellos se reducen a $A$.'
+    en: 'It is the other way round: they reduce to $A$.'
+- texto:
+    es: El problema 3SAT se reduce a $A$
+    en: The problem 3SAT reduces to $A$
+  correcta: true
+  porque:
+    es: 3SAT está en NP, y todos los de NP se reducen a $A$.
+    en: 3SAT is in NP, and every problem in NP reduces to $A$.
+- texto:
+    es: $A$ es NP-completo
+    en: $A$ is NP-complete
+  porque:
+    es: Falta saber que está en NP.
+    en: We would also need to know that it is in NP.
+pistas:
+- es: ¿En qué sentido van las flechas de la definición? ¿Dice algo de que $A$ esté en NP?
+  en: Which way do the arrows in the definition go? Does it say anything about $A$ being in NP?
+explicacion:
+  es: NP-difícil quiere decir que todos los de NP se reducen a él. Puede estar fuera de NP, como la versión
+    de optimización del viajante.
+  en: NP-hard means that every problem in NP reduces to it. It may be outside NP, like the optimisation
+    version of the travelling salesman problem.

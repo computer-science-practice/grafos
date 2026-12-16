@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- demostrar-np-completitud
+- coloracion
+enunciado:
+  es: Colorear con $3$ colores es NP-completo. Para demostrar que colorear con $4$ es NP-difícil, ¿en
+    qué se convierte cada grafo $G$?
+  en: Colouring with $3$ colours is NP-complete. To prove that colouring with $4$ is NP-hard, what is
+    each graph $G$ turned into?
+opciones:
+- texto:
+    es: En $G$ con un vértice nuevo sin ninguna arista
+    en: Into $G$ with a new vertex with no edges
+  porque:
+    es: 'Ese vértice repite cualquier color: $G$ podría usar los cuatro.'
+    en: 'That vertex can repeat any colour: $G$ could use all four.'
+- texto:
+    es: En el mismo grafo $G$, sin ningún cambio
+    en: Into the same graph $G$, with no change
+  porque:
+    es: Si $G$ necesita cuatro colores, la respuesta pasa de no a sí.
+    en: If $G$ needs four colours, the answer goes from no to yes.
+- texto:
+    es: En $G$ con un vértice nuevo unido a todos
+    en: Into $G$ with a new vertex joined to all
+  correcta: true
+  porque:
+    es: El nuevo gasta un color él solo, y a $G$ le quedan tres.
+    en: The new one uses up a colour by itself, leaving three for $G$.
+- texto:
+    es: En el complementario de $G$, con sus mismos vértices
+    en: Into the complement of $G$, with the same vertices
+  porque:
+    es: Eso sirve para pasar de conjunto independiente a clique.
+    en: That works for going from independent set to clique.
+pistas:
+- es: Hay que obligar a gastar el cuarto color fuera de $G$.
+  en: The fourth colour must be forced to be used outside $G$.
+explicacion:
+  es: $G$ se colorea con $3$ si y solo si el grafo nuevo se colorea con $4$. Construirlo cuesta $O(n)$
+    aristas más.
+  en: $G$ can be coloured with $3$ if and only if the new graph can be coloured with $4$. Building it
+    takes $O(n)$ extra edges.

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reduccion-polinomica
+- np-completo
+- p-frente-a-np
+enunciado:
+  es: 'Imagina que se demuestran tres cosas: $A$ es NP-difícil, $A \le_p B$ y $B$ está en P. ¿Qué se deduciría?
+    Marca todo.'
+  en: 'Suppose three things were proven: $A$ is NP-hard, $A \le_p B$ and $B$ is in P. What would follow?
+    Select all.'
+opciones:
+- texto:
+    es: Que el problema del viajante, en versión de decisión, está en P
+    en: That the travelling salesman problem, in its decision version, is in P
+  correcta: true
+  porque:
+    es: Está en NP, y todo NP estaría en P.
+    en: It is in NP, and all of NP would be in P.
+- texto:
+    es: Que todos los problemas de EXP están en P
+    en: That every problem in EXP is in P
+  porque:
+    es: Se sabe que $P \ne EXP$, pase lo que pase con NP.
+    en: It is known that $P \ne EXP$, whatever happens with NP.
+- texto:
+    es: Que $B$ no es NP-difícil
+    en: That $B$ is not NP-hard
+  porque:
+    es: Sí lo es, porque $A$ se reduce a él.
+    en: It is, because $A$ reduces to it.
+- texto:
+    es: Que $P = NP$
+    en: That $P = NP$
+  correcta: true
+  porque:
+    es: Todo lo de NP se traduce a $A$, luego a $B$, y se resuelve.
+    en: Everything in NP is translated into $A$, then into $B$, and solved.
+pistas:
+- es: Encadena las flechas desde un problema cualquiera de NP.
+  en: Chain the arrows starting from any problem in NP.
+explicacion:
+  es: Un problema NP-difícil en P bastaría para que $P = NP$. EXP seguiría siendo mayor.
+  en: One NP-hard problem in P would be enough for $P = NP$. EXP would still be larger.

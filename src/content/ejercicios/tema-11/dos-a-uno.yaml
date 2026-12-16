@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- reduccion-polinomica
+- np-completo
+enunciado:
+  es: Se sabe que $A \le_p B$, que $C \le_p B$ y que $B$ es NP-completo. ¿Qué afirmaciones son ciertas
+    con seguridad? Marca todas.
+  en: It is known that $A \le_p B$, that $C \le_p B$ and that $B$ is NP-complete. Which statements are
+    certainly true? Select all.
+opciones:
+- texto:
+    es: $A$ está en NP
+    en: $A$ is in NP
+  correcta: true
+  porque:
+    es: Se traduce a $B$ y se usa el verificador de $B$.
+    en: Translate it into $B$ and use the verifier of $B$.
+- texto:
+    es: Se cumple $A \le_p C$
+    en: $A \le_p C$ holds
+  porque:
+    es: Las dos llegan a $B$, pero eso no une $A$ con $C$.
+    en: Both lead to $B$, but that does not link $A$ with $C$.
+- texto:
+    es: $A$ y $C$ son NP-completos
+    en: $A$ and $C$ are NP-complete
+  porque:
+    es: 'Podrían ser fáciles: las reducciones van hacia $B$.'
+    en: 'They might be easy: the reductions go towards $B$.'
+- texto:
+    es: Si $B$ está en P, $A$ y $C$ también
+    en: If $B$ is in P, so are $A$ and $C$
+  correcta: true
+  porque:
+    es: Los dos se resuelven traduciéndolos a $B$.
+    en: Both are solved by translating them into $B$.
+pistas:
+- es: Dibuja las flechas. ¿Hay algún camino de $A$ a $C$?
+  en: Draw the arrows. Is there any path from $A$ to $C$?
+explicacion:
+  es: 'Reducirse a un NP-completo pone un máximo a la dificultad: estar en NP. No pone un mínimo.'
+  en: 'Reducing to an NP-complete problem sets an upper limit on the difficulty: being in NP. It does
+    not set a lower limit.'

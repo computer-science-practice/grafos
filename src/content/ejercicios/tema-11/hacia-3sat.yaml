@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reduccion-polinomica
+- teorema-de-cook
+enunciado:
+  es: De un problema $A$ solo se sabe que $A \le_p 3SAT$. ¿Qué afirmaciones son ciertas con seguridad?
+    Marca todas.
+  en: All that is known about a problem $A$ is that $A \le_p 3SAT$. Which statements are certainly true?
+    Select all.
+opciones:
+- texto:
+    es: $A$ no está en P
+    en: $A$ is not in P
+  porque:
+    es: Los problemas fáciles de NP también se reducen a 3SAT.
+    en: The easy problems in NP also reduce to 3SAT.
+- texto:
+    es: $A$ está en NP
+    en: $A$ is in NP
+  correcta: true
+  porque:
+    es: El certificado es un reparto que cumpla la fórmula traducida.
+    en: The certificate is an assignment satisfying the translated formula.
+- texto:
+    es: $A$ es NP-completo
+    en: $A$ is NP-complete
+  porque:
+    es: Haría falta reducir 3SAT a $A$, no al revés.
+    en: 3SAT would have to be reduced to $A$, not the reverse.
+- texto:
+    es: $A$ está en EXP
+    en: $A$ is in EXP
+  correcta: true
+  porque:
+    es: Está en NP, y NP está dentro de EXP.
+    en: It is in NP, and NP is inside EXP.
+pistas:
+- es: ¿Qué otros problemas cumplen lo mismo? Piensa en el más fácil que conozcas.
+  en: Which other problems satisfy the same? Think of the easiest one you know.
+explicacion:
+  es: Como 3SAT es NP-completo, todos los de NP se reducen a él. Saberlo de $A$ solo dice que está en
+    NP.
+  en: Since 3SAT is NP-complete, every problem in NP reduces to it. Knowing this about $A$ only says that
+    it is in NP.

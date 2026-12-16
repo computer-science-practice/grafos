@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- clique-e-independiente
+- recubrimiento-de-vertices
+- p-frente-a-np
+enunciado:
+  es: ¿Qué afirmaciones sobre problemas de grafos son ciertas? Marca todas.
+  en: Which statements about graph problems are true? Select all.
+opciones:
+- texto:
+    es: Comprobar si un conjunto dado es un recubrimiento se hace en tiempo polinómico
+    en: Checking whether a given set is a vertex cover takes polynomial time
+  correcta: true
+  porque:
+    es: Basta con mirar cada arista una vez.
+    en: It is enough to look at each edge once.
+- texto:
+    es: Se ha demostrado que hallar el mayor clique no tiene algoritmo polinómico
+    en: It has been proven that finding the largest clique has no polynomial algorithm
+  porque:
+    es: No se conoce ninguno, pero nadie ha demostrado que no exista.
+    en: None is known, but nobody has proven that none exists.
+- texto:
+    es: El menor recubrimiento de un grafo se halla con un algoritmo polinómico conocido
+    en: The smallest vertex cover of a graph is found with a known polynomial algorithm
+  porque:
+    es: Con él se respondería a la versión de decisión, que es NP-completa.
+    en: It would answer the decision version, which is NP-complete.
+- texto:
+    es: En un árbol con alguna arista, el mayor clique tiene dos vértices
+    en: In a tree with at least one edge, the largest clique has two vertices
+  correcta: true
+  porque:
+    es: Tres vértices unidos entre sí formarían un ciclo.
+    en: Three vertices joined to each other would form a cycle.
+pistas:
+- es: Distingue comprobar un conjunto de encontrar el mejor.
+  en: Distinguish checking one set from finding the best.
+explicacion:
+  es: Comprobar es fácil y encontrar el mejor, que se sepa, no. "No se conoce" no es lo mismo que "no
+    existe".
+  en: Checking is easy and finding the best, as far as anyone knows, is not. "None is known" is not the
+    same as "none exists".

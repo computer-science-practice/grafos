@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- reduccion-polinomica
+- np-completo
+enunciado:
+  es: Se sabe que $A \le_p B$ y que $B \le_p A$. ¿Qué afirmaciones son ciertas con seguridad? Marca todas.
+  en: It is known that $A \le_p B$ and that $B \le_p A$. Which statements are certainly true? Select all.
+opciones:
+- texto:
+    es: Si $A$ está en P, $B$ también
+    en: If $A$ is in P, so is $B$
+  correcta: true
+  porque:
+    es: 'Por $B \le_p A$: se traduce $B$ a $A$ y se resuelve.'
+    en: 'Because of $B \le_p A$: translate $B$ into $A$ and solve it.'
+- texto:
+    es: Si $A$ es NP-completo, $B$ también
+    en: If $A$ is NP-complete, so is $B$
+  correcta: true
+  porque:
+    es: $A \le_p B$ lo hace NP-difícil, y $B \le_p A$ lo mete en NP.
+    en: $A \le_p B$ makes it NP-hard, and $B \le_p A$ puts it in NP.
+- texto:
+    es: Los dos son NP-completos
+    en: Both are NP-complete
+  porque:
+    es: También ocurre entre problemas fáciles.
+    en: It also happens between easy problems.
+- texto:
+    es: Los dos están en P
+    en: Both are in P
+  porque:
+    es: También ocurre entre dos NP-completos.
+    en: It also happens between two NP-complete problems.
+pistas:
+- es: 'Busca parejas muy distintas que cumplan las dos reducciones: dos fáciles y dos difíciles.'
+  en: 'Look for very different pairs satisfying both reductions: two easy ones and two hard ones.'
+explicacion:
+  es: Las dos reducciones dicen que son igual de difíciles, pero no **cuánto** lo son.
+  en: The two reductions say they are equally hard, but not **how** hard they are.
