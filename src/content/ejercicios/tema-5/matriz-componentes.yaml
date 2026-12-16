@@ -1,0 +1,24 @@
+tipo: calculo
+dificultad: media
+conceptos:
+- componente-conexa
+- test-de-conexion
+enunciado:
+  es: Con los vértices en orden alfabético (A, B, C, D, E, F, G, H), la matriz de adyacencia de un grafo
+    es $\begin{pmatrix} 0 & 1 & 0 & 1 & 0 & 0 & 1 & 0 \\ 1 & 0 & 1 & 0 & 0 & 0 & 0 & 1 \\ 0 & 1 & 0 &
+    1 & 0 & 0 & 0 & 0 \\ 1 & 0 & 1 & 0 & 0 & 0 & 0 & 1 \\ 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ 0 & 0 & 0 &
+    0 & 0 & 0 & 0 & 0 \\ 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ 0 & 1 & 0 & 1 & 0 & 0 & 0 & 0 \end{pmatrix}$.
+    ¿Cuántas componentes conexas tiene el grafo?
+  en: With the vertices in alphabetical order (A, B, C, D, E, F, G, H), the adjacency matrix of a graph
+    is $\begin{pmatrix} 0 & 1 & 0 & 1 & 0 & 0 & 1 & 0 \\ 1 & 0 & 1 & 0 & 0 & 0 & 0 & 1 \\ 0 & 1 & 0 &
+    1 & 0 & 0 & 0 & 0 \\ 1 & 0 & 1 & 0 & 0 & 0 & 0 & 1 \\ 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ 0 & 0 & 0 &
+    0 & 0 & 0 & 0 & 0 \\ 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ 0 & 1 & 0 & 1 & 0 & 0 & 0 & 0 \end{pmatrix}$.
+    How many connected components does the graph have?
+respuesta:
+  numero: 3
+pistas:
+- es: Parte de un vértice y busca a quién llega. Después, sigue con uno que no haya salido.
+  en: Start from one vertex and find which ones it reaches. Then go on with one that has not appeared.
+explicacion:
+  es: 'Son $3$: {A, B, C, D, G, H}, {E}, {F}.'
+  en: 'There are $3$: {A, B, C, D, G, H}, {E}, {F}.'

@@ -1,0 +1,22 @@
+tipo: calculo
+dificultad: alta
+conceptos:
+- componente-conexa
+- grafo-complementario
+enunciado:
+  es: Con los vértices en orden alfabético (A, B, C, D, E, F, G), la matriz de adyacencia de un grafo
+    es $\begin{pmatrix} 0 & 0 & 1 & 0 & 1 & 1 & 1 \\ 0 & 0 & 1 & 0 & 1 & 0 & 1 \\ 1 & 1 & 0 & 1 & 1 &
+    1 & 0 \\ 0 & 0 & 1 & 0 & 0 & 1 & 1 \\ 1 & 1 & 1 & 0 & 0 & 0 & 1 \\ 1 & 0 & 1 & 1 & 0 & 0 & 1 \\ 1
+    & 1 & 0 & 1 & 1 & 1 & 0 \end{pmatrix}$. ¿Cuántas componentes conexas tiene su **complementario**?
+  en: With the vertices in alphabetical order (A, B, C, D, E, F, G), the adjacency matrix of a graph is
+    $\begin{pmatrix} 0 & 0 & 1 & 0 & 1 & 1 & 1 \\ 0 & 0 & 1 & 0 & 1 & 0 & 1 \\ 1 & 1 & 0 & 1 & 1 & 1 &
+    0 \\ 0 & 0 & 1 & 0 & 0 & 1 & 1 \\ 1 & 1 & 1 & 0 & 0 & 0 & 1 \\ 1 & 0 & 1 & 1 & 0 & 0 & 1 \\ 1 & 1
+    & 0 & 1 & 1 & 1 & 0 \end{pmatrix}$. How many connected components does its **complement** have?
+respuesta:
+  numero: 2
+pistas:
+- es: En el complementario se unen los que aquí tienen un $0$, sin contar la diagonal.
+  en: In the complement, those with a $0$ here are joined, not counting the diagonal.
+explicacion:
+  es: 'Son $2$: {A, B, D, E, F}, {C, G}.'
+  en: 'There are $2$: {A, B, D, E, F}, {C, G}.'
