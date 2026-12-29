@@ -1,6 +1,6 @@
 // @ts-check
 // Figuras de la teoría, por tema. Se usan con <Grafo de="nombre" /> en los dos idiomas.
-// Formato: ver `grafo.js` (vértices y aristas) y `dibujo.js` (resaltar, marcar, etiquetas, pie).
+// Formato: en `figures/grafos/` de toolkit, `grafo.js` (vértices y aristas) y `dibujo.js` (resaltar, marcar, etiquetas, pie).
 
 /**
  * Vértices repartidos en un círculo, desde arriba y en el sentido de las agujas del reloj.

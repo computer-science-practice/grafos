@@ -10,8 +10,8 @@ export default defineSubject({
 	],
 	name: { es: 'Grafos y Complejidad', en: 'Graphs and Complexity' },
 	exerciseTypes: { calculo: './src/components/exercises/Calculo.astro' },
-	figures: './src/graphs/ejercicios.js',
-	starlight: { customCss: ['./src/styles/grafos.css', './src/styles/grafo.css'] },
+	figures: '@computer-science-practice/toolkit/figures',
+	starlight: { customCss: ['./src/styles/grafos.css', '@computer-science-practice/toolkit/styles/figures.css', '@computer-science-practice/toolkit/styles/grafos.css'] },
 	description: {
 		es: 'Redes de puntos unidos por líneas: cómo recorrerlas, encontrar el camino más corto y saber qué problemas puede resolver un ordenador en un tiempo razonable.',
 		en: 'Networks of points joined by lines: how to traverse them, find the shortest path and tell which problems a computer can solve in a reasonable time.',
